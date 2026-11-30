@@ -1,9 +1,75 @@
 {
   "slug": "desmond-bane",
   "name": "Desmond Bane",
-  "generated_at": "2026-11-30T01:25:39Z",
+  "generated_at": "2026-11-30T10:27:49Z",
   "count": 42,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n3is7fm7hc2b",
+      "source": "bluesky",
+      "published_at": "2026-11-30T03:31:14Z",
+      "title": "My @orlandosentinel.com recap as the #Magic gut out a road win over the Pistons behind Franz Wagner's 31, Desmond Bane's 27:",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3is7fm7hc2b",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreighnumdivk527echilxfdgzyndfiycfzkqxwrgdulb23unzisncum",
+      "body_excerpt": "My @orlandosentinel.com recap as the #Magic gut out a road win over the Pistons behind Franz Wagner's 31, Desmond Bane's 27:\n\n“It shows that we can respond,” Orlando coach Sean Sweeney said. “Our competitiveness response is high.” www.orlandosentinel.com/2026/11/29/o...",
+      "players": [
+        "desmond-bane",
+        "franz-wagner"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/11/29/orlando-magic-detroit-pistons-franz-wagner-desmond-bane-anthony-black-ausar-thompson-nba-game-recap-little-caesars-arena-sean-sweeney/",
+        "title": "Beede’s Breakdown: Magic gut out road win over Pistons behind Wagner’s 31, Bane’s 27",
+        "description": "After facing the Pistons on Sunday night and coming out of Detroit with a victory, the Magic continue their multi-game road trip at Dallas on Wednesday night.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreighnumdivk527echilxfdgzyndfiycfzkqxwrgdulb23unzisncum"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 23,
+            "byteStart": 3
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 43,
+            "byteStart": 37
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/11/29/orlando-magic-detroit-pistons-franz-wagner-desmond-bane-anthony-black-ausar-thompson-nba-game-recap-little-caesars-arena-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 278,
+            "byteStart": 239
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n3ibgcr5es2a",
       "source": "bluesky",
@@ -1092,23 +1158,6 @@
       ],
       "teams": [
         "orlando-magic"
-      ]
-    },
-    {
-      "id": "gn-8e550328da4db3da",
-      "source": "google-news",
-      "published_at": "2026-10-31T02:41:00Z",
-      "title": "Desmond Bane, Magic avenge lopsided loss to Raptors",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamg3UHZmN0cwdG8wVm9RNmg2dmtDb2RsOW9jbjF2UWYzam85NWJLdDh5VzlVSmdteXpnMkttSnhHM1hyT1dlUjRlcDFTaldsSlkzOUxETHJkMmZCWDd5U0lDNm9sb2FPQlM1U2tjdHpsSTZsbmt5aThsbEZsX24xcC0xTnRBQ1ZMdnBwb0RWU0pibWJQa0c4bWRNbldvRWJ6UkduTFZHX0FjZw?oc=5",
-      "author": "Reuters",
-      "thumbnail": null,
-      "body_excerpt": "Desmond Bane, Magic avenge lopsided loss to Raptors Reuters",
-      "players": [
-        "desmond-bane"
-      ],
-      "teams": [
-        "orlando-magic",
-        "toronto-raptors"
       ]
     }
   ]
