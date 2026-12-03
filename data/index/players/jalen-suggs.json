@@ -1,9 +1,45 @@
 {
   "slug": "jalen-suggs",
   "name": "Jalen Suggs",
-  "generated_at": "2026-12-02T11:10:15Z",
+  "generated_at": "2026-12-03T13:32:51Z",
   "count": 50,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n3pzk6ald22y",
+      "source": "bluesky",
+      "published_at": "2026-12-03T00:31:09Z",
+      "title": "The #Magic are starting Jalen Suggs, Desmond Bane, Franz Wagner, Goga Bitadze and Wendell Carter Jr. at Dallas tonight.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3pzk6ald22y",
+      "author": "Jason Beede",
+      "thumbnail": null,
+      "body_excerpt": "The #Magic are starting Jalen Suggs, Desmond Bane, Franz Wagner, Goga Bitadze and Wendell Carter Jr. at Dallas tonight.",
+      "players": [
+        "desmond-bane",
+        "franz-wagner",
+        "goga-bitadze",
+        "jalen-suggs",
+        "wendell-carter-jr"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 10,
+            "byteStart": 4
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-7cc5ef0cb44da49b",
       "source": "google-news",
@@ -1197,29 +1233,6 @@
           }
         }
       ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3mzdvvzcevk2o",
-      "source": "bluesky",
-      "published_at": "2026-11-02T18:03:52Z",
-      "title": "The Wizards will face a severely injury-depleted Magic team tonight. In addition to having Paolo Banchero, Jalen Suggs, Jonathan Isaac and Noah Penda out, the Magic have listed Anthony Black as out for tonight's game because of right ankle injury management.",
-      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3mzdvvzcevk2o",
-      "author": "Josh Robbins",
-      "thumbnail": null,
-      "body_excerpt": "The Wizards will face a severely injury-depleted Magic team tonight. In addition to having Paolo Banchero, Jalen Suggs, Jonathan Isaac and Noah Penda out, the Magic have listed Anthony Black as out for tonight's game because of right ankle injury management.",
-      "players": [
-        "anthony-black",
-        "jalen-suggs",
-        "jonathan-isaac",
-        "noah-penda",
-        "paolo-banchero"
-      ],
-      "teams": [
-        "orlando-magic",
-        "washington-wizards"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe",
       "enriched": true
     }
   ]

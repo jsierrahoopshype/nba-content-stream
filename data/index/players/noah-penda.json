@@ -1,9 +1,73 @@
 {
   "slug": "noah-penda",
   "name": "Noah Penda",
-  "generated_at": "2026-12-02T11:10:15Z",
+  "generated_at": "2026-12-03T13:32:51Z",
   "count": 2,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n3prjyaejs25",
+      "source": "bluesky",
+      "published_at": "2026-12-02T22:07:53Z",
+      "title": "My latest: Although steps have been made, it’s “still a long process” for #Magic forward Noah Penda amid his right hamstring rehab, he recently told @orlandosentinel.com.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3prjyaejs25",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreia22lgg7zdakfi5muirmgwg3flyzbk5uipe33hkqnin4svlatj7ce",
+      "body_excerpt": "My latest: Although steps have been made, it’s “still a long process” for #Magic forward Noah Penda amid his right hamstring rehab, he recently told @orlandosentinel.com.\n\nMore details inside: www.orlandosentinel.com/2026/12/02/o...",
+      "players": [
+        "noah-penda"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/12/02/orlando-magic-dallas-mavericks-noah-penda-injury-update-nba-sean-sweeney/",
+        "title": "‘Still a long process’ for Magic forward Noah Penda amid hamstring rehab",
+        "description": "The Orlando Sentinel recently spoke one-on-one with Magic forward Noah Penda to get an update on his injury recovery process.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreia22lgg7zdakfi5muirmgwg3flyzbk5uipe33hkqnin4svlatj7ce"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 86,
+            "byteStart": 80
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 175,
+            "byteStart": 155
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/12/02/orlando-magic-dallas-mavericks-noah-penda-injury-update-nba-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 238,
+            "byteStart": 199
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n2bynklods26",
       "source": "bluesky",
@@ -66,29 +130,6 @@
           }
         }
       ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3mzdvvzcevk2o",
-      "source": "bluesky",
-      "published_at": "2026-11-02T18:03:52Z",
-      "title": "The Wizards will face a severely injury-depleted Magic team tonight. In addition to having Paolo Banchero, Jalen Suggs, Jonathan Isaac and Noah Penda out, the Magic have listed Anthony Black as out for tonight's game because of right ankle injury management.",
-      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3mzdvvzcevk2o",
-      "author": "Josh Robbins",
-      "thumbnail": null,
-      "body_excerpt": "The Wizards will face a severely injury-depleted Magic team tonight. In addition to having Paolo Banchero, Jalen Suggs, Jonathan Isaac and Noah Penda out, the Magic have listed Anthony Black as out for tonight's game because of right ankle injury management.",
-      "players": [
-        "anthony-black",
-        "jalen-suggs",
-        "jonathan-isaac",
-        "noah-penda",
-        "paolo-banchero"
-      ],
-      "teams": [
-        "orlando-magic",
-        "washington-wizards"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe",
       "enriched": true
     }
   ]
