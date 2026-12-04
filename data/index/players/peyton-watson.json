@@ -1,9 +1,45 @@
 {
   "slug": "peyton-watson",
   "name": "Peyton Watson",
-  "generated_at": "2026-12-03T13:32:51Z",
+  "generated_at": "2026-12-04T08:23:59Z",
   "count": 62,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ag6ifxgrzi22eaemi4lc5pyr2%2Fapp.bsky.feed.post%2F3n3sjluvhbc2l",
+      "source": "bluesky",
+      "published_at": "2026-12-04T00:23:46Z",
+      "title": "#Cavs are starting James Harden, Donovan Mitchell, Jaylon Tyson, Peyton Watson and Jarrett Allen tonight in Chicago.",
+      "url": "https://bsky.app/profile/dannycunningham.bsky.social/post/3n3sjluvhbc2l",
+      "author": "Danny Cunningham",
+      "thumbnail": null,
+      "body_excerpt": "#Cavs are starting James Harden, Donovan Mitchell, Jaylon Tyson, Peyton Watson and Jarrett Allen tonight in Chicago.",
+      "players": [
+        "donovan-mitchell",
+        "james-harden",
+        "jarrett-allen",
+        "jaylon-tyson",
+        "peyton-watson"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6ifxgrzi22eaemi4lc5pyr2/bafkreih753h3ke2fdnxwidb23jrd5g2x6xp2o2aiwfwawqa6rtpspldpqq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Cavs"
+            }
+          ],
+          "index": {
+            "byteEnd": 5,
+            "byteStart": 0
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n3niigmyrs2i",
       "source": "bluesky",
@@ -1370,64 +1406,6 @@
         "cleveland-cavaliers",
         "oklahoma-city-thunder"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3mzgueg7tu22o",
-      "source": "bluesky",
-      "published_at": "2026-11-03T22:14:07Z",
-      "title": "#Cavs Peyton Watson (hamstring) and Jaylon Tyson (ankle) are again OUT for Wednesday’s game against Oklahoma City. The Thunder have yet to release their full list of injuries for tomorrow. #nbasky #letemknow",
-      "url": "https://bsky.app/profile/ejelite1.bsky.social/post/3mzgueg7tu22o",
-      "author": "Ethan Sands",
-      "thumbnail": null,
-      "body_excerpt": "#Cavs Peyton Watson (hamstring) and Jaylon Tyson (ankle) are again OUT for Wednesday’s game against Oklahoma City. The Thunder have yet to release their full list of injuries for tomorrow. #nbasky #letemknow",
-      "players": [
-        "jaylon-tyson",
-        "peyton-watson"
-      ],
-      "teams": [
-        "cleveland-cavaliers",
-        "oklahoma-city-thunder"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:u3zuvwlvfrhhg2s75er7sw3b/bafkreigt6xomznc264wb5xffld3klhl7cvost2bec77db2wzf22efozcp4",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Cavs"
-            }
-          ],
-          "index": {
-            "byteEnd": 5,
-            "byteStart": 0
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "nbasky"
-            }
-          ],
-          "index": {
-            "byteEnd": 198,
-            "byteStart": 191
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "letemknow"
-            }
-          ],
-          "index": {
-            "byteEnd": 209,
-            "byteStart": 199
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }

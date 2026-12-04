@@ -1,9 +1,45 @@
 {
   "slug": "jarrett-allen",
   "name": "Jarrett Allen",
-  "generated_at": "2026-12-03T13:32:51Z",
+  "generated_at": "2026-12-04T08:23:59Z",
   "count": 48,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ag6ifxgrzi22eaemi4lc5pyr2%2Fapp.bsky.feed.post%2F3n3sjluvhbc2l",
+      "source": "bluesky",
+      "published_at": "2026-12-04T00:23:46Z",
+      "title": "#Cavs are starting James Harden, Donovan Mitchell, Jaylon Tyson, Peyton Watson and Jarrett Allen tonight in Chicago.",
+      "url": "https://bsky.app/profile/dannycunningham.bsky.social/post/3n3sjluvhbc2l",
+      "author": "Danny Cunningham",
+      "thumbnail": null,
+      "body_excerpt": "#Cavs are starting James Harden, Donovan Mitchell, Jaylon Tyson, Peyton Watson and Jarrett Allen tonight in Chicago.",
+      "players": [
+        "donovan-mitchell",
+        "james-harden",
+        "jarrett-allen",
+        "jaylon-tyson",
+        "peyton-watson"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6ifxgrzi22eaemi4lc5pyr2/bafkreih753h3ke2fdnxwidb23jrd5g2x6xp2o2aiwfwawqa6rtpspldpqq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Cavs"
+            }
+          ],
+          "index": {
+            "byteEnd": 5,
+            "byteStart": 0
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-2c6c290d7902e342",
       "source": "google-news",
@@ -1194,22 +1230,6 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "gn-5b27516dafb43042",
-      "source": "google-news",
-      "published_at": "2026-11-03T19:41:42Z",
-      "title": "Cavaliers' Jarrett Allen: Solid showing despite loss",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEFwd01FLVpzV3ZsT1VWV2hySGhIT3lrWm1DZ0RIempSaThIU2RQWkwyYnBMTkVHTmx1bmxiQU9uYWcwYjh2ZXpJbXVhNHkyaTZPMW9iNmJOcDRIc3BDb3FQbFNlbEZOc3BPXzJZMDk0d2tuV3lxaEo0Q05lYVZ6SmtHUzA3eGR0dXBPMldaN3hJOEJ2ckNQSnR5UHV3aExrdy1R?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cavaliers' Jarrett Allen: Solid showing despite loss CBS Sports",
-      "players": [
-        "jarrett-allen"
-      ],
-      "teams": [
-        "cleveland-cavaliers"
-      ]
     }
   ]
 }
