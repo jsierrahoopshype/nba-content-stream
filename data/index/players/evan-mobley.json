@@ -1,9 +1,41 @@
 {
   "slug": "evan-mobley",
   "name": "Evan Mobley",
-  "generated_at": "2026-12-09T12:05:12Z",
-  "count": 42,
+  "generated_at": "2026-12-10T03:10:13Z",
+  "count": 41,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ag6ifxgrzi22eaemi4lc5pyr2%2Fapp.bsky.feed.post%2F3n4bdmketrk26",
+      "source": "bluesky",
+      "published_at": "2026-12-09T21:46:42Z",
+      "title": "#Cavs have listed Evan Mobley (toe) as probable for tomorrow’s game in Miami. Mobley hasn’t played since Nov. 11 because of the injury and has missed Cleveland’s last 11 games. Cavs have gone 4-7 without him.",
+      "url": "https://bsky.app/profile/dannycunningham.bsky.social/post/3n4bdmketrk26",
+      "author": "Danny Cunningham",
+      "thumbnail": null,
+      "body_excerpt": "#Cavs have listed Evan Mobley (toe) as probable for tomorrow’s game in Miami. Mobley hasn’t played since Nov. 11 because of the injury and has missed Cleveland’s last 11 games. Cavs have gone 4-7 without him.",
+      "players": [
+        "evan-mobley"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6ifxgrzi22eaemi4lc5pyr2/bafkreih753h3ke2fdnxwidb23jrd5g2x6xp2o2aiwfwawqa6rtpspldpqq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Cavs"
+            }
+          ],
+          "index": {
+            "byteEnd": 5,
+            "byteStart": 0
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-c8d6e6be79e929fb",
       "source": "google-news",
@@ -792,59 +824,6 @@
       "teams": [
         "cleveland-cavaliers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A4xpj3xjxsxxcuh3ghaulzdqu%2Fapp.bsky.feed.post%2F3mzwbu2gmgc2j",
-      "source": "bluesky",
-      "published_at": "2026-11-10T01:25:26Z",
-      "title": "I am very glad that Evan Mobley is OK, because Ryan Kalkbrenner just blocked his dunk so hard that he fell straight down onto his back and I thought he died",
-      "url": "https://bsky.app/profile/yourmandevine.bsky.social/post/3mzwbu2gmgc2j",
-      "author": "Dan Devine",
-      "thumbnail": null,
-      "body_excerpt": "I am very glad that Evan Mobley is OK, because Ryan Kalkbrenner just blocked his dunk so hard that he fell straight down onto his back and I thought he died",
-      "players": [
-        "evan-mobley",
-        "ryan-kalkbrenner"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4xpj3xjxsxxcuh3ghaulzdqu/bafkreigm45dsvquniojijnj2fr7rugcyejicn3yrbgts6gagvmtkhwfxfi",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ag6ifxgrzi22eaemi4lc5pyr2%2Fapp.bsky.feed.post%2F3mzw3dlibnc2d",
-      "source": "bluesky",
-      "published_at": "2026-11-09T23:28:51Z",
-      "title": "#Cavs are starting Donovan Mitchell, James Harden, Peyton Watson, Evan Mobley and Jarrett Allen tonight in Charlotte. ",
-      "url": "https://bsky.app/profile/dannycunningham.bsky.social/post/3mzw3dlibnc2d",
-      "author": "Danny Cunningham",
-      "thumbnail": null,
-      "body_excerpt": "#Cavs are starting Donovan Mitchell, James Harden, Peyton Watson, Evan Mobley and Jarrett Allen tonight in Charlotte. \n\nJarrett Allen is back after missing two games and the Cavs have their ideal starting five again.",
-      "players": [
-        "donovan-mitchell",
-        "evan-mobley",
-        "james-harden",
-        "jarrett-allen",
-        "peyton-watson"
-      ],
-      "teams": [
-        "cleveland-cavaliers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6ifxgrzi22eaemi4lc5pyr2/bafkreih753h3ke2fdnxwidb23jrd5g2x6xp2o2aiwfwawqa6rtpspldpqq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Cavs"
-            }
-          ],
-          "index": {
-            "byteEnd": 5,
-            "byteStart": 0
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
