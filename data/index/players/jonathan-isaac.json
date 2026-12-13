@@ -1,9 +1,87 @@
 {
   "slug": "jonathan-isaac",
   "name": "Jonathan Isaac",
-  "generated_at": "2026-12-13T07:03:48Z",
-  "count": 4,
+  "generated_at": "2026-12-13T22:55:44Z",
+  "count": 5,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n4lfmwukhs2t",
+      "source": "bluesky",
+      "published_at": "2026-12-13T21:49:20Z",
+      "title": "The #Magic will be without Franz Wagner, Paolo Banchero, Noah Penda and Jonathan Isaac against Philadelphia on Monday night.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n4lfmwukhs2t",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreig3jq3pimh36p3yx3g2nnzxdthyntrugrjr3jnczgc2sn37a6mxta",
+      "body_excerpt": "The #Magic will be without Franz Wagner, Paolo Banchero, Noah Penda and Jonathan Isaac against Philadelphia on Monday night.\n\nOrlando’s full injury report:",
+      "players": [
+        "franz-wagner",
+        "jonathan-isaac",
+        "noah-penda",
+        "paolo-banchero"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreig3jq3pimh36p3yx3g2nnzxdthyntrugrjr3jnczgc2sn37a6mxta",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 10,
+            "byteStart": 4
+          }
+        }
+      ],
+      "quote": {
+        "author": "Jason Beede",
+        "handle": "jbeede.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+        "text": "NEWS: An MRI conducted Sunday confirmed that #Magic forward Franz Wagner suffered a left ankle sprain Saturday at Philadelphia, @orlandosentinel.com has learned.\n\nWagner dodged a serious injury and he will be reevaluated in seven to 10 days, I’m told.",
+        "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n4lecfakr22f",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "Magic"
+              }
+            ],
+            "index": {
+              "byteEnd": 51,
+              "byteStart": 45
+            }
+          },
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+              }
+            ],
+            "index": {
+              "byteEnd": 148,
+              "byteStart": 128
+            }
+          }
+        ]
+      },
+      "enriched": true
+    },
     {
       "id": "gn-5ec2d91f8daea081",
       "source": "google-news",
