@@ -1,9 +1,61 @@
 {
   "slug": "desmond-bane",
   "name": "Desmond Bane",
-  "generated_at": "2026-12-17T09:30:02Z",
+  "generated_at": "2026-12-17T16:02:36Z",
   "count": 41,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n4ukqzsuuk2h",
+      "source": "bluesky",
+      "published_at": "2026-12-17T13:15:04Z",
+      "title": "Last night, Desmond Bane made his 100th 3-pointer of the season, becoming the fastest player in franchise history to reach that mark.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n4ukqzsuuk2h",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigzvovyjcabe3w2rkvuior4azz7cnknsghngtohfsm37hvgdsrk7m",
+      "body_excerpt": "Last night, Desmond Bane made his 100th 3-pointer of the season, becoming the fastest player in franchise history to reach that mark.\n\nHe did so in just 24 games, 10 fewer than the previous mark shared by Dennis Scott and Rashard Lewis.\n\n(via @statitudes.com)\n#NBA",
+      "players": [
+        "desmond-bane"
+      ],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigzvovyjcabe3w2rkvuior4azz7cnknsghngtohfsm37hvgdsrk7m",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:rldxxd4625riymt4b5bwbmpf"
+            }
+          ],
+          "index": {
+            "byteEnd": 258,
+            "byteStart": 243
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 264,
+            "byteStart": 260
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-9421dbced12351ba",
       "source": "google-news",
@@ -1057,46 +1109,6 @@
           "index": {
             "byteEnd": 10,
             "byteStart": 4
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n2jfgxrj4c23",
-      "source": "bluesky",
-      "published_at": "2026-11-17T15:50:17Z",
-      "title": "Desmond Bane, Magic Explode in 4th to End Celtics’ Home Streak: 5 Things the Box Score Won’t Tell You www.si.com/nba/celtics/...",
-      "url": "https://bsky.app/profile/johnkaralis.com/post/3n2jfgxrj4c23",
-      "author": "John Karalis",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreidjxem35y7garetc5y4w6zeoucd53v7jgox7bd7jveuyu7ejjekse",
-      "body_excerpt": "Desmond Bane, Magic Explode in 4th to End Celtics’ Home Streak: 5 Things the Box Score Won’t Tell You www.si.com/nba/celtics/...",
-      "players": [
-        "desmond-bane"
-      ],
-      "teams": [
-        "boston-celtics",
-        "orlando-magic"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.si.com/nba/celtics/onsi/bane-magic-explode-in-4th-to-end-celtics-home-streak-5-things-the-box-score-won-t-tell-you-01m7kxpjmx13",
-        "title": "Bane, Magic Explode in 4th to End Celtics’ Home Streak: 5 Things the Box Score Won’t Tell You",
-        "description": "BOSTON — The Boston Celtics started cold and fell behind early, but made a late run to take a lead heading into the fourth quarter. Orlando got hot down the str",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreidjxem35y7garetc5y4w6zeoucd53v7jgox7bd7jveuyu7ejjekse"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreie25sf2n2mx2ht6afy4ee5tleltyliuytufixcf4meo23dploz5iu",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.si.com/nba/celtics/onsi/bane-magic-explode-in-4th-to-end-celtics-home-streak-5-things-the-box-score-won-t-tell-you-01m7kxpjmx13"
-            }
-          ],
-          "index": {
-            "byteEnd": 132,
-            "byteStart": 106
           }
         }
       ],
