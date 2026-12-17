@@ -1,9 +1,45 @@
 {
   "slug": "tristan-da-silva",
   "name": "Tristan da Silva",
-  "generated_at": "2026-12-16T22:35:03Z",
+  "generated_at": "2026-12-17T02:54:15Z",
   "count": 14,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n4t4pwtfjs2k",
+      "source": "bluesky",
+      "published_at": "2026-12-16T23:31:15Z",
+      "title": "The #Magic are starting Jalen Suggs, Desmond Bane, Tristan da Silva, Goga Bitadze and Wendell Carter Jr. against Cleveland tonight.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n4t4pwtfjs2k",
+      "author": "Jason Beede",
+      "thumbnail": null,
+      "body_excerpt": "The #Magic are starting Jalen Suggs, Desmond Bane, Tristan da Silva, Goga Bitadze and Wendell Carter Jr. against Cleveland tonight.",
+      "players": [
+        "desmond-bane",
+        "goga-bitadze",
+        "jalen-suggs",
+        "tristan-da-silva",
+        "wendell-carter-jr"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 10,
+            "byteStart": 4
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Azfxkhiy2lyomncn3lykkwzi7%2Fapp.bsky.feed.post%2F3n4o7hruspw2z",
       "source": "bluesky",
@@ -287,25 +323,6 @@
       "teams": [
         "orlando-magic"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aluofuy2uw7g4vsd2vbwidtel%2Fapp.bsky.feed.post%2F3n2hxwkwvhc2o",
-      "source": "bluesky",
-      "published_at": "2026-11-17T02:15:48Z",
-      "title": "Three Celtics look at a rebound. Goga Bitadze gets it. Created a wide-open three for Tristan da Silva.",
-      "url": "https://bsky.app/profile/keithsmithnba.bsky.social/post/3n2hxwkwvhc2o",
-      "author": "KeithSmithNBA",
-      "thumbnail": null,
-      "body_excerpt": "Three Celtics look at a rebound. Goga Bitadze gets it. Created a wide-open three for Tristan da Silva.\n\nBoston's defense and rebounding has pretty poor tonight. Missing shots is one thing. Defensive mistakes like they are making is a whole other thing.",
-      "players": [
-        "goga-bitadze",
-        "tristan-da-silva"
-      ],
-      "teams": [
-        "boston-celtics"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:luofuy2uw7g4vsd2vbwidtel/bafkreicvdayh6d2lkowdik5bvsakvqnw4c2y7ohsvrfhy5yhzgpm7ekjbm",
-      "enriched": true
     }
   ]
 }
