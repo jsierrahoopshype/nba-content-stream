@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-17T23:52:26Z",
+  "generated_at": "2026-12-18T04:49:57Z",
   "window_days": 30,
-  "total_items": 186931,
+  "total_items": 187207,
   "max_items_per_entity": 1000,
   "sources": {
-    "bluesky": 76876,
+    "bluesky": 77150,
     "google-news": 93295,
     "reddit": 6272,
-    "substack": 1515,
+    "substack": 1517,
     "youtube": 8973
   },
   "players": [
     {
       "slug": "victor-wembanyama",
       "name": "Victor Wembanyama",
-      "count": 650
+      "count": 636
     },
     {
       "slug": "lebron-james",
       "name": "LeBron James",
-      "count": 513
+      "count": 526
     },
     {
       "slug": "luka-doncic",
       "name": "Luka Dončić",
-      "count": 430
+      "count": 422
     },
     {
       "slug": "stephen-curry",
       "name": "Stephen Curry",
-      "count": 378
-    },
-    {
-      "slug": "jayson-tatum",
-      "name": "Jayson Tatum",
-      "count": 364
+      "count": 379
     },
     {
       "slug": "joel-embiid",
       "name": "Joel Embiid",
-      "count": 341
+      "count": 370
     },
     {
-      "slug": "tyrese-haliburton",
-      "name": "Tyrese Haliburton",
-      "count": 306
+      "slug": "jayson-tatum",
+      "name": "Jayson Tatum",
+      "count": 363
     },
     {
       "slug": "anthony-davis",
       "name": "Anthony Davis",
-      "count": 305
+      "count": 307
+    },
+    {
+      "slug": "tyrese-haliburton",
+      "name": "Tyrese Haliburton",
+      "count": 304
     },
     {
       "slug": "giannis-antetokounmpo",
       "name": "Giannis Antetokounmpo",
-      "count": 297
-    },
-    {
-      "slug": "austin-reaves",
-      "name": "Austin Reaves",
-      "count": 219
+      "count": 294
     },
     {
       "slug": "tyrese-maxey",
       "name": "Tyrese Maxey",
-      "count": 214
+      "count": 250
     },
     {
       "slug": "jaylen-brown",
       "name": "Jaylen Brown",
-      "count": 208
+      "count": 221
+    },
+    {
+      "slug": "austin-reaves",
+      "name": "Austin Reaves",
+      "count": 216
     },
     {
       "slug": "scottie-barnes",
       "name": "Scottie Barnes",
-      "count": 188
+      "count": 187
     },
     {
       "slug": "paul-george",
       "name": "Paul George",
-      "count": 187
+      "count": 186
     },
     {
       "slug": "draymond-green",
       "name": "Draymond Green",
-      "count": 185
-    },
-    {
-      "slug": "lamelo-ball",
-      "name": "LaMelo Ball",
-      "count": 177
+      "count": 182
     },
     {
       "slug": "devin-booker",
       "name": "Devin Booker",
-      "count": 175
+      "count": 174
+    },
+    {
+      "slug": "lamelo-ball",
+      "name": "LaMelo Ball",
+      "count": 169
     },
     {
       "slug": "cade-cunningham",
       "name": "Cade Cunningham",
-      "count": 173
+      "count": 161
     },
     {
       "slug": "nikola-jokic",
@@ -109,12 +109,12 @@
     {
       "slug": "karl-anthony-towns",
       "name": "Karl-Anthony Towns",
-      "count": 154
+      "count": 150
     },
     {
       "slug": "damian-lillard",
       "name": "Damian Lillard",
-      "count": 146
+      "count": 141
     },
     {
       "slug": "james-harden",
@@ -122,14 +122,14 @@
       "count": 140
     },
     {
-      "slug": "dylan-harper",
-      "name": "Dylan Harper",
-      "count": 137
+      "slug": "cooper-flagg",
+      "name": "Cooper Flagg",
+      "count": 132
     },
     {
-      "slug": "dejounte-murray",
-      "name": "Dejounte Murray",
-      "count": 124
+      "slug": "dylan-harper",
+      "name": "Dylan Harper",
+      "count": 128
     },
     {
       "slug": "kevin-durant",
@@ -142,14 +142,9 @@
       "count": 122
     },
     {
-      "slug": "walker-kessler",
-      "name": "Walker Kessler",
-      "count": 121
-    },
-    {
-      "slug": "cooper-flagg",
-      "name": "Cooper Flagg",
-      "count": 120
+      "slug": "dejounte-murray",
+      "name": "Dejounte Murray",
+      "count": 122
     },
     {
       "slug": "franz-wagner",
@@ -159,27 +154,32 @@
     {
       "slug": "kyrie-irving",
       "name": "Kyrie Irving",
-      "count": 117
+      "count": 116
     },
     {
-      "slug": "klay-thompson",
-      "name": "Klay Thompson",
+      "slug": "walker-kessler",
+      "name": "Walker Kessler",
       "count": 115
     },
     {
       "slug": "jamal-murray",
       "name": "Jamal Murray",
-      "count": 113
+      "count": 114
     },
     {
       "slug": "kawhi-leonard",
       "name": "Kawhi Leonard",
+      "count": 114
+    },
+    {
+      "slug": "ja-morant",
+      "name": "Ja Morant",
       "count": 113
     },
     {
-      "slug": "jalen-brunson",
-      "name": "Jalen Brunson",
-      "count": 111
+      "slug": "klay-thompson",
+      "name": "Klay Thompson",
+      "count": 113
     },
     {
       "slug": "shai-gilgeous-alexander",
@@ -189,7 +189,7 @@
     {
       "slug": "aaron-gordon",
       "name": "Aaron Gordon",
-      "count": 109
+      "count": 110
     },
     {
       "slug": "quentin-grimes",
@@ -197,13 +197,13 @@
       "count": 108
     },
     {
-      "slug": "mitchell-robinson",
-      "name": "Mitchell Robinson",
+      "slug": "vj-edgecombe",
+      "name": "VJ Edgecombe",
       "count": 107
     },
     {
-      "slug": "ja-morant",
-      "name": "Ja Morant",
+      "slug": "mitchell-robinson",
+      "name": "Mitchell Robinson",
       "count": 106
     },
     {
@@ -212,14 +212,19 @@
       "count": 103
     },
     {
+      "slug": "jalen-brunson",
+      "name": "Jalen Brunson",
+      "count": 101
+    },
+    {
       "slug": "dominick-barlow",
       "name": "Dominick Barlow",
-      "count": 98
+      "count": 99
     },
     {
       "slug": "yaxel-lendeborg",
       "name": "Yaxel Lendeborg",
-      "count": 97
+      "count": 96
     },
     {
       "slug": "aj-dybantsa",
@@ -227,14 +232,9 @@
       "count": 94
     },
     {
-      "slug": "vj-edgecombe",
-      "name": "VJ Edgecombe",
-      "count": 94
-    },
-    {
       "slug": "ivica-zubac",
       "name": "Ivica Zubac",
-      "count": 86
+      "count": 88
     },
     {
       "slug": "zion-williamson",
@@ -247,23 +247,23 @@
       "count": 84
     },
     {
+      "slug": "dean-wade",
+      "name": "Dean Wade",
+      "count": 84
+    },
+    {
       "slug": "tyler-herro",
       "name": "Tyler Herro",
       "count": 84
     },
     {
-      "slug": "dean-wade",
-      "name": "Dean Wade",
+      "slug": "pascal-siakam",
+      "name": "Pascal Siakam",
       "count": 81
     },
     {
       "slug": "brandon-ingram",
       "name": "Brandon Ingram",
-      "count": 79
-    },
-    {
-      "slug": "pascal-siakam",
-      "name": "Pascal Siakam",
       "count": 79
     },
     {
@@ -279,12 +279,12 @@
     {
       "slug": "bam-adebayo",
       "name": "Bam Adebayo",
-      "count": 70
+      "count": 69
     },
     {
       "slug": "julius-randle",
       "name": "Julius Randle",
-      "count": 70
+      "count": 69
     },
     {
       "slug": "derrick-white",
@@ -294,7 +294,7 @@
     {
       "slug": "anthony-edwards",
       "name": "Anthony Edwards",
-      "count": 66
+      "count": 65
     },
     {
       "slug": "darius-garland",
@@ -309,7 +309,7 @@
     {
       "slug": "allen-graves",
       "name": "Allen Graves",
-      "count": 61
+      "count": 59
     },
     {
       "slug": "domantas-sabonis",
@@ -317,19 +317,19 @@
       "count": 58
     },
     {
-      "slug": "naz-reid",
-      "name": "Naz Reid",
-      "count": 57
-    },
-    {
       "slug": "jordan-poole",
       "name": "Jordan Poole",
       "count": 56
     },
     {
-      "slug": "cedric-coward",
-      "name": "Cedric Coward",
-      "count": 55
+      "slug": "kentavious-caldwell-pope",
+      "name": "Kentavious Caldwell-Pope",
+      "count": 56
+    },
+    {
+      "slug": "naz-reid",
+      "name": "Naz Reid",
+      "count": 56
     },
     {
       "slug": "deni-avdija",
@@ -342,6 +342,11 @@
       "count": 55
     },
     {
+      "slug": "cedric-coward",
+      "name": "Cedric Coward",
+      "count": 54
+    },
+    {
       "slug": "brook-lopez",
       "name": "Brook Lopez",
       "count": 53
@@ -349,16 +354,6 @@
     {
       "slug": "darryn-peterson",
       "name": "Darryn Peterson",
-      "count": 53
-    },
-    {
-      "slug": "kentavious-caldwell-pope",
-      "name": "Kentavious Caldwell-Pope",
-      "count": 53
-    },
-    {
-      "slug": "mikal-bridges",
-      "name": "Mikal Bridges",
       "count": 53
     },
     {
@@ -372,8 +367,8 @@
       "count": 53
     },
     {
-      "slug": "og-anunoby",
-      "name": "OG Anunoby",
+      "slug": "mikal-bridges",
+      "name": "Mikal Bridges",
       "count": 52
     },
     {
@@ -387,13 +382,13 @@
       "count": 51
     },
     {
-      "slug": "matisse-thybulle",
-      "name": "Matisse Thybulle",
-      "count": 50
+      "slug": "og-anunoby",
+      "name": "OG Anunoby",
+      "count": 51
     },
     {
-      "slug": "zach-lavine",
-      "name": "Zach LaVine",
+      "slug": "matisse-thybulle",
+      "name": "Matisse Thybulle",
       "count": 50
     },
     {
@@ -407,18 +402,13 @@
       "count": 49
     },
     {
+      "slug": "zach-lavine",
+      "name": "Zach LaVine",
+      "count": 49
+    },
+    {
       "slug": "aaron-nesmith",
       "name": "Aaron Nesmith",
-      "count": 47
-    },
-    {
-      "slug": "jaden-mcdaniels",
-      "name": "Jaden McDaniels",
-      "count": 47
-    },
-    {
-      "slug": "neemias-queta",
-      "name": "Neemias Queta",
       "count": 47
     },
     {
@@ -427,8 +417,18 @@
       "count": 47
     },
     {
-      "slug": "isaiah-joe",
-      "name": "Isaiah Joe",
+      "slug": "adem-bona",
+      "name": "Adem Bona",
+      "count": 46
+    },
+    {
+      "slug": "dyson-daniels",
+      "name": "Dyson Daniels",
+      "count": 46
+    },
+    {
+      "slug": "jaden-mcdaniels",
+      "name": "Jaden McDaniels",
       "count": 46
     },
     {
@@ -437,13 +437,13 @@
       "count": 46
     },
     {
-      "slug": "bones-hyland",
-      "name": "Bones Hyland",
-      "count": 45
+      "slug": "neemias-queta",
+      "name": "Neemias Queta",
+      "count": 46
     },
     {
-      "slug": "dyson-daniels",
-      "name": "Dyson Daniels",
+      "slug": "isaiah-joe",
+      "name": "Isaiah Joe",
       "count": 45
     },
     {
@@ -457,13 +457,13 @@
       "count": 44
     },
     {
-      "slug": "ty-jerome",
-      "name": "Ty Jerome",
+      "slug": "bones-hyland",
+      "name": "Bones Hyland",
       "count": 44
     },
     {
-      "slug": "adem-bona",
-      "name": "Adem Bona",
+      "slug": "ty-jerome",
+      "name": "Ty Jerome",
       "count": 43
     },
     {
@@ -487,19 +487,19 @@
       "count": 41
     },
     {
+      "slug": "jalen-slawson",
+      "name": "Jalen Slawson",
+      "count": 41
+    },
+    {
       "slug": "jalen-suggs",
       "name": "Jalen Suggs",
       "count": 41
     },
     {
-      "slug": "rj-barrett",
-      "name": "RJ Barrett",
-      "count": 41
-    },
-    {
       "slug": "jalen-smith",
       "name": "Jalen Smith",
-      "count": 40
+      "count": 39
     },
     {
       "slug": "jrue-holiday",
@@ -507,9 +507,24 @@
       "count": 39
     },
     {
+      "slug": "kingston-flemings",
+      "name": "Kingston Flemings",
+      "count": 39
+    },
+    {
       "slug": "labaron-philon",
       "name": "Labaron Philon",
       "count": 39
+    },
+    {
+      "slug": "rui-hachimura",
+      "name": "Rui Hachimura",
+      "count": 39
+    },
+    {
+      "slug": "demar-derozan",
+      "name": "DeMar DeRozan",
+      "count": 38
     },
     {
       "slug": "dillon-brooks",
@@ -522,29 +537,9 @@
       "count": 38
     },
     {
-      "slug": "jalen-slawson",
-      "name": "Jalen Slawson",
-      "count": 38
-    },
-    {
-      "slug": "rui-hachimura",
-      "name": "Rui Hachimura",
-      "count": 38
-    },
-    {
-      "slug": "demar-derozan",
-      "name": "DeMar DeRozan",
-      "count": 37
-    },
-    {
-      "slug": "keaton-wagler",
-      "name": "Keaton Wagler",
-      "count": 37
-    },
-    {
-      "slug": "tj-mcconnell",
-      "name": "T.J. McConnell",
-      "count": 37
+      "slug": "anfernee-simons",
+      "name": "Anfernee Simons",
+      "count": 36
     },
     {
       "slug": "coby-white",
@@ -562,9 +557,19 @@
       "count": 36
     },
     {
-      "slug": "amen-thompson",
-      "name": "Amen Thompson",
-      "count": 35
+      "slug": "keaton-wagler",
+      "name": "Keaton Wagler",
+      "count": 36
+    },
+    {
+      "slug": "rj-barrett",
+      "name": "RJ Barrett",
+      "count": 36
+    },
+    {
+      "slug": "tj-mcconnell",
+      "name": "T.J. McConnell",
+      "count": 36
     },
     {
       "slug": "brandin-podziemski",
@@ -577,18 +582,8 @@
       "count": 35
     },
     {
-      "slug": "ausar-thompson",
-      "name": "Ausar Thompson",
-      "count": 34
-    },
-    {
       "slug": "caleb-wilson",
       "name": "Caleb Wilson",
-      "count": 34
-    },
-    {
-      "slug": "kingston-flemings",
-      "name": "Kingston Flemings",
       "count": 34
     },
     {
@@ -602,8 +597,13 @@
       "count": 34
     },
     {
-      "slug": "anfernee-simons",
-      "name": "Anfernee Simons",
+      "slug": "amen-thompson",
+      "name": "Amen Thompson",
+      "count": 33
+    },
+    {
+      "slug": "ausar-thompson",
+      "name": "Ausar Thompson",
       "count": 33
     },
     {
@@ -617,38 +617,23 @@
       "count": 32
     },
     {
-      "slug": "ayo-dosunmu",
-      "name": "Ayo Dosunmu",
-      "count": 32
-    },
-    {
-      "slug": "brayden-burries",
-      "name": "Brayden Burries",
-      "count": 32
-    },
-    {
       "slug": "josh-giddey",
       "name": "Josh Giddey",
       "count": 32
     },
     {
-      "slug": "kevin-huerter",
-      "name": "Kevin Huerter",
-      "count": 32
+      "slug": "aaron-wiggins",
+      "name": "Aaron Wiggins",
+      "count": 31
     },
     {
-      "slug": "daniss-jenkins",
-      "name": "Daniss Jenkins",
+      "slug": "brayden-burries",
+      "name": "Brayden Burries",
       "count": 31
     },
     {
       "slug": "justin-edwards",
       "name": "Justin Edwards",
-      "count": 31
-    },
-    {
-      "slug": "tobias-harris",
-      "name": "Tobias Harris",
       "count": 31
     },
     {
@@ -662,28 +647,23 @@
       "count": 30
     },
     {
-      "slug": "isaiah-stewart",
-      "name": "Isaiah Stewart",
-      "count": 30
-    },
-    {
-      "slug": "jake-laravia",
-      "name": "Jake LaRavia",
-      "count": 30
-    },
-    {
       "slug": "mikel-brown",
       "name": "Mikel Brown",
       "count": 30
     },
     {
-      "slug": "aaron-wiggins",
-      "name": "Aaron Wiggins",
-      "count": 29
+      "slug": "tobias-harris",
+      "name": "Tobias Harris",
+      "count": 30
     },
     {
       "slug": "alex-caruso",
       "name": "Alex Caruso",
+      "count": 29
+    },
+    {
+      "slug": "braden-smith",
+      "name": "Braden Smith",
       "count": 29
     },
     {
@@ -692,8 +672,23 @@
       "count": 29
     },
     {
+      "slug": "daniss-jenkins",
+      "name": "Daniss Jenkins",
+      "count": 29
+    },
+    {
       "slug": "fred-vanvleet",
       "name": "Fred VanVleet",
+      "count": 29
+    },
+    {
+      "slug": "jake-laravia",
+      "name": "Jake LaRavia",
+      "count": 29
+    },
+    {
+      "slug": "keegan-murray",
+      "name": "Keegan Murray",
       "count": 29
     },
     {
@@ -712,23 +707,13 @@
       "count": 29
     },
     {
-      "slug": "braden-smith",
-      "name": "Braden Smith",
+      "slug": "isaiah-stewart",
+      "name": "Isaiah Stewart",
       "count": 28
     },
     {
       "slug": "jarrett-allen",
       "name": "Jarrett Allen",
-      "count": 28
-    },
-    {
-      "slug": "jonathan-kuminga",
-      "name": "Jonathan Kuminga",
-      "count": 28
-    },
-    {
-      "slug": "keegan-murray",
-      "name": "Keegan Murray",
       "count": 28
     },
     {
@@ -742,13 +727,8 @@
       "count": 28
     },
     {
-      "slug": "stephon-castle",
-      "name": "Stephon Castle",
-      "count": 28
-    },
-    {
-      "slug": "andrew-nembhard",
-      "name": "Andrew Nembhard",
+      "slug": "ayo-dosunmu",
+      "name": "Ayo Dosunmu",
       "count": 27
     },
     {
@@ -762,18 +742,23 @@
       "count": 27
     },
     {
+      "slug": "jonathan-kuminga",
+      "name": "Jonathan Kuminga",
+      "count": 27
+    },
+    {
       "slug": "norman-powell",
       "name": "Norman Powell",
       "count": 27
     },
     {
-      "slug": "al-horford",
-      "name": "Al Horford",
+      "slug": "andre-drummond",
+      "name": "Andre Drummond",
       "count": 26
     },
     {
-      "slug": "andre-drummond",
-      "name": "Andre Drummond",
+      "slug": "andrew-nembhard",
+      "name": "Andrew Nembhard",
       "count": 26
     },
     {
@@ -797,6 +782,16 @@
       "count": 26
     },
     {
+      "slug": "stephon-castle",
+      "name": "Stephon Castle",
+      "count": 26
+    },
+    {
+      "slug": "kevin-huerter",
+      "name": "Kevin Huerter",
+      "count": 25
+    },
+    {
       "slug": "marcus-smart",
       "name": "Marcus Smart",
       "count": 25
@@ -807,23 +802,18 @@
       "count": 25
     },
     {
+      "slug": "al-horford",
+      "name": "Al Horford",
+      "count": 24
+    },
+    {
       "slug": "buddy-hield",
       "name": "Buddy Hield",
       "count": 24
     },
     {
-      "slug": "joan-beringer",
-      "name": "Joan Beringer",
-      "count": 24
-    },
-    {
       "slug": "jordan-walsh",
       "name": "Jordan Walsh",
-      "count": 24
-    },
-    {
-      "slug": "max-strus",
-      "name": "Max Strus",
       "count": 24
     },
     {
@@ -837,8 +827,8 @@
       "count": 23
     },
     {
-      "slug": "collin-sexton",
-      "name": "Collin Sexton",
+      "slug": "joan-beringer",
+      "name": "Joan Beringer",
       "count": 23
     },
     {
@@ -847,18 +837,28 @@
       "count": 23
     },
     {
+      "slug": "max-strus",
+      "name": "Max Strus",
+      "count": 23
+    },
+    {
       "slug": "wendell-carter-jr",
       "name": "Wendell Carter Jr.",
       "count": 23
     },
     {
-      "slug": "daniel-gafford",
-      "name": "Daniel Gafford",
+      "slug": "zuby-ejiofor",
+      "name": "Zuby Ejiofor",
+      "count": 23
+    },
+    {
+      "slug": "collin-sexton",
+      "name": "Collin Sexton",
       "count": 22
     },
     {
-      "slug": "duncan-robinson",
-      "name": "Duncan Robinson",
+      "slug": "daniel-gafford",
+      "name": "Daniel Gafford",
       "count": 22
     },
     {
@@ -867,23 +867,13 @@
       "count": 22
     },
     {
-      "slug": "isaiah-jackson",
-      "name": "Isaiah Jackson",
-      "count": 21
-    },
-    {
-      "slug": "joshua-jefferson",
-      "name": "Joshua Jefferson",
+      "slug": "christian-braun",
+      "name": "Christian Braun",
       "count": 21
     },
     {
       "slug": "jusuf-nurkic",
       "name": "Jusuf Nurkić",
-      "count": 21
-    },
-    {
-      "slug": "landry-shamet",
-      "name": "Landry Shamet",
       "count": 21
     },
     {
@@ -897,11 +887,6 @@
       "count": 21
     },
     {
-      "slug": "brandon-miller",
-      "name": "Brandon Miller",
-      "count": 20
-    },
-    {
       "slug": "bronny-james",
       "name": "Bronny James",
       "count": 20
@@ -909,11 +894,6 @@
     {
       "slug": "cam-thomas",
       "name": "Cam Thomas",
-      "count": 20
-    },
-    {
-      "slug": "christian-braun",
-      "name": "Christian Braun",
       "count": 20
     },
     {
@@ -927,14 +907,29 @@
       "count": 20
     },
     {
+      "slug": "landry-shamet",
+      "name": "Landry Shamet",
+      "count": 20
+    },
+    {
+      "slug": "nickeil-alexander-walker",
+      "name": "Nickeil Alexander-Walker",
+      "count": 20
+    },
+    {
       "slug": "toumani-camara",
       "name": "Toumani Camara",
       "count": 20
     },
     {
-      "slug": "zuby-ejiofor",
-      "name": "Zuby Ejiofor",
-      "count": 20
+      "slug": "brandon-miller",
+      "name": "Brandon Miller",
+      "count": 19
+    },
+    {
+      "slug": "duncan-robinson",
+      "name": "Duncan Robinson",
+      "count": 19
     },
     {
       "slug": "ebuka-okorie",
@@ -942,18 +937,13 @@
       "count": 19
     },
     {
-      "slug": "jeremiah-fears",
-      "name": "Jeremiah Fears",
+      "slug": "isaiah-jackson",
+      "name": "Isaiah Jackson",
       "count": 19
     },
     {
-      "slug": "sam-hauser",
-      "name": "Sam Hauser",
-      "count": 19
-    },
-    {
-      "slug": "scoot-henderson",
-      "name": "Scoot Henderson",
+      "slug": "joshua-jefferson",
+      "name": "Joshua Jefferson",
       "count": 19
     },
     {
@@ -967,28 +957,23 @@
       "count": 18
     },
     {
-      "slug": "cj-mccollum",
-      "name": "CJ McCollum",
-      "count": 18
-    },
-    {
       "slug": "collin-gillespie",
       "name": "Collin Gillespie",
       "count": 18
     },
     {
-      "slug": "kelly-oubre-jr",
-      "name": "Kelly Oubre Jr.",
-      "count": 18
-    },
-    {
-      "slug": "nickeil-alexander-walker",
-      "name": "Nickeil Alexander-Walker",
+      "slug": "jeremiah-fears",
+      "name": "Jeremiah Fears",
       "count": 18
     },
     {
       "slug": "sandro-mamukelashvili",
       "name": "Sandro Mamukelashvili",
+      "count": 18
+    },
+    {
+      "slug": "scoot-henderson",
+      "name": "Scoot Henderson",
       "count": 18
     },
     {
@@ -1007,6 +992,11 @@
       "count": 17
     },
     {
+      "slug": "kelly-oubre-jr",
+      "name": "Kelly Oubre Jr.",
+      "count": 17
+    },
+    {
       "slug": "kristaps-porzingis",
       "name": "Kristaps Porziņģis",
       "count": 17
@@ -1014,6 +1004,11 @@
     {
       "slug": "kyle-kuzma",
       "name": "Kyle Kuzma",
+      "count": 17
+    },
+    {
+      "slug": "sam-hauser",
+      "name": "Sam Hauser",
       "count": 17
     },
     {
@@ -1032,16 +1027,6 @@
       "count": 16
     },
     {
-      "slug": "javonte-green",
-      "name": "Javonte Green",
-      "count": 16
-    },
-    {
-      "slug": "jose-alvarado",
-      "name": "Jose Alvarado",
-      "count": 16
-    },
-    {
       "slug": "kyshawn-george",
       "name": "Kyshawn George",
       "count": 16
@@ -1057,13 +1042,18 @@
       "count": 15
     },
     {
+      "slug": "cj-mccollum",
+      "name": "CJ McCollum",
+      "count": 15
+    },
+    {
       "slug": "hugo-gonzalez",
       "name": "Hugo González",
       "count": 15
     },
     {
-      "slug": "jakobe-walter",
-      "name": "Ja'Kobe Walter",
+      "slug": "javonte-green",
+      "name": "Javonte Green",
       "count": 15
     },
     {
@@ -1077,8 +1067,8 @@
       "count": 15
     },
     {
-      "slug": "keldon-johnson",
-      "name": "Keldon Johnson",
+      "slug": "jose-alvarado",
+      "name": "Jose Alvarado",
       "count": 15
     },
     {
@@ -1087,13 +1077,18 @@
       "count": 15
     },
     {
-      "slug": "nic-claxton",
-      "name": "Nic Claxton",
-      "count": 15
-    },
-    {
       "slug": "donovan-clingan",
       "name": "Donovan Clingan",
+      "count": 14
+    },
+    {
+      "slug": "duke-miles",
+      "name": "Duke Miles",
+      "count": 14
+    },
+    {
+      "slug": "keldon-johnson",
+      "name": "Keldon Johnson",
       "count": 14
     },
     {
@@ -1109,6 +1104,11 @@
     {
       "slug": "nate-ament",
       "name": "Nate Ament",
+      "count": 14
+    },
+    {
+      "slug": "nic-claxton",
+      "name": "Nic Claxton",
       "count": 14
     },
     {
@@ -1132,23 +1132,8 @@
       "count": 13
     },
     {
-      "slug": "deandre-hunter",
-      "name": "De'Andre Hunter",
-      "count": 13
-    },
-    {
       "slug": "derik-queen",
       "name": "Derik Queen",
-      "count": 13
-    },
-    {
-      "slug": "duke-miles",
-      "name": "Duke Miles",
-      "count": 13
-    },
-    {
-      "slug": "isaiah-hartenstein",
-      "name": "Isaiah Hartenstein",
       "count": 13
     },
     {
@@ -1177,11 +1162,6 @@
       "count": 13
     },
     {
-      "slug": "nolan-traore",
-      "name": "Nolan Traore",
-      "count": 13
-    },
-    {
       "slug": "onyeka-okongwu",
       "name": "Onyeka Okongwu",
       "count": 13
@@ -1197,8 +1177,18 @@
       "count": 13
     },
     {
+      "slug": "deandre-hunter",
+      "name": "De'Andre Hunter",
+      "count": 12
+    },
+    {
       "slug": "egor-demin",
       "name": "Egor Dëmin",
+      "count": 12
+    },
+    {
+      "slug": "isaiah-hartenstein",
+      "name": "Isaiah Hartenstein",
       "count": 12
     },
     {
@@ -1217,8 +1207,8 @@
       "count": 12
     },
     {
-      "slug": "khris-middleton",
-      "name": "Khris Middleton",
+      "slug": "jock-landale",
+      "name": "Jock Landale",
       "count": 12
     },
     {
@@ -1227,8 +1217,8 @@
       "count": 12
     },
     {
-      "slug": "sion-james",
-      "name": "Sion James",
+      "slug": "nolan-traore",
+      "name": "Nolan Traore",
       "count": 12
     },
     {
@@ -1239,11 +1229,6 @@
     {
       "slug": "terrence-shannon-jr",
       "name": "Terrence Shannon Jr.",
-      "count": 12
-    },
-    {
-      "slug": "will-richard",
-      "name": "Will Richard",
       "count": 12
     },
     {
@@ -1262,8 +1247,18 @@
       "count": 11
     },
     {
+      "slug": "emanuel-sharp",
+      "name": "Emanuel Sharp",
+      "count": 11
+    },
+    {
       "slug": "gary-payton-ii",
       "name": "Gary Payton II",
+      "count": 11
+    },
+    {
+      "slug": "jakobe-walter",
+      "name": "Ja'Kobe Walter",
       "count": 11
     },
     {
@@ -1277,6 +1272,11 @@
       "count": 11
     },
     {
+      "slug": "khris-middleton",
+      "name": "Khris Middleton",
+      "count": 11
+    },
+    {
       "slug": "kon-knueppel",
       "name": "Kon Knueppel",
       "count": 11
@@ -1287,13 +1287,18 @@
       "count": 11
     },
     {
-      "slug": "patrick-williams",
-      "name": "Patrick Williams",
+      "slug": "ryan-dunn",
+      "name": "Ryan Dunn",
       "count": 11
     },
     {
-      "slug": "ryan-dunn",
-      "name": "Ryan Dunn",
+      "slug": "sion-james",
+      "name": "Sion James",
+      "count": 11
+    },
+    {
+      "slug": "will-richard",
+      "name": "Will Richard",
       "count": 11
     },
     {
@@ -1302,23 +1307,18 @@
       "count": 11
     },
     {
+      "slug": "caleb-martin",
+      "name": "Caleb Martin",
+      "count": 10
+    },
+    {
       "slug": "corey-kispert",
       "name": "Corey Kispert",
       "count": 10
     },
     {
-      "slug": "emanuel-sharp",
-      "name": "Emanuel Sharp",
-      "count": 10
-    },
-    {
       "slug": "jerami-grant",
       "name": "Jerami Grant",
-      "count": 10
-    },
-    {
-      "slug": "jock-landale",
-      "name": "Jock Landale",
       "count": 10
     },
     {
@@ -1337,8 +1337,8 @@
       "count": 10
     },
     {
-      "slug": "pelle-larsson",
-      "name": "Pelle Larsson",
+      "slug": "patrick-williams",
+      "name": "Patrick Williams",
       "count": 10
     },
     {
@@ -1359,6 +1359,11 @@
     {
       "slug": "trayce-jackson-davis",
       "name": "Trayce Jackson-Davis",
+      "count": 10
+    },
+    {
+      "slug": "trevon-brazile",
+      "name": "Trevon Brazile",
       "count": 10
     },
     {
@@ -1387,18 +1392,8 @@
       "count": 9
     },
     {
-      "slug": "jarace-walker",
-      "name": "Jarace Walker",
-      "count": 9
-    },
-    {
       "slug": "jared-mccain",
       "name": "Jared McCain",
-      "count": 9
-    },
-    {
-      "slug": "jarred-vanderbilt",
-      "name": "Jarred Vanderbilt",
       "count": 9
     },
     {
@@ -1432,6 +1427,11 @@
       "count": 9
     },
     {
+      "slug": "pelle-larsson",
+      "name": "Pelle Larsson",
+      "count": 9
+    },
+    {
       "slug": "taurean-prince",
       "name": "Taurean Prince",
       "count": 9
@@ -1447,11 +1447,6 @@
       "count": 9
     },
     {
-      "slug": "trevon-brazile",
-      "name": "Trevon Brazile",
-      "count": 9
-    },
-    {
       "slug": "baba-miller",
       "name": "Baba Miller",
       "count": 8
@@ -1464,6 +1459,16 @@
     {
       "slug": "felix-okpara",
       "name": "Felix Okpara",
+      "count": 8
+    },
+    {
+      "slug": "jarace-walker",
+      "name": "Jarace Walker",
+      "count": 8
+    },
+    {
+      "slug": "jarred-vanderbilt",
+      "name": "Jarred Vanderbilt",
       "count": 8
     },
     {
@@ -1527,16 +1532,6 @@
       "count": 7
     },
     {
-      "slug": "gg-jackson",
-      "name": "GG Jackson",
-      "count": 7
-    },
-    {
-      "slug": "grayson-allen",
-      "name": "Grayson Allen",
-      "count": 7
-    },
-    {
       "slug": "jay-huff",
       "name": "Jay Huff",
       "count": 7
@@ -1562,11 +1557,6 @@
       "count": 7
     },
     {
-      "slug": "thomas-sorber",
-      "name": "Thomas Sorber",
-      "count": 7
-    },
-    {
       "slug": "tyler-kolek",
       "name": "Tyler Kolek",
       "count": 7
@@ -1584,6 +1574,11 @@
     {
       "slug": "dailyn-swain",
       "name": "Dailyn Swain",
+      "count": 6
+    },
+    {
+      "slug": "grayson-allen",
+      "name": "Grayson Allen",
       "count": 6
     },
     {
@@ -1607,16 +1602,6 @@
       "count": 6
     },
     {
-      "slug": "jayson-kent",
-      "name": "Jayson Kent",
-      "count": 6
-    },
-    {
-      "slug": "kevon-looney",
-      "name": "Kevon Looney",
-      "count": 6
-    },
-    {
       "slug": "leaky-black",
       "name": "Leaky Black",
       "count": 6
@@ -1632,8 +1617,23 @@
       "count": 6
     },
     {
+      "slug": "morez-johnson",
+      "name": "Morez Johnson",
+      "count": 6
+    },
+    {
+      "slug": "naji-marshall",
+      "name": "Naji Marshall",
+      "count": 6
+    },
+    {
       "slug": "pacome-dadiet",
       "name": "Pacôme Dadiet",
+      "count": 6
+    },
+    {
+      "slug": "rayj-dennis",
+      "name": "RayJ Dennis",
       "count": 6
     },
     {
@@ -1657,11 +1657,6 @@
       "count": 5
     },
     {
-      "slug": "caleb-martin",
-      "name": "Caleb Martin",
-      "count": 5
-    },
-    {
       "slug": "dereck-lively-ii",
       "name": "Dereck Lively II",
       "count": 5
@@ -1669,11 +1664,6 @@
     {
       "slug": "dylan-cardwell",
       "name": "Dylan Cardwell",
-      "count": 5
-    },
-    {
-      "slug": "elijah-harkless",
-      "name": "Elijah Harkless",
       "count": 5
     },
     {
@@ -1702,6 +1692,11 @@
       "count": 5
     },
     {
+      "slug": "jayson-kent",
+      "name": "Jayson Kent",
+      "count": 5
+    },
+    {
       "slug": "jonathan-isaac",
       "name": "Jonathan Isaac",
       "count": 5
@@ -1717,28 +1712,13 @@
       "count": 5
     },
     {
-      "slug": "morez-johnson",
-      "name": "Morez Johnson",
+      "slug": "malique-lewis",
+      "name": "Malique Lewis",
       "count": 5
     },
     {
       "slug": "moritz-wagner",
       "name": "Moritz Wagner",
-      "count": 5
-    },
-    {
-      "slug": "naji-marshall",
-      "name": "Naji Marshall",
-      "count": 5
-    },
-    {
-      "slug": "ousmane-dieng",
-      "name": "Ousmane Dieng",
-      "count": 5
-    },
-    {
-      "slug": "rayj-dennis",
-      "name": "RayJ Dennis",
       "count": 5
     },
     {
@@ -1782,6 +1762,21 @@
       "count": 4
     },
     {
+      "slug": "dorian-finney-smith",
+      "name": "Dorian Finney-Smith",
+      "count": 4
+    },
+    {
+      "slug": "elijah-harkless",
+      "name": "Elijah Harkless",
+      "count": 4
+    },
+    {
+      "slug": "gg-jackson",
+      "name": "GG Jackson",
+      "count": 4
+    },
+    {
       "slug": "hunter-dickinson",
       "name": "Hunter Dickinson",
       "count": 4
@@ -1802,11 +1797,6 @@
       "count": 4
     },
     {
-      "slug": "malique-lewis",
-      "name": "Malique Lewis",
-      "count": 4
-    },
-    {
       "slug": "marvin-bagley-iii",
       "name": "Marvin Bagley III",
       "count": 4
@@ -1822,6 +1812,16 @@
       "count": 4
     },
     {
+      "slug": "moussa-cisse",
+      "name": "Moussa Cisse",
+      "count": 4
+    },
+    {
+      "slug": "ousmane-dieng",
+      "name": "Ousmane Dieng",
+      "count": 4
+    },
+    {
       "slug": "rasheer-fleming",
       "name": "Rasheer Fleming",
       "count": 4
@@ -1834,6 +1834,11 @@
     {
       "slug": "rocco-zikarsky",
       "name": "Rocco Zikarsky",
+      "count": 4
+    },
+    {
+      "slug": "santi-aldama",
+      "name": "Santi Aldama",
       "count": 4
     },
     {
@@ -1892,11 +1897,6 @@
       "count": 3
     },
     {
-      "slug": "dorian-finney-smith",
-      "name": "Dorian Finney-Smith",
-      "count": 3
-    },
-    {
       "slug": "dru-smith",
       "name": "Dru Smith",
       "count": 3
@@ -1909,6 +1909,11 @@
     {
       "slug": "izaiyah-nelson",
       "name": "Izaiyah Nelson",
+      "count": 3
+    },
+    {
+      "slug": "jalen-wilson",
+      "name": "Jalen Wilson",
       "count": 3
     },
     {
@@ -1929,6 +1934,11 @@
     {
       "slug": "karim-lopez",
       "name": "Karim Lopez",
+      "count": 3
+    },
+    {
+      "slug": "kevon-looney",
+      "name": "Kevon Looney",
       "count": 3
     },
     {
@@ -2009,6 +2019,11 @@
     {
       "slug": "thomas-bryant",
       "name": "Thomas Bryant",
+      "count": 3
+    },
+    {
+      "slug": "thomas-sorber",
+      "name": "Thomas Sorber",
       "count": 3
     },
     {
@@ -2107,11 +2122,6 @@
       "count": 2
     },
     {
-      "slug": "jalen-wilson",
-      "name": "Jalen Wilson",
-      "count": 2
-    },
-    {
       "slug": "jase-richardson",
       "name": "Jase Richardson",
       "count": 2
@@ -2152,11 +2162,6 @@
       "count": 2
     },
     {
-      "slug": "moussa-cisse",
-      "name": "Moussa Cisse",
-      "count": 2
-    },
-    {
       "slug": "myron-gardner",
       "name": "Myron Gardner",
       "count": 2
@@ -2174,11 +2179,6 @@
     {
       "slug": "quinten-post",
       "name": "Quinten Post",
-      "count": 2
-    },
-    {
-      "slug": "santi-aldama",
-      "name": "Santi Aldama",
       "count": 2
     },
     {
@@ -2412,11 +2412,6 @@
       "count": 1
     },
     {
-      "slug": "tre-donaldson",
-      "name": "Tre Donaldson",
-      "count": 1
-    },
-    {
       "slug": "trendon-watford",
       "name": "Trendon Watford",
       "count": 1
@@ -2476,42 +2471,42 @@
     {
       "slug": "golden-state-warriors",
       "name": "Golden State Warriors",
-      "count": 954
-    },
-    {
-      "slug": "miami-heat",
-      "name": "Miami Heat",
-      "count": 891
-    },
-    {
-      "slug": "detroit-pistons",
-      "name": "Detroit Pistons",
-      "count": 888
+      "count": 945
     },
     {
       "slug": "atlanta-hawks",
       "name": "Atlanta Hawks",
-      "count": 885
+      "count": 905
+    },
+    {
+      "slug": "miami-heat",
+      "name": "Miami Heat",
+      "count": 886
     },
     {
       "slug": "denver-nuggets",
       "name": "Denver Nuggets",
-      "count": 854
+      "count": 870
+    },
+    {
+      "slug": "detroit-pistons",
+      "name": "Detroit Pistons",
+      "count": 847
     },
     {
       "slug": "minnesota-timberwolves",
       "name": "Minnesota Timberwolves",
-      "count": 780
+      "count": 762
     },
     {
       "slug": "orlando-magic",
       "name": "Orlando Magic",
-      "count": 761
+      "count": 760
     },
     {
       "slug": "los-angeles-clippers",
       "name": "LA Clippers",
-      "count": 758
+      "count": 749
     },
     {
       "slug": "cleveland-cavaliers",
@@ -2519,79 +2514,79 @@
       "count": 708
     },
     {
-      "slug": "toronto-raptors",
-      "name": "Toronto Raptors",
-      "count": 696
-    },
-    {
       "slug": "sacramento-kings",
       "name": "Sacramento Kings",
-      "count": 666
+      "count": 659
+    },
+    {
+      "slug": "toronto-raptors",
+      "name": "Toronto Raptors",
+      "count": 658
     },
     {
       "slug": "oklahoma-city-thunder",
       "name": "Oklahoma City Thunder",
-      "count": 655
+      "count": 650
     },
     {
       "slug": "chicago-bulls",
       "name": "Chicago Bulls",
-      "count": 636
+      "count": 634
     },
     {
       "slug": "milwaukee-bucks",
       "name": "Milwaukee Bucks",
-      "count": 636
+      "count": 631
     },
     {
       "slug": "memphis-grizzlies",
       "name": "Memphis Grizzlies",
-      "count": 633
+      "count": 630
     },
     {
       "slug": "brooklyn-nets",
       "name": "Brooklyn Nets",
-      "count": 621
+      "count": 613
     },
     {
       "slug": "utah-jazz",
       "name": "Utah Jazz",
-      "count": 610
+      "count": 604
     },
     {
       "slug": "portland-trail-blazers",
       "name": "Portland Trail Blazers",
-      "count": 599
+      "count": 593
     },
     {
       "slug": "washington-wizards",
       "name": "Washington Wizards",
-      "count": 593
+      "count": 592
     },
     {
       "slug": "new-orleans-pelicans",
       "name": "New Orleans Pelicans",
-      "count": 588
+      "count": 585
     },
     {
       "slug": "phoenix-suns",
       "name": "Phoenix Suns",
-      "count": 580
+      "count": 578
     },
     {
       "slug": "houston-rockets",
       "name": "Houston Rockets",
-      "count": 572
+      "count": 569
     },
     {
       "slug": "dallas-mavericks",
       "name": "Dallas Mavericks",
-      "count": 511
+      "count": 523
     },
     {
       "slug": "charlotte-hornets",
       "name": "Charlotte Hornets",
-      "count": 502
+      "count": 487
     }
   ]
 }
