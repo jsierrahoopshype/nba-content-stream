@@ -1,9 +1,47 @@
 {
   "slug": "jake-laravia",
   "name": "Jake LaRavia",
-  "generated_at": "2026-12-20T17:50:56Z",
+  "generated_at": "2026-12-20T21:20:37Z",
   "count": 31,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n54wej2wup2s",
+      "source": "bluesky",
+      "published_at": "2026-12-20T21:04:06Z",
+      "title": "Austin Reaves gave Jake LaRavia his flowers after last night's performance.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n54wej2wup2s",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiby77gtnfkvkayycsef4gp6y2kvfy6y4wef5u57qimmhzspuweg5m",
+      "body_excerpt": "Austin Reaves gave Jake LaRavia his flowers after last night's performance.\nlakersnation.com/austin-reave...",
+      "players": [
+        "austin-reaves",
+        "jake-laravia"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/austin-reaves-calls-win-over-nuggets-favorite-game-of-jake-laravia/",
+        "title": "Austin Reaves shows love to Jake LaRavia after Nuggets win",
+        "description": "Los Angeles Lakers guard Austin Reaves called the win over the Denver Nuggets his favorite performance from Jake LaRavia.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiby77gtnfkvkayycsef4gp6y2kvfy6y4wef5u57qimmhzspuweg5m"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/austin-reaves-calls-win-over-nuggets-favorite-game-of-jake-laravia/"
+            }
+          ],
+          "index": {
+            "byteEnd": 108,
+            "byteStart": 76
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n537pj5fis2t",
       "source": "bluesky",
@@ -710,57 +748,6 @@
         ]
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n2r6kcziqt2b",
-      "source": "bluesky",
-      "published_at": "2026-11-20T18:08:10Z",
-      "title": "Jake LaRavia doesn't want the #Lakers overreacting to one loss.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n2r6kcziqt2b",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiaeeqce7ohvd565fq5vh77rzp4ypogs362btduzhntknzwc4xbrru",
-      "body_excerpt": "Jake LaRavia doesn't want the #Lakers overreacting to one loss.\nlakersnation.com/jake-laravia...",
-      "players": [
-        "jake-laravia"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/jake-laravia-lakers-still-in-good-spot-staying-connected/",
-        "title": "Jake LaRavia: Lakers Still In Good Spot & Staying Connected",
-        "description": "Jake LaRavia believes the Los Angeles Lakers can't overemphasize their loss to the Utah Jazz and must stay connected as a team.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiaeeqce7ohvd565fq5vh77rzp4ypogs362btduzhntknzwc4xbrru"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 37,
-            "byteStart": 30
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/jake-laravia-lakers-still-in-good-spot-staying-connected/"
-            }
-          ],
-          "index": {
-            "byteEnd": 96,
-            "byteStart": 64
-          }
-        }
-      ],
       "enriched": true
     }
   ]
