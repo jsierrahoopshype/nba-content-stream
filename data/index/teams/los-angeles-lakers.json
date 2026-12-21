@@ -1,9 +1,77 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-20T21:20:37Z",
+  "generated_at": "2026-12-21T00:40:47Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n555dwch6k2i",
+      "source": "bluesky",
+      "published_at": "2026-12-20T23:09:02Z",
+      "title": "Walker Kessler was proud of how the #Lakers handled themselves on their undefeated road trip.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n555dwch6k2i",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreidam7aags6bjk7gdqxhqv52rmhivgwhje7m5vw7rkulovml774y34",
+      "body_excerpt": "Walker Kessler was proud of how the #Lakers handled themselves on their undefeated road trip.\nlakersnation.com/walker-kessl...",
+      "players": [
+        "walker-kessler"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/walker-kessler-proud-and-happy-to-be-part-of-lakers/",
+        "title": "Walker Kessler proud to be Laker after impressive shorthanded win",
+        "description": "Los Angeles Lakers center Walker Kessler praised his teammates for stepping up to get a big win against the Denver Nuggets.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreidam7aags6bjk7gdqxhqv52rmhivgwhje7m5vw7rkulovml774y34"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 43,
+            "byteStart": 36
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/walker-kessler-proud-and-happy-to-be-part-of-lakers/"
+            }
+          ],
+          "index": {
+            "byteEnd": 126,
+            "byteStart": 94
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-8863f42d3023d6cc",
+      "source": "google-news",
+      "published_at": "2026-12-20T22:14:14Z",
+      "title": "76ers C Joel Embiid reportedly out at least 1 week with ankle injury, won't play vs. Lakers on Christmas",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSVVzRUtMOEpBRjdlaS01eG1LSzdNVFFYYWJ1X3V1X3VfVjBndlBXOEtDVGtoRGtETVpLbWt6dmhGb1l1WlZRb0d0UVFLeU45ZkVGWTZFN0VpaEg2SmVJRGlNNy03Wk1MYlBaRXkzSzNXeFltdGEwR1ptSmF5Wl9WbWYyYzJSSnNXTkJkN2cxQVhWQjdHUDFTZkJSVVNqcGU3STNNeDFkbjBNR1AxYlZFS25ac0RoQmIzRFQwb2p4QllWOXVQNGthV3NuZk5zeTRlX2NKc0xaZktRMG04SVdTYUdqcjQxUXZET0ZRSXdCbEd4em9uR3JkQnRTVQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "76ers C Joel Embiid reportedly out at least 1 week with ankle injury, won't play vs. Lakers on Christmas Yahoo Sports",
+      "players": [
+        "joel-embiid"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ]
+    },
     {
       "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n54t35k3b62i",
       "source": "bluesky",
@@ -120,6 +188,23 @@
       ],
       "teams": [
         "boston-celtics",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-ce67c463a72cbbb1",
+      "source": "google-news",
+      "published_at": "2026-12-20T18:00:01Z",
+      "title": "Nikola Jokic Addresses Nuggets' Late-Game Collapse vs. Lakers",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVF2cUVmOHhnR0FyOTRxNDYxUVEtZEtKY1lNTXcybzctaC1YYk56N01rNDVZaFRIZ0lURTRVSlpkWnFvc19rOXdKUEVUaUJaMlNOX3BxZFNDWmkxNkluNGhna3hwUWVfVHVXTXFYS0hIT0FIbDltaHU3OE9xS2dLOW0tUS1RSWlSTHM0ZkVURHlwMDZZZk4tcXotRQ?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Nikola Jokic Addresses Nuggets' Late-Game Collapse vs. Lakers Sports Illustrated",
+      "players": [
+        "nikola-jokic"
+      ],
+      "teams": [
+        "denver-nuggets",
         "los-angeles-lakers"
       ]
     },
@@ -277,6 +362,21 @@
       "players": [
         "nikola-jokic"
       ],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-f1798377813da984",
+      "source": "google-news",
+      "published_at": "2026-12-20T15:37:18Z",
+      "title": "Three Takeaways From the Nuggets' Crushing Loss to Lakers",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUowTkxaaVVxTmdoZlpjZHd6aW82cVJBNVVmQ0tnbndFckZzUFhMaDNjcTgzSnNtQlQ1R3N3dDZ0eHR3bkY1bDFxTWg3S3p5QlVpZVpLSjFtZXI1ZW1sM3h2aG5wTlE4RElSTU5NaHBpUEd4Nno0aUtfTWZiLUN1Y3V1aFdabXpCOHpFeXhSTmtSTWJTYWxV?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Three Takeaways From the Nuggets' Crushing Loss to Lakers Sports Illustrated",
+      "players": [],
       "teams": [
         "denver-nuggets",
         "los-angeles-lakers"
@@ -492,6 +592,21 @@
       ]
     },
     {
+      "id": "gn-45d024a019c66f2b",
+      "source": "google-news",
+      "published_at": "2026-12-20T06:48:00Z",
+      "title": "Nuggets fall to Lakers on Saturday",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51VWVvN2p1clpKeTVWZW9UclZwTUk5dkZ5WDY4Vk9yb0g5c1R3Mk9EdXZzaHllLVZENDNsdnFCbTNHY21nYXpJcnA5MzZva09DVE9xNjZUVnZmMXlCdHNiTlJmOXpPYThocGI4?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Nuggets fall to Lakers on Saturday NBA.com",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
       "id": "gn-6b9f952fdc7c48d4",
       "source": "google-news",
       "published_at": "2026-12-20T05:54:17Z",
@@ -533,6 +648,21 @@
         "ziaire-williams"
       ],
       "teams": [
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-963b804e660d37a2",
+      "source": "google-news",
+      "published_at": "2026-12-20T05:40:24Z",
+      "title": "3 Things the Lakers Box Score Won’t Tell You About Stunning Win Over Nuggets",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRlpaR3BTOHAxcG9uNW5NVE1ENkxMYTdyc1hBbklmYnIyZVlfN255R253WENIekx1NGVfaVlXVEgxelpyQjMzclVkX3hYLXlTaHdhVk03VkcyUmFKclRUN2FpRmx1M1FCVkxTQ25wQ3gtcXJ4WGtvWUt4QW5rOHZvWUtxVml3UVhmRmZQdjJ0RVg5QW1KVWc3VG9VdHVEY2FFWWFqeDBBanBNdw?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "3 Things the Lakers Box Score Won’t Tell You About Stunning Win Over Nuggets Sports Illustrated Lakers Top Nuggets, Box Score Stats, Highlights for Jokic, Reaves, Top Players with Luka Out Injured Bleacher Report Nikola Jokic Addresses Nuggets' Late-Game Collapse vs. Lakers Yahoo",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
         "los-angeles-lakers"
       ]
     },
@@ -829,6 +959,21 @@
       "author": "Yahoo Sports",
       "thumbnail": null,
       "body_excerpt": "How to Watch Lakers vs. Nuggets for Free: TV Channels, Live Stream Options Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-95f5e22cc46b49f1",
+      "source": "google-news",
+      "published_at": "2026-12-20T04:04:02Z",
+      "title": "Los Angeles Lakers at Denver Nuggets - NBA Game Summary - Dec 19, 2026",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOUlhU1FNY0NibDk0UUhLbHBBVXQ4NEo2UlM3Q2haaXlORHNjazMzZlU3am80eUFMekFpMGZGdnZNY0JDbDZWT2RaLTRvY0xpZnNodXBMVkFXeG5ZX3lHenFaOS1aeFJmVE9LdHI1UDBWZkpBTVF0cnk0WnF3NTJ4QWZ5aVV5Njd5SGt3bF83ODNwLWpYMVZNOWhaY2JEUzN5X3l3N2UzSHRsaXgtMUVNdTNpTTl6TDRoZ0l2b2d6MlZsNkFwTHVKQ2dkcDJpSmJDbkxaSENCT2NNM2liU25FUjN1aTN1NkRPSWNOTmJR?oc=5",
+      "author": "USA Today",
+      "thumbnail": null,
+      "body_excerpt": "Los Angeles Lakers at Denver Nuggets - NBA Game Summary - Dec 19, 2026 USA Today",
       "players": [],
       "teams": [
         "denver-nuggets",
@@ -22072,201 +22217,6 @@
       "teams": [
         "los-angeles-lakers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n3hz7q63pa24",
-      "source": "bluesky",
-      "published_at": "2026-11-29T20:04:01Z",
-      "title": "Rob Pelinka praised the job JJ Redick has done with the #Lakers.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n3hz7q63pa24",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreieige57ovgbh67ugggf45zlvnebmdq3zmy7zlbt5wcghhutov32y4",
-      "body_excerpt": "Rob Pelinka praised the job JJ Redick has done with the #Lakers.\nlakersnation.com/rob-pelinka-...",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/rob-pelinka-praises-jj-redick-leadership-and-compares-him-to-legendary-lakers-coaches/",
-        "title": "Rob Pelinka on what makes JJ Redick a great coach",
-        "description": "Los Angeles Lakers general manager Rob Pelinka praises head coach JJ Redick for his leadership ability and communication with his players.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreieige57ovgbh67ugggf45zlvnebmdq3zmy7zlbt5wcghhutov32y4"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 63,
-            "byteStart": 56
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/rob-pelinka-praises-jj-redick-leadership-and-compares-him-to-legendary-lakers-coaches/"
-            }
-          ],
-          "index": {
-            "byteEnd": 97,
-            "byteStart": 65
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n3hvjrler224",
-      "source": "bluesky",
-      "published_at": "2026-11-29T18:58:03Z",
-      "title": "Some matchup items for Lakers at Memphis for Sunday afternoon",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n3hvjrler224",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihnk6bctkstd2nf3e3bgtml5k3w3sdtmw2cfq7pixjeommli2xn2e",
-      "body_excerpt": "Some matchup items for Lakers at Memphis for Sunday afternoon\n\nLuka Dončić attempted his fewest free throws as a Laker in San Antonio. He'll be revisiting the stripe in Memphis, but if he's cold, he might want to stay inside the 3-point line. Grizzlies are one of NBA's strongest 3-point defenses.",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihnk6bctkstd2nf3e3bgtml5k3w3sdtmw2cfq7pixjeommli2xn2e",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-c3e04708c39d733c",
-      "source": "google-news",
-      "published_at": "2026-11-29T18:16:04Z",
-      "title": "Lakers vs. Grizzlies injury report: Quentin Grimes, Zach Edey, Isaiah Stewart updates",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHNxQzFnbG1ONE5VR3g3blVIakFGblNFNlpZWGVJeGk2WUxHT2staVBJUzNCSnpxanFnMTRnMkRraGdJendjd2FmNHkxaFV5aTgxckEzOEhFa3hFN1FrNkJFYkxlZmZKU3l3bjB4VTA3LVh2NENUNkNnRTJFcHJVNGZaZTFTaFlNUXd4aWdOdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Lakers vs. Grizzlies injury report: Quentin Grimes, Zach Edey, Isaiah Stewart updates Yahoo Sports",
-      "players": [
-        "isaiah-stewart",
-        "quentin-grimes",
-        "zach-edey"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "gn-89a0f83d09e17f5c",
-      "source": "google-news",
-      "published_at": "2026-11-29T18:00:36Z",
-      "title": "Surging Grizzlies return home for matchup vs Luka Doncic, Lakers",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTRqYkFzRlk0LXhXMDhQd0JqYmdoMVFnQ1lKSHhqbE1BcXRUVVlZbWpORkVWSDg3Tkc5NllwR19aQUZndnNISnY2bWxVamt6czVrc0xDaTVmU2JsVllvQnBUTUY1N1p0UGF2OVYxcTRLazd4Z1U4TEpxNHA1XzNDejJ1VkhmYWZmWDRIdDBTdEVpdU9r?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Surging Grizzlies return home for matchup vs Luka Doncic, Lakers Yahoo Sports Lakers release full injury report as Grizzlies could be without 8 players Lakers Daily Lakers vs. Grizzlies Prediction, Odds and Best NBA Prop Bets for Sunday, Nov. 29 Sports Illustrated",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "gn-828f76673f042c51",
-      "source": "google-news",
-      "published_at": "2026-11-29T17:39:08Z",
-      "title": "Why Spurs’ Victor Wembanyama, Stephon Castle rank win over Lakers so highly",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlRoblVoOTVjYlJiZ0ZMZTNXTXV5RkNaVng4OVdpaGhsRk1OX3pPenhCalJOZmktbGU2YWJ1T2lTR1F1anF1M3lHeGU2NFpVNzVScjBQZFZYT0V2YkIyb0txaWtsUThvNFNPbTNyQnRnMEpHZW9KZFowVnFOYzIxYldlTmNReE1mQi1HREM0VTZEUQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Why Spurs’ Victor Wembanyama, Stephon Castle rank win over Lakers so highly Yahoo Sports",
-      "players": [
-        "stephon-castle",
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-10b9045ca7d3450c",
-      "source": "google-news",
-      "published_at": "2026-11-29T17:35:54Z",
-      "title": "Memphis Grizzlies Injury Report vs. Los Angeles Lakers (Nov. 29)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzdGcVZSQzlOdk54OFBDU3RaWl9oaUlJX195b2RUUV9wUHJkak5pTk5RNGI3djN0ZmlGejNVUFVsYUNvdE1rSF9qWnpaNDNUZ05LSUdHLXRnOEpSTDFNVFd2aW9BMEp0RTRyVzVpSHRwM0o3U3V6M2FhbTlnckRQUHJnUjl5TjZSMF9UQjRsZTI?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Memphis Grizzlies Injury Report vs. Los Angeles Lakers (Nov. 29) Yahoo Sports Lakers vs. Grizzlies Preview: Learn and improve Silver Screen and Roll Los Angeles Lakers @ Memphis Grizzlies Odds FanDuel Sportsbook",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers",
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n3hpcoxw572j",
-      "source": "bluesky",
-      "published_at": "2026-11-29T17:06:43Z",
-      "title": "Luka Doncic detailed how much he lobbied for the #Lakers to acquire Walker Kessler this past offseason.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n3hpcoxw572j",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreibewheli5k7e5f2vsv7oi3flj3h7aq36g5eno3gmdp5fyadhlyxsq",
-      "body_excerpt": "Luka Doncic detailed how much he lobbied for the #Lakers to acquire Walker Kessler this past offseason.\nlakersnation.com/luka-doncic-...",
-      "players": [
-        "luka-doncic",
-        "walker-kessler"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/luka-doncic-details-offseason-recruitment-of-walker-kessler/",
-        "title": "Luka Doncic lobbied for the Lakers to acquire Walker Kessler",
-        "description": "Luka Doncic opened up about how much he lobbied for Walker Kessler to join the Los Angeles Lakers this past offseason.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreibewheli5k7e5f2vsv7oi3flj3h7aq36g5eno3gmdp5fyadhlyxsq"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 56,
-            "byteStart": 49
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/luka-doncic-details-offseason-recruitment-of-walker-kessler/"
-            }
-          ],
-          "index": {
-            "byteEnd": 136,
-            "byteStart": 104
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
