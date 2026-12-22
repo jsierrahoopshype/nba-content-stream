@@ -1,9 +1,74 @@
 {
   "slug": "orlando-magic",
   "name": "Orlando Magic",
-  "generated_at": "2026-12-22T04:14:41Z",
-  "count": 790,
+  "generated_at": "2026-12-22T04:24:26Z",
+  "count": 791,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5a6xprbcs2c",
+      "source": "bluesky",
+      "published_at": "2026-12-22T04:16:00Z",
+      "title": "My @orlandosentinel.com recap as the #Magic cruise past the Kings behind Desmond Bane's 30 points:",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5a6xprbcs2c",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreid7xuhtrjguauw6g2eidq2tuw5ydupwkjq7xd4d5ruwxq6qotxune",
+      "body_excerpt": "My @orlandosentinel.com recap as the #Magic cruise past the Kings behind Desmond Bane's 30 points:\n\n“We wanted to have an urgent approach to what we were doing and I thought we did a great job of coming out of the gates with that,” coach Sean Sweeney said. www.orlandosentinel.com/2026/12/21/o...",
+      "players": [
+        "desmond-bane"
+      ],
+      "teams": [
+        "orlando-magic",
+        "sacramento-kings"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/12/21/orlando-magic-sacramento-kings-desmond-bane-jalen-suggs-darius-acuff-nba-game-recap-kia-center-sean-sweeney/",
+        "title": "Beede’s Breakdown: Magic cruise past Kings behind Desmond Bane’s 30 points",
+        "description": "After opening a four-game homestand Monday night against the Kings, the Magic remain at Kia Center when Orlando hosts Charlotte on Wednesday night.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreid7xuhtrjguauw6g2eidq2tuw5ydupwkjq7xd4d5ruwxq6qotxune"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 23,
+            "byteStart": 3
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 43,
+            "byteStart": 37
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/12/21/orlando-magic-sacramento-kings-desmond-bane-jalen-suggs-darius-acuff-nba-game-recap-kia-center-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 300,
+            "byteStart": 261
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-4ed1990faabf6024",
       "source": "google-news",
