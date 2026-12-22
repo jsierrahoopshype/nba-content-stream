@@ -1,9 +1,61 @@
 {
   "slug": "indiana-pacers",
   "name": "Indiana Pacers",
-  "generated_at": "2026-12-22T18:25:52Z",
+  "generated_at": "2026-12-22T18:39:05Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5bojzxvx22m",
+      "source": "bluesky",
+      "published_at": "2026-12-22T18:27:21Z",
+      "title": "Pacers lose another one-point game. Painful stretch of those. What went wrong against the Lakers? The first 10 minutes, mostly.",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5bojzxvx22m",
+      "author": "Tony East",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreievpdk6bz2rsuehxrsexxjofkbfd3bqjr6frw4s33xi2w6grbjz6u",
+      "body_excerpt": "Pacers lose another one-point game. Painful stretch of those. What went wrong against the Lakers? The first 10 minutes, mostly.\n\nListen: locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com\nWatch: www.youtube.com/watch?v=ujiv...",
+      "players": [],
+      "teams": [
+        "indiana-pacers",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreievpdk6bz2rsuehxrsexxjofkbfd3bqjr6frw4s33xi2w6grbjz6u",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com/"
+            }
+          ],
+          "index": {
+            "byteEnd": 204,
+            "byteStart": 137
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=ujivQ4YqAJM"
+            }
+          ],
+          "index": {
+            "byteEnd": 243,
+            "byteStart": 212
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-d537fa8d20a30d30",
       "source": "google-news",
@@ -70,6 +122,22 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-18871dd52305a0cb",
+      "source": "google-news",
+      "published_at": "2026-12-22T15:42:26Z",
+      "title": "Tyrese Haliburton scores first bucket in return from injury for Pacers",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyYmVTVGhWQVVfdHk3R0hLaXZTRERoSDMyamVsQUZfSUFCVE55ZE1kRlNFckFPbVY0MTNNR0lmOXItWHMtZXRoYjM4UGhyVmthTnAyZlpsemc4Q0RnQ01FV2tabW9hN2xwTVhoY000WGQ?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Tyrese Haliburton scores first bucket in return from injury for Pacers ESPN",
+      "players": [
+        "tyrese-haliburton"
+      ],
+      "teams": [
+        "indiana-pacers"
+      ]
     },
     {
       "id": "gn-0291303705cebdef",
@@ -19866,39 +19934,6 @@
       "teams": [
         "indiana-pacers",
         "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-8a9b90c8ad140d4d",
-      "source": "google-news",
-      "published_at": "2026-11-26T22:29:25Z",
-      "title": "Pacers' T.J. McConnell: Listed as questionable",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0YydWFxWTFUUVA4YmRpb05BOXE0MmpMX1JpN2pucjJpTThzb0U1ZEFBazlFcWVQVGV5REVjNzNKZEpVbmZUajkzQ3RqcE05Q3hFeW9xbmFQYk1FRGZNa2UtbGlxY054NzdtSmNURlNZSm1Oa3RuLVpORzNwQlQ2TkRLUnV2RFh2b09BWWpuMlRWQmo5NjF2OG4xZWY1dUJPaFFV?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pacers' T.J. McConnell: Listed as questionable CBS Sports",
-      "players": [
-        "tj-mcconnell"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ]
-    },
-    {
-      "id": "gn-87b8b54c88905af5",
-      "source": "google-news",
-      "published_at": "2026-11-26T22:23:00Z",
-      "title": "Jaylen Brown out against Pacers; Joel Embiid (illness) questionable",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGNVcE0yTHlqUWtEOHRPUFZ0dF9EVkx6LXEzMXlNS3JSWldvM2NfYV9kSWN5emh5VEtSMFlNYWJidFF6cmlieVBvWVVIenRzM2RkeTZscjRpaHBKVW1zUGt6SHRnVjlJc2FPRGpJOGp0N3ktcWNmNzVNMUM4SEFhS2dQVm5DaWNhTFA5LTFMSkE?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Jaylen Brown out against Pacers; Joel Embiid (illness) questionable ESPN",
-      "players": [
-        "jaylen-brown",
-        "joel-embiid"
-      ],
-      "teams": [
-        "indiana-pacers"
       ]
     }
   ]
