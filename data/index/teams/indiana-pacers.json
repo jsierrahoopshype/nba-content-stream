@@ -1,9 +1,61 @@
 {
   "slug": "indiana-pacers",
   "name": "Indiana Pacers",
-  "generated_at": "2026-12-22T17:11:09Z",
+  "generated_at": "2026-12-22T17:23:15Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5bkgdt3mv25",
+      "source": "bluesky",
+      "published_at": "2026-12-22T17:13:41Z",
+      "title": "Jake LaRavia broke down his big defensive play to seal the #Lakers win over the Pacers.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5bkgdt3mv25",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyuvrodf3d32bkkqlytigte265oul2khlukcnp2glunif63db32a",
+      "body_excerpt": "Jake LaRavia broke down his big defensive play to seal the #Lakers win over the Pacers.\nlakersnation.com/jake-laravia...",
+      "players": [
+        "jake-laravia"
+      ],
+      "teams": [
+        "indiana-pacers",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/jake-laravia-breaks-down-final-stop-to-secure-lakers-win-over-pacers/",
+        "title": "Jake LaRavia broke down the final possession in Lakers win over Pacers",
+        "description": "Jake LaRavia discussed his clutch defensive play to lift the Los Angeles Lakers over the Indiana Pacers on Monday.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyuvrodf3d32bkkqlytigte265oul2khlukcnp2glunif63db32a"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 66,
+            "byteStart": 59
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/jake-laravia-breaks-down-final-stop-to-secure-lakers-win-over-pacers/"
+            }
+          ],
+          "index": {
+            "byteEnd": 120,
+            "byteStart": 88
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-0291303705cebdef",
       "source": "google-news",
@@ -19881,24 +19933,6 @@
           }
         }
       ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Azfxkhiy2lyomncn3lykkwzi7%2Fapp.bsky.feed.post%2F3n3aogti5ps2i",
-      "source": "bluesky",
-      "published_at": "2026-11-26T22:02:30Z",
-      "title": "Joel Embiid (illness) is QUESTIONABLE for tomorrow’s game at the Indiana Pacers.",
-      "url": "https://bsky.app/profile/austinkrell.bsky.social/post/3n3aogti5ps2i",
-      "author": "Austin Krell",
-      "thumbnail": null,
-      "body_excerpt": "Joel Embiid (illness) is QUESTIONABLE for tomorrow’s game at the Indiana Pacers.\n\nJaylen Brown (hamstring injury management) is OUT.\n\nLeBron James is not listed on the injury report on the first night of a back-to-back.",
-      "players": [
-        "joel-embiid"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreie4gcdbcoxhttqo3scazerpix4rwwrzyz3kdfidospalquur6ehaq",
       "enriched": true
     }
   ]

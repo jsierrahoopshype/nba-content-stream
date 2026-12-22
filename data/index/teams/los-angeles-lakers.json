@@ -1,9 +1,61 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-22T17:11:09Z",
+  "generated_at": "2026-12-22T17:23:15Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5bkgdt3mv25",
+      "source": "bluesky",
+      "published_at": "2026-12-22T17:13:41Z",
+      "title": "Jake LaRavia broke down his big defensive play to seal the #Lakers win over the Pacers.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5bkgdt3mv25",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyuvrodf3d32bkkqlytigte265oul2khlukcnp2glunif63db32a",
+      "body_excerpt": "Jake LaRavia broke down his big defensive play to seal the #Lakers win over the Pacers.\nlakersnation.com/jake-laravia...",
+      "players": [
+        "jake-laravia"
+      ],
+      "teams": [
+        "indiana-pacers",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/jake-laravia-breaks-down-final-stop-to-secure-lakers-win-over-pacers/",
+        "title": "Jake LaRavia broke down the final possession in Lakers win over Pacers",
+        "description": "Jake LaRavia discussed his clutch defensive play to lift the Los Angeles Lakers over the Indiana Pacers on Monday.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyuvrodf3d32bkkqlytigte265oul2khlukcnp2glunif63db32a"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 66,
+            "byteStart": 59
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/jake-laravia-breaks-down-final-stop-to-secure-lakers-win-over-pacers/"
+            }
+          ],
+          "index": {
+            "byteEnd": 120,
+            "byteStart": 88
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-e888f250b8b890da",
       "source": "google-news",
@@ -21407,52 +21459,6 @@
           }
         }
       ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n3sf6o7khc2v",
-      "source": "bluesky",
-      "published_at": "2026-12-03T23:04:48Z",
-      "title": "ICYMI: Raj Chipalu and I gave out team awards for the Lakers. Check it out!",
-      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n3sf6o7khc2v",
-      "author": "Edwin Garcia",
-      "thumbnail": null,
-      "body_excerpt": "ICYMI: Raj Chipalu and I gave out team awards for the Lakers. Check it out!",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "quote": {
-        "author": "Edwin Garcia",
-        "handle": "ecreates88.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-        "text": "Raj Chipalu and I gave out Lakers first-quarter awards. See who we picked for MVP, DPOY, 6th Man, and more. And who made the First, Second, and Third Teams. ecreates88.substack.com/p/lakers-awa...",
-        "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n3rqrpppks2p",
-        "facets": [
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://ecreates88.substack.com/p/lakers-awards-luka-doncic-walker-kessler-austin-reaves-jj-redick?r=9tvtr&utm_campaign=post-expanded-share&utm_medium=web"
-              }
-            ],
-            "index": {
-              "byteEnd": 196,
-              "byteStart": 157
-            }
-          }
-        ],
-        "media": {
-          "type": "image",
-          "images": [
-            {
-              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreif36udrfdwuzlmsrp53bhqvinqy5qmd2nslmwnyr7lutv6gt5j3ni",
-              "alt": ""
-            }
-          ]
-        }
-      },
       "enriched": true
     }
   ]
