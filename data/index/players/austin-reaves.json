@@ -1,9 +1,60 @@
 {
   "slug": "austin-reaves",
   "name": "Austin Reaves",
-  "generated_at": "2026-12-22T18:52:34Z",
+  "generated_at": "2026-12-22T19:11:48Z",
   "count": 252,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5bqqddolg2g",
+      "source": "bluesky",
+      "published_at": "2026-12-22T19:06:39Z",
+      "title": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5bqqddolg2g",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4",
+      "body_excerpt": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.\nlakersnation.com/jj-redick-au...",
+      "players": [
+        "austin-reaves"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/",
+        "title": "JJ Redick believes Austin Reaves represents what Lakers are looking for",
+        "description": "JJ Redick believes Austin Reaves exemplifies the type of players the Los Angeles Lakers want on their roster.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 74,
+            "byteStart": 67
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/"
+            }
+          ],
+          "index": {
+            "byteEnd": 124,
+            "byteStart": 92
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "yt-36zYhJcSlJ4",
       "source": "youtube",
@@ -5520,44 +5571,6 @@
         "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx/bafkreibpbjyxbxup7yiwt2ttqmhqph3z5zmek7lkyzge5dk23zbt5ygvy4/playlist.m3u8"
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n2wclzhm4j2e",
-      "source": "bluesky",
-      "published_at": "2026-11-22T19:04:02Z",
-      "title": "JJ Redick discussed his plan to keep Quentin Grimes involved when Austin Reaves returns.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n2wclzhm4j2e",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreig4ms35tdf7jhcghx53r6jovdxcaammlvrl6iisrvrvw5cidxgkoi",
-      "body_excerpt": "JJ Redick discussed his plan to keep Quentin Grimes involved when Austin Reaves returns.\nlakersnation.com/jj-redick-di...",
-      "players": [
-        "austin-reaves",
-        "quentin-grimes"
-      ],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/jj-redick-discusses-plan-to-keep-quentin-grimes-involved-when-austin-reaves-returns/",
-        "title": "JJ Redick Discusses Plan To Keep Quentin Grimes Involved When Austin Reaves Returns",
-        "description": "Los Angeles Lakers head coach JJ Redick spoke how he plans to keep Quentin Grimes involved offensively when Austin Reaves returns.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreig4ms35tdf7jhcghx53r6jovdxcaammlvrl6iisrvrvw5cidxgkoi"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/jj-redick-discusses-plan-to-keep-quentin-grimes-involved-when-austin-reaves-returns/"
-            }
-          ],
-          "index": {
-            "byteEnd": 121,
-            "byteStart": 89
-          }
-        }
-      ],
       "enriched": true
     }
   ]
