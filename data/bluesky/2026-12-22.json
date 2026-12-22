@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "source": "bluesky",
-  "generated_at": "2026-12-22T20:11:13Z",
+  "generated_at": "2026-12-22T20:21:31Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Azgw663lwxmujmen5k4jmjair%2Fapp.bsky.feed.post%2F3n55bl2cx7s2v",
@@ -38769,6 +38769,85 @@
           "index": {
             "byteEnd": 130,
             "byteStart": 98
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5bufcbn3k2b",
+      "source": "bluesky",
+      "published_at": "2026-12-22T20:12:04Z",
+      "ingested_at": "2026-12-22T20:20:22Z",
+      "url": "https://bsky.app/profile/sunsphx.bsky.social/post/3n5bufcbn3k2b",
+      "title": "DUNK OF THE YEAR‼️",
+      "author": {
+        "handle": "sunsphx.bsky.social",
+        "display_name": "Phoenix Suns",
+        "url": "https://bsky.app/profile/sunsphx.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264"
+      },
+      "body_excerpt": "DUNK OF THE YEAR‼️",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiddzaf5b6sfsdfg4fleqtcatjc46hbisy3cs6jufdn2kc6vraeebm/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiddzaf5b6sfsdfg4fleqtcatjc46hbisy3cs6jufdn2kc6vraeebm/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiddzaf5b6sfsdfg4fleqtcatjc46hbisy3cs6jufdn2kc6vraeebm/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5buraukjk2k",
+      "source": "bluesky",
+      "published_at": "2026-12-22T20:18:45Z",
+      "ingested_at": "2026-12-22T20:20:22Z",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5buraukjk2k",
+      "title": "#Magic forward Franz Wagner (left ankle sprain) remains OUT for Wednesday’s game against the Hornets. He’ll miss his sixth straight game in a row.",
+      "author": {
+        "handle": "jbeede.bsky.social",
+        "display_name": "Jason Beede",
+        "url": "https://bsky.app/profile/jbeede.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne"
+      },
+      "body_excerpt": "#Magic forward Franz Wagner (left ankle sprain) remains OUT for Wednesday’s game against the Hornets. He’ll miss his sixth straight game in a row.\n\nThere are no changes to Orlando’s injury report versus Charlotte:",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic22ecv2fn4fqfbzy6a5etsikywd7gdq2ttayj5gt2jsdtrnur45a",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "franz-wagner"
+      ],
+      "teams": [
+        "charlotte-hornets",
+        "orlando-magic"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic22ecv2fn4fqfbzy6a5etsikywd7gdq2ttayj5gt2jsdtrnur45a",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 6,
+            "byteStart": 0
           }
         }
       ]
