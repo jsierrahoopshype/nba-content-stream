@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:37:32Z",
+  "generated_at": "2026-12-22T11:52:11Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,73 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5axr37fkc2d",
+      "source": "bluesky",
+      "published_at": "2026-12-22T11:39:41Z",
+      "title": "good morning",
+      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5axr37fkc2d",
+      "author": "Brad Rowland",
+      "thumbnail": null,
+      "body_excerpt": "good morning",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
+      "quote": {
+        "author": "Brad Rowland",
+        "handle": "btrowland.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
+        "text": "will have a new Locked On Hawks coming soon, including a check-in on the hawks after one-third of the season, a pistons preview, and more\n\n🎧 Apple: apple.co/3xGpUhr\n🎧 YouTube: tinyurl.com/4fnjpma2\n🎧 Spotify: tinyurl.com/vycdm5ye",
+        "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5a3crsmo22g",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "http://apple.co/3xGpUhr"
+              }
+            ],
+            "index": {
+              "byteEnd": 167,
+              "byteStart": 151
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://tinyurl.com/4fnjpma2"
+              }
+            ],
+            "index": {
+              "byteEnd": 202,
+              "byteStart": 182
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://tinyurl.com/vycdm5ye"
+              }
+            ],
+            "index": {
+              "byteEnd": 237,
+              "byteStart": 217
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "http://apple.co/3xGpUhr",
+          "title": "Locked On Hawks - Daily Podcast On The Atlanta Hawks",
+          "description": "Basketball Podcast · Updated Daily · Locked On Hawks podcast is your daily ticket to stay ahead of the game and the first to know the latest news, analysis, and insider info for the Atlanta Hawks and ...",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreid6dz2uy3ibbwvlg4dmrd7drbagjczl3jngymo5pbf2pucgyu62yi"
+        }
+      },
+      "enriched": true,
+      "trending_score": 0.3047
+    },
     {
       "id": "gn-293cec93b1aa1011",
       "source": "google-news",
@@ -24,7 +91,7 @@
         "detroit-pistons",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2788
+      "trending_score": 0.2424
     },
     {
       "id": "gn-ce0fdae442f9e188",
@@ -40,7 +107,7 @@
         "toronto-raptors",
         "washington-wizards"
       ],
-      "trending_score": 0.2586
+      "trending_score": 0.2263
     },
     {
       "id": "bs-did%3Aplc%3Auq4rl5ozgfkyujw4ejela3l7%2Fapp.bsky.feed.post%2F3n5aw2dtxvk2m",
@@ -64,7 +131,23 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uq4rl5ozgfkyujw4ejela3l7/bafkreidccpyq2juh4mxkffbs3h5r5vttrt2kspuj5dyu2lrjzytbmyalnm",
       "enriched": true,
-      "trending_score": 0.2569
+      "trending_score": 0.2231
+    },
+    {
+      "id": "gn-0d951e1d13c76ba6",
+      "source": "google-news",
+      "published_at": "2026-12-22T10:57:16Z",
+      "title": "Kings vs. Magic highlights: Watch top plays from Sacramento's loss in Orlando",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGg1Ti1qYWcyRmNlUXJ3elAxcGtpdl9NUXRWbGdvRGlycFlMTWlicjl6XzhISmF4eVJOdjdOWG8tbFNNOTAxNW91Yk81THpCa2FQa3o2TTZ5R3FwSlJNS2xpRVdIZGd5NzJITUFKT2NzQXlHb1dZeVBRQ1ZtQlJsNG9FVHNlRm4xZG5tN3IxWQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kings vs. Magic highlights: Watch top plays from Sacramento's loss in Orlando Yahoo Sports",
+      "players": [],
+      "teams": [
+        "orlando-magic",
+        "sacramento-kings"
+      ],
+      "trending_score": 0.221
     },
     {
       "id": "bs-did%3Aplc%3Auq4rl5ozgfkyujw4ejela3l7%2Fapp.bsky.feed.post%2F3n5avamfyok2a",
@@ -79,7 +162,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uq4rl5ozgfkyujw4ejela3l7/bafkreidccpyq2juh4mxkffbs3h5r5vttrt2kspuj5dyu2lrjzytbmyalnm",
       "enriched": true,
-      "trending_score": 0.2236
+      "trending_score": 0.1965
     },
     {
       "id": "gn-605ffd7e8eb4ceaa",
@@ -95,7 +178,7 @@
         "milwaukee-bucks",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.215
+      "trending_score": 0.191
     },
     {
       "id": "gn-db87da628fb2d7f7",
@@ -111,7 +194,7 @@
         "denver-nuggets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1638
+      "trending_score": 0.1483
     },
     {
       "id": "gn-d5024fc858d8e355",
@@ -126,7 +209,7 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.1632
+      "trending_score": 0.1478
     },
     {
       "id": "gn-8fc042db95416c08",
@@ -141,7 +224,7 @@
         "emanuel-sharp"
       ],
       "teams": [],
-      "trending_score": 0.1561
+      "trending_score": 0.1418
     },
     {
       "id": "yt-CClRowQHRxc",
@@ -159,7 +242,54 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.1519
+      "trending_score": 0.1395
+    },
+    {
+      "id": "gn-9823d7baa919c5df",
+      "source": "google-news",
+      "published_at": "2026-12-22T09:51:01Z",
+      "title": "Klay on reaching 3,000 career threes",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GZjB5czhqX0Q2YzJYc3ZaNURjT3c1c0xNc1hSQmxsdkozN3g5RzRfZHhwNWRHbDFrRElVdGhneE9DSThhYm9waVFpRHVWamppT3QtdlNPYWZ0NGhNTFRZMkV4a3cxM1FtMGRXRW8xNnVJWXdVTUE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Klay on reaching 3,000 career threes NBA.com",
+      "players": [
+        "klay-thompson"
+      ],
+      "teams": [],
+      "trending_score": 0.1365
+    },
+    {
+      "id": "gn-e8eb70485df47d56",
+      "source": "google-news",
+      "published_at": "2026-12-22T09:51:00Z",
+      "title": "Adebayo on the team’s mentality and sustaining the lead for another clutch win",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSURmN0FMdkJhTmpJd1A0V3FVb2t5ak1yRnRyMXgyVGFkbUxVcFBiTExuNGtCZ2xBU1NUNXNTOFhpRk54SUdqU05EZkhuOFlnUVdkMGpGdjJjWHBIVDVvUGhnTklHZHdWVEFkUk93bVNUYU1wQ2lrRUJrTjFUelFlZ3RwVVluSkhnOWFGQ2JJTHd4VThHSy16akdQVGtOTkM2OTAzeDNDTUVfYUVTa3c?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Adebayo on the team’s mentality and sustaining the lead for another clutch win NBA.com",
+      "players": [
+        "bam-adebayo"
+      ],
+      "teams": [],
+      "trending_score": 0.1365
+    },
+    {
+      "id": "gn-1b305021a9bc1d86",
+      "source": "google-news",
+      "published_at": "2026-12-22T09:51:00Z",
+      "title": "From Reggie Miller to Tyrese Haliburton, Jon Glesing has had a front-row seat to Pacers history",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkkyZUlyT1BLaGFfWDY3Mlg1UlBtSUFMWDE5QWg4eXd6UlNpeEhnSDZPQ2RrTXVrZ2pYSWFHX05hWFVNeERKRl81S2s5X1Y2dWxLV0Z1RzB5dU10YlFFS3BJTk8wb0Etb29fbmpsazhuVnBybnlSU0o2VHNiWUVfb3NjdFZPcmFqdDlpWlNoUzhyQQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "From Reggie Miller to Tyrese Haliburton, Jon Glesing has had a front-row seat to Pacers history Yahoo Sports",
+      "players": [
+        "tyrese-haliburton"
+      ],
+      "teams": [
+        "indiana-pacers"
+      ],
+      "trending_score": 0.1365
     },
     {
       "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5asj3plos2k",
@@ -199,54 +329,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1508
-    },
-    {
-      "id": "gn-9823d7baa919c5df",
-      "source": "google-news",
-      "published_at": "2026-12-22T09:51:01Z",
-      "title": "Klay on reaching 3,000 career threes",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GZjB5czhqX0Q2YzJYc3ZaNURjT3c1c0xNc1hSQmxsdkozN3g5RzRfZHhwNWRHbDFrRElVdGhneE9DSThhYm9waVFpRHVWamppT3QtdlNPYWZ0NGhNTFRZMkV4a3cxM1FtMGRXRW8xNnVJWXdVTUE?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Klay on reaching 3,000 career threes NBA.com",
-      "players": [
-        "klay-thompson"
-      ],
-      "teams": [],
-      "trending_score": 0.1499
-    },
-    {
-      "id": "gn-e8eb70485df47d56",
-      "source": "google-news",
-      "published_at": "2026-12-22T09:51:00Z",
-      "title": "Adebayo on the team’s mentality and sustaining the lead for another clutch win",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSURmN0FMdkJhTmpJd1A0V3FVb2t5ak1yRnRyMXgyVGFkbUxVcFBiTExuNGtCZ2xBU1NUNXNTOFhpRk54SUdqU05EZkhuOFlnUVdkMGpGdjJjWHBIVDVvUGhnTklHZHdWVEFkUk93bVNUYU1wQ2lrRUJrTjFUelFlZ3RwVVluSkhnOWFGQ2JJTHd4VThHSy16akdQVGtOTkM2OTAzeDNDTUVfYUVTa3c?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Adebayo on the team’s mentality and sustaining the lead for another clutch win NBA.com",
-      "players": [
-        "bam-adebayo"
-      ],
-      "teams": [],
-      "trending_score": 0.1499
-    },
-    {
-      "id": "gn-1b305021a9bc1d86",
-      "source": "google-news",
-      "published_at": "2026-12-22T09:51:00Z",
-      "title": "From Reggie Miller to Tyrese Haliburton, Jon Glesing has had a front-row seat to Pacers history",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkkyZUlyT1BLaGFfWDY3Mlg1UlBtSUFMWDE5QWg4eXd6UlNpeEhnSDZPQ2RrTXVrZ2pYSWFHX05hWFVNeERKRl81S2s5X1Y2dWxLV0Z1RzB5dU10YlFFS3BJTk8wb0Etb29fbmpsazhuVnBybnlSU0o2VHNiWUVfb3NjdFZPcmFqdDlpWlNoUzhyQQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "From Reggie Miller to Tyrese Haliburton, Jon Glesing has had a front-row seat to Pacers history Yahoo Sports",
-      "players": [
-        "tyrese-haliburton"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "trending_score": 0.1499
+      "trending_score": 0.1364
     },
     {
       "id": "gn-4c72a71423aca18d",
@@ -263,7 +346,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1485
+      "trending_score": 0.1353
     },
     {
       "id": "gn-872e494421f2161a",
@@ -278,7 +361,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.1406
+      "trending_score": 0.1284
     },
     {
       "id": "gn-e848c5d199251aa0",
@@ -293,7 +376,7 @@
       "teams": [
         "chicago-bulls"
       ],
-      "trending_score": 0.1368
+      "trending_score": 0.1252
     },
     {
       "id": "gn-391d98abf9f10c67",
@@ -306,7 +389,7 @@
       "body_excerpt": "Pelle on the difference in his role coming off the bench vs starting NBA.com",
       "players": [],
       "teams": [],
-      "trending_score": 0.1368
+      "trending_score": 0.1252
     },
     {
       "id": "gn-20ef83a7d73e1302",
@@ -321,7 +404,7 @@
         "giannis-antetokounmpo"
       ],
       "teams": [],
-      "trending_score": 0.1367
+      "trending_score": 0.1251
     },
     {
       "id": "gn-1279bb5ac9516b3b",
@@ -338,7 +421,23 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.1301
+      "trending_score": 0.1194
+    },
+    {
+      "id": "gn-4ca8aea81e10e0db",
+      "source": "google-news",
+      "published_at": "2026-12-22T09:28:01Z",
+      "title": "Cousins give LeBron James reason to question Nike over Kevin Durant firing",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRm83WGw0WHB1UmI3OHVGVE9uU3hHc1loRFhyOHdYVWV0bEEyQTVMS251MzhlWGlUZGVPSFA5aVpfeFZOS3BFQk5td01pTWljLXJOWGVtanRvWkpSd1Btc2VmeWJCVXFnMmtjTU1vTTZjV3BWalpOd0Y2Nzkzd1BuT0drZjU2UTQ?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Cousins give LeBron James reason to question Nike over Kevin Durant firing Yahoo",
+      "players": [
+        "kevin-durant",
+        "lebron-james"
+      ],
+      "teams": [],
+      "trending_score": 0.1191
     },
     {
       "id": "gn-546ec9538805ab7d",
@@ -354,7 +453,7 @@
         "charlotte-hornets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1263
+      "trending_score": 0.1161
     },
     {
       "id": "gn-8a2bb3c414c775bc",
@@ -370,7 +469,7 @@
         "indiana-pacers",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1227
+      "trending_score": 0.113
     },
     {
       "id": "gn-6c0b2b44442cda9a",
@@ -386,7 +485,7 @@
         "detroit-pistons",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.1194
+      "trending_score": 0.1101
     },
     {
       "id": "gn-92e29037f8f23f54",
@@ -402,7 +501,7 @@
         "paolo-banchero"
       ],
       "teams": [],
-      "trending_score": 0.1173
+      "trending_score": 0.1083
     },
     {
       "id": "gn-fdeb026dca7eeb75",
@@ -417,7 +516,7 @@
         "julian-champagnie"
       ],
       "teams": [],
-      "trending_score": 0.116
+      "trending_score": 0.1072
     },
     {
       "id": "gn-f52263c2d7227dff",
@@ -435,7 +534,7 @@
         "indiana-pacers",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1153
+      "trending_score": 0.1065
     },
     {
       "id": "gn-845e578ab87b4d5a",
@@ -451,7 +550,7 @@
         "boston-celtics",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.1041
+      "trending_score": 0.0966
     },
     {
       "id": "gn-63b8621fa24fe33f",
@@ -469,7 +568,7 @@
         "chicago-bulls",
         "miami-heat"
       ],
-      "trending_score": 0.099
+      "trending_score": 0.0922
     },
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5aojrfe6c2l",
@@ -493,7 +592,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
       "enriched": true,
-      "trending_score": 0.0976
+      "trending_score": 0.0905
     },
     {
       "id": "bs-did%3Aplc%3Aeensm34x6vktvhoffhe2e35f%2Fapp.bsky.feed.post%2F3n5ao7vxixl2j",
@@ -519,7 +618,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eensm34x6vktvhoffhe2e35f/bafkreihqxysfvf2zetxu7ntuzw6rmohbpsp466g2lqrmfphfmpf2rsdksy",
       "enriched": true,
-      "trending_score": 0.0948
+      "trending_score": 0.088
     },
     {
       "id": "gn-5cad7e722d8bd15e",
@@ -535,7 +634,7 @@
         "cleveland-cavaliers",
         "new-york-knicks"
       ],
-      "trending_score": 0.09
+      "trending_score": 0.0841
     },
     {
       "id": "gn-b9a59704bf5abea4",
@@ -550,7 +649,7 @@
         "marvin-bagley-iii"
       ],
       "teams": [],
-      "trending_score": 0.0891
+      "trending_score": 0.0833
     },
     {
       "id": "gn-f807e87b79ff697c",
@@ -565,7 +664,7 @@
         "jaylen-brown"
       ],
       "teams": [],
-      "trending_score": 0.088
+      "trending_score": 0.0823
     },
     {
       "id": "gn-9dcaf2f7124f51f8",
@@ -582,7 +681,7 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.0848
+      "trending_score": 0.0795
     },
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5amp3shtc2l",
@@ -607,7 +706,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
       "enriched": true,
-      "trending_score": 0.0828
+      "trending_score": 0.0774
     },
     {
       "id": "gn-621269f5be0dd716",
@@ -624,7 +723,7 @@
       "teams": [
         "san-antonio-spurs"
       ],
-      "trending_score": 0.081
+      "trending_score": 0.076
     },
     {
       "id": "gn-cf78a2800ce562d9",
@@ -640,7 +739,7 @@
         "indiana-pacers",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.0804
+      "trending_score": 0.0755
     },
     {
       "id": "gn-72a09d64f25c9a91",
@@ -655,65 +754,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.0789
-    },
-    {
-      "id": "gn-8b31d9b552e8dee9",
-      "source": "google-news",
-      "published_at": "2026-12-22T07:46:00Z",
-      "title": "Sixers outgunned by Charlotte Hornets, have now dropped five of last six games",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanprUlZUQk1tVHRxZElGZ3lzdGtpN3U3WVhzLUUtLTk0OUY3dTlBTU8wTmZxZGRzeHZUaHhORFZyRUtyMFJaNXp6aFJvMmRzbmpVYi1GR0xhMTFWTnhzSTM1UmRsYjZTc2VLVGp5VU5KRkM2OFlZRGYtX1VEdzJ4cTJiUnV2Z3BnY2dOQ1ZhUFRmUXhYYjVYeQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Sixers outgunned by Charlotte Hornets, have now dropped five of last six games Yahoo Sports",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "philadelphia-76ers"
-      ],
-      "trending_score": 0.0776
-    },
-    {
-      "id": "gn-bd55a94da028eee1",
-      "source": "google-news",
-      "published_at": "2026-12-22T07:41:00Z",
-      "title": "76ers’ LeBron James Makes Unexpected Postgame Decision in Charlotte",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakZab2hRLU5ZOTF4QWF4RVJFbHRKNzBrTWdpODB0S0FmRTNIUk5ueFN6WVBJYnFjT3JrNVZFTERZSktfZDJTODRyUmktN1JJMy1lWDM5ejJQNmh3bGZNQjJGODRIR2w5UGRXUUZOUHRYeXF1OVdLWWc4NzBfa2FpVnhzVzNZRkFjcmRpQ1U2YmdwZw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "76ers’ LeBron James Makes Unexpected Postgame Decision in Charlotte Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "philadelphia-76ers"
-      ],
-      "trending_score": 0.0759
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5aln5huj22s",
-      "source": "bluesky",
-      "published_at": "2026-12-22T08:02:44Z",
-      "title": "INGLEWOOD -- The Clippers and Nuggets made a trade five days ago. Aaron Gordon made his Clippers debut. The result was the most lopsided game either team had all season.",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5aln5huj22s",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreigk647dzd7zcg3qzc4eyk2kbro56ptqvtvltu74cslernpxj4jjt4/thumbnail.jpg",
-      "body_excerpt": "INGLEWOOD -- The Clippers and Nuggets made a trade five days ago. Aaron Gordon made his Clippers debut. The result was the most lopsided game either team had all season.",
-      "players": [
-        "aaron-gordon"
-      ],
-      "teams": [
-        "denver-nuggets",
-        "los-angeles-clippers"
-      ],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreigk647dzd7zcg3qzc4eyk2kbro56ptqvtvltu74cslernpxj4jjt4/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreigk647dzd7zcg3qzc4eyk2kbro56ptqvtvltu74cslernpxj4jjt4/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true,
-      "trending_score": 0.0759
+      "trending_score": 0.0742
     }
   ]
 }
