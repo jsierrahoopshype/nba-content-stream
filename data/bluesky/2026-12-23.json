@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "source": "bluesky",
-  "generated_at": "2026-12-23T12:29:55Z",
+  "generated_at": "2026-12-23T12:40:42Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3n57rznk5rk2g",
@@ -28229,6 +28229,67 @@
       ],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:eensm34x6vktvhoffhe2e35f/bafkreic4h2ge4ndqzh7odh722ybrld677y7hoikevj7gqphyzkadntjuvu"
+    },
+    {
+      "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5dljvnup22w",
+      "source": "bluesky",
+      "published_at": "2026-12-23T12:38:54Z",
+      "ingested_at": "2026-12-23T12:39:56Z",
+      "url": "https://bsky.app/profile/jeskeets.bsky.social/post/3n5dljvnup22w",
+      "title": "Biggest takeaways from last night's NBA action",
+      "author": {
+        "handle": "jeskeets.bsky.social",
+        "display_name": "J.E. Skeets",
+        "url": "https://bsky.app/profile/jeskeets.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidntfbgr4kn6b2nevpvhddp5xltzzb24dgq7msnh52llmzzqzi6r4"
+      },
+      "body_excerpt": "Biggest takeaways from last night's NBA action\nFirst-time Basketball Hall of Fame nominees\nBucks fire GM Jon Horst + more!\n\nFinal @nodunks.com pod of the week\nLive at 10 a.m. ET ➡️ bit.ly/4B3BCD5",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidsdqsm2i54x3jpit2sglssedexxfblitfagg5l2m3rc2ilqqyeiq",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "milwaukee-bucks"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidsdqsm2i54x3jpit2sglssedexxfblitfagg5l2m3rc2ilqqyeiq",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:33yuttg43domt6gyddetilkn"
+            }
+          ],
+          "index": {
+            "byteEnd": 142,
+            "byteStart": 130
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/4B3BCD5"
+            }
+          ],
+          "index": {
+            "byteEnd": 199,
+            "byteStart": 185
+          }
+        }
+      ]
     }
   ]
 }
