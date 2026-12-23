@@ -1,8 +1,173 @@
 {
-  "generated_at": "2026-12-23T06:54:07Z",
+  "generated_at": "2026-12-23T07:13:35Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5cyo6bjw22s",
+      "source": "bluesky",
+      "published_at": "2026-12-23T07:01:17Z",
+      "title": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5cyo6bjw22s",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+      "body_excerpt": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.\n\nWATCH HERE: bit.ly/3XZSFXY",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:5dwbpojkp6wykwcafasvwroi"
+            }
+          ],
+          "index": {
+            "byteEnd": 42,
+            "byteStart": 16
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/3XZSFXY"
+            }
+          ],
+          "index": {
+            "byteEnd": 136,
+            "byteStart": 122
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-b60748e64635f91e",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:58:00Z",
+      "title": "Cooper Flagg scores 29 as Mavericks down short-handed Warriors",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcENjcVJoaC10YWxBYVJrb04xWndqaU9Ody15ZUxmdGVVUmhKanhLOGRlcjNZaDA4bjVqMGNhQWl0c3lWSzROS3M2SG1tM0lvb2tKV1M5MFNvM1JzS09ESW9LUl9HTW9rY2pGcWNtbzBDeUJqdU51R0NOdk9rQUpuVGsxejBRSUMyZmpUVFlMQXdSYjNRYVVFNlBpSE5QUE0?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg scores 29 as Mavericks down short-handed Warriors CBS Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "gn-0d666112de9cbff7",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Walter Clayton Jr. hits from way downtown",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MU1UUWkwdmlzT1JpTmJhNWRRTXFQNTdyNlZOUkNKUmxQNl9ZT29DMkVCLUhVYXZCSmE0YlYxZFRXRWNyN0R6RmpVVDFDbDFMMWNLbjYtbU5ZOVN2d3VWYnFWdDV2ejNTU1ZEb0RCTkJvZU5YakhoWHB4aXE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Walter Clayton Jr. hits from way downtown NBA.com",
+      "players": [
+        "walter-clayton-jr"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-ec03c469dc941d58",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "DET 127, OKC 117: Pistons coach J.B. Bickerstaff Postgame Media Availability",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUE1zVmVDdWk3b2lKWFVPb1V2UjdlN2lUMHdvQmpUeW9tNGhVaHVwc3A0UDdMRl94TVUyUF9CUU81WXplenp0MldyWUNnTEV2UHY2eGZPN0NaM1JHLTdzZDZiUlR0TU1sYXd4d3hYNEVvbUNiZG1aV2kyWF9YLWZFWElJb3NyOEpuU1BTUGcxTDMtX1F0MFd3WXNFRnIyYURjdkkzOXZjUFU?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "DET 127, OKC 117: Pistons coach J.B. Bickerstaff Postgame Media Availability NBA.com",
+      "players": [],
+      "teams": [
+        "detroit-pistons",
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-bb7f6a182b4dd618",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Cooper Flagg from deep!",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0d19zejFITXRISDVaTnA1Z3lSZXJDRTczTlhKWElNSGtVSU96eW5FaWVvcGtlX0gyQjFieDdQNHc0X2hmcWJNSUhpMmVkMmR6YkRFVllOQ09lNkdmZExGWXJPZ0VDenc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg from deep! NBA.com",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-4f11c4e25fb500cd",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Denver Nuggets Best Plays vs. LA Clippers",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOWN1ZEhjN3hTdGx3NzlPWEl5ODFjYS0yMGFDWE1VNy1IREhNdzZOUldVOWU2Rk9PMG00cDV1dzRVOVlqRnFNSG9HZU5oc1BiUHhoNmdFdlpsZTZhSkZvbEJQbHh5ZzhGVjlRRnhVU2JjUjZQaGtnVk5WS2ZnclJMNA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Denver Nuggets Best Plays vs. LA Clippers NBA.com",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-clippers"
+      ]
+    },
+    {
+      "id": "gn-917bf5644cca34b0",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:46:04Z",
+      "title": "Mavericks building momentum behind Flagg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGRiTU1kNGJ4OHVTRnVqMmpwZm5xVWt2SEJIakExMGFDb1RkUGhab0NyTW52dXVjUFJaaTVMQk8yZldUTHB3cDk4bDlxREo3N29RUVkySnhmcVZHOVhTS0tpSldhVU1mTmpCdV9vZ1ZZLWd5eUhmeEtqdTYwZ2lmWjNhVmVIMU5meGlSZ0YxNWlkZnZXZk4zejNMbkxpQ0tnalVfN041enRLYldSUXc?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mavericks building momentum behind Flagg NBC Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks"
+      ]
+    },
+    {
+      "id": "gn-7389fdf9a743567b",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:44:00Z",
+      "title": "Los Angeles Lakers Announce Injury Report vs. Denver Nuggets (Dec. 23)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3ZXSk1IVUVKTXoyUVdyUnpaQ1J4ejlLLU1sbE0yenhIOGlMOXhiRnlVa094bTVqZUpwRVE3eGI3b0hUaFRlTGJVQ3hmSzZsX0JyWjdxMTFuSFhDbnVUY0swYlpoenFfX25nd0ZqV2lheGZ0RlVndWtveVZORlRGSnltLTZiT3Ntb1BYdkFWYjQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Los Angeles Lakers Announce Injury Report vs. Denver Nuggets (Dec. 23) Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-1ed6cb88f13cca43",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:42:55Z",
+      "title": "Flagg embracing growth entering twenties",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRIMi1la0VRUjZrMk5iU21BTGNBdm5LOXBWRVl3RkhhTUpUdzc0WEFNMG5hQ0c3VV9qNTd3UnlPVTNpa01VdzNjMm5ndDFuX2I0NUxTenEzb25EQ0M5WEh1VWZSZmlsQU12MG9maGItZ0lVNFE5MlhVR3gyckRXTnpkS1ZjenRGaEwya2R5Q2g1elpUdmsxcGhNOFM0dnJ0ZXVFWkpNeWJDRjBoZmc?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Flagg embracing growth entering twenties NBC Sports",
+      "players": [],
+      "teams": []
+    },
     {
       "id": "gn-cfaa6b5acd658710",
       "source": "google-news",
@@ -180,6 +345,22 @@
       ]
     },
     {
+      "id": "gn-975da773f224146f",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:21:33Z",
+      "title": "Daniel Gafford posts 13/13/6/1/1 line vs. GSW",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnpKZmxtRU14LTZfa1ZQbE9wZjVmck5kMTQ3emhQOUhqMkdDNjF1OEowTklRejNielBVekdHanBjakF3TGpfQktiRnVJejhqU0dxX2E5NW01bjZQM1ZxckdsVFpNN1pFaURqVXNrSnUtVDkxM01OOF9jc0pGRzljVEM2NTN5dzlYcE9oQjF1dEdZVXJqNmVfbDZrY295LWk2ZjJURFdMMzZmLXRPVmNicWlR?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniel Gafford posts 13/13/6/1/1 line vs. GSW NBC Sports",
+      "players": [
+        "daniel-gafford"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5cwcthwqc2l",
       "source": "bluesky",
       "published_at": "2026-12-23T06:19:09Z",
@@ -248,6 +429,20 @@
       "teams": []
     },
     {
+      "id": "gn-c4c48b1febf5c0d4",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:13:33Z",
+      "title": "Kyshawn George scores 23 points vs. Toronto",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeE4wX2l5MFM1X1ZMUUFHWFdvY2w4aEVIM21zTXVtME11VVk0NXdsb2JEUlJ6ZmVxanBzS3pIc29veVExNEM3RmRBaDRrelYzWXliS2IzdV8xcGtWUEw5Q1hNZENxMi1KbTN6OGZGejlTN3ZGUHZ0T2ZCQlFjeWdyamVETTZiNjFRRnZqdmhhQWxkV2E5UVozbjN3TGpUUGtXaUc0Q1YxeTh3aVVwOFRN?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kyshawn George scores 23 points vs. Toronto NBC Sports",
+      "players": [
+        "kyshawn-george"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-c6b0e6377d75efea",
       "source": "google-news",
       "published_at": "2026-12-23T06:12:00Z",
@@ -293,6 +488,37 @@
         "walter-clayton-jr"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-08632f0fec017400",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:10:36Z",
+      "title": "Daniel Gafford slams it home, 12/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGd2UXZZSTR3NFE3MnZzLTdfcU5vY2dTVU5oNTFWakRUZWk2Y2F2UnV4bl9Ga3F5UHl1NmlXWUFTUV9oOXJ2Wnh6RXFWQkl0d1hha3lORVJyT3dDLTJCREFxeENOeHAxUXhET0xXVnRLd2lUbG1xVVk2TkJCNFFfMmVyY2U1dHM?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniel Gafford slams it home, 12/22/2026 Yahoo Sports",
+      "players": [
+        "daniel-gafford"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-b70f1bd07872fd93",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:10:00Z",
+      "title": "LeBron James Headlines Latest Philadelphia 76ers Injury Report vs. Houston Rockets",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjZZcDk2U2V1T21SNlJ2MjIwTDN0YVlCRWlEWHNqMzUyWnlPZUxlX1JmOU5qTHpQYktIdHJPQ3pZd0RVZGxYSTFEZ3BTeDlweWkxdDNfUDJ3WWxFdmFKMG9WS3lGQUhxRkJDdTJaVFZXMnFuNVJsNVRvelB1N2sxZm83MGRJMGYwSWVocnF5Ym9JWnB5ajFuUVAyVQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "LeBron James Headlines Latest Philadelphia 76ers Injury Report vs. Houston Rockets Yahoo Sports 76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets ESPN Houston Rockets vs. Philadelphia 76ers game preview Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "houston-rockets",
+        "philadelphia-76ers"
+      ]
     },
     {
       "id": "gn-8ce852c10337e184",
@@ -733,6 +959,20 @@
         "detroit-pistons",
         "oklahoma-city-thunder"
       ]
+    },
+    {
+      "id": "gn-2a75755ae895be27",
+      "source": "google-news",
+      "published_at": "2026-12-23T05:04:17Z",
+      "title": "Cooper Flagg knocks down a 3-pointer",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVlWSkxuLTRhb3AzMVlHMU9aUlYwWFhfU2xqNXVmQ2pNZTF5aGk3M2Q4VWRPdWNkdG00bTlTdUY1alJmS0RZaUNNM0ZabXVJNWllcnUxdE9WZVExejUwMXJtSDBWTTVGWlIxaWk5emYyOE1KQzBOTTE1UmhrZlpvaA?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg knocks down a 3-pointer ESPN",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": []
     },
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5cs3udczk2i",
@@ -2311,6 +2551,21 @@
       "teams": []
     },
     {
+      "id": "gn-9d807e0951f6a088",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:29:40Z",
+      "title": "Full Game Highlights: Indiana Pacers @ Los Angeles Lakers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzdRYjI3Wnd0WnJzeW44eWRLTDA3aFlKSG56NnhJOFJvTkNRbFlGOUpadmVOT3RvMzVBMmZqeTVkajZfT3V1aEFUa3J1TktIVlJMdV9TMDItSmpsRlNUMUJLemlOM3g2VTkzNU1MdU5KeGZWRDJGcGRJTmhuNG5zM1lSbVpsbWktVG0yNl9OM0VHUQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Full Game Highlights: Indiana Pacers @ Los Angeles Lakers NBA.com",
+      "players": [],
+      "teams": [
+        "indiana-pacers",
+        "los-angeles-lakers"
+      ]
+    },
+    {
       "id": "gn-a9b173abac9237c3",
       "source": "google-news",
       "published_at": "2026-12-23T03:28:43Z",
@@ -2402,6 +2657,20 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
       "enriched": true
+    },
+    {
+      "id": "gn-b407e71e097c7770",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:22:43Z",
+      "title": "Wolves 138-136 Squadron (23 Dec, 2026) Game Recap",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51LWh2aHpKQk84YkhvZ0pERWNQdkxlamhwd3p3T0ZneVNZVUpxU0xyNlNmM3JTX01HRmZLVTR3eWNfcE13OVg5UTdabDVmNklDU1FkSEtHekFyQWQ4ZjUtaDVzbWNpWWJ4?oc=5",
+      "author": "ESPN Philippines",
+      "thumbnail": null,
+      "body_excerpt": "Wolves 138-136 Squadron (23 Dec, 2026) Game Recap ESPN Philippines",
+      "players": [],
+      "teams": [
+        "minnesota-timberwolves"
+      ]
     },
     {
       "id": "gn-f580b44055f770af",
@@ -2506,6 +2775,20 @@
         "toronto-raptors",
         "washington-wizards"
       ]
+    },
+    {
+      "id": "gn-7dc9210dc973341d",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:19:13Z",
+      "title": "Kyshawn George drills the triple",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPUUNfV1JHTDhtdG5SWTFISGhtS0M4aW5ydU9jY2Q4cDlJZ010dU05MXVONXJiYmpwUmQzS1V5THVRRlZRdnRpQ3luUmxhSnRrMjJtSG5Tb0p4WTQ4cGJmNURMc0VZNkJqZzBoenlUNGlIQ1VD?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Kyshawn George drills the triple NBA.com",
+      "players": [
+        "kyshawn-george"
+      ],
+      "teams": []
     },
     {
       "id": "gn-10cdab08087a464c",
@@ -2687,6 +2970,20 @@
       "body_excerpt": "AJ Dybantsa sinks the shot at the buzzer, 12/22/2026 Yahoo Sports",
       "players": [
         "aj-dybantsa"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-e4448f2a56a355af",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:11:17Z",
+      "title": "Kyshawn George finishes through contact, 12/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWU3NVNua1c5amx2WDliYXFESFZCYW56cTd1d2F6VlFwbFRvQ3FfMV9JZDZUZFFPUi02X2p0NW9jczlDa1pfNFM4VFVVSGJQRVJHV3V6M3VISi1vYWRXUTk2QTlWUFBfaHZvczlZdkV5a1NjZkxveWFMdFFlU2YxSHFsbDlBeTZ6MGxqTnFiMA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kyshawn George finishes through contact, 12/22/2026 Yahoo Sports",
+      "players": [
+        "kyshawn-george"
       ],
       "teams": []
     },
@@ -4515,6 +4812,20 @@
       "enriched": true
     },
     {
+      "id": "gn-6276b1d39b755004",
+      "source": "google-news",
+      "published_at": "2026-12-23T01:44:00Z",
+      "title": "4 Pelicans on Santa’s Naughty List",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXI4Vk5ObTBiaTZ5OEdwSW5WVFJlSlR5ZVVTWW9wcmJkNkczUHpfeTRFTWdyQ3IycjdIUmYtWW1JQlZNRHVIZmpWdGNCTks1cFJLRGpIdEJFMU1vdmc3NGRabEhNbFA4YnBLSHJLTlNqSnJIeE5BeDRDaWxYa1Z5RnJIYlhBaGhrQkE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "4 Pelicans on Santa’s Naughty List Yahoo Sports",
+      "players": [],
+      "teams": [
+        "new-orleans-pelicans"
+      ]
+    },
+    {
       "id": "gn-86062f71c2faab14",
       "source": "google-news",
       "published_at": "2026-12-23T01:41:48Z",
@@ -5241,6 +5552,20 @@
       ]
     },
     {
+      "id": "gn-fbc809486310f336",
+      "source": "google-news",
+      "published_at": "2026-12-23T01:16:09Z",
+      "title": "Comparing Flagg's teenage run in NBA with LeBron",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeS1Qak9SYkdxMHVEV0VycVgtU0sxYnJmUDRVbTF2c2RqVFBCMDhsVVNLWDROMUtrbHN4b3RfSjMzcDF6c3V1NVlVU0gyal95b09jSWdRM1V1a3A0ZFVlcFhoelRkSDlvRjJ4eXVCZlZYZ0k5QkVUT2d0NDVHNDV0TGM3ZGFvaGRzcFJtVWhkbmEydmZmejVaT0U1eFFhdk96Tm95T2hMcw?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Comparing Flagg's teenage run in NBA with LeBron NBC Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-de9d6366874d91a4",
       "source": "google-news",
       "published_at": "2026-12-23T01:15:33Z",
@@ -5587,6 +5912,22 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreihyzz7kcuxdc6cwsqul3bsokixgqr6eeissipm6hrotsaaoteqpyq",
       "enriched": true
+    },
+    {
+      "id": "gn-a35094218bcbcd6f",
+      "source": "google-news",
+      "published_at": "2026-12-23T01:04:52Z",
+      "title": "Clippers' Darius Garland: Fades injury report",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXhNUkI3Q0ZGWXdjM29LZkFaSnkzUWpXSU5Ibm15YnNrcV82SW5kMk1xTzAxd19JOVhIQlFwM3hxREtCd2NhMk5nTXhRY0hEQVo1VDRJMmlNT2lWTFNJUFRkVTNILXI3QWJIWEZrZXJIRHg5MHlHcl9MWDR4cWRCWGk0MlNNZGQ0ZGcxRmhFcjR6RVBfS1QzV1N0dTFVcjE3RnhN?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Clippers' Darius Garland: Fades injury report CBS Sports",
+      "players": [
+        "darius-garland"
+      ],
+      "teams": [
+        "los-angeles-clippers"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Ay3xahfdgzxpjsqogokmi43bt%2Fapp.bsky.feed.post%2F3n5ceqjicyc2d",
@@ -6695,6 +7036,23 @@
       "body_excerpt": "Jordi Fernández Sees Bright Future for Brooklyn's Young Core Yahoo Sports",
       "players": [],
       "teams": []
+    },
+    {
+      "id": "gn-7a812b0746260695",
+      "source": "google-news",
+      "published_at": "2026-12-23T00:30:00Z",
+      "title": "Cooper Flagg's 20's Take Center Stage in Mavs-Warriors",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOem5IdWRrZTR4OWJaRDM2cUYtRHUyTmRLanh1aHJOZzlOOFhLVW1BQmcxZ0xDRWhnVUNfcmFqQUYzcjQtSmZpLTR3NXJxcHVFcHhRbjBmRFNhY2h3QThiOUVGclp4SzRpSzQ5OTlIZG9haDhJbUQzY1B6MEhhVkpTX3daRXdsZFBCTmtF?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg's 20's Take Center Stage in Mavs-Warriors Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ]
     },
     {
       "id": "gn-ce3eb595f34641c0",
@@ -17702,442 +18060,6 @@
         "lebron-james"
       ],
       "teams": []
-    },
-    {
-      "id": "gn-3dbf11a8fdffbd96",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:36:00Z",
-      "title": "Clippers' Cam Christie: Fourth-quarter scoring surge",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZndDMDNVa0xoLTYzMkN6ODFuVG5WSnhXV0MtS1k0ZVh1X3hUeENRYzAzVW56T2hpdmJYb0NZS0VzcWJUbS1MR2xWX0NLbHg3R0VtM05SRDZWbjc2OEpxV3VMbHc5ZnhwTXZ1dVBkem5ZQXZ4YVFQQWswSGtoMG1YcjlEVGlIU0NES2NaUm81V05IZ0FzRldQWFBEbzdjOVpHNnF3?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Clippers' Cam Christie: Fourth-quarter scoring surge CBS Sports",
-      "players": [
-        "cam-christie"
-      ],
-      "teams": [
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5bozdvz622b",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:35:54Z",
-      "title": "Pistons are hosting WWE Night on Dec. 27",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5bozdvz622b",
-      "author": "Omari Sankofa II",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreicdfwtgorozo4dadfqhbzsobe3jycyig2hm255eybmpxxexw7sb54",
-      "body_excerpt": "Pistons are hosting WWE Night on Dec. 27",
-      "players": [],
-      "teams": [
-        "detroit-pistons"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreicdfwtgorozo4dadfqhbzsobe3jycyig2hm255eybmpxxexw7sb54",
-            "alt": ""
-          },
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreidnwwmacdd44f24tp3x45ojtoojhdiikmqq7puzeerktbl6lvyz34",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
-      "enriched": true
-    },
-    {
-      "id": "gn-3451b3eaf8cb8629",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:34:59Z",
-      "title": "How to watch Dallas Mavericks vs Golden State Warriors: TV/live stream info for tonight's game",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEVHbHp6QWNxRmZnaXFnRnBoZmxqZDN3S3E1NHFpT045NEpEbHFKRlZGeV9oaHk4Y1NtMkFLRVZWLXUtYmZGWGtpU3ExeU9jSkkyWmlPcHk0T3I0SXFXS1pVYXdscGRwdEhfLXVfUWJvRkNCajZ2ekVEekhmeXdEbXFadnY4Ymg3RlJEODhVN3JLSEVrVVZFRERHY1cyblZ1bUlwSVNaaE5iSEctRUpweGJ6WE9UR0xPRC1yOHk0ZFFMMlZ2Umc?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "How to watch Dallas Mavericks vs Golden State Warriors: TV/live stream info for tonight's game NBC Sports",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-c979342f92c055ec",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:34:23Z",
-      "title": "3 Blockbuster Knicks Trade Suggestions Ft. Anthony Davis",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHNWVWNBQm9ONW1OeDNvVk5OamNnU3IxTTJzR2sxMVdqUFk1bmlzRy1VQ3JkYXZXeUlTVnU1YkQ0V3hCaG42Z2R0WnVIUnRtZEtnNGNkUXFudFdyVnhXd1NuNFBJRWVBZF9ZM1B1bTM2UXVIaTI0dmFrQlFQR1MybDJTcVp6Q0ZWdkVtdEtrbV9YdFNmS2c?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "3 Blockbuster Knicks Trade Suggestions Ft. Anthony Davis Yahoo Sports",
-      "players": [
-        "anthony-davis"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "gn-698fae21e37e4f81",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:34:17Z",
-      "title": "Jazz's Josh Green: Progressing in recovery",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXBDbDBiMkxOY1hndk1fWUp1VHB2T1R4VFVtalpzclZ6ZFlHRk1aUmVVZC1odm5yTkRqdTNGa1BMTFNFSU5MUFRQaFdCaVd4MzN6NmNHNmdTb1V0cGhRQW5TR3E3NTBnR3hOQy1qUlpwZHBxaVZnOERPczFsTG9qT2JBcFVYR0FtU2V4WUxGTUszRnlKaEE?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Jazz's Josh Green: Progressing in recovery CBS Sports",
-      "players": [
-        "josh-green"
-      ],
-      "teams": [
-        "utah-jazz"
-      ]
-    },
-    {
-      "id": "gn-8665c14815f71c79",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:32:29Z",
-      "title": "Josh Hart: If Knicks don’t turn things around, ‘trades will be made, trades will happen’",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjNiUlk4dFdjUUhrdXNKZkF4Y3BoQUlhRmpyLWJJU3B0NUg0MFg0eFFPLWpPd01zbjd4eDNNSnZHalhKeTYzdGNLaERoaElvSFVCTHhoNjNYdGJ6S1NJS0VWU2lwLXJZRldHYThvRG9la0pqMFVKRVhvcDBtRjF1elozVnNnWjZEWEJucVZyVExiYXBGMlVzbW1jMGRXSFhwU1l2MGZkd3BLVlI0MUFJV1pUT2YzbGE1?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Josh Hart: If Knicks don’t turn things around, ‘trades will be made, trades will happen’ NBC Sports",
-      "players": [
-        "josh-hart"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "gn-4efd6e1b160a4c68",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:30:26Z",
-      "title": "Cameron Boozer on return from ankle injury: 'It was a lot of fun'",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXZoaFozS1RGQjBFc0FrQjIyS3puc0tQS3JnRWJOMGUtNlMxQm5GMV83TzRna1ZzaDItZ3VlM19QaGFBS19WT0o3MHVQX2t0Wi1KOHVZOEFYOWF3UVE5UFptMlY1NllpRVBZTS1aYzVrdUI1X3ZVZnpwWGgzSzZRUmg5bjExelUycHZpSEFmWjU?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cameron Boozer on return from ankle injury: 'It was a lot of fun' Yahoo Sports",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "yt-IAtR3eEotUw",
-      "source": "youtube",
-      "published_at": "2026-12-22T18:30:08Z",
-      "title": "Knicks BLOW It Up & TRADE Karl-Anthony Towns??? Chandler Believes so!",
-      "url": "https://www.youtube.com/watch?v=IAtR3eEotUw",
-      "author": "Run It Back on FanDuel TV",
-      "thumbnail": "https://i.ytimg.com/vi/IAtR3eEotUw/maxresdefault.jpg",
-      "body_excerpt": "On December 22, 2026 episode of 'Run It Back' on FanDuel TV, co-hosts Michelle Beadle, Boogie Cousins, Chandler Parsons, and Lou Williams react to the latest in NBA news & headlines! 2020 NBA Champion Dwight Howard joins the show. FULL EPISODE HERE:…",
-      "players": [
-        "karl-anthony-towns"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "yt-BlX2HMTMjdU",
-      "source": "youtube",
-      "published_at": "2026-12-22T18:30:03Z",
-      "title": "Jeff Teague REACTS to Nike CUTTING TIES with Kevin Durant | Club 520",
-      "url": "https://www.youtube.com/watch?v=BlX2HMTMjdU",
-      "author": "Club 520 Podcast",
-      "thumbnail": "https://i.ytimg.com/vi/BlX2HMTMjdU/maxresdefault.jpg",
-      "body_excerpt": "Jeff Teague, DJ Wells, and B Hen react to Nike dropping Houston Rockets star Kevin Durant despite signing a lifetime contract with Nike just a few years ago. This all stems from KD’s connection to the Futures Basketball League that would be a direct competitor to Nike’s EYBL AAU…",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-b35735a2a8065173",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:29:41Z",
-      "title": "He Was Waived by the Rockets in 2020 but Just Secured an $87 Million Contract",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkFKLVYweFdqeDN6UDFIQ2xnVk5oSXNaZnRsZ1lmcjN6NEFGczg3dWV4U0w4WkkwLUpoa2wybHdMamYzVFhQYUw1bm91VEdVblRIU29KSU9zclJodmk0UDJLOUV3ZmpjeDJCRVdBSVhJa0R6aVFMdkR2Vi0yYWNfb2Z3NFNtMnpyR3ZSdm1B?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "He Was Waived by the Rockets in 2020 but Just Secured an $87 Million Contract Yahoo Sports",
-      "players": [],
-      "teams": [
-        "houston-rockets"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A7blpgonoxxs3ofjq7vcmup6x%2Fapp.bsky.feed.post%2F3n5boncle4c2q",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:29:10Z",
-      "title": "Not in the elite of Philly/Celtics basketball rivalry seasons, but 1989-90 is kinda overlooked. Bird/Parish/McHale still holding on and some newer blood helping out. Barkley perhaps at his absolute peak (though he was arguably even better for the first half to 2/3 of 90-91 until ",
-      "url": "https://bsky.app/profile/sportinfo247.bsky.social/post/3n5boncle4c2q",
-      "author": "Mike Lynch",
-      "thumbnail": null,
-      "body_excerpt": "Not in the elite of Philly/Celtics basketball rivalry seasons, but 1989-90 is kinda overlooked. Bird/Parish/McHale still holding on and some newer blood helping out. Barkley perhaps at his absolute peak (though he was arguably even better for the first half to 2/3 of 90-91 until he tweaked his knee)",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "philadelphia-76ers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7blpgonoxxs3ofjq7vcmup6x/bafkreidg6cg2khhw5gpftryvbjwsyyupoykslfxv6bmfygxnbminbvrcvq",
-      "quote": {
-        "author": "NBA Cobwebs",
-        "handle": "nbacobwebs.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nk756gkpj52ryc6gaorkvctp/bafkreieq3iqdy6qdoesofi4f472fwr4vyjo2u43ttwf2uwp7kz6ghu73ra",
-        "text": "December 22, 1989: Boston’s Kevin Gamble drills a 70-foot shot at the end of the first quarter against Philadelphia.\n\n76ers 89, Celtics 88.",
-        "url": "https://bsky.app/profile/nbacobwebs.bsky.social/post/3n5bo3trp7s24",
-        "media": {
-          "type": "video",
-          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/thumbnail.jpg",
-          "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/playlist.m3u8"
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-cf619f4e4a78130d",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:27:42Z",
-      "title": "Cooper Flagg stamped by LeBron James as ‘dawg’ who will carry NBA with Wemby",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTBaX0lRQ3ViOU1kSzhLMmszLTIwSXJwY1BPXzR3ZktoTFMxRzNZLWZqcGxlUXdzeFJHemFDV0hmamUyYkstLXV1S2YyYl92NUlDVXRYMUFhbXhoNGJjZUVxOWJJaVRXSHZiSEFBUVRlZ1FwMEk0b2YwV1ZiVFRhV2s1R2ViUW9yeWRBT21zNA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cooper Flagg stamped by LeBron James as ‘dawg’ who will carry NBA with Wemby Yahoo Sports",
-      "players": [
-        "cooper-flagg",
-        "lebron-james",
-        "victor-wembanyama"
-      ],
-      "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5bojzxvx22m",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:27:21Z",
-      "title": "Pacers lose another one-point game. Painful stretch of those. What went wrong against the Lakers? The first 10 minutes, mostly.",
-      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5bojzxvx22m",
-      "author": "Tony East",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreievpdk6bz2rsuehxrsexxjofkbfd3bqjr6frw4s33xi2w6grbjz6u",
-      "body_excerpt": "Pacers lose another one-point game. Painful stretch of those. What went wrong against the Lakers? The first 10 minutes, mostly.\n\nListen: locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com\nWatch: www.youtube.com/watch?v=ujiv...",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreievpdk6bz2rsuehxrsexxjofkbfd3bqjr6frw4s33xi2w6grbjz6u",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com/"
-            }
-          ],
-          "index": {
-            "byteEnd": 204,
-            "byteStart": 137
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.youtube.com/watch?v=ujivQ4YqAJM"
-            }
-          ],
-          "index": {
-            "byteEnd": 243,
-            "byteStart": 212
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Agqgnr2obuwossobfnxw5xnxg%2Fapp.bsky.feed.post%2F3n5bohwiyyc2p",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:26:10Z",
-      "title": "Bonus Hollander POTD Brad Sellers. Ohio St C was drafted 9th by CHI in 86. Could shoot but lost job to to the more physical Cartwright. Traded to SEA in 1989. From there, bounced around NBA/Europe thru 1999 (won a title in 91 in Greece). Now a 3-term mayor in Ohio.",
-      "url": "https://bsky.app/profile/hoopsanalyst.bsky.social/post/3n5bohwiyyc2p",
-      "author": "HoopsAnalyst",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig62tftmqzjv3csynhzzs5gtw6xhr6hqhonbkowhy7a3fcu6635hi",
-      "body_excerpt": "Bonus Hollander POTD Brad Sellers. Ohio St C was drafted 9th by CHI in 86. Could shoot but lost job to to the more physical Cartwright. Traded to SEA in 1989. From there, bounced around NBA/Europe thru 1999 (won a title in 91 in Greece). Now a 3-term mayor in Ohio.",
-      "players": [
-        "jaylin-sellers"
-      ],
-      "teams": [
-        "chicago-bulls"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig62tftmqzjv3csynhzzs5gtw6xhr6hqhonbkowhy7a3fcu6635hi",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5bohgbfzs2b",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:25:53Z",
-      "title": "Five consecutive 🗣️",
-      "url": "https://bsky.app/profile/sunsphx.bsky.social/post/3n5bohgbfzs2b",
-      "author": "Phoenix Suns",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreiffhr2qjyy2hlpppspxfub5xkbefmxckag2pi4xdhrngaqxidov4y",
-      "body_excerpt": "Five consecutive 🗣️",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreiffhr2qjyy2hlpppspxfub5xkbefmxckag2pi4xdhrngaqxidov4y",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
-      "enriched": true
-    },
-    {
-      "id": "gn-f7351411b55fd74c",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:23:28Z",
-      "title": "John Collins notches 16/10 double-double vs. C’s",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbW5CVTZMb1NvUnJJcjZIbGx5bVJxLXNlS3lLN1Z5U0hzeXcyOVVFLVNtSnd4bVRHU3o1TkNSM1RJM3JhMklPb3g1clpTZ2NNZmRXZTNmOW5QNVAxTVFMbXdfN0U3cGdzeVdrYlEwelgwWU42Q2liaHU4cjlfckh5bW5SeTJjb0ZlRl9MZ20tdlBoSHlpdVlsb1c0ajFHSk5CSi14V0FFQk5hMVFUU0p0dWVvOTI?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "John Collins notches 16/10 double-double vs. C’s NBC Sports",
-      "players": [
-        "john-collins"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-0348e53220e2e0a3",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:21:48Z",
-      "title": "NBA rumors: Will Lakers change trade deadline approach after injuries nuke Thunder's title chances?",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYU5kN2t6U3ozVEpTOThiMFNZZVZPdG9ORVZzU3ZGcnJtZGc4U3EtcXppaDFUaDdCVTFNb2xYdGFhdjE1ZHE4a2YtM0dySE1xc2pvcERZOUV6aElRRGczMjM2aDdlZ0Q4Q2tlXzd1ZFQxQXY4YTJfU3RIUGlYOHdvVl9MbmlEakFSR01PX0x6dmVCNmFyckxhMklEcjZuSmZZeFg2a3YteS1wUjdXMl8za1JPendCM0NpLUJXUTlR?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "NBA rumors: Will Lakers change trade deadline approach after injuries nuke Thunder's title chances? ClutchPoints",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-903bf32bcbb9015f",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:21:01Z",
-      "title": "Spurs vs. Nets: How to watch the game, who's starting, who's out",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTVDU01McjJrWlRvaDRzV1JDaHBpSWlvYnMxN3RWQnpkXzh2U3E4Q01IZnZ6S0tfTDZzRHB0eV9CMmxnZVdLX2gtTXBRdE5ZQ09FWFlsRDlDRi1JZmR4TGRwYkxyaWtfaWdNUTk5eU5sQXFrX0J0UFpBOENDSWhaU2JVdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Spurs vs. Nets: How to watch the game, who's starting, who's out Yahoo Sports",
-      "players": [],
-      "teams": [
-        "brooklyn-nets",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-0501fc8081142e4d",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:19:49Z",
-      "title": "Dallas Mavericks vs Golden State Warriors Dec 22, 2026 Game Summary",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Dallas Mavericks vs Golden State Warriors Dec 22, 2026 Game Summary NBA.com",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ank756gkpj52ryc6gaorkvctp%2Fapp.bsky.feed.post%2F3n5bo3trp7s24",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:19:24Z",
-      "title": "December 22, 1989: Boston’s Kevin Gamble drills a 70-foot shot at the end of the first quarter against Philadelphia.",
-      "url": "https://bsky.app/profile/nbacobwebs.bsky.social/post/3n5bo3trp7s24",
-      "author": "NBA Cobwebs",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/thumbnail.jpg",
-      "body_excerpt": "December 22, 1989: Boston’s Kevin Gamble drills a 70-foot shot at the end of the first quarter against Philadelphia.\n\n76ers 89, Celtics 88.",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nk756gkpj52ryc6gaorkvctp/bafkreieq3iqdy6qdoesofi4f472fwr4vyjo2u43ttwf2uwp7kz6ghu73ra",
-      "enriched": true
-    },
-    {
-      "id": "gn-99679c9301029b85",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:17:55Z",
-      "title": "Pistons vs. Thunder injury report: The number of stars missing this game is depressing",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVYya2ZfYy1kOTdFR3hIZWMwdWt5eXZGZWhYUlRLUjdVUlp2blNScHNJWGR4WUtRTThiaEJQZm1Sc3lQdVZOb1dmbHpaZ3c2eDhub05IaERPQmpnaUpvT3Q4WHJpMHF3QUlnU1Z2SG85MXJ6RXNObEdGTktsdGxSX0VkSEk2SjB4cTRTMlRn?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pistons vs. Thunder injury report: The number of stars missing this game is depressing Yahoo Sports",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5bny7g2xs2v",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:17:22Z",
-      "title": "Using Cleaning the Glass data, the Hawks have a +18.8 net rating (and a 100th percentile defense) in 393 possessions with Zuby Ejiofor and Dyson Daniels playing together.",
-      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5bny7g2xs2v",
-      "author": "Brad Rowland",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreigbjn4hvkllf5h55ojaapmvi2lit4qh6bvbewh5weurrarbvzbfvy",
-      "body_excerpt": "Using Cleaning the Glass data, the Hawks have a +18.8 net rating (and a 100th percentile defense) in 393 possessions with Zuby Ejiofor and Dyson Daniels playing together.",
-      "players": [
-        "dyson-daniels",
-        "zuby-ejiofor"
-      ],
-      "teams": [
-        "atlanta-hawks"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/0e/83/8dRL8IsTjdy63JZX.gif?hh=264&ww=498&mp4=bhSYNKe4UREHuFjDe7J&webm=mJyDFntakDwxn",
-        "title": "Zach and Tyler: US Hockey Team",
-        "description": "ALT: Zach and Tyler: US Hockey Team",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreigbjn4hvkllf5h55ojaapmvi2lit4qh6bvbewh5weurrarbvzbfvy"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
-      "enriched": true
     }
   ]
 }

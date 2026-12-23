@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "source": "bluesky",
-  "generated_at": "2026-12-23T06:52:07Z",
+  "generated_at": "2026-12-23T07:11:58Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3n57rznk5rk2g",
@@ -27960,6 +27960,64 @@
           "index": {
             "byteEnd": 79,
             "byteStart": 53
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5cyo6bjw22s",
+      "source": "bluesky",
+      "published_at": "2026-12-23T07:01:17Z",
+      "ingested_at": "2026-12-23T07:11:10Z",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5cyo6bjw22s",
+      "title": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.",
+      "author": {
+        "handle": "nbcswarriors.bsky.social",
+        "display_name": "Warriors on NBC Sports Bay Area",
+        "url": "https://bsky.app/profile/nbcswarriors.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm"
+      },
+      "body_excerpt": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.\n\nWATCH HERE: bit.ly/3XZSFXY",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:5dwbpojkp6wykwcafasvwroi"
+            }
+          ],
+          "index": {
+            "byteEnd": 42,
+            "byteStart": 16
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/3XZSFXY"
+            }
+          ],
+          "index": {
+            "byteEnd": 136,
+            "byteStart": 122
           }
         }
       ]

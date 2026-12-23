@@ -1,8 +1,173 @@
 {
-  "generated_at": "2026-12-23T06:54:07Z",
+  "generated_at": "2026-12-23T07:13:35Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5cyo6bjw22s",
+      "source": "bluesky",
+      "published_at": "2026-12-23T07:01:17Z",
+      "title": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5cyo6bjw22s",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+      "body_excerpt": "Kylen Mills and @daltonjohnson.bsky.social break down the Warriors' loss to the Mavericks on Dubs Talk Live.\n\nWATCH HERE: bit.ly/3XZSFXY",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:5dwbpojkp6wykwcafasvwroi"
+            }
+          ],
+          "index": {
+            "byteEnd": 42,
+            "byteStart": 16
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/3XZSFXY"
+            }
+          ],
+          "index": {
+            "byteEnd": 136,
+            "byteStart": 122
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-b60748e64635f91e",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:58:00Z",
+      "title": "Cooper Flagg scores 29 as Mavericks down short-handed Warriors",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcENjcVJoaC10YWxBYVJrb04xWndqaU9Ody15ZUxmdGVVUmhKanhLOGRlcjNZaDA4bjVqMGNhQWl0c3lWSzROS3M2SG1tM0lvb2tKV1M5MFNvM1JzS09ESW9LUl9HTW9rY2pGcWNtbzBDeUJqdU51R0NOdk9rQUpuVGsxejBRSUMyZmpUVFlMQXdSYjNRYVVFNlBpSE5QUE0?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg scores 29 as Mavericks down short-handed Warriors CBS Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "gn-0d666112de9cbff7",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Walter Clayton Jr. hits from way downtown",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52MU1UUWkwdmlzT1JpTmJhNWRRTXFQNTdyNlZOUkNKUmxQNl9ZT29DMkVCLUhVYXZCSmE0YlYxZFRXRWNyN0R6RmpVVDFDbDFMMWNLbjYtbU5ZOVN2d3VWYnFWdDV2ejNTU1ZEb0RCTkJvZU5YakhoWHB4aXE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Walter Clayton Jr. hits from way downtown NBA.com",
+      "players": [
+        "walter-clayton-jr"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-ec03c469dc941d58",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "DET 127, OKC 117: Pistons coach J.B. Bickerstaff Postgame Media Availability",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUE1zVmVDdWk3b2lKWFVPb1V2UjdlN2lUMHdvQmpUeW9tNGhVaHVwc3A0UDdMRl94TVUyUF9CUU81WXplenp0MldyWUNnTEV2UHY2eGZPN0NaM1JHLTdzZDZiUlR0TU1sYXd4d3hYNEVvbUNiZG1aV2kyWF9YLWZFWElJb3NyOEpuU1BTUGcxTDMtX1F0MFd3WXNFRnIyYURjdkkzOXZjUFU?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "DET 127, OKC 117: Pistons coach J.B. Bickerstaff Postgame Media Availability NBA.com",
+      "players": [],
+      "teams": [
+        "detroit-pistons",
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-bb7f6a182b4dd618",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Cooper Flagg from deep!",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0d19zejFITXRISDVaTnA1Z3lSZXJDRTczTlhKWElNSGtVSU96eW5FaWVvcGtlX0gyQjFieDdQNHc0X2hmcWJNSUhpMmVkMmR6YkRFVllOQ09lNkdmZExGWXJPZ0VDenc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg from deep! NBA.com",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-4f11c4e25fb500cd",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:54:26Z",
+      "title": "Denver Nuggets Best Plays vs. LA Clippers",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOWN1ZEhjN3hTdGx3NzlPWEl5ODFjYS0yMGFDWE1VNy1IREhNdzZOUldVOWU2Rk9PMG00cDV1dzRVOVlqRnFNSG9HZU5oc1BiUHhoNmdFdlpsZTZhSkZvbEJQbHh5ZzhGVjlRRnhVU2JjUjZQaGtnVk5WS2ZnclJMNA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Denver Nuggets Best Plays vs. LA Clippers NBA.com",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-clippers"
+      ]
+    },
+    {
+      "id": "gn-917bf5644cca34b0",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:46:04Z",
+      "title": "Mavericks building momentum behind Flagg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGRiTU1kNGJ4OHVTRnVqMmpwZm5xVWt2SEJIakExMGFDb1RkUGhab0NyTW52dXVjUFJaaTVMQk8yZldUTHB3cDk4bDlxREo3N29RUVkySnhmcVZHOVhTS0tpSldhVU1mTmpCdV9vZ1ZZLWd5eUhmeEtqdTYwZ2lmWjNhVmVIMU5meGlSZ0YxNWlkZnZXZk4zejNMbkxpQ0tnalVfN041enRLYldSUXc?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mavericks building momentum behind Flagg NBC Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks"
+      ]
+    },
+    {
+      "id": "gn-7389fdf9a743567b",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:44:00Z",
+      "title": "Los Angeles Lakers Announce Injury Report vs. Denver Nuggets (Dec. 23)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3ZXSk1IVUVKTXoyUVdyUnpaQ1J4ejlLLU1sbE0yenhIOGlMOXhiRnlVa094bTVqZUpwRVE3eGI3b0hUaFRlTGJVQ3hmSzZsX0JyWjdxMTFuSFhDbnVUY0swYlpoenFfX25nd0ZqV2lheGZ0RlVndWtveVZORlRGSnltLTZiT3Ntb1BYdkFWYjQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Los Angeles Lakers Announce Injury Report vs. Denver Nuggets (Dec. 23) Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-1ed6cb88f13cca43",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:42:55Z",
+      "title": "Flagg embracing growth entering twenties",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRIMi1la0VRUjZrMk5iU21BTGNBdm5LOXBWRVl3RkhhTUpUdzc0WEFNMG5hQ0c3VV9qNTd3UnlPVTNpa01VdzNjMm5ndDFuX2I0NUxTenEzb25EQ0M5WEh1VWZSZmlsQU12MG9maGItZ0lVNFE5MlhVR3gyckRXTnpkS1ZjenRGaEwya2R5Q2g1elpUdmsxcGhNOFM0dnJ0ZXVFWkpNeWJDRjBoZmc?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Flagg embracing growth entering twenties NBC Sports",
+      "players": [],
+      "teams": []
+    },
     {
       "id": "gn-cfaa6b5acd658710",
       "source": "google-news",
@@ -180,6 +345,22 @@
       ]
     },
     {
+      "id": "gn-975da773f224146f",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:21:33Z",
+      "title": "Daniel Gafford posts 13/13/6/1/1 line vs. GSW",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnpKZmxtRU14LTZfa1ZQbE9wZjVmck5kMTQ3emhQOUhqMkdDNjF1OEowTklRejNielBVekdHanBjakF3TGpfQktiRnVJejhqU0dxX2E5NW01bjZQM1ZxckdsVFpNN1pFaURqVXNrSnUtVDkxM01OOF9jc0pGRzljVEM2NTN5dzlYcE9oQjF1dEdZVXJqNmVfbDZrY295LWk2ZjJURFdMMzZmLXRPVmNicWlR?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniel Gafford posts 13/13/6/1/1 line vs. GSW NBC Sports",
+      "players": [
+        "daniel-gafford"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5cwcthwqc2l",
       "source": "bluesky",
       "published_at": "2026-12-23T06:19:09Z",
@@ -248,6 +429,20 @@
       "teams": []
     },
     {
+      "id": "gn-c4c48b1febf5c0d4",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:13:33Z",
+      "title": "Kyshawn George scores 23 points vs. Toronto",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeE4wX2l5MFM1X1ZMUUFHWFdvY2w4aEVIM21zTXVtME11VVk0NXdsb2JEUlJ6ZmVxanBzS3pIc29veVExNEM3RmRBaDRrelYzWXliS2IzdV8xcGtWUEw5Q1hNZENxMi1KbTN6OGZGejlTN3ZGUHZ0T2ZCQlFjeWdyamVETTZiNjFRRnZqdmhhQWxkV2E5UVozbjN3TGpUUGtXaUc0Q1YxeTh3aVVwOFRN?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kyshawn George scores 23 points vs. Toronto NBC Sports",
+      "players": [
+        "kyshawn-george"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-c6b0e6377d75efea",
       "source": "google-news",
       "published_at": "2026-12-23T06:12:00Z",
@@ -293,6 +488,37 @@
         "walter-clayton-jr"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-08632f0fec017400",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:10:36Z",
+      "title": "Daniel Gafford slams it home, 12/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGd2UXZZSTR3NFE3MnZzLTdfcU5vY2dTVU5oNTFWakRUZWk2Y2F2UnV4bl9Ga3F5UHl1NmlXWUFTUV9oOXJ2Wnh6RXFWQkl0d1hha3lORVJyT3dDLTJCREFxeENOeHAxUXhET0xXVnRLd2lUbG1xVVk2TkJCNFFfMmVyY2U1dHM?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniel Gafford slams it home, 12/22/2026 Yahoo Sports",
+      "players": [
+        "daniel-gafford"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-b70f1bd07872fd93",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:10:00Z",
+      "title": "LeBron James Headlines Latest Philadelphia 76ers Injury Report vs. Houston Rockets",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjZZcDk2U2V1T21SNlJ2MjIwTDN0YVlCRWlEWHNqMzUyWnlPZUxlX1JmOU5qTHpQYktIdHJPQ3pZd0RVZGxYSTFEZ3BTeDlweWkxdDNfUDJ3WWxFdmFKMG9WS3lGQUhxRkJDdTJaVFZXMnFuNVJsNVRvelB1N2sxZm83MGRJMGYwSWVocnF5Ym9JWnB5ajFuUVAyVQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "LeBron James Headlines Latest Philadelphia 76ers Injury Report vs. Houston Rockets Yahoo Sports 76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets ESPN Houston Rockets vs. Philadelphia 76ers game preview Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "houston-rockets",
+        "philadelphia-76ers"
+      ]
     },
     {
       "id": "gn-8ce852c10337e184",
@@ -733,6 +959,20 @@
         "detroit-pistons",
         "oklahoma-city-thunder"
       ]
+    },
+    {
+      "id": "gn-2a75755ae895be27",
+      "source": "google-news",
+      "published_at": "2026-12-23T05:04:17Z",
+      "title": "Cooper Flagg knocks down a 3-pointer",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVlWSkxuLTRhb3AzMVlHMU9aUlYwWFhfU2xqNXVmQ2pNZTF5aGk3M2Q4VWRPdWNkdG00bTlTdUY1alJmS0RZaUNNM0ZabXVJNWllcnUxdE9WZVExejUwMXJtSDBWTTVGWlIxaWk5emYyOE1KQzBOTTE1UmhrZlpvaA?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg knocks down a 3-pointer ESPN",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": []
     },
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5cs3udczk2i",
@@ -1384,221 +1624,6 @@
       "players": [
         "will-richard"
       ],
-      "teams": []
-    },
-    {
-      "id": "gn-76758a9d7082204c",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:12:11Z",
-      "title": "Oklahoma City Thunder vs. Detroit Pistons - 2nd Half Highlights",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWWZrT3ZkTlVJOFktalo0UWZXcWlUUzFhMldxdVlFWEVCd3N6eHdQcWI5SHZ4QVZleTFtZE9pZkF5U3AxaWN3WHNaUW1ZRU9xWmM2MnNjU1prNWQwdTljQ1ZoSUhwZGxHejJ2QjZoeWViUzdTWVZxNmp2XzJLU09MamhSSmNPSWtHZU9yUmhXVlJ0cTA1X016OUliWjN3NHpLbWVRZGpYQWxHWDVpR1l4Sl8zUWpQTjBsbjdoaHZQbEh4YnR4Y3g1YlM2aFNrWjJHdjFlREt3?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Oklahoma City Thunder vs. Detroit Pistons - 2nd Half Highlights NBA.com",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5coztrur22s",
-      "source": "bluesky",
-      "published_at": "2026-12-23T04:08:51Z",
-      "title": "no, the NBA should not adjust the schedule so that high minute players nearing 20 NBA seasons can miss fewer games",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5coztrur22s",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "no, the NBA should not adjust the schedule so that high minute players nearing 20 NBA seasons can miss fewer games\n\nalways a focus on who isn't playing instead of who is",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-58ea92ca0a525b91",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:08:00Z",
-      "title": "Bulls' Caleb Wilson receives massive injury update before next game",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS29RQUtvVHV5ZmY2VHh4V2I1VFYzbzNRM25CMm9JNzA5QkNuU0xIMmp0YWZUc0wxWTd1aUY2al96VUY0R1lrdUlxQUhRMjg4RnRRRm95UWc2SnZiYXlZaWJlMUVqNzFSUlo0d01uc2w5THBEOGJmNGtTRjN6YTBwUGt6SWtBaW03Sm1DNHN1bFQzZw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bulls' Caleb Wilson receives massive injury update before next game Yahoo Sports",
-      "players": [
-        "caleb-wilson"
-      ],
-      "teams": [
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "gn-4fea91839c6b6c3e",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:07:15Z",
-      "title": "Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYREpEY0JTbFBNSGF3M1QzTEdGTjNHU0UzZUljU295OF9JNkJCNmk3WWJsMk1NOFQzZ1JEckVZa3EzTzRNS0Y4SkV4RDU3QWpLbDFWbjh3Z21GWVU?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Pistons 127-117 Thunder (Dec 22, 2026) Game Recap ESPN",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-23e955a8e602a7bb",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:07:00Z",
-      "title": "76ers’ Rebounding Woes Remain a Significant Problem",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2RyUUpMZi04SVdsSkRQQWVuWG12U1A1NGZCOEJXNzkwQ0hHd2FRMDNPZE80cFNWMHJ0ZWg2OXEzRkotcHNmU2dQQ2VUTHFwNmdQZ0xuaGw2N2FMSmJYcHJ1bmNWTWtfX3lZZEFkSzBZcFdpSERCTUR6YXZPZVRCeGxKVS1XalJxUWxuYmYwQ0FfQ19JRmtURQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "76ers’ Rebounding Woes Remain a Significant Problem Yahoo Sports",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-2e599fda09e91a1b",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:06:00Z",
-      "title": "Warriors’ Jimmy Butler Impact Upon Return From Injury Revealed",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGhNOWVkREVuU1lYd2htYzZSZVVkaUZ6Rk9FdDZJc3k1VUt6dTE5MlN5blJYdkZpdnV2UjhEeWJfMGtudWFDcTQ1Y1RGSGI3Q3lzT2hVMmxfdUd1dzRnVUh6dzhCRlpCU25Hd2JlR0U4VHg3Um0zOU5iYzJNN3NJa2dRNEZVTms4aUd5djNvaw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Warriors’ Jimmy Butler Impact Upon Return From Injury Revealed Yahoo Sports",
-      "players": [],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-9f11208c5a657755",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:03:49Z",
-      "title": "Miles Bridges (foot/ankle) questionable vs. IND",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3pycmo2SGtCMVlsN1hrS2gxZUlsbWkycFQ1QWJmbzAxZVhweFlmVG5vWllCUkY0ekJMVHNmRWhQVDR0UnBCdGtfRVRIbHhiREZmQThGZnM5RGJ5aXo1QkI3TlZlYlZCZlpwX3dPTWhWSmtFV2VLcVZhSmtUOHMtTWVGVi1sakpiYUR0QUF3VTlQWTBkSlY1eWFpUm5ma2FoTlBJQVJxZnp2Qjdaa0QtVER3?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Miles Bridges (foot/ankle) questionable vs. IND NBC Sports",
-      "players": [
-        "miles-bridges"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5copfzr3k2p",
-      "source": "bluesky",
-      "published_at": "2026-12-23T04:03:01Z",
-      "title": "👀",
-      "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5copfzr3k2p",
-      "author": "Oh No He Didn't 🤯",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreihla3lzfsfpqvfm2i3uzxu3kyycgsbxojhw77izdoxqzahvuncg74",
-      "body_excerpt": "👀",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreihla3lzfsfpqvfm2i3uzxu3kyycgsbxojhw77izdoxqzahvuncg74",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
-      "enriched": true
-    },
-    {
-      "id": "gn-c131a8ffdd26c2cb",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:03:00Z",
-      "title": "Wisconsin basketball coach Greg Gard talks about Jalen Brown's debut",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajBkamxaNU1zZnJzRlY4SXFRdlpjZFcydkFERTFFeGlNNHFkSmhjTEZYMGtta0NBYUFqYkVvT0JiY0lNQ2dUQ09CQS1QakJISTE0VWxEMUpUYUp3OExHZkRPcXdoQlpZYU4zLVRpRUNmNmROTEZKUVZNeTcza3RwT3MwZEZFR0paTFRKNnE4dEV5SFNXbWxZQ3RFUk85d0NaS29BZzR1MFg1X0JPdFE?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Wisconsin basketball coach Greg Gard talks about Jalen Brown's debut Yahoo Sports",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "gn-99646706c571b8b8",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:02:51Z",
-      "title": "LIVE | Mavericks 24, Warriors 22",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SdnpOelF2V3MwWUxUcDdfZ0VmLTgxOHZWWTkySEk5RjBUdU9CV2pQdmhHU2w3YUdabzZfdHhtcnhaZXZya1ZTQjI1SHdSOEpCdUdzdWFaMTEtdw?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "LIVE | Mavericks 24, Warriors 22 NBA.com",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-2c4b389c96ca9227",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:02:00Z",
-      "title": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEw1WGVRdlFvckpjeEgtakZYUlhvM1pDS0piYnRKZkNYQUpFTkxVVU4xMkNOWEFNb3NtQzI1QmRiVGM0eUh6Q21qdlFsRTF5bDlJLWZYa0pQYnZYRWpob2U0cmVpcXdveUVhM3J4c2I5NlhUYkNmOFk5TEVvU2lSMzg1cERtOWJi?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams Yahoo Sports",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-9b9acaed88d3359e",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:02:00Z",
-      "title": "LeBron James to miss game vs. Rockets with back injury amid 76ers' losing skid, struggles",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZzdudGFWbzQ1YXhkeDRtSkt5bTJ5bmpvT0x1ZDdoQ2xSS1N4MmhMRy01X0N6aXFJclpSTE85MlB3dDZfNWNJVHMwaDlzc2ZCRURkWC1ScVh0dERTR1Q3U3BfSGFIbGx4NkU4SzdBYWxUZXBVcTEtak80RVJ3bUFYNmpGckFPOG1uYWZUNVhYVGkycjdZWkU3cG9tV1prNEhJbG11X0ZXSThNRFNxRmQ2MjFrV2lfWVNhcmVJb1drbUxMdWRiZTMyRl9PVzRKUmZIQTBnNWtKTlFiM2w1Nm9xMmFtbHpwQWs?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James to miss game vs. Rockets with back injury amid 76ers' losing skid, struggles Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "houston-rockets",
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-1d777e5bde37f3eb",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:02:00Z",
-      "title": "LeBron James to miss game vs. Rockets with back injury amid 76ers' losing skid",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnpJc0tVSmhaczlCbDYxd1dOU3l1amZUSEhqLWFNSjJGT1JNaXMzak9Ickh4Mkk4SFBvLXAxa0VRMlJ6eG83djlkSVEyRXhVNlpmaDMxUzJ4MnpzYlNqbkRwa2V4SGstMExpMnZsLW10X2EzeGJwSmZ1X3dEWmtaajlQbVBoN2NuY3AyajZEdGhjTno2cjlGWUU5SUh1TklfQkZPNW14dDJUTEd5aHRQY2w5TlpOQnFNMEo2M0JTRDdNRVl6UHI3WmVuYjJwcG5TZERiYmltUVh0UQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James to miss game vs. Rockets with back injury amid 76ers' losing skid Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "houston-rockets",
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-494059d8b144e5ff",
-      "source": "google-news",
-      "published_at": "2026-12-23T04:01:00Z",
-      "title": "‘Does ESPN Have a Shams Charania Problem?’ — Media Analysts React to Bill Simmons’ ‘I Miss Woj’ Jab After NBA Insider’s $8B Seattle Expansion Report",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2g1RnZKbW55VVZzbzdUa1JnM0l4ck5yU0dYOFpZaFdCUElaQWNFd01nU1h5NnppWVhNWVJYbXVnUFhYWWJ1b0pKYlNHTGlTSVpibGptSEprdTNNWGx2OXFHYVU2anI1N09JMG5GcXcyX0lVN2hoMXVvT25NXzZGeHpFc2NYRHFmMFJlM2hR?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "‘Does ESPN Have a Shams Charania Problem?’ — Media Analysts React to Bill Simmons’ ‘I Miss Woj’ Jab After NBA Insider’s $8B Seattle Expansion Report Yahoo Sports",
-      "players": [],
       "teams": []
     }
   ],
