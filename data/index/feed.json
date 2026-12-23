@@ -1,8 +1,102 @@
 {
-  "generated_at": "2026-12-23T19:22:36Z",
+  "generated_at": "2026-12-23T19:38:44Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5ectr5uz227",
+      "source": "bluesky",
+      "published_at": "2026-12-23T19:36:01Z",
+      "title": "Almost two hours for your holiday listening",
+      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5ectr5uz227",
+      "author": "Sean Highkin",
+      "thumbnail": null,
+      "body_excerpt": "Almost two hours for your holiday listening",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
+      "quote": {
+        "author": "Sean Highkin",
+        "handle": "highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
+        "text": "New podcast with @erikg503.bsky.social for your holiday travels: Ja finding his groove, Yang Hansen needs to play, Nike dumping KD and more\n\nYouTube: www.youtube.com/watch?v=ato3...\n\nApple: podcasts.apple.com/us/podcast/j...\n\nSpotify: open.spotify.com/episode/69Ro...",
+        "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5c3upvk2s2i",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:szxkt3ekyjatlwd7jknsmtv4"
+              }
+            ],
+            "index": {
+              "byteEnd": 38,
+              "byteStart": 17
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/watch?v=ato3wXSpmY4"
+              }
+            ],
+            "index": {
+              "byteEnd": 181,
+              "byteStart": 150
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://podcasts.apple.com/us/podcast/ja-morant-finds-his-groove-yang-hansen-needs-to-play/id1630616150?i=1000808942248"
+              }
+            ],
+            "index": {
+              "byteEnd": 224,
+              "byteStart": 190
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://open.spotify.com/episode/69RoHfIZ1BI3aqdjEXsTQ1?si=0HiTNYv4TGy94e3nbVSdUQ"
+              }
+            ],
+            "index": {
+              "byteEnd": 267,
+              "byteStart": 235
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://www.youtube.com/watch?v=ato3wXSpmY4",
+          "title": "DOMINANT Ja Morant, Nike Dumps Kevin Durant, Yang Hansen Needs to Play",
+          "description": "YouTube video by Sean Highkin",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreiccokic57qsdm4ay2ojemwuebvwiwcwdlr2n6ff7mtv3agbancfim"
+        }
+      },
+      "enriched": true
+    },
+    {
+      "id": "gn-7f17ce9948b54b0f",
+      "source": "google-news",
+      "published_at": "2026-12-23T19:30:00Z",
+      "title": "Injury Report, Storylines and X-Factors Ahead of Cavs Road Showdown with Wizards",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORlA2V1NrMURHY0gxTE1uY0VYYXIwTGN1TWJLUk5mc3dZODNtOWZ5RHBnTm5ybzMtOXJFS0NVWWpMeXA0QTdXakJrTHlXRUNpN0NBeldmS3pxenZtMXNTS1BKSzRmZG5xODhBczJqVEpqOHphT3dhbXdZLTNQU2VVUEx2TUtrXzB6SmV2enFGOGdEX18yUXNhSmFVWTBPU3B5MUFFZm5pbDRzdGxnTjRNTnZOVlhHWldDWjdFSkhYYWttWm4zU2N6SWZR?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Injury Report, Storylines and X-Factors Ahead of Cavs Road Showdown with Wizards Sports Illustrated",
+      "players": [],
+      "teams": [
+        "cleveland-cavaliers",
+        "washington-wizards"
+      ]
+    },
     {
       "id": "gn-0a45cc3a3f7dd856",
       "source": "google-news",
@@ -117,6 +211,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-9a04cac4f0564a4d",
+      "source": "google-news",
+      "published_at": "2026-12-23T19:10:18Z",
+      "title": "Warriors vs. Clippers Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 23",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXpZT2ZWMl9nanFNZnRQdEEzYzRWNlN0U1Q4V25udUJtMHVTVTlsR0JyN3A5MU9yeVJpM0k5TUVFRXhuVW9IdHJCU1d0QXRIbUJ4Q3dlZUxQZG9POUdBclBMcmFHRzZTTElzNlNGVWtOYTZzM2lrSlFfdGRrMVZUdGVIRnRvYkxxZ3dYX3VmYTZsa3dvNmlvdk5aUVo5OGlRSW5GaldvbThXTVR0Q2JZaE1B?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Warriors vs. Clippers Prediction, Odds and Best NBA Prop Bets for Wednesday, Dec. 23 Sports Illustrated",
+      "players": [],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-clippers"
+      ]
     },
     {
       "id": "gn-11d1d4afcbad3387",
@@ -298,6 +407,22 @@
       "teams": []
     },
     {
+      "id": "gn-577d595b075406f3",
+      "source": "google-news",
+      "published_at": "2026-12-23T19:02:45Z",
+      "title": "Nets Trade Proposal Adds Young All-Star Paolo Banchero",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnZ3OWpoREM4ZExEVjY1TF9EeGN1N3V5ZWdBR04wTTA2dEZaM3JHeHdoMVp6NndTQ3hFZ2NCM0ZqeGRiM2NYZVd2OWl0dC1IdWlxLTY0Y1gzcFROd21zaEQ2cHh1RVVBQnRFSXEtMkJiS2xDQi1SRm1pcHNnenVkLThLaTJELTBoQUZv?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Nets Trade Proposal Adds Young All-Star Paolo Banchero Yahoo Sports",
+      "players": [
+        "paolo-banchero"
+      ],
+      "teams": [
+        "brooklyn-nets"
+      ]
+    },
+    {
       "id": "yt-JlW-ot1cHWw",
       "source": "youtube",
       "published_at": "2026-12-23T19:00:26Z",
@@ -400,6 +525,21 @@
       "teams": [
         "new-york-knicks",
         "utah-jazz"
+      ]
+    },
+    {
+      "id": "gn-395d224fb4985d3a",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:58:52Z",
+      "title": "Portland Trail Blazers Announce Injury Report vs. Boston Celtics (Dec. 23)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVBtMjNCUjlhVWNzdTJNSnBUNkRTQWVMT1dOWXlhTmZDTl9peDJqbWFPWE9JZDNMSDdTSW9MUHI4OHhJQjgyeUluckJtM2gwSzJsQWNOaWg3dUVKWTFtRkRHU1ZUcC1lU2F4aGtNYzBFY1RJdWFWeTlSUEVmcC1NWllsempRSnF3ZjNjSkdrYjNidkRDYVE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Portland Trail Blazers Announce Injury Report vs. Boston Celtics (Dec. 23) Yahoo Sports",
+      "players": [],
+      "teams": [
+        "boston-celtics",
+        "portland-trail-blazers"
       ]
     },
     {
@@ -542,6 +682,37 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-a10739732f2a127d",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:54:21Z",
+      "title": "Jazz Reportedly Had Strong Interest in Trading for Cavaliers All-Star",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcFRGTGdtNU9iYWdPRTZLRTdPRmJRVTlHWWRHLWRLc29IcUJnaFVadmlpN1JHRnRRUmRrRGZOMWF4allrc3ZHQVhXZlVNVUNaS2NJNzV0eUhQb3NYREZvZ2Y0elRtZGxqUExCUXplT1Bkd0ZXLWFnR0FDbzJzWFkxa2U1N3pERFZQUm1wTDVlVXpWX0FCbWJwUWJRYjRBZ09jNm9EWg?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Jazz Reportedly Had Strong Interest in Trading for Cavaliers All-Star Sports Illustrated",
+      "players": [],
+      "teams": [
+        "cleveland-cavaliers",
+        "utah-jazz"
+      ]
+    },
+    {
+      "id": "gn-d1944ad86af234f0",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:50:16Z",
+      "title": "Knicks Floated in Blockbuster Trade Proposal for Kyrie Irving",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjFZTmUwSlVSckJvc21HWnRUNElxRWtnSGZZWDNQTTlhOHhpLU5VZWxDLUxLLU9ZUFIyTy1HTExsblpnd1lwSjVoYjN0a3lKZFNERkl3Wi1WMjFzU2hiZEdZRmxHaDI2OUNOR2pPVXZDVGExLTRtTjZDV09KLWVLNkNSdTUyUkNtYm8zbXoxVFdPMVpfWGxtS1F3?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Knicks Floated in Blockbuster Trade Proposal for Kyrie Irving Yahoo Sports",
+      "players": [
+        "kyrie-irving"
+      ],
+      "teams": [
+        "new-york-knicks"
+      ]
     },
     {
       "id": "gn-6c73c89689f4f52d",
@@ -742,6 +913,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-383a44a5c49d2acc",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:39:05Z",
+      "title": "Christmas Week in New York: Preview, How to Watch Spurs Take on Nets Before Friday's Finals Rematch",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQU4xTTBsYmR4TG9ZUGhZQ3lJbDhSQ3JjTDNGTkc1eGlrcUlMREZ3QWpfUnh4U1hFMm9xaHg5THJVaDJ1M2hSR0JjZVVFM1plRFVNYWtpaFZuR1ZWekFlcTQzbnZWT0V3SWl6U293LU5hUmt4UzBIcWNLNlpNT1FuTUJuMGtIME5LYU9iYVY3X0tsS2lkQmlLSWFHYWYyNnNlYTRyMlFwenA2VWZzMWxOSnZWemlmM2toV2RxdGNBdlBhSHA1VFc0?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Christmas Week in New York: Preview, How to Watch Spurs Take on Nets Before Friday's Finals Rematch Sports Illustrated",
+      "players": [],
+      "teams": [
+        "brooklyn-nets",
+        "san-antonio-spurs"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5e7khisqc2b",
@@ -1447,6 +1633,20 @@
       "enriched": true
     },
     {
+      "id": "gn-216d8002bef28313",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:07:30Z",
+      "title": "Celtics fans won’t appreciate Jeff Teague claiming he’d ‘bust Bob Cousy’s a**’",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1k2clZtci0xNnRFbVVONHdFVk9qQ056WjZTNHpuNXZacmsxZjZKVzM2LWpwZ010YXI0YjNjcHRaNFJMZEZVd2VTVjMyVEk0OTdXUHc3UDJ4RmcxREJLZWVPODRmdEZad0pHemRTVnJMRUJ6VHdRbUUxUFBNOXZqSUo1Y1hFU3VPbVE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Celtics fans won’t appreciate Jeff Teague claiming he’d ‘bust Bob Cousy’s a**’ Yahoo Sports",
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ]
+    },
+    {
       "id": "gn-6ec3a40aae748b6d",
       "source": "google-news",
       "published_at": "2026-12-23T18:06:26Z",
@@ -1883,6 +2083,22 @@
       "teams": []
     },
     {
+      "id": "gn-d66bbea21fe79831",
+      "source": "google-news",
+      "published_at": "2026-12-23T17:43:00Z",
+      "title": "Cavs Jaylon Tyson to miss time with ankle injury",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2ZDUFl3cVVpVlBxa2ZDQ1daZnZGN0JHVnl5TzM4U1hZWXZEQ3Y2LW95eHFpUlVSWlc1ODNYdjgxb3g0ZEphV2ZYVW93ZFV6QUh5QUVVSUd6MDRDYVpyV290UXE2S2VHOWVxT29STVIwQ2R6Z2VkMmRtM2lySlU2VDROQkdXalY0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cavs Jaylon Tyson to miss time with ankle injury Yahoo Sports",
+      "players": [
+        "jaylon-tyson"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ]
+    },
+    {
       "id": "gn-e15961c8cdbc1eee",
       "source": "google-news",
       "published_at": "2026-12-23T17:42:54Z",
@@ -1928,6 +2144,21 @@
       "players": [],
       "teams": [
         "new-york-knicks"
+      ]
+    },
+    {
+      "id": "gn-709834d8d20c8904",
+      "source": "google-news",
+      "published_at": "2026-12-23T17:42:14Z",
+      "title": "3 Biggest Keys For Cavaliers to Take Down Wizards",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVMzZnFnbW5TOTlsQ0xlNXZIMmpjbzNMMkN5akpQUVZabUFiUXZQTjZHYnphRWs0a1dnRUhYMk0xSEZSeXh4R0JBM01RQm16MzQ1QWJTYzFGYXVFcElfVzBZYmtvcThWZHhydmoxYU41SlBsM3RBOXlxSFlOdWNVTEttZGhqbnk2MkE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "3 Biggest Keys For Cavaliers to Take Down Wizards Yahoo Sports",
+      "players": [],
+      "teams": [
+        "cleveland-cavaliers",
+        "washington-wizards"
       ]
     },
     {
@@ -1987,6 +2218,22 @@
       "teams": [
         "milwaukee-bucks",
         "minnesota-timberwolves"
+      ]
+    },
+    {
+      "id": "gn-b7378c3de669e0e4",
+      "source": "google-news",
+      "published_at": "2026-12-23T17:36:52Z",
+      "title": "Thunder's Isaiah Hartenstein: Delivers efficient double-double",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjVIWm5hSmkybWluMzBRRjUwMEVzZ3U2eFg5V0M0eVNVMW4zRzNpVGpLYUIwTWU3b1hHYWpqN1B1VVVXM2pUQ2ExOVlEU2VZeDQ3X1NNdURVbDRpREFubV9CY3FENFZiUENpQzJONG1ScjlaNG13X1Q0M0VLSVNQc2tYaHlHRGNsajVZUVoxeXBleXI3S2VrcE1DRjBZeXhBUGNyQktJeVE2d2ZOSUd3Uw?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Thunder's Isaiah Hartenstein: Delivers efficient double-double CBS Sports",
+      "players": [
+        "isaiah-hartenstein"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
       ]
     },
     {
@@ -3630,6 +3877,22 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nk756gkpj52ryc6gaorkvctp/bafkreieq3iqdy6qdoesofi4f472fwr4vyjo2u43ttwf2uwp7kz6ghu73ra",
       "enriched": true
+    },
+    {
+      "id": "gn-39288f51276383a7",
+      "source": "google-news",
+      "published_at": "2026-12-23T16:39:56Z",
+      "title": "From Devils Lake to Brooklyn: The improbable journey of Nets’ Grant Nelson",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUY4a09hcHZSSzFkampFQnh2SWlmTUQ1azVSNy1vTW1BTGVPckxpSDIwcGNudENTa0VqR0plR09fQjRVVzRfbHE4Qzc4Z2NCeEIwQUV5TDBqZEp2T3JzMl9CM2M1RS1TUmlpTFByYkRQR3FJZFVHS2dhbi1tZXhfdjJRaXdtWnp4TjVKSUxPVEVUcnFLUjBB?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "From Devils Lake to Brooklyn: The improbable journey of Nets’ Grant Nelson Yahoo Sports",
+      "players": [
+        "grant-nelson"
+      ],
+      "teams": [
+        "brooklyn-nets"
+      ]
     },
     {
       "id": "gn-f94665271ebb0a4e",
@@ -13336,6 +13599,22 @@
       "teams": []
     },
     {
+      "id": "gn-61892d8af33d4c81",
+      "source": "google-news",
+      "published_at": "2026-12-23T04:18:07Z",
+      "title": "Jeff Green with a 2-pointer vs the Utah Jazz",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBveFVUcWZ0Rk5KUUtldVg2MjlkY1pBdGdyckR0ZG90ODROT0dWV1hUMXI1ei12RkNIczRBOG00T2hhYXJXZUNJQXByR1Q5LTBNRHhuRTBhSnpFUjRPQjk3b2gzM3NvOFlEcmRURnhpaTluUUQ2aDY2XzI1enVTQQ?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Jeff Green with a 2-pointer vs the Utah Jazz Yahoo",
+      "players": [
+        "jeff-green"
+      ],
+      "teams": [
+        "utah-jazz"
+      ]
+    },
+    {
       "id": "gn-6bcd8dca3f8ac474",
       "source": "google-news",
       "published_at": "2026-12-23T04:18:00Z",
@@ -17026,6 +17305,23 @@
       ]
     },
     {
+      "id": "gn-db81a8ae4269b2ba",
+      "source": "google-news",
+      "published_at": "2026-12-23T01:52:12Z",
+      "title": "Rui Hachimura takes aim at another former team as Nuggets visit Lakers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGdlVXVERFMtSy1IdnpfWXZwc25uVXZuTHlqZ0k1OUFPSFF5NGFweHJ4RXQyR2RvcGloSUZvQnNfQ25jUy1jdGFlWTZUS0VjZ3JHY3Ixd2NnVUQ1QUlNUXZmUWtQTnhERHRBdmdkMDl0Z0VpVFA5dVBicDgwTkhSN3BibzVTNzZhdDhJdkFVb0QxQTdSSzhZUnBFcWxITk5xNlhyeU8wdExYWDZselB1ZkRNYllCLTlBQ28tY0JlY24?oc=5",
+      "author": "Reuters",
+      "thumbnail": null,
+      "body_excerpt": "Rui Hachimura takes aim at another former team as Nuggets visit Lakers Reuters",
+      "players": [
+        "rui-hachimura"
+      ],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5chfasoik2i",
       "source": "bluesky",
       "published_at": "2026-12-23T01:52:04Z",
@@ -17195,305 +17491,6 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i",
       "enriched": true
-    },
-    {
-      "id": "gn-309b89eafbcf3d85",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:44:20Z",
-      "title": "De'Ante Green gets the basket plus the foul",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEs1Z3NZRlJWR2JXZUNuQlpueGN3UGVjQUFVR2l5Wm9majBaMURXbm83UGhhVnJMTXoyZHhaRU9kNFdCQTZCZzJZWWI3WmNyS09vVTU4SUxMNDMwS1BrQTU5Q1JFWWJDOGdSY1NzOElncV9NQ1BaM1RUaXNockt4UU5NbnphR00?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "De'Ante Green gets the basket plus the foul ESPN",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "gn-6276b1d39b755004",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:44:00Z",
-      "title": "4 Pelicans on Santa’s Naughty List",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXI4Vk5ObTBiaTZ5OEdwSW5WVFJlSlR5ZVVTWW9wcmJkNkczUHpfeTRFTWdyQ3IycjdIUmYtWW1JQlZNRHVIZmpWdGNCTks1cFJLRGpIdEJFMU1vdmc3NGRabEhNbFA4YnBLSHJLTlNqSnJIeE5BeDRDaWxYa1Z5RnJIYlhBaGhrQkE?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "4 Pelicans on Santa’s Naughty List Yahoo Sports",
-      "players": [],
-      "teams": [
-        "new-orleans-pelicans"
-      ]
-    },
-    {
-      "id": "gn-16c8ae503d1bef35",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:43:59Z",
-      "title": "Derrick Rose, Blake Griffin, Diana Taurasi headline 2027 Basketball Hall of Fame candidates",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNzZhSTZDOFEzblZRMndJOGUzVDhjTTBxRkVhLS1OOHA2Y0xjZmhaeWo4V0V5dWpXLUJCd3MxNXFKeXRReGJKNVVvcUNwYWlIbjJsWnFOd1EtNDVkTUREbE11Qlg1azExcGtGNENjemdlemM5SElfODIya1JTdjN2b0pJSmxRejFEZkdwNVJyN1RyclVUc1prTElWeDl6ZTJvY01nbWpzc01DaUtUTmw4eVdUWkdnMVVObkNmOVRvNlhzZw?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Derrick Rose, Blake Griffin, Diana Taurasi headline 2027 Basketball Hall of Fame candidates NBC Sports",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "gn-86062f71c2faab14",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:41:48Z",
-      "title": "Toronto Raptors vs Washington Wizards Dec 22, 2026 Play-by-Play",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pdHhURVhZdE1tVEp1QXE3ZHVNZU5CMXlEOUpxTHh5QlZ1TWxRd1NBU1dfYk81eFFYOEpEXzFVVWltWlhzZl8xVXZsTElmSVgtX09EQ2VUS0VOcXpfM3dxMjFNbm56THpRZlVF?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Toronto Raptors vs Washington Wizards Dec 22, 2026 Play-by-Play NBA.com",
-      "players": [],
-      "teams": [
-        "toronto-raptors",
-        "washington-wizards"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5cgsgwvyk2i",
-      "source": "bluesky",
-      "published_at": "2026-12-23T01:41:33Z",
-      "title": "End of 1: Pistons 32, Thunder 32. Committed three turnovers in the final three minutes, but otherwise a promising offensive start. Shooting 56.5% overall with 8 assists. OKC’s shooting 57.1% overall. ",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5cgsgwvyk2i",
-      "author": "Omari Sankofa II",
-      "thumbnail": null,
-      "body_excerpt": "End of 1: Pistons 32, Thunder 32. Committed three turnovers in the final three minutes, but otherwise a promising offensive start. Shooting 56.5% overall with 8 assists. OKC’s shooting 57.1% overall. \n\nRobinson: 7 pts\nThompson: 4 pts, 5 assts",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5cgrznwf225",
-      "source": "bluesky",
-      "published_at": "2026-12-23T01:41:19Z",
-      "title": "My latest for @orlandosentinel.com: “When I came back, it was one of the events I asked them to do,” #Magic center Nikola Vucevic said of Tuesday’s holiday spree for local kids from the Boys & Girls Clubs. “I’m glad I got a chance to do it again.”",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5cgrznwf225",
-      "author": "Jason Beede",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreibc3d3gnyvcuqdkbwtkqlexyflxljfa2273cutpulnz67upq5qqoa",
-      "body_excerpt": "My latest for @orlandosentinel.com: “When I came back, it was one of the events I asked them to do,” #Magic center Nikola Vucevic said of Tuesday’s holiday spree for local kids from the Boys & Girls Clubs. “I’m glad I got a chance to do it again.”\n\nMore: www.orlandosentinel.com/2026/12/22/o...",
-      "players": [
-        "nikola-vucevic"
-      ],
-      "teams": [
-        "orlando-magic"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.orlandosentinel.com/2026/12/22/orlando-magic-paolo-banchero-tristan-dasilva-nikola-vucevic-walmart-pepsi-shopping-spree-holidays-christmas-nba-kia-center/",
-        "title": "Magic take local kids on holiday shopping spree: ‘To them, it means the whole world’",
-        "description": "Magic players Paolo Banchero, Tristan da Silva and Nikola Vucevic helped spread holiday cheer with kids from the Boys & Girls Clubs of Central Florida on Tuesday.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreibc3d3gnyvcuqdkbwtkqlexyflxljfa2273cutpulnz67upq5qqoa"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#mention",
-              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
-            }
-          ],
-          "index": {
-            "byteEnd": 34,
-            "byteStart": 14
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Magic"
-            }
-          ],
-          "index": {
-            "byteEnd": 111,
-            "byteStart": 105
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.orlandosentinel.com/2026/12/22/orlando-magic-paolo-banchero-tristan-dasilva-nikola-vucevic-walmart-pepsi-shopping-spree-holidays-christmas-nba-kia-center/"
-            }
-          ],
-          "index": {
-            "byteEnd": 306,
-            "byteStart": 267
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5cgphtyx22g",
-      "source": "bluesky",
-      "published_at": "2026-12-23T01:39:53Z",
-      "title": "Five lead changes in 1Q, and the Thunder and Pistons are tied 32-32!",
-      "url": "https://bsky.app/profile/nba.com/post/3n5cgphtyx22g",
-      "author": "NBA",
-      "thumbnail": null,
-      "body_excerpt": "Five lead changes in 1Q, and the Thunder and Pistons are tied 32-32!\n\nShai Gilgeous-Alexander: 9 PTS\n\nDuncan Robinson: 7 PTS\n\n📺 2nd quarter LIVE on NBC & Peacock: nba.com/how-to-watch-game-redirect/0022600421?platform=Bluesky&surface=Post&…",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "oklahoma-city-thunder"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreie2wkyorlhiqcykdphcm7co3t2u2bsrm7zfrp6i6i44mt7eeg2kpq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://nba.com/how-to-watch-game-redirect/0022600421?platform=Bluesky&surface=Post&…"
-            }
-          ],
-          "index": {
-            "byteEnd": 245,
-            "byteStart": 166
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5cgpb4ank2i",
-      "source": "bluesky",
-      "published_at": "2026-12-23T01:39:46Z",
-      "title": "Thunder are playing an Isaiah Joe tribute video before the 2nd quarter",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5cgpb4ank2i",
-      "author": "Omari Sankofa II",
-      "thumbnail": null,
-      "body_excerpt": "Thunder are playing an Isaiah Joe tribute video before the 2nd quarter",
-      "players": [
-        "isaiah-joe"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Awmqeyoxhxyod73wcot4sqhe7%2Fapp.bsky.feed.post%2F3n5cgnftzws2k",
-      "source": "bluesky",
-      "published_at": "2026-12-23T01:38:44Z",
-      "title": "good to see Nique Clifford get comfortable in OKC and find ways to make an impact. Just no room for any of that in Sacramento.",
-      "url": "https://bsky.app/profile/jonhamm.bsky.social/post/3n5cgnftzws2k",
-      "author": "Jon Hamm",
-      "thumbnail": null,
-      "body_excerpt": "good to see Nique Clifford get comfortable in OKC and find ways to make an impact. Just no room for any of that in Sacramento.",
-      "players": [
-        "nique-clifford"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wmqeyoxhxyod73wcot4sqhe7/bafkreicgbxcxaroryqulu7dexbv7y4c7fepcct46s7zi3cvstkwaov23um",
-      "enriched": true
-    },
-    {
-      "id": "gn-a943e0f6c3772976",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:38:40Z",
-      "title": "Nets Change Day'Ron Sharpe's Status Before Spurs Game",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1g2NUlCYlNGOUg4VnpKVDN0LU9Na3FXM05kOFhEdFhyMW9maHBLS1JCLTVoT0tCWmpmUzhwRUVlMzhJcHBHQmNaQktEYk5KYmVNSkJ5dFlLQnBLYW4xZmU4TXJpTEllY1lnU2xSN2ZKUHdnOWRSLWh3OUpJdzZ0OVRFbTA0Vks5UGVCMFRLNA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nets Change Day'Ron Sharpe's Status Before Spurs Game Yahoo Sports",
-      "players": [
-        "dayron-sharpe"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-07b2eedd0d0c60b7",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:37:00Z",
-      "title": "Surging Suns host Pacers seeking sixth straight win",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelRmQnFOdGs4SEpoaDBLNV9TV0EwRUJ0TENRWTJBQW01dUt0SDNmbmVDeTJrZ3dDWmR2RmYyckMzb3RoRGJVOXdwUWdlR0ttbnowNFpNNFRDSnhSMnVnZTA3Vlc3R2xOMEduVVMzZnFhQUVoemM5OVdIOGRYT2xKNTdNR3pWOF85d2pSNi1vRC0?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Surging Suns host Pacers seeking sixth straight win CBS Sports",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "phoenix-suns"
-      ]
-    },
-    {
-      "id": "gn-14601aa69fc9fc31",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:35:00Z",
-      "title": "Bulls’ Norman Powell still with one more opportunity to torment Heat",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORnpHRDZEUnNNcGNhVXg1RDRHYW5fZHFtc3ZrdHk4cFpuQ1hLZnpjbHBIQnNUR1VyQjFPd3J0bDVUaVoyTDQ2bWNnNVl5aF9TeWtSdm95dXdTTkRsVzl2VG5OSk5qQXFwdXI4SzV4SlJpYTR1cThNNTdrR1RBMU85NS1iM3kteGl4Wnc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bulls’ Norman Powell still with one more opportunity to torment Heat Yahoo Sports",
-      "players": [
-        "norman-powell"
-      ],
-      "teams": [
-        "chicago-bulls",
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-ecd763f8d85b1f9b",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:32:18Z",
-      "title": "Knicks Change Jalen Brunson's Status Before Jazz Game",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXNVNGh2YzVQSDZuYl9mSUxObTV2VU45VDFieEhHRXdCdF9tc0pZeUdxNHhkeE1EUWhwUXlGb3dZWklTV1draTJGZWRNNkc0VnRvSkdKSlRRVGN0T2FLS0NRbmxOOGJXVktDc2hIbzVFa2IwOFE0Y2NTSHZMVTRKeGdyaXhiNmFUeE9UeXBMNjBmUQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Knicks Change Jalen Brunson's Status Before Jazz Game Yahoo Sports",
-      "players": [
-        "jalen-brunson"
-      ],
-      "teams": [
-        "new-york-knicks",
-        "utah-jazz"
-      ]
-    },
-    {
-      "id": "gn-338ea9cd54f53402",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:31:48Z",
-      "title": "Oklahoma City Thunder vs New Orleans Pelicans Dec 23, 2026 Box Scores",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRGRhZnBfS3JxQ3NfX2taOElFMy1ZTXhGT09QSkh4MFlocFc5dERidVU2dVdPdUVDdmc3TXo0clJETUVpOGstRTFDLWl5c09kVXo4Y0NWbDU?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Oklahoma City Thunder vs New Orleans Pelicans Dec 23, 2026 Box Scores NBA.com",
-      "players": [],
-      "teams": [
-        "new-orleans-pelicans",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-ac26dd24f707c4a9",
-      "source": "google-news",
-      "published_at": "2026-12-23T01:30:46Z",
-      "title": "Trail Blazers Announce Ja Morant's Status for Celtics Game",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmZZeHFHa3RXU1JWWUxsUVV1UXpVVlBZalBacXBsVURkMWwyWDg3dlMxSm80YzZocTdoaWFCTzYxR0RuWnozY0NmQjBEVnVhMFl1Tk9zSUFpMmtVZkRFNlNhTHI5bXNzcXBJbHFwRTlSbE5lVzRtZS12RERIYzJpeTFzeXItZ3BZaXhVcTVTMA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Trail Blazers Announce Ja Morant's Status for Celtics Game Yahoo Sports",
-      "players": [
-        "ja-morant"
-      ],
-      "teams": [
-        "boston-celtics",
-        "portland-trail-blazers"
-      ]
     }
   ]
 }

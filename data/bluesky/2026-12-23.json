@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "source": "bluesky",
-  "generated_at": "2026-12-23T19:20:53Z",
+  "generated_at": "2026-12-23T19:36:52Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3n57rznk5rk2g",
@@ -32615,6 +32615,97 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5ectr5uz227",
+      "source": "bluesky",
+      "published_at": "2026-12-23T19:36:01Z",
+      "ingested_at": "2026-12-23T19:35:44Z",
+      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5ectr5uz227",
+      "title": "Almost two hours for your holiday listening",
+      "author": {
+        "handle": "highkin.bsky.social",
+        "display_name": "Sean Highkin",
+        "url": "https://bsky.app/profile/highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34"
+      },
+      "body_excerpt": "Almost two hours for your holiday listening",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Sean Highkin",
+        "handle": "highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
+        "text": "New podcast with @erikg503.bsky.social for your holiday travels: Ja finding his groove, Yang Hansen needs to play, Nike dumping KD and more\n\nYouTube: www.youtube.com/watch?v=ato3...\n\nApple: podcasts.apple.com/us/podcast/j...\n\nSpotify: open.spotify.com/episode/69Ro...",
+        "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5c3upvk2s2i",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:szxkt3ekyjatlwd7jknsmtv4"
+              }
+            ],
+            "index": {
+              "byteEnd": 38,
+              "byteStart": 17
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.youtube.com/watch?v=ato3wXSpmY4"
+              }
+            ],
+            "index": {
+              "byteEnd": 181,
+              "byteStart": 150
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://podcasts.apple.com/us/podcast/ja-morant-finds-his-groove-yang-hansen-needs-to-play/id1630616150?i=1000808942248"
+              }
+            ],
+            "index": {
+              "byteEnd": 224,
+              "byteStart": 190
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://open.spotify.com/episode/69RoHfIZ1BI3aqdjEXsTQ1?si=0HiTNYv4TGy94e3nbVSdUQ"
+              }
+            ],
+            "index": {
+              "byteEnd": 267,
+              "byteStart": 235
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://www.youtube.com/watch?v=ato3wXSpmY4",
+          "title": "DOMINANT Ja Morant, Nike Dumps Kevin Durant, Yang Hansen Needs to Play",
+          "description": "YouTube video by Sean Highkin",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreiccokic57qsdm4ay2ojemwuebvwiwcwdlr2n6ff7mtv3agbancfim"
+        }
+      }
     }
   ]
 }
