@@ -1,9 +1,59 @@
 {
   "slug": "yang-hansen",
   "name": "Yang Hansen",
-  "generated_at": "2026-12-23T16:14:14Z",
-  "count": 13,
+  "generated_at": "2026-12-23T16:23:22Z",
+  "count": 14,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5dxlyymxc2u",
+      "source": "bluesky",
+      "published_at": "2026-12-23T16:14:50Z",
+      "title": "A new pod from me and @highkin.bsky.social giving everyone what they wanted for Christmas: an extended discussion about Yang Hansen youtu.be/ato3wXSpmY4?...",
+      "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n5dxlyymxc2u",
+      "author": "Erik García Gundersen",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreieaga5xgzlmqmiqwt23ctal3rjqihkxe26b6cf5ezsvpmookdib64",
+      "body_excerpt": "A new pod from me and @highkin.bsky.social giving everyone what they wanted for Christmas: an extended discussion about Yang Hansen youtu.be/ato3wXSpmY4?...",
+      "players": [
+        "yang-hansen"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://youtu.be/ato3wXSpmY4?is=n_wUvX6uvmF9_5J-",
+        "title": "DOMINANT Ja Morant, Nike Dumps Kevin Durant, Yang Hansen Needs to Play",
+        "description": "YouTube video by Sean Highkin",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreieaga5xgzlmqmiqwt23ctal3rjqihkxe26b6cf5ezsvpmookdib64"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:t2fqrxpw2yko4xlifv7y6hsi"
+            }
+          ],
+          "index": {
+            "byteEnd": 42,
+            "byteStart": 22
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://youtu.be/ato3wXSpmY4?is=n_wUvX6uvmF9_5J-"
+            }
+          ],
+          "index": {
+            "byteEnd": 156,
+            "byteStart": 132
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-730d3c14349b1594",
       "source": "google-news",
