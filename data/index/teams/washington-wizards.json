@@ -1,9 +1,63 @@
 {
   "slug": "washington-wizards",
   "name": "Washington Wizards",
-  "generated_at": "2026-12-23T13:22:43Z",
-  "count": 658,
+  "generated_at": "2026-12-23T13:38:48Z",
+  "count": 659,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5dnv7i4x22z",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:21:01Z",
+      "title": "The Wizards’ Trae Young scored 12 points to reach 13,000 for his career.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5dnv7i4x22z",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreiaawe2zjonxd42et5dhk67p37mnlnwe4c3hzvqypouwhqybj4sudq",
+      "body_excerpt": "The Wizards’ Trae Young scored 12 points to reach 13,000 for his career.\n\nHe’s the third player from the 2018 NBA Draft class to attain that milestone, joining Luka Doncic and Shai Gilgeous-Alexander.\n\n(via @statitudes.com)\n#NBA",
+      "players": [
+        "trae-young"
+      ],
+      "teams": [
+        "washington-wizards"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreiaawe2zjonxd42et5dhk67p37mnlnwe4c3hzvqypouwhqybj4sudq",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:rldxxd4625riymt4b5bwbmpf"
+            }
+          ],
+          "index": {
+            "byteEnd": 226,
+            "byteStart": 211
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 232,
+            "byteStart": 228
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-bb06357861f56205",
       "source": "google-news",
