@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:38:48Z",
+  "generated_at": "2026-12-23T13:52:12Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -11,6 +11,108 @@
   "count": 40,
   "items": [
     {
+      "id": "bs-did%3Aplc%3Avt3h5asszcgw6qtxfctncnk6%2Fapp.bsky.feed.post%2F3n5dphlk4vk2a",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:49:12Z",
+      "title": "Hi all, I left this message on LinkedIn back in July, and I’d appreciate any support I can get from my network here. ",
+      "url": "https://bsky.app/profile/apooch.bsky.social/post/3n5dphlk4vk2a",
+      "author": "Anthony Puccio",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vt3h5asszcgw6qtxfctncnk6/bafkreieuiqmnfubxdfxjbifhavlt3lktzxzd4txjskxtcs3l5ozeamxbja",
+      "body_excerpt": "Hi all, I left this message on LinkedIn back in July, and I’d appreciate any support I can get from my network here. \n\nMy F/T experience includes time at Reddit, Meta, Boardroom, Front Office Sports.\n\nMy freelance experience includes SB Nation, The Associated Press, New York Daily News, SNY.",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vt3h5asszcgw6qtxfctncnk6/bafkreieuiqmnfubxdfxjbifhavlt3lktzxzd4txjskxtcs3l5ozeamxbja",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vt3h5asszcgw6qtxfctncnk6/bafkreihysgkf2xh7swhf2fyw2vtjr7jbe6bkl4c3ni2tb6kvfurrb3weaq",
+      "enriched": true,
+      "trending_score": 0.3407
+    },
+    {
+      "id": "bs-did%3Aplc%3Axwa273u2xtoaab4lm5ybj2uy%2Fapp.bsky.feed.post%2F3n5dpb2d5nc2x",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:45:32Z",
+      "title": "What's going wrong with the Knicks?",
+      "url": "https://bsky.app/profile/fredkatz.bsky.social/post/3n5dpb2d5nc2x",
+      "author": "Fred Katz",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreiaw6qfsdnll5apuvuiklcmorkjq45copwhbuot6ubahotbcwwne4y",
+      "body_excerpt": "What's going wrong with the Knicks?\n\nI no longer have a clue.\n\nStory: www.nytimes.com/athletic/788...",
+      "players": [],
+      "teams": [
+        "new-york-knicks"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreiaw6qfsdnll5apuvuiklcmorkjq45copwhbuot6ubahotbcwwne4y",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nytimes.com/athletic/7884270/2026/12/23/knicks-og-anunoby-losses-trade-deadline/"
+            }
+          ],
+          "index": {
+            "byteEnd": 101,
+            "byteStart": 70
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.326
+    },
+    {
+      "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n5dp5v37vs2r",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:43:46Z",
+      "title": "Celtics' 10 Weirdest Stats From Their 10-Game Win Streak",
+      "url": "https://bsky.app/profile/johnkaralis.com/post/3n5dp5v37vs2r",
+      "author": "John Karalis",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreiab6gfflfndgsfjqkkagiimkw5nzxa5mwo5wvsbmmrtzhidj6anti",
+      "body_excerpt": "Celtics' 10 Weirdest Stats From Their 10-Game Win Streak\n www.si.com/nba/celtics/...",
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.si.com/nba/celtics/onsi/celtics-10-weirdest-stats-from-their-10-game-win-streak-ahead-of-blazers-01magw2374zd",
+        "title": "Celtics' 10 Weirdest Stats From Their 10-Game Win Streak Ahead of Blazers",
+        "description": "The NBA says the Boston Celtics have won nine straight, but you go ahead and tell the Celtics that beating Victor Wembanyama and the Spurs doesn’t count.  The C",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreiab6gfflfndgsfjqkkagiimkw5nzxa5mwo5wvsbmmrtzhidj6anti"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreie25sf2n2mx2ht6afy4ee5tleltyliuytufixcf4meo23dploz5iu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.si.com/nba/celtics/onsi/celtics-10-weirdest-stats-from-their-10-game-win-streak-ahead-of-blazers-01magw2374zd"
+            }
+          ],
+          "index": {
+            "byteEnd": 84,
+            "byteStart": 58
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3193
+    },
+    {
       "id": "ss-statitudes-nba-game-notes-dec-22-2026",
       "source": "substack",
       "published_at": "2026-12-23T13:18:33Z",
@@ -21,7 +123,7 @@
       "body_excerpt": "Three Stars Here are my “three stars” from yesterday’s NBA games, with the “first star” considered the top performer. First ⭐️ Immanuel Quickley matched his career high with 40 points, but it wasn’t enough as the Toronto Raptors fell to the Washington Wizards 109-102. Quickley…",
       "players": [],
       "teams": [],
-      "trending_score": 0.3637
+      "trending_score": 0.3172
     },
     {
       "id": "yt-YcSIf4JaTO8",
@@ -39,7 +141,45 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.3505
+      "trending_score": 0.3067
+    },
+    {
+      "id": "bs-did%3Aplc%3Asgoisgg5ihykk4rkmleqcsuu%2Fapp.bsky.feed.post%2F3n5doukeqss2k",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:38:33Z",
+      "title": "The NBA has approved the sale of the expansion Vegas franchise to Nancy Walton Laurie and Bill Laurie for roughly $10.5 billion",
+      "url": "https://bsky.app/profile/levakabas.bsky.social/post/3n5doukeqss2k",
+      "author": "Lev Akabas",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sgoisgg5ihykk4rkmleqcsuu/bafkreibti6i342ngrb6e3qqd5y3fupsvkcm75sal2cj6xgiecjctu3bjp4",
+      "body_excerpt": "The NBA has approved the sale of the expansion Vegas franchise to Nancy Walton Laurie and Bill Laurie for roughly $10.5 billion\n\nBetween six couples across two generations, the Walton family now own pieces of at least 17 sports franchises in 12 different leagues\n\nRead more: wp.me/pc2RuA-1lzLTn",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sgoisgg5ihykk4rkmleqcsuu/bafkreibti6i342ngrb6e3qqd5y3fupsvkcm75sal2cj6xgiecjctu3bjp4",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sgoisgg5ihykk4rkmleqcsuu/bafkreie6ihqx6qsedvvk7ss2y6qvwpdgv3jqrac6bmt6w755rw4eoazxmq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://wp.me/pc2RuA-1lzLTn"
+            }
+          ],
+          "index": {
+            "byteEnd": 294,
+            "byteStart": 275
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3008
     },
     {
       "id": "gn-9c0d5323e83a23a4",
@@ -55,7 +195,7 @@
         "brooklyn-nets",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.3285
+      "trending_score": 0.2848
     },
     {
       "id": "gn-c67254dc6250ec6d",
@@ -73,7 +213,23 @@
         "dallas-mavericks",
         "golden-state-warriors"
       ],
-      "trending_score": 0.3038
+      "trending_score": 0.2653
+    },
+    {
+      "id": "gn-923f2c96b98f60f9",
+      "source": "google-news",
+      "published_at": "2026-12-23T13:16:45Z",
+      "title": "Suns vs. Pacers Injury Report: 3 Key Contributors Could Be Sidelined for Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORG1WVUFYSDJlRVU2cVFjTk85djRsa2lWUVN4TWpwb1A5VW5aNFBXdUNBVW5PY212QndvT2Nmbk94RzBXU1hORHZxNzBURVQyNlZibDJTdU9CeVo1OHFsNm1DRU8yYXhjN0JuX3hmZWtLU09icXNEeHRVd2pGalpsdGtraklQOElF?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Suns vs. Pacers Injury Report: 3 Key Contributors Could Be Sidelined for Phoenix Yahoo Sports",
+      "players": [],
+      "teams": [
+        "indiana-pacers",
+        "phoenix-suns"
+      ],
+      "trending_score": 0.2638
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5dnv7i4x22z",
@@ -128,7 +284,23 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2873
+      "trending_score": 0.25
+    },
+    {
+      "id": "gn-a572eff02f3c43a0",
+      "source": "google-news",
+      "published_at": "2026-12-23T13:10:35Z",
+      "title": "Reggie Miller calls out Yaxel Lendborg for ‘pleading with officials’ during the Warriors’ loss vs. Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHVWV3pETFNqZExFR0N1X2pPSU1GcGV4amFObjNjSThOY2dWMUtId3VRNDRiV0hKOG9paXZFbmtlY2xFbzg4V0hmcWVuR3pkVHR4MVg3b0ZJT0dQTE5IUXR6TFRXUUU3T1NDNWliS0Y0YkhxOXJyaF90R3NXdzRKSkJIWUYtamctaEE?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Reggie Miller calls out Yaxel Lendborg for ‘pleading with officials’ during the Warriors’ loss vs. Mavericks Yahoo",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.2488
     },
     {
       "id": "bs-did%3Aplc%3Arldxxd4625riymt4b5bwbmpf%2Fapp.bsky.feed.post%2F3n5dnttuuj2u2",
@@ -166,23 +338,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.285
-    },
-    {
-      "id": "gn-a572eff02f3c43a0",
-      "source": "google-news",
-      "published_at": "2026-12-23T13:10:35Z",
-      "title": "Reggie Miller calls out Yaxel Lendborg for ‘pleading with officials’ during the Warriors’ loss vs. Mavericks",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHVWV3pETFNqZExFR0N1X2pPSU1GcGV4amFObjNjSThOY2dWMUtId3VRNDRiV0hKOG9paXZFbmtlY2xFbzg4V0hmcWVuR3pkVHR4MVg3b0ZJT0dQTE5IUXR6TFRXUUU3T1NDNWliS0Y0YkhxOXJyaF90R3NXdzRKSkJIWUYtamctaEE?oc=5",
-      "author": "Yahoo",
-      "thumbnail": null,
-      "body_excerpt": "Reggie Miller calls out Yaxel Lendborg for ‘pleading with officials’ during the Warriors’ loss vs. Mavericks Yahoo",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.2833
+      "trending_score": 0.2482
     },
     {
       "id": "gn-885338994321d18e",
@@ -200,7 +356,22 @@
         "atlanta-hawks",
         "detroit-pistons"
       ],
-      "trending_score": 0.2816
+      "trending_score": 0.2475
+    },
+    {
+      "id": "gn-ceb8545bda3fec52",
+      "source": "google-news",
+      "published_at": "2026-12-23T13:09:46Z",
+      "title": "Timberwolves Star Slapped with Retroactive Flagrant Foul",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjV4VHFqSjNpQTFqTHctNWZoTUVaTzJBbl9EUVhBMTF6Z1pLUzJwYWlmeDlobkR6NDlySUFNQk01dXBodUZUbXd0eTJJRkpsMHBSeURiTnZjeHEzbTdKVE9mdXYwMFhxc0tDck1iTmc5b0tFUWY1Q0pnbWg2NWEtU1ZjeVFPRTFibnFLLW5WcmFJTTduMk16MFN6M0MtaDd1?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves Star Slapped with Retroactive Flagrant Foul Yahoo Sports",
+      "players": [],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "trending_score": 0.2469
     },
     {
       "id": "gn-8ee2eceafb5ce5af",
@@ -217,7 +388,7 @@
       "teams": [
         "minnesota-timberwolves"
       ],
-      "trending_score": 0.2794
+      "trending_score": 0.2457
     },
     {
       "id": "gn-8f94e926c11fc3e5",
@@ -230,7 +401,24 @@
       "body_excerpt": "Derrick Rose Has Been Nominated For The Basketball Hall of Fame Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.2569
+      "trending_score": 0.2274
+    },
+    {
+      "id": "gn-f5a6866e332864d6",
+      "source": "google-news",
+      "published_at": "2026-12-23T13:00:36Z",
+      "title": "2 Things the Trail Blazers Have Learned About Ja Morant",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON29GeTZUdXJYZjAyZnZKM2ptZmhua3B1VTdOSG8tZ3NwMEluSVNtYUxpUFByZU9TNDI4R3ZleU5kOW9zZG9IYUpZV05xeVh0TU0zbkpRazFrbVhJX01MVkEwLWxBYXBjbndkWkhPR2Y1QkktVFd3SzducEVzZXgzZS10RktfMzd1dVEw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "2 Things the Trail Blazers Have Learned About Ja Morant Yahoo Sports",
+      "players": [
+        "ja-morant"
+      ],
+      "teams": [
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.2274
     },
     {
       "id": "gn-0be5a6a0b48db745",
@@ -245,7 +433,7 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.2565
+      "trending_score": 0.2271
     },
     {
       "id": "gn-6f6f7888f3138a48",
@@ -258,7 +446,39 @@
       "body_excerpt": "Looking Back on New York City’s Summer of Love Sports Illustrated",
       "players": [],
       "teams": [],
-      "trending_score": 0.2555
+      "trending_score": 0.2263
+    },
+    {
+      "id": "gn-9332df2f21594550",
+      "source": "google-news",
+      "published_at": "2026-12-23T13:00:00Z",
+      "title": "Inside Fred VanVleet's return from a torn ACL to leading the Houston Rockets as contenders",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFhrY01jZjZmak5ZQlJWZEVJMUJBYmVoSnZIelV5cG1VRHdPRDVfYUVEb21nYWJqTXlDc3JPaWt6ZlVrMUJkaTEyM2tqQ0hIRFotQ0pGTWRKaWhvYlRuNTlqcDZfZ3pSNEx3SGp1LWFvcTNLQWRPWmQ0b3lmWDFNbkd5WXA1Z1I3Ymw2NGxaTQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Inside Fred VanVleet's return from a torn ACL to leading the Houston Rockets as contenders Yahoo Sports",
+      "players": [
+        "fred-vanvleet"
+      ],
+      "teams": [
+        "houston-rockets"
+      ],
+      "trending_score": 0.2262
+    },
+    {
+      "id": "gn-9da0f93df1dd7f1b",
+      "source": "google-news",
+      "published_at": "2026-12-23T12:55:00Z",
+      "title": "Where the Knicks’ frightful start has dropped them in the NBA pecking order",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3BjN3NkNlJIUmhNczRPNmJ2aGFFZlVqV3lqajNocEwtMk44SmkzTDdMS1pUUWZ2ZlN4UWJPbU5YQkJBSmdMMjRGS3hza29JVmtEMDlkUC1SSjJiTHo5dm9xcW11RExUY3B6MzF1RnUzT1R2cEN3d0Q0aHhMNWFjX19KWkh5cEYtTnl3?oc=5",
+      "author": "New York Post",
+      "thumbnail": null,
+      "body_excerpt": "Where the Knicks’ frightful start has dropped them in the NBA pecking order New York Post",
+      "players": [],
+      "teams": [
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2167
     },
     {
       "id": "bs-did%3Aplc%3Abvn5oncrh2mie4nxuzbiqjmi%2Fapp.bsky.feed.post%2F3n5dmz35apc2z",
@@ -282,22 +502,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bvn5oncrh2mie4nxuzbiqjmi/bafkreih5ysaka7fgotfe2wpbs3dfjwjaiz62skmnqzvsejld26hnbcvuc4",
       "enriched": true,
-      "trending_score": 0.2443
-    },
-    {
-      "id": "gn-9da0f93df1dd7f1b",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:55:00Z",
-      "title": "Where the Knicks’ frightful start has dropped them in the NBA pecking order",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3BjN3NkNlJIUmhNczRPNmJ2aGFFZlVqV3lqajNocEwtMk44SmkzTDdMS1pUUWZ2ZlN4UWJPbU5YQkJBSmdMMjRGS3hza29JVmtEMDlkUC1SSjJiTHo5dm9xcW11RExUY3B6MzF1RnUzT1R2cEN3d0Q0aHhMNWFjX19KWkh5cEYtTnl3?oc=5",
-      "author": "New York Post",
-      "thumbnail": null,
-      "body_excerpt": "Where the Knicks’ frightful start has dropped them in the NBA pecking order New York Post",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.2438
+      "trending_score": 0.2155
     },
     {
       "id": "gn-dac2db9b4f3fc3de",
@@ -310,7 +515,7 @@
       "body_excerpt": "Brian Windhorst says why he's confident Derrick Rose will make NBA Hall of Fame Yahoo",
       "players": [],
       "teams": [],
-      "trending_score": 0.2331
+      "trending_score": 0.2079
     },
     {
       "id": "bs-did%3Aplc%3A6k2l2zk4prog4khdtzbafugo%2Fapp.bsky.feed.post%2F3n5dmnuvzio2t",
@@ -346,7 +551,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.23
+      "trending_score": 0.2039
     },
     {
       "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5dmmftao222",
@@ -371,7 +576,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
       "enriched": true,
-      "trending_score": 0.2283
+      "trending_score": 0.2025
     },
     {
       "id": "gn-872ad231860b3740",
@@ -389,7 +594,7 @@
       "teams": [
         "minnesota-timberwolves"
       ],
-      "trending_score": 0.2231
+      "trending_score": 0.1996
     },
     {
       "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5dmeihr7k2b",
@@ -413,7 +618,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidntfbgr4kn6b2nevpvhddp5xltzzb24dgq7msnh52llmzzqzi6r4",
       "enriched": true,
-      "trending_score": 0.2192
+      "trending_score": 0.195
     },
     {
       "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5dljvnup22w",
@@ -464,7 +669,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1926
+      "trending_score": 0.1729
     },
     {
       "id": "gn-56c2a3accc38a3d1",
@@ -480,7 +685,7 @@
         "shai-gilgeous-alexander"
       ],
       "teams": [],
-      "trending_score": 0.1895
+      "trending_score": 0.1714
     },
     {
       "id": "gn-3ec5b590644b6b94",
@@ -495,7 +700,7 @@
       "teams": [
         "detroit-pistons"
       ],
-      "trending_score": 0.1845
+      "trending_score": 0.1672
     },
     {
       "id": "gn-73fb61d0762b88f7",
@@ -513,7 +718,7 @@
         "dallas-mavericks",
         "golden-state-warriors"
       ],
-      "trending_score": 0.1838
+      "trending_score": 0.1666
     },
     {
       "id": "gn-8284c39751ab1a36",
@@ -530,7 +735,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.1824
+      "trending_score": 0.1654
     },
     {
       "id": "gn-41af1a20c604ed71",
@@ -545,7 +750,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.1743
+      "trending_score": 0.1585
     },
     {
       "id": "ss-digginbasketball-2026-2027-preview-g30-nuggets",
@@ -561,7 +766,7 @@
         "denver-nuggets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1711
+      "trending_score": 0.1573
     },
     {
       "id": "gn-da5e4631c876b3e3",
@@ -574,7 +779,7 @@
       "body_excerpt": "Every NBA Team's Biggest Surprise and Disappointment So Far Bleacher Report",
       "players": [],
       "teams": [],
-      "trending_score": 0.1632
+      "trending_score": 0.149
     },
     {
       "id": "gn-4cbbec26b2c0fa8e",
@@ -589,7 +794,7 @@
         "donovan-mitchell"
       ],
       "teams": [],
-      "trending_score": 0.1632
+      "trending_score": 0.149
     },
     {
       "id": "gn-a64155cc6d689a60",
@@ -605,7 +810,7 @@
         "charlotte-hornets",
         "orlando-magic"
       ],
-      "trending_score": 0.1626
+      "trending_score": 0.1485
     },
     {
       "id": "gn-c378c3d3f0552571",
@@ -621,7 +826,7 @@
         "houston-rockets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1611
+      "trending_score": 0.1472
     },
     {
       "id": "gn-26cb644d48d427f7",
@@ -636,7 +841,7 @@
         "jalen-smith"
       ],
       "teams": [],
-      "trending_score": 0.1588
+      "trending_score": 0.1452
     },
     {
       "id": "gn-7e9187f7525755f6",
@@ -652,129 +857,7 @@
         "detroit-pistons",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.1588
-    },
-    {
-      "id": "gn-01d3352959ce1fa0",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:46Z",
-      "title": "Gifts or Coal This Christmas: Tristan da Silva and Nikola Vucevic",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS2dmZlFjVllWTjdrNGY2TVU0OFJWcTRldndHZWg1WU5Dc1dJcFFUNnJzVHRDVHFDQ2Q4aUEtaldnT0h4bnhfMEZoUHRkOFBrSVNHcHphOURRcEhFbERwTm5QMTZSa0p5b2RoX2hNbFlmU29yU0IyQUQzNWxIUENKaEoxM1pwSnhQekNCTw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Gifts or Coal This Christmas: Tristan da Silva and Nikola Vucevic Yahoo Sports",
-      "players": [
-        "nikola-vucevic",
-        "tristan-da-silva"
-      ],
-      "teams": [],
-      "trending_score": 0.1588
-    },
-    {
-      "id": "gn-e0016f0518311ccd",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:08Z",
-      "title": "LeBron James Makes Bold Prediction About Mavericks' Cooper Flagg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalg2SndZSUhVRWR6akZMNi10QUFoUGF0U2VHb1RVZm1Yam9iNjJ4cTE2U1ExeURqdm44NWtqakxiLXhqeGs2dGwwakpacXdFeDNNSm5iRXdjU0UtZjBZUE5xUW5Gb3B2cjFFMy1SYW5oM2EweUlOaDJBWWhIMmI1N3A1Q0lpSUZZRDcxTjhycld5WXBMOXAwODNDY0MzMlZ2NGlicTZUTkpobDNfMEE?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James Makes Bold Prediction About Mavericks' Cooper Flagg Sports Illustrated",
-      "players": [
-        "cooper-flagg",
-        "lebron-james"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "trending_score": 0.1581
-    },
-    {
-      "id": "gn-6ff6d5721919301e",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:08Z",
-      "title": "Who Are Realistic NBA Trade Partners for the Rockets?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHVTeW9pbEFnNWZoMHJEMVdmbVJzTm1INGFra3N0VWhpSGV6ZHFRQ25HVmVJVFJCcUhBeVVwUjlDcW83b0hSdVlNQm8tU1I2bUdKZE5yRjZxdUdJOWE2c0FuajIxV0ZzOHdPWnZmWG50M2g2bUNVenFWcU5FQWV5Z0pPTURZUUFic0RweTNYRmxVdENKdTJuakwzNER3cEtLV3o0?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Who Are Realistic NBA Trade Partners for the Rockets? Sports Illustrated",
-      "players": [],
-      "teams": [
-        "houston-rockets"
-      ],
-      "trending_score": 0.1581
-    },
-    {
-      "id": "gn-6c8abb59cb691c32",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:08Z",
-      "title": "3 Best Gifts the Knicks Have Been Given So Far This Season",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTJESzZzeDdxZnRITWpmYWhKQWN6RmRnMHFSNEVNR2NtLXlkcVo1SkR2dXp6SkYtNkJvcTFuWEIzTjNYZnc0dm52RlBkZTlmRGtIUG9YNnZXQVJ6elJrakNIVEFoeFRlRGZDYVlqaW5hdEpHMmtHRlZMTXFuaTFMNHdTblBmaG5jMWxMNG1ycElGWV9rQVVLOUVubVlzVkNLUUF3UA?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "3 Best Gifts the Knicks Have Been Given So Far This Season Sports Illustrated",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.1581
-    },
-    {
-      "id": "gn-248294ca1a773b14",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:06Z",
-      "title": "Grading Sean Sweeney's First Season So Far",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUHN3VGQ4YXQ0SW1NeWtHWWdnLV9uT3pOclA3dDNpX3piWW93TnVZbEJzQVhKY1oybkZMQmgzVVJGc0tCRl9YVjFmUE1JcUhrdWpKaktCR1JOOFZvbTE1RmtXWG1ROFBCQkh6Ukw2dXRJT1JyaU1pX3UycEcyR1BwcVhwZnFZbHlwZllxXzUwczluLU0?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Grading Sean Sweeney's First Season So Far Sports Illustrated",
-      "players": [],
-      "teams": [],
-      "trending_score": 0.1581
-    },
-    {
-      "id": "gn-87e15d69c34fbb1f",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:06Z",
-      "title": "3 Biggest Storylines From the Cavaliers' Season So Far",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0tYNWpLdG8tYXJ0OHlfN21PRmowN0EzNVZnMWdyaGJCNHhEaEZIRll5OGRpZ3FMTDdtSU52UGEwaXFlb3diZzI5Z1g1SVIyRzhGd2NCRDRpM2FocDhqQXdrMU9BeE1NWXJjUUd5SlNTbWY2TmcxX2lCaW1vOEMwY0RiQmxmLVBjWk80MFAycFU2Q2g2dVZVRFJ5MGFoM1Y3YTBBM0Q2OA?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "3 Biggest Storylines From the Cavaliers' Season So Far Sports Illustrated",
-      "players": [],
-      "teams": [
-        "cleveland-cavaliers"
-      ],
-      "trending_score": 0.1581
-    },
-    {
-      "id": "gn-4e405f62b85913d7",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:04Z",
-      "title": "The run the Miami HEAT are on is real and not some hot spurt of the season",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDNNS014MXlIOEc5dmktTmEweUtUckhGUk5uNzRCT1hxamlUV2k4VThFcEV1bWpFWkw0aEU2YXlwMEhBd200VnB0cVNlb0FWR2lEc0poVEVYbXNDZkNxX3ZBUmxsdlp6Z0dkbUltd3pPODVaSWwzbGNzNEdXejRXcVFnR2pPVkhvZjRV?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "The run the Miami HEAT are on is real and not some hot spurt of the season Sports Illustrated",
-      "players": [],
-      "teams": [
-        "miami-heat"
-      ],
-      "trending_score": 0.158
-    },
-    {
-      "id": "gn-83e63dc5e0bcd9da",
-      "source": "google-news",
-      "published_at": "2026-12-23T12:00:03Z",
-      "title": "3 Worst Presents 76ers Have Unwrapped This Season So Far",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGRIM21SSENQTFlHYzlnbDM3WXVydl9kZm1tRXBFbm5YUXlZeWNuN0NTYWdDR052QkpkNkN5Y0ZlZ01lTVFXd1VNLVBGZTVfLWRoY3dQYnpHbmEySnNXeVlhREtPUUhwb3JCenhyN3h6dUVkQkJydjNpZWZuUk10M0R5QVZpUkFGRWYzTDg1TVk1ejlhdVhhZWk1YXpiOW96UDM4YzJR?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "3 Worst Presents 76ers Have Unwrapped This Season So Far Sports Illustrated",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers"
-      ],
-      "trending_score": 0.158
+      "trending_score": 0.1452
     }
   ]
 }
