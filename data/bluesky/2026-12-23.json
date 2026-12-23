@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "source": "bluesky",
-  "generated_at": "2026-12-23T13:10:49Z",
+  "generated_at": "2026-12-23T13:21:12Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3n57rznk5rk2g",
@@ -28433,6 +28433,60 @@
       "teams": [],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:bvn5oncrh2mie4nxuzbiqjmi/bafkreibb63junbumojklg7zi3xgc37yuvngelrivq2gykbnynvhcivfi5e"
+    },
+    {
+      "id": "bs-did%3Aplc%3Arldxxd4625riymt4b5bwbmpf%2Fapp.bsky.feed.post%2F3n5dnttuuj2u2",
+      "source": "bluesky",
+      "published_at": "2026-12-23T13:20:16Z",
+      "ingested_at": "2026-12-23T13:20:23Z",
+      "url": "https://bsky.app/profile/statitudes.com/post/3n5dnttuuj2u2",
+      "title": "Last night's three stars in the NBA:",
+      "author": {
+        "handle": "statitudes.com",
+        "display_name": "Justin Kubatko",
+        "url": "https://bsky.app/profile/statitudes.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreidkvpq6kddiqe44styal667xlhgi4t34gel7f25amid4xplxzoia4"
+      },
+      "body_excerpt": "Last night's three stars in the NBA:\n\n⭐️ Immanuel Quickley, Toronto Raptors\n⭐️⭐️ Brandin Podziemski, Golden State Warriors\n⭐️⭐️⭐️ Cooper Flagg, Dallas Mavericks\n\nRead all about their performances and more in this morning's free game notes ⬇️\nopen.substack.com/pub/statitud...",
+      "media": {
+        "type": "link",
+        "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-dec-22-2026?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web",
+        "title": "NBA Game Notes (Dec. 22, 2026)",
+        "description": "Here are the NBA game notes for games that were played on Dec. 22, 2026.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreibhb2veolimr43qjmd3ykzhybx5klv25spd35lv6tbkgdu7qvhhji"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "brandin-podziemski",
+        "cooper-flagg",
+        "immanuel-quickley"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors",
+        "toronto-raptors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreibhb2veolimr43qjmd3ykzhybx5klv25spd35lv6tbkgdu7qvhhji",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-dec-22-2026?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 303,
+            "byteStart": 270
+          }
+        }
+      ]
     }
   ]
 }
