@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-23T07:52:25Z",
+  "generated_at": "2026-12-23T08:15:23Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5d3qwffrs2n",
+      "source": "bluesky",
+      "published_at": "2026-12-23T07:56:30Z",
+      "title": "The Warriors got a glimpse of their daunting future in tonight's loss to the Mavericks, led by yet another youngster with transcendent potential in the West (via @montepoole.bsky.social)",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5d3qwffrs2n",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreigzsdg5x4xd5vkz4t633mnnplk3npegtduzzobaizovr7dw3orslu",
+      "body_excerpt": "The Warriors got a glimpse of their daunting future in tonight's loss to the Mavericks, led by yet another youngster with transcendent potential in the West (via @montepoole.bsky.social)",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/cooper-flagg-dallas-mavericks-steph-curry/1990403/",
+        "title": "Warriors get a glimpse of daunting future without Steph Curry in loss to Cooper Flagg’s Mavericks",
+        "description": "Cooper Flagg has landed in the West with transcendent potential, hoping for the kind of legacy the Golden State Warriors enjoyed under Steph Curry.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreigzsdg5x4xd5vkz4t633mnnplk3npegtduzzobaizovr7dw3orslu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:nrzonytvdybfyy7t7b3jr6le"
+            }
+          ],
+          "index": {
+            "byteEnd": 185,
+            "byteStart": 162
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-46f6887e7aa68e74",
       "source": "google-news",
@@ -12,6 +51,18 @@
       "author": "Yahoo Sports",
       "thumbnail": null,
       "body_excerpt": "New Orleans hosts Oklahoma City on 8-game home slide Yahoo Sports",
+      "players": [],
+      "teams": []
+    },
+    {
+      "id": "gn-445d4fc48f51f67b",
+      "source": "google-news",
+      "published_at": "2026-12-23T07:39:00Z",
+      "title": "Cleveland takes on Washington for conference matchup",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTdFUmRkX2lqV0xqalJyTjVuVVNDTjlnZ2lTMnFoTlJJMUR5bTFVS3RDLXZWSElpUk1SSklWNVE1dktWLVVWZklzenkxU05fUUxsQlJmbkZmX0RPVHQzcS1rdXFjd1p4S2VWMFpnMEVydjhpU2tIYlJWX1BhMk9nRTUydEtpYTl1TFNUbmRMRmp5RmVtd3lZeUhtcWY5RHM?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cleveland takes on Washington for conference matchup Yahoo Sports",
       "players": [],
       "teams": []
     },
@@ -534,6 +585,20 @@
       "teams": [
         "golden-state-warriors"
       ]
+    },
+    {
+      "id": "gn-76449e2f1a5c5455",
+      "source": "google-news",
+      "published_at": "2026-12-23T06:23:33Z",
+      "title": "Daniss Jenkins tallies 21/5/6 line with 5 triples",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkZSX1g0dW1fYmRVTEJ3dlBUQmtXRXBleEVWQ3drX1ZIY0FBcUVsVEtOS1N4UDNmelhabXhSd2ZLT0dScG83NTBxYnh5SjEwVEY0Mkl4am5GNlFsbTExY09LTnE3SEVoY3N2bE1SSTRSdEdzR3htVnc0bkdTcDVSY2xhWGtxRjlfaHZ3a1RIdkcySUVDVG5iQnZpRDNqaWdaQUN2SVlFZVYyWnFhSXFQM0ctNGJuU1Rk?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniss Jenkins tallies 21/5/6 line with 5 triples NBC Sports",
+      "players": [
+        "daniss-jenkins"
+      ],
+      "teams": []
     },
     {
       "id": "gn-975da773f224146f",
@@ -1217,6 +1282,23 @@
       ]
     },
     {
+      "id": "gn-36bf26d6fc0dac83",
+      "source": "google-news",
+      "published_at": "2026-12-23T05:12:10Z",
+      "title": "Thunder news: Mark Daigneault gives Isaiah Joe his flowers after Pistons loss",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUstRDVkVlkzRXFNa0xYVEpXdzBaQXN6dEp4R0FrVDlTRC1IQ0FjZ01XakF6LVRzRHktZkVQM2V3N3lTRGdZM1NfQnc0Y0RQQ3JOS3l4MmxGNkpvRnBhdkJYWVhoYU9hU0Rkb1Y2WlUtX2lWU2ppLTEwT3RmTERDb19Jc3VSWENtREFOYnVYck5QRU80SGdtMUV6UlhUd0NtX0tRTHFjSmlTR1BEM1RSSl9JVFN0Mzg?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Thunder news: Mark Daigneault gives Isaiah Joe his flowers after Pistons loss ClutchPoints",
+      "players": [
+        "isaiah-joe"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
       "id": "gn-83fc7d39ccb64033",
       "source": "google-news",
       "published_at": "2026-12-23T05:05:00Z",
@@ -1644,6 +1726,18 @@
       "teams": [
         "washington-wizards"
       ]
+    },
+    {
+      "id": "gn-e1a4233540359c47",
+      "source": "google-news",
+      "published_at": "2026-12-23T04:35:15Z",
+      "title": "Relato Cruise 135-131 Boom (10 Mar., 2026)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ21GdmlWQXZjbXVSSGF1a2VVY2MwaTNpaUw0TmVvb0ZlQmplNGV1bjVzRzZwRzZ1WG03bTN5UEJtc2RpTEEzUnV2SC1LekxVM2pub0JtUm5RX1dYMFdSaFFFbnRRTG41LU81MHBFTGtZVkxmbHFNc0J0TU1yX0MwRA?oc=5",
+      "author": "ESPN Panamá",
+      "thumbnail": null,
+      "body_excerpt": "Relato Cruise 135-131 Boom (10 Mar., 2026) ESPN Panamá",
+      "players": [],
+      "teams": []
     },
     {
       "id": "gn-b4eda90607d57b24",
@@ -2311,6 +2405,23 @@
       ]
     },
     {
+      "id": "gn-f3b622bab668e3bb",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:59:00Z",
+      "title": "Pistons at Thunder final score: No Cade, No Duren, No Problem",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmlOZDFRc2ZoMVNqc3prM0xWb1NUSjEzRHhkUmY1OU1LZ3pLYy1EZU5qZFFVRFhKY3ppdkc0ak8ybjJYeHNjVTlMS0FkWEwtSlpRdGtsZlZkeDdfVHp6QUtvbHpPb0tBSXlSMXJReENBVmc4dzBQUmEwamUxUzg4b2dMYkNZeHNwUzdV?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons at Thunder final score: No Cade, No Duren, No Problem Yahoo Sports",
+      "players": [
+        "cade-cunningham"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
       "id": "gn-632a2cf3a5f7962e",
       "source": "google-news",
       "published_at": "2026-12-23T03:57:14Z",
@@ -2435,6 +2546,20 @@
       "teams": []
     },
     {
+      "id": "gn-98798cfc6474176f",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:56:04Z",
+      "title": "Isaiah Joe nails it from behind the arc, 12/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUl9oY05Tc19JQmxaLTdMandORnJzSklOY3ZJOUoxS0Y1Zjh0UDR3Wl9yeXR0RGtKT3gtaGdQcGZTVzlaRVYtQzBDanpudjVxNXpBLU02Yjd2YkRTNTFibEU4OGFkakZ0X3RuNGxhcGp0cmVqQzlKZVFxSzhjcldtM18xd1Qzb2wwWUE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Isaiah Joe nails it from behind the arc, 12/22/2026 Yahoo Sports",
+      "players": [
+        "isaiah-joe"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-4eb4dec86e778b2e",
       "source": "google-news",
       "published_at": "2026-12-23T03:56:03Z",
@@ -2473,6 +2598,20 @@
       "body_excerpt": "John Collins with the big dunk, 12/22/2026 Yahoo Sports",
       "players": [
         "john-collins"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-f921fc5a2ac008ae",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:56:03Z",
+      "title": "Daniss Jenkins throws it down!, 12/22/2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2VMZ3ltQ2xjZk9LaU1fLWg5Y0o4bGdJeWRDR3EzeEp4NXY1OEVVSjVmT2Z3aFhLVXd4TG1NR0Z4clRQQlVEb3BnZUYzc2NSQlBINjA5QkRNczJibTF3MmpHUkcwcl9zb09qWlNtbVR4cFlka3FDckxuRUtxUEJNeXJFbjFUejRG?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Daniss Jenkins throws it down!, 12/22/2026 Yahoo Sports",
+      "players": [
+        "daniss-jenkins"
       ],
       "teams": []
     },
@@ -2653,6 +2792,21 @@
       "author": "NBA.com",
       "thumbnail": null,
       "body_excerpt": "Highlights: Washington Wizards win vs. Toronto Raptors NBA.com",
+      "players": [],
+      "teams": [
+        "toronto-raptors",
+        "washington-wizards"
+      ]
+    },
+    {
+      "id": "gn-2d085b2600f05285",
+      "source": "google-news",
+      "published_at": "2026-12-23T03:50:00Z",
+      "title": "Studs and Duds from Wizards' Rubber Match Win over Raptors",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQckR4cHNKemlWLXBsTkhpUy1uUHdILXZ4T1hVMWxNLXhBcHBWQldETnRFdE1VZkh1OVdNV2ZvQ2w4X1JGV3A5aWZHbFE1OFY0M29VN3huWmdPRUNheFN5SUhqRE1QU1o3eG42TUJMellMWEdvLUNwU0JZeklJTmhoRkU3RXFqci05clB1Ug?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Studs and Duds from Wizards' Rubber Match Win over Raptors Yahoo Sports",
       "players": [],
       "teams": [
         "toronto-raptors",
@@ -16429,6 +16583,20 @@
       ]
     },
     {
+      "id": "gn-14712b1a3f907a8e",
+      "source": "google-news",
+      "published_at": "2026-12-22T20:15:33Z",
+      "title": "Tyus Jones, Jahlil Okafor, and Archie Manning are in attendance for Virgina vs Duke",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UenJ5SkYteV9TaE00c2daUmpZeVJNbWh6dGYyZmVoNTRLd3JpU3pzamNiSzhvdUlzbXRLRjBacS1jNGZqS0l4cnFGLXQyRDdJaHZGdXhuamttdw?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Tyus Jones, Jahlil Okafor, and Archie Manning are in attendance for Virgina vs Duke ESPN",
+      "players": [
+        "tyus-jones"
+      ],
+      "teams": []
+    },
+    {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5bufcbn3k2b",
       "source": "bluesky",
       "published_at": "2026-12-22T20:12:04Z",
@@ -16765,6 +16933,18 @@
       "teams": [
         "portland-trail-blazers"
       ]
+    },
+    {
+      "id": "gn-5f37f13b24817dc1",
+      "source": "google-news",
+      "published_at": "2026-12-22T20:00:01Z",
+      "title": "3 Important Impacts the Lockout Will Have on the Yankees’ Outfield",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk5pYUZicmk0Yi1OeGEzMWdvMnZVdWZGdGtYcXNlSXRGejhyc3djNElRcUl2ZE5ZLTFGVWpKX3hzT0J0NEhGZ2l4VkdlNm8yUkRkcGtKSDI2ZVRQcjdkQjlvMEs3aTltdDA3R2JYWXlGZGVOQUxaeWd0RUdpY3g1czY4ai1YRGNHSXZpT2F0dFJwQ2k0SkN1bHVR?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "3 Important Impacts the Lockout Will Have on the Yankees’ Outfield Sports Illustrated",
+      "players": [],
+      "teams": []
     },
     {
       "id": "gn-55250cfa5c4c02a9",
@@ -17724,247 +17904,6 @@
       ],
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ashbrsjbjrqrsnjxwniprp6s6%2Fapp.bsky.feed.post%2F3n5bre555d22u",
-      "source": "bluesky",
-      "published_at": "2026-12-22T19:17:44Z",
-      "title": "Wrote about how Nike had good reason to make an example out of Kevin Durant to protect the future of the EYBL: www.sbnation.com/nba/1140690/...",
-      "url": "https://bsky.app/profile/rickyodonn.bsky.social/post/3n5bre555d22u",
-      "author": "Ricky O'Donnell",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreihwvqmkivku4rfhg6nic5zpnhmyre6vjhjdt2ntiyccfgknbgbnwa",
-      "body_excerpt": "Wrote about how Nike had good reason to make an example out of Kevin Durant to protect the future of the EYBL: www.sbnation.com/nba/1140690/...",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://www.sbnation.com/nba/1140690/nike-eybl-futures-league-kevin-durant-lifetime-contract-explained",
-        "title": "Kevin Durant’s lifetime Nike contract was a small price to pay for protecting the EYBL",
-        "description": "Nike had good reason to make an example out of Kevin Durant﻿",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreihwvqmkivku4rfhg6nic5zpnhmyre6vjhjdt2ntiyccfgknbgbnwa"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreid5363tyzbbk5j43jy4i6og7nhxjgemgvycb4ftdozqfcxdjk73su",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.sbnation.com/nba/1140690/nike-eybl-futures-league-kevin-durant-lifetime-contract-explained"
-            }
-          ],
-          "index": {
-            "byteEnd": 143,
-            "byteStart": 111
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "gn-91c5fb34bc6b5d1f",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:17:13Z",
-      "title": "Rockets star Kevin Durant’s attorney hits back at Nike with threat after termination of lifetime contract",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMXAxT2tOOXZVR1ZwT01DQ3N5djJ0enRpU0pNMkxOcHlqTWNYaDM5M2JqenlleUtjLTRfSFFSTTlaVTh4bmE4am1IRGluWkswTHlUbkljZEtYdmw1WjVjVGVLRDZnTm9YSnpmVjY2NE5QdzhiZFdHcXJSUFpxeEppSGN2NUJtNUhvT2Uza25qSXR1NHZvSW44c0kzNXprZXZO?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Rockets star Kevin Durant’s attorney hits back at Nike with threat after termination of lifetime contract Yahoo Sports",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [
-        "houston-rockets"
-      ]
-    },
-    {
-      "id": "gn-5303f33adc8c2d02",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:16:32Z",
-      "title": "NBA trade rumors: Knicks open for business, Anthony Davis to Warriors details",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaWg4emlPWmRiZmR2UkJyeWdrWHc3QnIyYTFCS3VyTW5wV1c3S0lYSGpuZmtWNTFYVzR2aWRRa2NDQlQzbEgxSUFkSGw5TDI0ZDVKa0hXX2dvbG41RGZRcGt0THMzTW9UVzFlNjJJTktjeFdOQWtROEhsajFVVW8wbDB6ZHdIWnct?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "NBA trade rumors: Knicks open for business, Anthony Davis to Warriors details Yahoo Sports",
-      "players": [
-        "anthony-davis"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "yt-8L104tJioZc",
-      "source": "youtube",
-      "published_at": "2026-12-22T19:15:22Z",
-      "title": "B Hen gives Mike McCarthy ice cream sandwich advice 🤣 #shorts #steelers #jeffteague #podcast #nfl",
-      "url": "https://www.youtube.com/watch?v=8L104tJioZc",
-      "author": "Club 520 Podcast",
-      "thumbnail": "https://i.ytimg.com/vi/8L104tJioZc/maxresdefault.jpg",
-      "body_excerpt": "B Hen gives Mike McCarthy ice cream sandwich advice 🤣 #shorts #steelers #jeffteague #podcast #nfl #nba #basketball #jeffteague #story #stories #sports #podcast #storytime",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-4d04045aaa1912e1",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:15:14Z",
-      "title": "Kevin Durant’s Massive Financial Loss Revealed After Nike Cuts Ties",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX01kZXlIN3BISkM4cWVtSGluQ2lOMTZBbnRrNG1aZERwQ3Y5UDM2NklNV0hfYnBrSHo2RXJIM2xPaXJsYnZOMVJMSGZTWDNpc0lDaDEzLVVKejg5STEzVTcyWXJFS08xdWdLNkdPeTZKcC15c1Y2bFlXQkVhRWd3MVlKZ0lnd05fX29jVEdnOU5Rck9YNXZsVHpIMXliUmR0Y1E?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Kevin Durant’s Massive Financial Loss Revealed After Nike Cuts Ties Yahoo Sports",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-1cdbfbfc8dec9d9e",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:13:45Z",
-      "title": "Updated NBA injury report: Projected return dates for Paolo Banchero, Joel Embiid, Scottie Barnes",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajBha0g0SGZlbGNoU1I0aXNTdmVBVnkyU0hmSEMwVENWOFktNnJRYjZlbEU1TUliekEyV0pOOXdEQmxlMi1ZeDl2VnNQb3hFOXFxdEMwREd4VVdZcmRacWVBOU1PS2FlNXNjQnQ2UVdOczN1dGQ2Yk5nLTZQT0ZLbEF1YlUxaXI2NFlMc2FjdTBaZw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Updated NBA injury report: Projected return dates for Paolo Banchero, Joel Embiid, Scottie Barnes Yahoo Sports",
-      "players": [
-        "joel-embiid",
-        "paolo-banchero",
-        "scottie-barnes"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-e5d94a0400d0945d",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:10:20Z",
-      "title": "Recap: OKC Blue fall in 140-106 loss to Noblesville Boom in Winter Showcase",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWVZQaXM3U19tcGdGYS1mMWFHdFREUHpETGU2TzBYR0R1ZVBiMXg3eTFDWTJvd1BoMTZvSE14d2dCcE1uLWNIVW1uakVGcUZBT01meHBHcWpnRlRkdkg1X2ZhS1hibFM2Z2NvaXNZbV91WkF6aU5CbWticmg0ZHFCWVBB?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Recap: OKC Blue fall in 140-106 loss to Noblesville Boom in Winter Showcase Yahoo Sports",
-      "players": [],
-      "teams": [
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-3bcd0a64a891e741",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:10:02Z",
-      "title": "Lakers’ JJ Redick delivers coaching masterclass with Walker Kessler breakdown everybody needs to see",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmU3UVFKM1RSWWRRY1NRVTZyVDlacVV6VlBNRlRiWHVEa3VQV2hIMmgzcHZtbEZNRHFBb3dBRnJiWThrOW1oRzd5ZVRYbmVONXgtRGlnRi1QdWYwWGdZeDU4SWlwcHh6Mi1acDFEckVlNWRoaVZJSnpMbnZsSzdxeGpTU1JjVkRYZVYycTZSM0k4cVVaTjVyREVR?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Lakers’ JJ Redick delivers coaching masterclass with Walker Kessler breakdown everybody needs to see ClutchPoints",
-      "players": [
-        "walker-kessler"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aeltikd6go53huetqxq5hsikx%2Fapp.bsky.feed.post%2F3n5bqwcwhzs2o",
-      "source": "bluesky",
-      "published_at": "2026-12-22T19:10:00Z",
-      "title": "Trying to do things like \"wrap Christmas presents for my children while they're at school\" and Kentucky is doing this",
-      "url": "https://bsky.app/profile/norlander.bsky.social/post/3n5bqwcwhzs2o",
-      "author": "Matt Norlander",
-      "thumbnail": null,
-      "body_excerpt": "Trying to do things like \"wrap Christmas presents for my children while they're at school\" and Kentucky is doing this",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eltikd6go53huetqxq5hsikx/bafkreigseq2zcgxzj5hw6ee4c2ubh6i4ncil6lsmqt7jezkbnvulno7ckm",
-      "quote": {
-        "author": "The Sickos CBB Committee",
-        "handle": "sickoscbb.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:af6rxgif7wfm6yy7orm3vwfq/bafkreibruu2lcniaoecrkxbxbn7u2mnvqg2kzbgyxtkaynpbgle44jf57a",
-        "text": "right when you thought Mark Pope figured it out",
-        "url": "https://bsky.app/profile/sickoscbb.bsky.social/post/3n5bqti4rmc2u",
-        "media": {
-          "type": "image",
-          "images": [
-            {
-              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:af6rxgif7wfm6yy7orm3vwfq/bafkreihf3fhjvm7jvcq77fh5nfa7mck2htxysa4ai5n6v5vo2f5pg643tq",
-              "alt": ""
-            }
-          ]
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-52b86195acf9ea03",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:07:42Z",
-      "title": "Knicks Could Target Celtics Big Man Ahead of NBA Trade Deadline",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNW5sS2k0NHVkR3pEQVJuNlhmZVA1NEFRY0FHd0VIb28waXdDbDd2SzJLTDB3QXloeFU0dHRXMHNCZnJaNHlZLU14eGViSE9UaUluUUdMOUN2UWs3UTNHYmtBVWlEOXduV2JaSmFkMEtCdHVrWnMxbGRoREpkWUIyRmttY3k2Mko3Znl2Zg?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Knicks Could Target Celtics Big Man Ahead of NBA Trade Deadline Yahoo Sports",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5bqqddolg2g",
-      "source": "bluesky",
-      "published_at": "2026-12-22T19:06:39Z",
-      "title": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5bqqddolg2g",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4",
-      "body_excerpt": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.\nlakersnation.com/jj-redick-au...",
-      "players": [
-        "austin-reaves"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/",
-        "title": "JJ Redick believes Austin Reaves represents what Lakers are looking for",
-        "description": "JJ Redick believes Austin Reaves exemplifies the type of players the Los Angeles Lakers want on their roster.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 74,
-            "byteStart": 67
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/"
-            }
-          ],
-          "index": {
-            "byteEnd": 124,
-            "byteStart": 92
-          }
-        }
-      ],
       "enriched": true
     }
   ]

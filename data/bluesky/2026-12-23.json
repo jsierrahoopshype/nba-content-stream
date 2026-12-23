@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "source": "bluesky",
-  "generated_at": "2026-12-23T07:50:26Z",
+  "generated_at": "2026-12-23T08:13:55Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Au3zuvwlvfrhhg2s75er7sw3b%2Fapp.bsky.feed.post%2F3n57rznk5rk2g",
@@ -28018,6 +28018,54 @@
           "index": {
             "byteEnd": 136,
             "byteStart": 122
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5d3qwffrs2n",
+      "source": "bluesky",
+      "published_at": "2026-12-23T07:56:30Z",
+      "ingested_at": "2026-12-23T08:12:51Z",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5d3qwffrs2n",
+      "title": "The Warriors got a glimpse of their daunting future in tonight's loss to the Mavericks, led by yet another youngster with transcendent potential in the West (via @montepoole.bsky.social)",
+      "author": {
+        "handle": "nbcswarriors.bsky.social",
+        "display_name": "Warriors on NBC Sports Bay Area",
+        "url": "https://bsky.app/profile/nbcswarriors.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm"
+      },
+      "body_excerpt": "The Warriors got a glimpse of their daunting future in tonight's loss to the Mavericks, led by yet another youngster with transcendent potential in the West (via @montepoole.bsky.social)",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/cooper-flagg-dallas-mavericks-steph-curry/1990403/",
+        "title": "Warriors get a glimpse of daunting future without Steph Curry in loss to Cooper Flagg’s Mavericks",
+        "description": "Cooper Flagg has landed in the West with transcendent potential, hoping for the kind of legacy the Golden State Warriors enjoyed under Steph Curry.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreigzsdg5x4xd5vkz4t633mnnplk3npegtduzzobaizovr7dw3orslu"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreigzsdg5x4xd5vkz4t633mnnplk3npegtduzzobaizovr7dw3orslu",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:nrzonytvdybfyy7t7b3jr6le"
+            }
+          ],
+          "index": {
+            "byteEnd": 185,
+            "byteStart": 162
           }
         }
       ]
