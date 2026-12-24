@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T13:21:04Z",
+  "generated_at": "2026-12-24T13:36:49Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -30234,6 +30234,60 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Anatglytz2yjptlzsrl7r656m%2Fapp.bsky.feed.post%2F3n5g6fxadbs22",
+      "source": "bluesky",
+      "published_at": "2026-12-24T13:22:02Z",
+      "ingested_at": "2026-12-24T13:35:33Z",
+      "url": "https://bsky.app/profile/tomwesterholm.bsky.social/post/3n5g6fxadbs22",
+      "title": "😥",
+      "author": {
+        "handle": "tomwesterholm.bsky.social",
+        "display_name": "Tom Westerholm",
+        "url": "https://bsky.app/profile/tomwesterholm.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:natglytz2yjptlzsrl7r656m/bafkreiem67zxhobeto2wjq35yikjc35lezywl4bccy3xt5r7jjwmhd4qdi"
+      },
+      "body_excerpt": "😥",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Reuters",
+        "handle": "reuters.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jbvnehrrdqoulco4rf5gxg5r/bafkreibl5cibo6e7epl3pomyqeu7pkvb6yo7zg6q3wf2o4syej5yycrepy",
+        "text": "Spurs' Richarlison joins Trabzonspor, links up with Salah, Fabinho reut.rs/4AO0xtj",
+        "url": "https://bsky.app/profile/reuters.com/post/3n5g5hnnotr23",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://reut.rs/4AO0xtj"
+              }
+            ],
+            "index": {
+              "byteEnd": 82,
+              "byteStart": 67
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://reut.rs/4AO0xtj",
+          "title": "Spurs' Richarlison joins Trabzonspor, links up with Salah, Fabinho",
+          "description": "Tottenham Hotspur striker Richarlison is joining Trabzonspor for a transfer fee of €8.0 million ($8.5 million) on ​a deal until 2029, the two clubs announced on ‌Thursday.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jbvnehrrdqoulco4rf5gxg5r/bafkreih2svt5qkafjsrkrxbmb3mcgwljkynhmadhkucqjov5ihqrak6e7q"
+        }
+      }
     }
   ]
 }
