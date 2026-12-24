@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T20:36:34Z",
+  "generated_at": "2026-12-24T20:50:15Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -33809,6 +33809,109 @@
         "utah-jazz"
       ],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Afn2d4f2fdyghzild2opwssaa%2Fapp.bsky.feed.post%2F3n5gwqjk5bs25",
+      "source": "bluesky",
+      "published_at": "2026-12-24T20:37:27Z",
+      "ingested_at": "2026-12-24T20:49:10Z",
+      "url": "https://bsky.app/profile/drew-h-stevens.bsky.social/post/3n5gwqjk5bs25",
+      "title": "Bryson Graham doesn’t need to be an aggressive seller. He needs to be an aggressive negotiator.",
+      "author": {
+        "handle": "drew-h-stevens.bsky.social",
+        "display_name": "Drew",
+        "url": "https://bsky.app/profile/drew-h-stevens.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fn2d4f2fdyghzild2opwssaa/bafkreidjkdq3z4xj2lbcijgpm5cipz2uezqzzi2iitbkgttur2ms5ap7qy"
+      },
+      "body_excerpt": "Bryson Graham doesn’t need to be an aggressive seller. He needs to be an aggressive negotiator.\n\nDiscussed a topic I explored for Bulls On SI earlier this week with @bigdavechgo.bsky.social and @willgottlieb.bsky.social on @chgo-bulls.bsky.social \nlast night.",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Afn2d4f2fdyghzild2opwssaa/bafkreih7tgs7tbj7u73v4zgcsdlkzrq37gbycsbxnr4ywnvwenq22jhfli/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Afn2d4f2fdyghzild2opwssaa/bafkreih7tgs7tbj7u73v4zgcsdlkzrq37gbycsbxnr4ywnvwenq22jhfli/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "chicago-bulls"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Afn2d4f2fdyghzild2opwssaa/bafkreih7tgs7tbj7u73v4zgcsdlkzrq37gbycsbxnr4ywnvwenq22jhfli/thumbnail.jpg",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:szlhuo4cu3kvwcurcdm5vnqo"
+            }
+          ],
+          "index": {
+            "byteEnd": 191,
+            "byteStart": 167
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:l6xg2eoini254i5vndnt5spm"
+            }
+          ],
+          "index": {
+            "byteEnd": 221,
+            "byteStart": 196
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:uvq4eydke6s6dmjtccqykgpn"
+            }
+          ],
+          "index": {
+            "byteEnd": 248,
+            "byteStart": 225
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5gx3wzztk2l",
+      "source": "bluesky",
+      "published_at": "2026-12-24T20:43:50Z",
+      "ingested_at": "2026-12-24T20:49:10Z",
+      "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5gx3wzztk2l",
+      "title": "good for Donte man 👏",
+      "author": {
+        "handle": "ohnohedidnt24.bsky.social",
+        "display_name": "Oh No He Didn't 🤯",
+        "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium"
+      },
+      "body_excerpt": "good for Donte man 👏",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreibyvjtmasbjmchnaptafc4aukfsuylrzwkhhnggez2z4se2cippmm",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreibyvjtmasbjmchnaptafc4aukfsuylrzwkhhnggez2z4se2cippmm"
     }
   ]
 }
