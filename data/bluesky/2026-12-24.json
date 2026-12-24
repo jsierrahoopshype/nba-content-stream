@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T09:21:25Z",
+  "generated_at": "2026-12-24T09:37:03Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29478,6 +29478,52 @@
           "index": {
             "byteEnd": 87,
             "byteStart": 56
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ays6maljnfqys326bbksy5qdt%2Fapp.bsky.feed.post%2F3n5frmjermk2w",
+      "source": "bluesky",
+      "published_at": "2026-12-24T09:33:04Z",
+      "ingested_at": "2026-12-24T09:36:05Z",
+      "url": "https://bsky.app/profile/raulbarrigon.bsky.social/post/3n5frmjermk2w",
+      "title": "Cooper Flagg could still beat a few more 'youngest ever' records (mostly from LeBron)",
+      "author": {
+        "handle": "raulbarrigon.bsky.social",
+        "display_name": "Barry",
+        "url": "https://bsky.app/profile/raulbarrigon.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ys6maljnfqys326bbksy5qdt/bafkreibfx5rcf2y34taavwasruxivalklwva77qa25kkw36g3imxajyyau"
+      },
+      "body_excerpt": "Cooper Flagg could still beat a few more 'youngest ever' records (mostly from LeBron)\n\nwww.hoopshype.com/story/sports...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/24/cooper-flagg-could-still-beat-a-few-more-youngest-ever-records-mostly-from-lebron/93363650007/",
+        "title": "Cooper Flagg could still beat a few more 'youngest ever' records (mostly from LeBron)",
+        "description": "HoopsHype presents the rest of the youngest-ever records that Cooper Flagg, and others, could still take from LeBron James, others.",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "cooper-flagg",
+        "lebron-james"
+      ],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/24/cooper-flagg-could-still-beat-a-few-more-youngest-ever-records-mostly-from-lebron/93363650007/"
+            }
+          ],
+          "index": {
+            "byteEnd": 120,
+            "byteStart": 87
           }
         }
       ]
