@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:12:04Z",
+  "generated_at": "2026-12-24T11:22:47Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,48 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5fx65zthk23",
+      "source": "bluesky",
+      "published_at": "2026-12-24T11:12:25Z",
+      "title": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5fx65zthk23",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+      "body_excerpt": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.\n\n#NBA",
+      "players": [
+        "jarrett-allen"
+      ],
+      "teams": [
+        "washington-wizards"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 100,
+            "byteStart": 96
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3122
+    },
     {
       "id": "gn-11058224188e0a01",
       "source": "google-news",
@@ -25,7 +67,22 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.2866
+      "trending_score": 0.2579
+    },
+    {
+      "id": "gn-1dbf01f31214e14a",
+      "source": "google-news",
+      "published_at": "2026-12-24T10:45:00Z",
+      "title": "Knicks' 15-15 record now means they would need to make NBA history to win 26/27 title",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHFERkpfdXdMYUFTT284dUs0SWxKNlVkTjFHR2FFaGVOOHNwYW9fSmJLUkRyVGVWeVdwVl9mSS1zelk4V0JHS3ZkMWx5bU92RW5EMGhETUJDQ2FHdHNtRm5vYlgtU1NwQXloRXNSc1AtWGhyMnlGb1JIUm9wM3B3Q1ZR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Knicks' 15-15 record now means they would need to make NBA history to win 26/27 title Yahoo Sports",
+      "players": [],
+      "teams": [
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2579
     },
     {
       "id": "gn-949a47843697decf",
@@ -41,7 +98,7 @@
         "houston-rockets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2507
+      "trending_score": 0.2276
     },
     {
       "id": "gn-f67386f780c46111",
@@ -56,7 +113,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.2478
+      "trending_score": 0.2251
     },
     {
       "id": "gn-0c34b032555629ce",
@@ -73,7 +130,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.2339
+      "trending_score": 0.2132
     },
     {
       "id": "ss-neilpaine-welcome-to-the-nbas-unofficial-opening",
@@ -86,7 +143,7 @@
       "body_excerpt": "Original images: Getty . If you’re one of those people — like me, sometimes! — who thinks the NBA season doesn’t really start until Christmas, I have good news and bad news: The bad news is that you’ve already missed a lot more than you probably realize. The good news is that we…",
       "players": [],
       "teams": [],
-      "trending_score": 0.2303
+      "trending_score": 0.2122
     },
     {
       "id": "gn-9db19f72599124c0",
@@ -102,7 +159,7 @@
         "milwaukee-bucks",
         "minnesota-timberwolves"
       ],
-      "trending_score": 0.2069
+      "trending_score": 0.1899
     },
     {
       "id": "gn-c1c53ede75fb3d7e",
@@ -118,7 +175,7 @@
         "new-orleans-pelicans",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-1f55eb6de6260e63",
@@ -134,7 +191,7 @@
         "charlotte-hornets",
         "orlando-magic"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-5b87d0de5aaed5f8",
@@ -150,7 +207,7 @@
         "boston-celtics",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-9451d9c685e98269",
@@ -166,7 +223,7 @@
         "dallas-mavericks",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-2bd20830dadcaa5d",
@@ -182,7 +239,7 @@
         "charlotte-hornets",
         "orlando-magic"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-3258625ffc7fb66c",
@@ -198,7 +255,7 @@
         "chicago-bulls",
         "miami-heat"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-5e46acf489c04919",
@@ -214,7 +271,7 @@
         "cleveland-cavaliers",
         "washington-wizards"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-00fc2472b2d7ca53",
@@ -229,7 +286,7 @@
         "cam-spencer"
       ],
       "teams": [],
-      "trending_score": 0.2068
+      "trending_score": 0.1899
     },
     {
       "id": "gn-3c565f5cafe6bea5",
@@ -246,7 +303,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2055
+      "trending_score": 0.1888
     },
     {
       "id": "gn-a5b4cd371673a012",
@@ -262,7 +319,7 @@
         "houston-rockets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2038
+      "trending_score": 0.1872
     },
     {
       "id": "gn-77334e94f69c0e88",
@@ -278,7 +335,7 @@
         "charlotte-hornets",
         "orlando-magic"
       ],
-      "trending_score": 0.2038
+      "trending_score": 0.1872
     },
     {
       "id": "gn-7064d947c41fc10a",
@@ -293,7 +350,7 @@
         "zaccharie-risacher"
       ],
       "teams": [],
-      "trending_score": 0.2038
+      "trending_score": 0.1872
     },
     {
       "id": "gn-e58928e0438b1c58",
@@ -309,7 +366,7 @@
         "houston-rockets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2038
+      "trending_score": 0.1872
     },
     {
       "id": "gn-47417db831d66c97",
@@ -324,7 +381,7 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.1951
+      "trending_score": 0.1797
     },
     {
       "id": "gn-46ce1806b106a245",
@@ -339,7 +396,7 @@
       "teams": [
         "cleveland-cavaliers"
       ],
-      "trending_score": 0.192
+      "trending_score": 0.177
     },
     {
       "id": "bs-did%3Aplc%3Adopbstmnsij5ipmn6sr3fd43%2Fapp.bsky.feed.post%2F3n5ftpqsi4k2c",
@@ -354,7 +411,22 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
       "enriched": true,
-      "trending_score": 0.1902
+      "trending_score": 0.1745
+    },
+    {
+      "id": "gn-0ec28d4058bebe6b",
+      "source": "google-news",
+      "published_at": "2026-12-24T09:55:18Z",
+      "title": "Coach Spo on tonight’s matchup vs Bulls",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJTFJuV05KZXQyYjJCUHZSYmRtY2MxaWtULXFJak5OeDdaT0ZMUTBfbVd2R01YSFVoVm1EWHozNFZDbkpCdWVVQjk3ejhqMVY4YzZuS3gwR2ZDSzM1MXBlbzkyanJULUVLaVBTQW1pUVVHWG9OYkZsUVFR?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Coach Spo on tonight’s matchup vs Bulls NBA.com",
+      "players": [],
+      "teams": [
+        "chicago-bulls"
+      ],
+      "trending_score": 0.1711
     },
     {
       "id": "gn-7a3826fb45bc460f",
@@ -372,7 +444,7 @@
         "boston-celtics",
         "chicago-bulls"
       ],
-      "trending_score": 0.1852
+      "trending_score": 0.171
     },
     {
       "id": "bs-did%3Aplc%3Amj6biylh6csvzgjz75dwtx3t%2Fapp.bsky.feed.post%2F3n5ft3vz3sc2e",
@@ -408,7 +480,7 @@
         ]
       },
       "enriched": true,
-      "trending_score": 0.174
+      "trending_score": 0.1604
     },
     {
       "id": "gn-e16bde49d8aac3c2",
@@ -423,7 +495,7 @@
       "teams": [
         "chicago-bulls"
       ],
-      "trending_score": 0.1631
+      "trending_score": 0.1516
     },
     {
       "id": "gn-70059f2cb9e28733",
@@ -438,7 +510,7 @@
       "teams": [
         "chicago-bulls"
       ],
-      "trending_score": 0.1624
+      "trending_score": 0.151
     },
     {
       "id": "gn-3e1aec31e67a9427",
@@ -454,7 +526,7 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.1565
+      "trending_score": 0.1457
     },
     {
       "id": "gn-d840928ed977212d",
@@ -472,7 +544,7 @@
         "houston-rockets",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.151
+      "trending_score": 0.1408
     },
     {
       "id": "gn-7a1088abeec014c6",
@@ -487,7 +559,7 @@
       "teams": [
         "chicago-bulls"
       ],
-      "trending_score": 0.1459
+      "trending_score": 0.1363
     },
     {
       "id": "gn-50a00be3e05ac448",
@@ -503,7 +575,7 @@
         "memphis-grizzlies",
         "toronto-raptors"
       ],
-      "trending_score": 0.1443
+      "trending_score": 0.1349
     },
     {
       "id": "bs-did%3Aplc%3Ays6maljnfqys326bbksy5qdt%2Fapp.bsky.feed.post%2F3n5frmjermk2w",
@@ -542,7 +614,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1434
+      "trending_score": 0.1335
     },
     {
       "id": "gn-245c5e19f5973514",
@@ -559,7 +631,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1426
+      "trending_score": 0.1333
     },
     {
       "id": "gn-2a63c52e7c13a813",
@@ -574,7 +646,7 @@
         "jayson-tatum"
       ],
       "teams": [],
-      "trending_score": 0.1353
+      "trending_score": 0.1268
     },
     {
       "id": "gn-afe99ca2d3ea3183",
@@ -590,7 +662,7 @@
         "chicago-bulls",
         "miami-heat"
       ],
-      "trending_score": 0.1321
+      "trending_score": 0.1239
     },
     {
       "id": "gn-31491119dec5badf",
@@ -606,7 +678,7 @@
         "denver-nuggets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.125
+      "trending_score": 0.1175
     },
     {
       "id": "gn-290e183f35fd1916",
@@ -624,7 +696,7 @@
         "denver-nuggets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1211
+      "trending_score": 0.1141
     },
     {
       "id": "gn-114871de46de77ff",
@@ -641,58 +713,7 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.12
-    },
-    {
-      "id": "gn-9ac9e9c727a05066",
-      "source": "google-news",
-      "published_at": "2026-12-24T08:46:56Z",
-      "title": "Lakers crumble after Luka Doncic’s injury: ‘The energy just died’",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUFdDQzY3QlhpcGJHRHhROFBWaTA0aFRQTU0xQVkzOW5vSnN2djVkbTZYWVZfWUtrZlVid0N6T2RKRWk3RFIzUlhDbkFvX2VNVG1jWWJudzBOYWpZR1JiTkZPbFZCcUZxMFd0c0xEeXpvMTBrR0QtbXFiVmtIdllIeUlBQS1RQ1BVT19aeGxHWQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Lakers crumble after Luka Doncic’s injury: ‘The energy just died’ Yahoo Sports",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "trending_score": 0.1184
-    },
-    {
-      "id": "gn-5ad4fb801873940a",
-      "source": "google-news",
-      "published_at": "2026-12-24T08:42:39Z",
-      "title": "Max Strus 18 Pts, 12 Rebs, 4 Ast vs. Golden State Warriors (12.23.26)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGNnY0tOTVNOYjc1MUNhSUl5YzdtMkNjbGtRUEtlU3cxaE1JeHc2dzJMdU1odkswa1B2OEw3dV96WGNIRkVveUphUUdkQ2I1cnJQQmlfNDloQ0xaTVI4ZFFzb2Q4aW1vU2pLd3FuUGV3QU53YVJhNGkwSFNOU2xtakcyMk5YUFhieE43eV9oQnJmZnB2dWw3eUhqUjhsYWgwM2c?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Max Strus 18 Pts, 12 Rebs, 4 Ast vs. Golden State Warriors (12.23.26) NBA.com",
-      "players": [
-        "max-strus"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.1156
-    },
-    {
-      "id": "gn-a9c119b211718f35",
-      "source": "google-news",
-      "published_at": "2026-12-24T08:42:39Z",
-      "title": "Brook Lopez 18 Pts, 7 Rebs, 3 Ast vs. Golden State Warriors (12.23.26)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV0xyWnBFTGM2ckN5ZVpKaDZMRTJWV042UWdCVVhJR1l3NlBrZnJrTXV2ekx5b3d2Qk95TFZPT0ExdHlxQ1VNRGxpcTZncm9zSG5nTVV3UnlSbExoeWUxVDVCdUlBeGc5R2lkcUVBS1dFUEFxaVBLckVCSTMwT25ER2Y5NWE5NHBwMUpsU3BkSWNzdU9aRUN6eUxDQ0ZkY0FLU1Aw?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Brook Lopez 18 Pts, 7 Rebs, 3 Ast vs. Golden State Warriors (12.23.26) NBA.com",
-      "players": [
-        "brook-lopez"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.1156
+      "trending_score": 0.113
     }
   ]
 }

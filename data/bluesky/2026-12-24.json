@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T11:10:05Z",
+  "generated_at": "2026-12-24T11:20:49Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29599,6 +29599,56 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5fx65zthk23",
+      "source": "bluesky",
+      "published_at": "2026-12-24T11:12:25Z",
+      "ingested_at": "2026-12-24T11:19:47Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5fx65zthk23",
+      "title": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "jarrett-allen"
+      ],
+      "teams": [
+        "washington-wizards"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 100,
+            "byteStart": 96
+          }
+        }
+      ]
     }
   ]
 }

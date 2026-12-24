@@ -1,8 +1,49 @@
 {
-  "generated_at": "2026-12-24T11:12:04Z",
+  "generated_at": "2026-12-24T11:22:47Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5fx65zthk23",
+      "source": "bluesky",
+      "published_at": "2026-12-24T11:12:25Z",
+      "title": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5fx65zthk23",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+      "body_excerpt": "Jarrett Allen has won 16 straight games against the Washington Wizards, dating to Dec 3, 2021.\n\n#NBA",
+      "players": [
+        "jarrett-allen"
+      ],
+      "teams": [
+        "washington-wizards"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreidbtduj7kt7oaqozagpbprzlbs6iunfbfdg7thxjy3epfijpy6qcu",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 100,
+            "byteStart": 96
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-11058224188e0a01",
       "source": "google-news",
@@ -17,6 +58,20 @@
       ],
       "teams": [
         "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-1dbf01f31214e14a",
+      "source": "google-news",
+      "published_at": "2026-12-24T10:45:00Z",
+      "title": "Knicks' 15-15 record now means they would need to make NBA history to win 26/27 title",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHFERkpfdXdMYUFTT284dUs0SWxKNlVkTjFHR2FFaGVOOHNwYW9fSmJLUkRyVGVWeVdwVl9mSS1zelk4V0JHS3ZkMWx5bU92RW5EMGhETUJDQ2FHdHNtRm5vYlgtU1NwQXloRXNSc1AtWGhyMnlGb1JIUm9wM3B3Q1ZR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Knicks' 15-15 record now means they would need to make NBA history to win 26/27 title Yahoo Sports",
+      "players": [],
+      "teams": [
+        "new-york-knicks"
       ]
     },
     {
@@ -361,6 +416,20 @@
         ]
       },
       "enriched": true
+    },
+    {
+      "id": "gn-0ec28d4058bebe6b",
+      "source": "google-news",
+      "published_at": "2026-12-24T09:55:18Z",
+      "title": "Coach Spo on tonight’s matchup vs Bulls",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJTFJuV05KZXQyYjJCUHZSYmRtY2MxaWtULXFJak5OeDdaT0ZMUTBfbVd2R01YSFVoVm1EWHozNFZDbkpCdWVVQjk3ejhqMVY4YzZuS3gwR2ZDSzM1MXBlbzkyanJULUVLaVBTQW1pUVVHWG9OYkZsUVFR?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Coach Spo on tonight’s matchup vs Bulls NBA.com",
+      "players": [],
+      "teams": [
+        "chicago-bulls"
+      ]
     },
     {
       "id": "gn-7a3826fb45bc460f",
@@ -7329,6 +7398,22 @@
       ]
     },
     {
+      "id": "gn-abbea2599f19fd78",
+      "source": "google-news",
+      "published_at": "2026-12-24T04:59:00Z",
+      "title": "Magic's Nikola Vucevic: Continues to produce",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXZXb1ZFenpsRktpRUFnV2VMVVE3ZF9Rbm1PRjhrem5jRFZFNVFvYV9mUUstZGNLNkZmNGdGNnVZMU5EY1dLaDZjamtDVnRPX0dBX3czc2QzZVFrcERGaE5IVkhPRXdOTG9xTU5WU1BGMjJGUjlIQm95eTA1ckQyR2tJcndnX1lKSUZFMU1lNVBjRHdrLVhISg?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Magic's Nikola Vucevic: Continues to produce CBS Sports",
+      "players": [
+        "nikola-vucevic"
+      ],
+      "teams": [
+        "orlando-magic"
+      ]
+    },
+    {
       "id": "gn-af0aee0580b415b0",
       "source": "google-news",
       "published_at": "2026-12-24T04:58:58Z",
@@ -14182,6 +14267,20 @@
       ]
     },
     {
+      "id": "gn-e2241ad83259d90f",
+      "source": "google-news",
+      "published_at": "2026-12-24T03:36:26Z",
+      "title": "Nikola Vučević scores the first bucket of the game",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUsySHBkeURSRl9vZ2doWk9mNmdPWkdwNU9FWF9RVGNvTG1QZ2J3VEprV3JocnMtcTlkN3BaSnNNVk1Ob21sS3RCY2d2RlMzV1M0eDlrTkZ4dEtLVWR6QjlySVphYWNHTTlvS0JGbVZlelk3bkRfb25WYXIyandFTmdoNk5ySUkxMkstUQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Nikola Vučević scores the first bucket of the game NBA.com",
+      "players": [
+        "nikola-vucevic"
+      ],
+      "teams": []
+    },
+    {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5f5ocqvx22l",
       "source": "bluesky",
       "published_at": "2026-12-24T03:36:09Z",
@@ -17248,89 +17347,6 @@
         "golden-state-warriors",
         "los-angeles-clippers"
       ]
-    },
-    {
-      "id": "gn-ac072d581b5d7267",
-      "source": "google-news",
-      "published_at": "2026-12-24T03:16:06Z",
-      "title": "Charlotte Hornets vs Orlando Magic Dec 23, 2026 Game - Scores, Stats & Highlights",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeU12M1ZBM0JhZDlQUGppY0lJXzVrU1pGZVJORUNTbHdTaV9IRVdKUF9wd2ozMDgyU04wUXN5WFp6dElnSm1fcU9wYkhIdkltZk9kZEk4NVN0SmRGWm1pdnd3Qy1qS0lFbjlPOFpjVzFjUV96Ykk1blZvNzVhU1pUbnlCYmUzZ1U?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Charlotte Hornets vs Orlando Magic Dec 23, 2026 Game - Scores, Stats & Highlights NBA.com",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "orlando-magic"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Anatglytz2yjptlzsrl7r656m%2Fapp.bsky.feed.post%2F3n5f4kb5tps2v",
-      "source": "bluesky",
-      "published_at": "2026-12-24T03:16:00Z",
-      "title": "Really reactive coaching to let the Celtics decide when you play your team's MVP of the game.",
-      "url": "https://bsky.app/profile/tomwesterholm.bsky.social/post/3n5f4kb5tps2v",
-      "author": "Tom Westerholm",
-      "thumbnail": null,
-      "body_excerpt": "Really reactive coaching to let the Celtics decide when you play your team's MVP of the game.",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:natglytz2yjptlzsrl7r656m/bafkreiem67zxhobeto2wjq35yikjc35lezywl4bccy3xt5r7jjwmhd4qdi",
-      "quote": {
-        "author": "Sean Highkin",
-        "handle": "highkin.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
-        "text": "Taking Clingan out for the end of the fourth quarter and overtime is definitely something I'd ask Nori about if I was in Boston",
-        "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5f4ir3n2s2b"
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-6046c440e0c6aead",
-      "source": "google-news",
-      "published_at": "2026-12-24T03:15:36Z",
-      "title": "Devin Booker with 16 Points vs. Indiana Pacers",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUZsMjRPYkphYnNac2xXSGs5QjBaaWhFSUhQbzBhMjJ4dEl6R2xwNmRiRm9mZDI2T0RIOVNqVFB6c3pxb0tXUzNBRUNKQzFjQzhqUlUyMXJRM3E4QV9kUS1nU01FZ1NQX3ZsQlF4YlNILUdzLUlEUEp0TE5OQUhnS0NJNFhvU1pvNUxpSzJGdVBlZ1BfZWMtUzJ2VGZLSUF3bDc3Y3Ntc1ZSOVFNTzBuSQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Devin Booker with 16 Points vs. Indiana Pacers NBA.com",
-      "players": [
-        "devin-booker"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ]
-    },
-    {
-      "id": "gn-0edeced1ab020c48",
-      "source": "google-news",
-      "published_at": "2026-12-24T03:15:35Z",
-      "title": "Phoenix Suns vs. Indiana Pacers - 1st Quarter Highlights",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaU9XcXFrY3Q3dWpfLTY2Zjg4SlhRMkdqbFpzQWxhQm5ta0FVbTlISFVXNzU1VW9aOXJWYnI0Z213SDVidEIza3Ewd2x3X1dmMWd0VWtmN3l5NnV5OU1acEhpWTFmRXA3RlVQUGxSMUlLcnZxWkZ2R1dKNmxfZTBvT0xobzJISFV5VURBZ3ZWWWJ4QnRHZ0JNS1R3S0psMS03UTZjc3FsRVg3YXJkQldJbkpFQ1V3LW5US1RoZjNB?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Phoenix Suns vs. Indiana Pacers - 1st Quarter Highlights NBA.com",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "phoenix-suns"
-      ]
-    },
-    {
-      "id": "gn-519f71706c3aca88",
-      "source": "google-news",
-      "published_at": "2026-12-24T03:15:34Z",
-      "title": "Devin Booker connects from behind the arc",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb3YxRzVJRDV5QzQ5bjZMLUxaRUhLZ1NQVGRZMUVfOXk0dVgyQVhrMVNZYkEtQTJzdERxWWJyYVNnQTdSeGxPQlQ3VEJiaHUtNmV4akRzZnZDX21OaXFRV1NZZTBLTnV5bWFqeWRERzJ2bVNPblZpWEZkcnlndTlzVk9aR3Vyal93UDc2MzRMZnVreUdSdTJpTGFrVHlsZnpxMEU3Vm94ZEZmamxfenc?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Devin Booker connects from behind the arc NBA.com",
-      "players": [
-        "devin-booker"
-      ],
-      "teams": []
     }
   ]
 }
