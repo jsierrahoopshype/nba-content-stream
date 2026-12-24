@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T22:50:52Z",
+  "generated_at": "2026-12-24T23:10:06Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -34438,6 +34438,99 @@
         "text": "i heard they're making the yuletide gay",
         "url": "https://bsky.app/profile/bugtype.bsky.social/post/3n5h4sxmtds2t"
       }
+    },
+    {
+      "id": "bs-did%3Aplc%3Awk63wrtagvfs5blscwtsgknp%2Fapp.bsky.feed.post%2F3n5h6wgcnlc2o",
+      "source": "bluesky",
+      "published_at": "2026-12-24T23:03:55Z",
+      "ingested_at": "2026-12-24T23:08:53Z",
+      "url": "https://bsky.app/profile/reichten.bsky.social/post/3n5h6wgcnlc2o",
+      "title": "Wolves will be without Terrence Shannon Jr and Bones Hyland tomorrow on Christmas",
+      "author": {
+        "handle": "reichten.bsky.social",
+        "display_name": "Ryan Eichten",
+        "url": "https://bsky.app/profile/reichten.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wk63wrtagvfs5blscwtsgknp/bafkreih4lmqa5gpuaz4aueovw4cxeihvyv3beoxvishvtwumcko6ys3xyy"
+      },
+      "body_excerpt": "Wolves will be without Terrence Shannon Jr and Bones Hyland tomorrow on Christmas\n\nDonte DiVincenzo makes his debut to the injury report as questionable, joined by Jonathan Kuminga (right foot injury maintenance)",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "bones-hyland",
+        "donte-divincenzo",
+        "jonathan-kuminga",
+        "terrence-shannon-jr"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5h726hto52o",
+      "source": "bluesky",
+      "published_at": "2026-12-24T23:06:00Z",
+      "ingested_at": "2026-12-24T23:08:53Z",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5h726hto52o",
+      "title": "Austin Reaves believes LeBron James deserves a warm reception from #Lakers fans tomorrow.",
+      "author": {
+        "handle": "lakersnation.bsky.social",
+        "display_name": "LakersNation.com",
+        "url": "https://bsky.app/profile/lakersnation.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e"
+      },
+      "body_excerpt": "Austin Reaves believes LeBron James deserves a warm reception from #Lakers fans tomorrow.\nlakersnation.com/austin-reave...",
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/austin-reaves-believes-lebron-james-deserves-standing-ovation-from-lakers-fan/",
+        "title": "Austin Reaves wants to see loud ovation for LeBron James from Lakers fans",
+        "description": "Austin Reaves believes LeBron James deserves a standing ovation from Los Angeles Lakers fans in his return on Christmas Day.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiasz6ak7dczcrfxuzldbr7vnostst25efsbspibmhe5bgkdn6zqmi"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "austin-reaves",
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiasz6ak7dczcrfxuzldbr7vnostst25efsbspibmhe5bgkdn6zqmi",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 74,
+            "byteStart": 67
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/austin-reaves-believes-lebron-james-deserves-standing-ovation-from-lakers-fan/"
+            }
+          ],
+          "index": {
+            "byteEnd": 122,
+            "byteStart": 90
+          }
+        }
+      ]
     }
   ]
 }

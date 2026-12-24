@@ -1,8 +1,108 @@
 {
-  "generated_at": "2026-12-24T22:52:36Z",
+  "generated_at": "2026-12-24T23:11:37Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5h726hto52o",
+      "source": "bluesky",
+      "published_at": "2026-12-24T23:06:00Z",
+      "title": "Austin Reaves believes LeBron James deserves a warm reception from #Lakers fans tomorrow.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5h726hto52o",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiasz6ak7dczcrfxuzldbr7vnostst25efsbspibmhe5bgkdn6zqmi",
+      "body_excerpt": "Austin Reaves believes LeBron James deserves a warm reception from #Lakers fans tomorrow.\nlakersnation.com/austin-reave...",
+      "players": [
+        "austin-reaves",
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/austin-reaves-believes-lebron-james-deserves-standing-ovation-from-lakers-fan/",
+        "title": "Austin Reaves wants to see loud ovation for LeBron James from Lakers fans",
+        "description": "Austin Reaves believes LeBron James deserves a standing ovation from Los Angeles Lakers fans in his return on Christmas Day.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiasz6ak7dczcrfxuzldbr7vnostst25efsbspibmhe5bgkdn6zqmi"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 74,
+            "byteStart": 67
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/austin-reaves-believes-lebron-james-deserves-standing-ovation-from-lakers-fan/"
+            }
+          ],
+          "index": {
+            "byteEnd": 122,
+            "byteStart": 90
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Awk63wrtagvfs5blscwtsgknp%2Fapp.bsky.feed.post%2F3n5h6wgcnlc2o",
+      "source": "bluesky",
+      "published_at": "2026-12-24T23:03:55Z",
+      "title": "Wolves will be without Terrence Shannon Jr and Bones Hyland tomorrow on Christmas",
+      "url": "https://bsky.app/profile/reichten.bsky.social/post/3n5h6wgcnlc2o",
+      "author": "Ryan Eichten",
+      "thumbnail": null,
+      "body_excerpt": "Wolves will be without Terrence Shannon Jr and Bones Hyland tomorrow on Christmas\n\nDonte DiVincenzo makes his debut to the injury report as questionable, joined by Jonathan Kuminga (right foot injury maintenance)",
+      "players": [
+        "bones-hyland",
+        "terrence-shannon-jr"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wk63wrtagvfs5blscwtsgknp/bafkreih4lmqa5gpuaz4aueovw4cxeihvyv3beoxvishvtwumcko6ys3xyy",
+      "enriched": true
+    },
+    {
+      "id": "gn-22fc9e91a262b215",
+      "source": "google-news",
+      "published_at": "2026-12-24T23:00:01Z",
+      "title": "The Hawks made one key adjustment that set them apart against the Detroit Pistons",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQS0td0c2VlhHN1g3NkdZU181QWNGX1hOa1J5b1JDXy12Y0M4YXFIa1V2N0ZoanV6QlVfWnd4UUpQX3RXMGR0ZzJlbkg5bFU2M0FiTnpaNjJSSC1hS3BNYU1pSnBNdHJLNVEzNnl4WGRsMTlfUF9mTEdpUUs2QzNYSnBCbUp1TENwX2ZTQWZURGJmeGJRcDJ5dWI1WThBMVJuWmRuejBJUnlnTjJRQ0VmUEdWOGlRa2ZtdlVxTjZrNVZqZUhoR2hr?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "The Hawks made one key adjustment that set them apart against the Detroit Pistons Sports Illustrated",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "detroit-pistons"
+      ]
+    },
+    {
+      "id": "gn-2f261027cfda81ff",
+      "source": "google-news",
+      "published_at": "2026-12-24T22:40:20Z",
+      "title": "Celtics Accomplish Something They Haven’t Done Since 1988",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmJLZGZ4NUhkajRSU3NBbmdPZTV2QnI4M1NpQW5JMGR2RkYwTlEtWmg4WFNNbmdoUWhLbXNUVHpfUmZ6MFpGaXg4TEZGUm9aVE5BY3N1YjVIVTg3RnpwNmVoZlVScVQxaGtuZzVJSWVHX1BiR3NmcE1Qb3c3S3BWSk8zdHNMVGNFdGxTQS0tYTBfdWM?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Celtics Accomplish Something They Haven’t Done Since 1988 Yahoo Sports",
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ]
+    },
     {
       "id": "bs-did%3Aplc%3Akr33fajyxpy2voxwsthydewq%2Fapp.bsky.feed.post%2F3n5h5limclk2b",
       "source": "bluesky",
@@ -34,6 +134,22 @@
       "enriched": true
     },
     {
+      "id": "gn-ce47dcaab022a8e1",
+      "source": "google-news",
+      "published_at": "2026-12-24T22:33:36Z",
+      "title": "Patrick Beverley Calls Out Kevin Durant Dissing JR Smith After Cavs Champs Trolled KD in Viral Video",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTNaYzhfS09NYW0xdFhFdWVQc2hlRkxJZUtWMjBaVElfS21uMkJoRGtaaG5nYWVnYVUtdlpjcjd1a2E2eHlnWkppM0t4QlZMMWFTQ0NKaXk3Q3ZCVnVTQkNUYkllb2hTQUoyMmxJZlk2bU5sb0d5Z2pBT1ZrZ1A4MWJiWll4RXVfQTNNSkJaUjVaY2ZURFZPMFJVa2R2VndBWFNGUktmcDUwcGVDdkZCUF8wUXpCNnFPNFJXZllTbXFLSzR6TmxZTG1YdDVFbDNSaFRpb2VPZGl6dw?oc=5",
+      "author": "Bleacher Report",
+      "thumbnail": null,
+      "body_excerpt": "Patrick Beverley Calls Out Kevin Durant Dissing JR Smith After Cavs Champs Trolled KD in Viral Video Bleacher Report",
+      "players": [
+        "kevin-durant"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ]
+    },
+    {
       "id": "gn-c5c9a436404f8852",
       "source": "google-news",
       "published_at": "2026-12-24T22:21:42Z",
@@ -45,6 +161,23 @@
       "players": [],
       "teams": [
         "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-b07e4b57318b1caf",
+      "source": "google-news",
+      "published_at": "2026-12-24T22:21:04Z",
+      "title": "Richard Jefferson Trolls Kevin Durant's Diss with Stats from NBA Finals After Ripping Warriors Move",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXh0OE5sb1UtZS10UU1QTVdTVi1JbXlQZ3NaRkJvSlFER0w3UkoydUZfczdSVmF0THJWRjQyU05qODNIUTJ2YWJneDNpbE9WNGlscVpSX1lyX3ZnUXFfNnVSczFncjBrcDZJbHJ1U3c0cjBRR3YyWWRka3pjbmR2UWd1NWEyamhrRXBBMGdPWkpNZVpmam5WTVFydS1hV09fMTJHVF9hRkZoaXNKc0dkaDFhV1BKYWEyc3U0TFVsZzdrUGJDd0FPUXJxUExsdw?oc=5",
+      "author": "Bleacher Report",
+      "thumbnail": null,
+      "body_excerpt": "Richard Jefferson Trolls Kevin Durant's Diss with Stats from NBA Finals After Ripping Warriors Move Bleacher Report",
+      "players": [
+        "joshua-jefferson",
+        "kevin-durant"
+      ],
+      "teams": [
+        "golden-state-warriors"
       ]
     },
     {
@@ -532,6 +665,20 @@
       ],
       "teams": [
         "minnesota-timberwolves"
+      ]
+    },
+    {
+      "id": "gn-f8e4dae242d0d098",
+      "source": "google-news",
+      "published_at": "2026-12-24T21:37:22Z",
+      "title": "Brad Townsend: Don't Be Surprised If Mavericks Return To Christmas Day Showcase Soon",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjczWjBGNTNySklCTFdtT0p5Yndtd0wwd2dDTGhLZlJWSHlIUXJ0LWI2REdSZVNUdFotcTc5SFllU3BieDIyeE4yY3RoSmFmT3FHXy1kcDRVdG1mWFotTmdWQXVkNEdlMkZsRF9pV1BWc2hTUUV5WGNNb0tJb3M3cldrVnhrREU1bmVFMWt3NUE?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Brad Townsend: Don't Be Surprised If Mavericks Return To Christmas Day Showcase Soon Yahoo",
+      "players": [],
+      "teams": [
+        "dallas-mavericks"
       ]
     },
     {
@@ -1748,6 +1895,22 @@
       "enriched": true
     },
     {
+      "id": "gn-26103ee26b84d87e",
+      "source": "google-news",
+      "published_at": "2026-12-24T20:02:01Z",
+      "title": "76ers' Anfernee Simons: Breaks out of recent scoring slump",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU5qY3c0YnNSU0E0eUtpV0tXaDFFdU41TnNuekdISkNDQ2NCZDQtVnhST0lGYTVQMHkwNXlIMUdKWFJGVThvTElndnRRTEFzOV9EbWh3VEVyUlZhZ0s2UXNJUDJXSGFkTTRLTTdkRVRDeU1famdiWmZhVW1qN3dITHJnaDZrWEZjXzNsVDlFOVV5VG1KMGdabF9lUEhadDhXaGh3LVBuMTllc0U?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "76ers' Anfernee Simons: Breaks out of recent scoring slump CBS Sports",
+      "players": [
+        "anfernee-simons"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ]
+    },
+    {
       "id": "gn-053fe6ffda30fc49",
       "source": "google-news",
       "published_at": "2026-12-24T20:01:01Z",
@@ -1917,132 +2080,6 @@
       ],
       "teams": [
         "washington-wizards"
-      ]
-    },
-    {
-      "id": "gn-10ba850aba662f61",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:47:19Z",
-      "title": "‘I never wanted to see them smile and drink champagne ever again.’: Kevin Durant explains why he joined Warriors to beat Cavs",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0Q0bW91Z2U2a2k4S0gtSXVlWllFQXJnTHR0Z0wwa2hiTFBtUV9RMzNtNVpKNHZaZWY4MHhNTkxSZmg2cXZjUHlPUWxlempHN0JOMUJGUnVITHYtOXo1LUZxNjUyMXMtTnRnUFJRVmZKSmxSNnVmdVhSdzEzdkc4MnNCTlNUTnc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "‘I never wanted to see them smile and drink champagne ever again.’: Kevin Durant explains why he joined Warriors to beat Cavs Yahoo Sports",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [
-        "cleveland-cavaliers",
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-2620679ed38734fb",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:46:02Z",
-      "title": "What Caleb Martin ‘loves’ about Mavericks’ Cooper Flagg after another monster game",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVBRTVdzc01hU2x1anJrTlJxbVRhVTdSRlNQRkdrRmlUSlJGUFF4WkhIclFuZk9jZHdZb0RzdkdNOUpuRDJXUGVYNWhUTk9PRU9rOXB5dHYxemdsOUtmZG9mTkFGNEZ5X04ydjZnUjlWS3FoTTJZVFA4WlNrZ3RrQk45NndCTkprdEptSVR3WnRNdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "What Caleb Martin ‘loves’ about Mavericks’ Cooper Flagg after another monster game Yahoo Sports",
-      "players": [
-        "caleb-martin",
-        "cooper-flagg"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ]
-    },
-    {
-      "id": "gn-3052fbb65f136d60",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:44:16Z",
-      "title": "Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1RsWENDQVh3RFFLOHh1eGtKV0UxSHZMalNVODBDdjRkTy1iTTJSTVNOLUtBa3lOLWp2Q1hGX3AyRTdwRkVxdXBNM3Z1c1hCV3JLRF9hZXRhc3lTQk1hYjY2T090aG1hZ1k4dTBuQXNtRVZlSUFNQkR0NkxNWmFOZ3hOZjB3SjhBZDdhdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large Yahoo Sports",
-      "players": [
-        "moses-moody"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-753b41d3442f703f",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:43:31Z",
-      "title": "Minnesota Timberwolves Get Great News Before Thunder Christmas Game",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0pXVW0yV1V2Yi1xbEhNckhmbHBJbk9TNmZTVEdydGpPVm9PMXhMMXVqeEZXcmI1STE0ZzkzX2Nob0k2SGlBT2NCbVcyamU4T3ZyejJhTmlMOXJ0aVpwLTAyMnNycHptV290TVladVRhRWlqM08xQmtteUNYN29BMVF6VDQzVW9IaXZZb1k2T3RoVHZnSzhidnNB?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Minnesota Timberwolves Get Great News Before Thunder Christmas Game Yahoo Sports",
-      "players": [],
-      "teams": [
-        "minnesota-timberwolves",
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-39e30f493be57258",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:39:49Z",
-      "title": "Kevin Durant engages in war of words with 2016 Cavaliers championship team",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRzVNSHhTMWRQTE1yOUd2QlE3RXFxUVVPRGgzb1pzUThwMmxsWXlTX1VReVNfZkFBTmhkNXl1cmlFTi1lbmI4RFlUdGhLNVM0eUJxbC1JbjRCVzNkUWJncTIxT1RUYUxITVhRc1d1V09LazVmNkotakxkOXQxSkxhMWgyU3NWeU1pODVn?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Kevin Durant engages in war of words with 2016 Cavaliers championship team Yahoo Sports",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [
-        "cleveland-cavaliers"
-      ]
-    },
-    {
-      "id": "gn-6358baf7823974b5",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:38:57Z",
-      "title": "How big a measuring stick game is the Boston Celtics - Miami Heat Christmas Day showdown?",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0dFc2c1QUpfeWI4OE1yU2l2Rm9yb0ZXMVlnNXdLOVlKdmY3RWlrQlhCc3IzS2hyYkJyRUhYVXZDZUFKVmNsenZVTWVmdkdGbzVCRTJkN0dNd0s3MEVIeWpQX0pFWkdlWFVuRGNLcXVlRnZmMEFZTkZRcTZUNTdOdUlwTnA5MHdPOEFkbA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "How big a measuring stick game is the Boston Celtics - Miami Heat Christmas Day showdown? Yahoo Sports",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-a585c638b4311761",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:38:19Z",
-      "title": "Jayson Tatum on Playing on Christmas Day",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN3c0Umpkc1Ruc3dURGZVVXdNcFJZck1HTHUySDBOenpKYnlqTlpPNDYtekJLUDZrdzNoclFQN2NOWHlQVGxZUmpEZDNhdnZkd2hfZnpZOGZ0MzFkckM5eG5fOTZzOGl5Yk82OEl5X19pS1ZkdGgycjNlNkFBX0ROa1J2TWstdFZvWUlvS2Utd04yZVFkQURtSklxTFVOekhoZUdCVXhjYUlHQQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Jayson Tatum on Playing on Christmas Day NBA.com",
-      "players": [
-        "jayson-tatum"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-cc272d3974d2ea6b",
-      "source": "google-news",
-      "published_at": "2026-12-24T19:38:13Z",
-      "title": "Nuggets star Nikola Jokic's defiant take on potential 'downhill' career trajectory shows the fire still burns bright",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenhTUk12Z0pWRmxnSFNoRUFFYjV6RXZPakFoTHQ4dTdfRnBJeUJ6ekNZYmNzMXROTVd2RjFjOXRpNWFzYktZYTNTUVBISHdVaUU2OXRjdG0xak1FMktMOW9XVFJVZ1REcWEzMEEzOXZkRFEwVzl2UmJndkpTdVdLbVpMZEs5OXU5M2JRT0hyLWstSm9NTTdoZFJ5am43bElRVW0tQnVCWDZVZHR5OEZoTFZUVlJYYmtyVkE4?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Nuggets star Nikola Jokic's defiant take on potential 'downhill' career trajectory shows the fire still burns bright ClutchPoints",
-      "players": [
-        "nikola-jokic"
-      ],
-      "teams": [
-        "denver-nuggets"
       ]
     }
   ],
