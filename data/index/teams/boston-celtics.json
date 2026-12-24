@@ -1,7 +1,7 @@
 {
   "slug": "boston-celtics",
   "name": "Boston Celtics",
-  "generated_at": "2026-12-24T12:31:02Z",
+  "generated_at": "2026-12-24T12:41:34Z",
   "count": 1000,
   "items": [
     {
@@ -1700,6 +1700,22 @@
       "thumbnail": null,
       "body_excerpt": "Celtics Prospect Receives Major Recognition After G League Championship Yahoo",
       "players": [],
+      "teams": [
+        "boston-celtics"
+      ]
+    },
+    {
+      "id": "gn-8ae45d74fb1f17fc",
+      "source": "google-news",
+      "published_at": "2026-12-23T20:45:00Z",
+      "title": "G-League Showcase a valuable experience for the Celtics’ Dillon Mitchell",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Vb0pjVlptZENEZ0dEU0h6cEl2YTNCbExKNi1WUDZQZ2k4VFNtbFB3TlNLRmJIQUNZd0NNS3E1Slp4RVFuVFlGX0o2YUxzbFEwczNleWctX0FKQVNGZTYwYW1mXzhVZkZBOVFxckNsOTR3dE8yNUp3Tk1RTGY?oc=5",
+      "author": "The Boston Globe",
+      "thumbnail": null,
+      "body_excerpt": "G-League Showcase a valuable experience for the Celtics’ Dillon Mitchell The Boston Globe",
+      "players": [
+        "dillon-mitchell"
+      ],
       "teams": [
         "boston-celtics"
       ]
@@ -19222,45 +19238,6 @@
         "boston-celtics"
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aeensm34x6vktvhoffhe2e35f%2Fapp.bsky.feed.post%2F3n446zc3xpk2g",
-      "source": "bluesky",
-      "published_at": "2026-12-07T20:41:02Z",
-      "title": "Los Celtics ganan el 88% de los partidos cuando meten los triples.",
-      "url": "https://bsky.app/profile/alejandroggo.com/post/3n446zc3xpk2g",
-      "author": "Alejandro Gaitán",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:eensm34x6vktvhoffhe2e35f/bafkreihhixxgfyrre7pwap5plvcaldtq4wgejga6y6oob42kt5pfeovlia",
-      "body_excerpt": "Los Celtics ganan el 88% de los partidos cuando meten los triples.\n\n¿Y cuando no? Spoiler: siguen ganando más de la mitad.\n\nalejandroggo.com/p/241-los-ce...",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:eensm34x6vktvhoffhe2e35f/bafkreihhixxgfyrre7pwap5plvcaldtq4wgejga6y6oob42kt5pfeovlia",
-            "alt": "Índice de dependencia del triple por equipo (media de la liga = 100): Boston 194, Knicks y Warriors 131, Raptors 62."
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eensm34x6vktvhoffhe2e35f/bafkreihqxysfvf2zetxu7ntuzw6rmohbpsp466g2lqrmfphfmpf2rsdksy",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://alejandroggo.com/p/241-los-celtics-viven-del-triple"
-            }
-          ],
-          "index": {
-            "byteEnd": 158,
-            "byteStart": 126
-          }
-        }
-      ],
       "enriched": true
     }
   ]
