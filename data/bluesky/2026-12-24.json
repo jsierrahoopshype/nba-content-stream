@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T09:50:38Z",
+  "generated_at": "2026-12-24T10:10:27Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29527,6 +29527,53 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Amj6biylh6csvzgjz75dwtx3t%2Fapp.bsky.feed.post%2F3n5ft3vz3sc2e",
+      "source": "bluesky",
+      "published_at": "2026-12-24T09:59:34Z",
+      "ingested_at": "2026-12-24T10:09:28Z",
+      "url": "https://bsky.app/profile/theoquintard.bsky.social/post/3n5ft3vz3sc2e",
+      "title": "C'est bel et bien signé ! L'officialisation par le SLUC Nancy est imminente.",
+      "author": {
+        "handle": "theoquintard.bsky.social",
+        "display_name": "Théo Quintard",
+        "url": "https://bsky.app/profile/theoquintard.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mj6biylh6csvzgjz75dwtx3t/bafkreiacwzdp3v6ij6ze4rjsm53chlvibmavooxta2kwbemdtyeh4rco2i"
+      },
+      "body_excerpt": "C'est bel et bien signé ! L'officialisation par le SLUC Nancy est imminente.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Théo Quintard",
+        "handle": "theoquintard.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mj6biylh6csvzgjz75dwtx3t/bafkreiacwzdp3v6ij6ze4rjsm53chlvibmavooxta2kwbemdtyeh4rco2i",
+        "text": "🚨INFO #BetclicÉLITE. En quête d’un renfort, le SLUC Nancy devrait s’attacher les services du meneur américain Lester Medford (33 ans). Il évoluait cette saison à l’Hapoël Holon, où il tournait à 16,8 points en cinq matchs de Basketball Champions League.",
+        "url": "https://bsky.app/profile/theoquintard.bsky.social/post/3n4nhktkv422f",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "BetclicÉLITE"
+              }
+            ],
+            "index": {
+              "byteEnd": 23,
+              "byteStart": 9
+            }
+          }
+        ]
+      }
     }
   ]
 }
