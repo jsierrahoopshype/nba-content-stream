@@ -1,9 +1,61 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-24T14:22:45Z",
+  "generated_at": "2026-12-24T14:38:48Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Azgw663lwxmujmen5k4jmjair%2Fapp.bsky.feed.post%2F3n5gcjoc7yc2r",
+      "source": "bluesky",
+      "published_at": "2026-12-24T14:35:42Z",
+      "title": "there’s a list of broadcast “do’s and don’ts” from the lakers’ tv deal in @baxterholmes.bsky.social’s latest piece. ",
+      "url": "https://bsky.app/profile/danfavale.bsky.social/post/3n5gcjoc7yc2r",
+      "author": "dan favale",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreibw4l6q2qpgtmg4gobkgxtzasjw2amybrxuiyl56cbllm673d75ga",
+      "body_excerpt": "there’s a list of broadcast “do’s and don’ts” from the lakers’ tv deal in @baxterholmes.bsky.social’s latest piece. \n\none of them is “don’t clutter/over burden the show with advertising spots or mentions. we are a premium product, not NASCAR” lmao \n\nwww.espn.com/nba/story/_/...",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreibw4l6q2qpgtmg4gobkgxtzasjw2amybrxuiyl56cbllm673d75ga",
+            "alt": "The guidelines also say to highlight celebrities but not \"at the expense of the game,\" and to focus on players' good works and hobbies rather than \"the 'bling,' number of cars, size of homes, entourage.\" Broadcasts should be \"fun and enjoyable\" without trying to be \"funny/comedic.\"\n\nThe list of don'ts includes engaging in \"rumor or gossip,\" showing \"endless replays of fights or dirty fouls\" and being \"political\" or \"religious.\" Broadcasts are also told not to report on what happens on the team plane or bus, or at the hotel or airport. \"These places are 'off the record,'\" the guidelines say. \"Being 'back stage' is a privilege, not a right.\""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:2ziyda63igh4dq5bjle5tzgy"
+            }
+          ],
+          "index": {
+            "byteEnd": 111,
+            "byteStart": 86
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
+            }
+          ],
+          "index": {
+            "byteEnd": 298,
+            "byteStart": 270
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "yt-MlerEyI_ztE",
       "source": "youtube",
@@ -20634,23 +20686,6 @@
       ],
       "teams": [
         "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "gn-909ca1fdb92cf962",
-      "source": "google-news",
-      "published_at": "2026-12-10T01:27:36Z",
-      "title": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajFVVXJ5NU5qS0RTLTl6Q2RvSjIyWEs5MjU0UlFBREU2b0tZNWkwZU5fZ0I3SEU4dmpuZTk5a180Y0hoRnVsVk02Y21BVGJpVjJ6ZTgtOEZDZWpCeFRqMTB1N1dtNWhOeVlCS3NoR2V4cGFueElwby1oNVlaRjJEZ0tXb2RGdnY5RjJHRE1tZU5OTmg1QS1Oc050Yw?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Lakers rule out Luka Doncic vs. Jazz due to calf contusion ESPN Luka Doncic Will Miss Lakers Game vs. Jazz, Return Eyed for Monday Yahoo Sports Why the Timing of Luka Doncic’s Absence Matters for Lakers Sports Illustrated",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "utah-jazz"
       ]
     }
   ]
