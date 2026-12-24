@@ -1,7 +1,7 @@
 {
   "slug": "denver-nuggets",
   "name": "Denver Nuggets",
-  "generated_at": "2026-12-24T11:22:47Z",
+  "generated_at": "2026-12-24T11:38:33Z",
   "count": 1000,
   "items": [
     {
@@ -47,6 +47,23 @@
       "body_excerpt": "DEN 132, LAL 110: Collin Sexton Postgame Media Availability NBA.com",
       "players": [
         "collin-sexton"
+      ],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-f4bd6de2934e3a8a",
+      "source": "google-news",
+      "published_at": "2026-12-24T08:04:33Z",
+      "title": "DEN 132, LAL 110: Ziaire Williams Postgame Media Availability",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzQ3V2preVI0RG00cXB0amdqTFhvcHRYSlpQMHFoNXdUWnNDTzdRVXFuZEpaSEp3XzFfMk9fMHp6RElaREtVRG9pc0RRV1ZxX3pSQnFRVzJNa3NRY01qM3VtNnZtcWhvZkJyZmQtS0h4UmM2WGpTZkNINGVqdWRFUWI5TXR4RGMwMk5JeU9kOUxCWGlJeEE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "DEN 132, LAL 110: Ziaire Williams Postgame Media Availability NBA.com",
+      "players": [
+        "ziaire-williams"
       ],
       "teams": [
         "denver-nuggets",
@@ -20272,37 +20289,6 @@
         ]
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5goy74ed3awtl5fyowo3xtjn/bafkreidtph3ji6eplt23nuv23knc64yq3phk2gwtsacc3ll6ucxo7p33ni",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n34c6i3ars2t",
-      "source": "bluesky",
-      "published_at": "2026-11-25T04:12:26Z",
-      "title": "Mavs surge to a 58-39 halftime lead over the Nuggets!",
-      "url": "https://bsky.app/profile/nba.com/post/3n34c6i3ars2t",
-      "author": "NBA",
-      "thumbnail": null,
-      "body_excerpt": "Mavs surge to a 58-39 halftime lead over the Nuggets!\n\nCaleb Martin racked up five steals in the first half.\n\nP.J. Washington: 14 PTS, 3 REB\nCooper Flagg: 11 PTS, 4 REB, 7 AST\n\n📺 2nd half LIVE on NBC & Peacock: www.nba.com/how-to-watch...",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "denver-nuggets"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreig6xtmygtnua747egtxge2xijxztvqilapwgqfydjw4ud3vy4aqeq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600054?partnerRef=NBA&platform=Bluesky&surface=Post"
-            }
-          ],
-          "index": {
-            "byteEnd": 241,
-            "byteStart": 214
-          }
-        }
-      ],
       "enriched": true
     }
   ]
