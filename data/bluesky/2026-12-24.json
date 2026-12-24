@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T12:14:41Z",
+  "generated_at": "2026-12-24T12:29:02Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29783,6 +29783,66 @@
       ],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreigpm4sscdrrkjn4jd73bcp4pozddesac4o2cjbxgabe32swyfptai"
+    },
+    {
+      "id": "bs-did%3Aplc%3Asa73fbx3vxzh2fw5pu5wmief%2Fapp.bsky.feed.post%2F3n5g2pbstnu27",
+      "source": "bluesky",
+      "published_at": "2026-12-24T12:12:47Z",
+      "ingested_at": "2026-12-24T12:28:04Z",
+      "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2pbstnu27",
+      "title": "Read @mcten's new piece on ESPN featuring Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history: https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+      "author": {
+        "handle": "shamsbot.bsky.social",
+        "display_name": "Shams Charania Tweets",
+        "url": "https://bsky.app/profile/shamsbot.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreia3wn6jntgttuf3wogeyx32epvpdupys5t3qul6sdj62q2tfw2pni"
+      },
+      "body_excerpt": "Read @mcten's new piece on ESPN featuring Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history: https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 0
+      },
+      "players": [
+        "donte-divincenzo"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba"
+            }
+          ],
+          "index": {
+            "byteEnd": 215,
+            "byteStart": 118
+          }
+        }
+      ],
+      "is_quote_post": true,
+      "quote": {
+        "author": "Shams Charania Tweets",
+        "handle": "shamsbot.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreia3wn6jntgttuf3wogeyx32epvpdupys5t3qul6sdj62q2tfw2pni",
+        "text": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut Friday on Christmas Day against the Oklahoma City Thunder eight months to the day he tore his Achilles tendon, sources tell me and @mcten.",
+        "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2g4cfgf2g",
+        "media": {
+          "type": "image",
+          "images": [
+            {
+              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreigpm4sscdrrkjn4jd73bcp4pozddesac4o2cjbxgabe32swyfptai",
+              "alt": ""
+            }
+          ]
+        }
+      }
     }
   ]
 }
