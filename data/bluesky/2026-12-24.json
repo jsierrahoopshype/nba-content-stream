@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T19:09:07Z",
+  "generated_at": "2026-12-24T19:21:08Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -33138,6 +33138,94 @@
           "index": {
             "byteEnd": 99,
             "byteStart": 67
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A3iu4lqha2u6ucmxmtds2j4sf%2Fapp.bsky.feed.post%2F3n5gs3k2j3c2i",
+      "source": "bluesky",
+      "published_at": "2026-12-24T19:14:08Z",
+      "ingested_at": "2026-12-24T19:19:41Z",
+      "url": "https://bsky.app/profile/justinquinnn.bsky.social/post/3n5gs3k2j3c2i",
+      "title": "www.youtube.com/watch?v=edbN...",
+      "author": {
+        "handle": "justinquinnn.bsky.social",
+        "display_name": "Dr. Justin Quinn",
+        "url": "https://bsky.app/profile/justinquinnn.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreifvdphgklvtbok2urcycmf6kyetk6e66weozkpxx6oob4lrivbhke"
+      },
+      "body_excerpt": "www.youtube.com/watch?v=edbN...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.youtube.com/watch?v=edbNwWRZmD4",
+        "title": "Where Tatum is in MVP race, Celtics-Heat on Christmas, and what we want to see in 2027",
+        "description": "YouTube video by Havlicek Stole the Pod NBA basketball podcast",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreiapnzaktm7zkkxvn44vv4gfrviisd246tlr3chpe372ubeaawzo2i"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreiapnzaktm7zkkxvn44vv4gfrviisd246tlr3chpe372ubeaawzo2i",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=edbNwWRZmD4"
+            }
+          ],
+          "index": {
+            "byteEnd": 31,
+            "byteStart": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ayjwml7sdsf4dn6efgmu5okhj%2Fapp.bsky.feed.post%2F3n5gs4vp2js2v",
+      "source": "bluesky",
+      "published_at": "2026-12-24T19:14:54Z",
+      "ingested_at": "2026-12-24T19:19:41Z",
+      "url": "https://bsky.app/profile/havlicekstoleit.bsky.social/post/3n5gs4vp2js2v",
+      "title": "www.youtube.com/watch?v=edbN...",
+      "author": {
+        "handle": "havlicekstoleit.bsky.social",
+        "display_name": "Havlicek Stole the Pod",
+        "url": "https://bsky.app/profile/havlicekstoleit.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yjwml7sdsf4dn6efgmu5okhj/bafkreicmh7hfuoupiaj3gfii6tdhglevd5kup3r6kl4oaryxhze3l5i3ha"
+      },
+      "body_excerpt": "www.youtube.com/watch?v=edbN...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.youtube.com/watch?v=edbNwWRZmD4",
+        "title": "Where Tatum is in MVP race, Celtics-Heat on Christmas, and what we want to see in 2027",
+        "description": "YouTube video by Havlicek Stole the Pod NBA basketball podcast",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yjwml7sdsf4dn6efgmu5okhj/bafkreihfyq22oxdqyipdur4hdjzwcpazm2xteym2koqaz2bqx2gzzdu3ci"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yjwml7sdsf4dn6efgmu5okhj/bafkreihfyq22oxdqyipdur4hdjzwcpazm2xteym2koqaz2bqx2gzzdu3ci",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=edbNwWRZmD4"
+            }
+          ],
+          "index": {
+            "byteEnd": 31,
+            "byteStart": 0
           }
         }
       ]
