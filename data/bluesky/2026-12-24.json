@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T11:51:25Z",
+  "generated_at": "2026-12-24T12:14:41Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29695,6 +29695,94 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5fzh2stzc23",
+      "source": "bluesky",
+      "published_at": "2026-12-24T11:53:11Z",
+      "ingested_at": "2026-12-24T12:13:41Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5fzh2stzc23",
+      "title": "Rudy Gobert went just 5-18 from the free-throw line in the Minnesota Timberwolves' 104-96 win over the Milwaukee Bucks, setting a franchise record for most free throws missed in a game.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Rudy Gobert went just 5-18 from the free-throw line in the Minnesota Timberwolves' 104-96 win over the Milwaukee Bucks, setting a franchise record for most free throws missed in a game.\n\nThe previous mark of 9 misses was also held by Rudy Gobert (2 times, most recently Nov 6, 2023).\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigjqrsfzpdusq6o6tgtz5aatsp3rxuinpj5atpqu75mgug4rcomve",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 1
+      },
+      "players": [
+        "rudy-gobert"
+      ],
+      "teams": [
+        "milwaukee-bucks",
+        "minnesota-timberwolves"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigjqrsfzpdusq6o6tgtz5aatsp3rxuinpj5atpqu75mgug4rcomve",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 289,
+            "byteStart": 285
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Asa73fbx3vxzh2fw5pu5wmief%2Fapp.bsky.feed.post%2F3n5g2g4cfgf2g",
+      "source": "bluesky",
+      "published_at": "2026-12-24T12:08:56Z",
+      "ingested_at": "2026-12-24T12:13:41Z",
+      "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2g4cfgf2g",
+      "title": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut Friday on Christmas Day against the Oklahoma City Thunder eight months to the day he tore his Achilles tendon, sources tell me and @mcten.",
+      "author": {
+        "handle": "shamsbot.bsky.social",
+        "display_name": "Shams Charania Tweets",
+        "url": "https://bsky.app/profile/shamsbot.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreia3wn6jntgttuf3wogeyx32epvpdupys5t3qul6sdj62q2tfw2pni"
+      },
+      "body_excerpt": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut Friday on Christmas Day against the Oklahoma City Thunder eight months to the day he tore his Achilles tendon, sources tell me and @mcten.",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreigpm4sscdrrkjn4jd73bcp4pozddesac4o2cjbxgabe32swyfptai",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 7,
+        "reposts": 2
+      },
+      "players": [
+        "donte-divincenzo"
+      ],
+      "teams": [
+        "minnesota-timberwolves",
+        "oklahoma-city-thunder"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreigpm4sscdrrkjn4jd73bcp4pozddesac4o2cjbxgabe32swyfptai"
     }
   ]
 }
