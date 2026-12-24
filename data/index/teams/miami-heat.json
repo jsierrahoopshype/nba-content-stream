@@ -1,7 +1,7 @@
 {
   "slug": "miami-heat",
   "name": "Miami Heat",
-  "generated_at": "2026-12-24T04:25:21Z",
+  "generated_at": "2026-12-24T04:38:45Z",
   "count": 1000,
   "items": [
     {
@@ -804,6 +804,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-5e2afec641682382",
+      "source": "google-news",
+      "published_at": "2026-12-23T18:18:35Z",
+      "title": "Bulls vs. Heat Injury Report: 4 Players Ruled Out",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFJfcFNwNXNJYklGc3VqWTRtTU1zeFpERlBsQkJNc0JsaExDclB1UHl0RzhZMVotT20xclJuSVlLNzE4eV9vakwzdEdEcHZwM2lZdDc5SGFSZGhuZXg3TDlOcmRNdjRSQVN2eUhVam9rdm9vQTZLVndpX29JandNcW5CUDQzczA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Bulls vs. Heat Injury Report: 4 Players Ruled Out Yahoo Sports",
+      "players": [],
+      "teams": [
+        "chicago-bulls",
+        "miami-heat"
+      ]
     },
     {
       "id": "gn-5696bc4d0019b556",
@@ -19891,47 +19906,6 @@
         "miami-heat",
         "philadelphia-76ers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Akq5obb3xiadd6jum34eeif4u%2Fapp.bsky.feed.post%2F3n33d45hmzc2b",
-      "source": "bluesky",
-      "published_at": "2026-11-24T18:56:22Z",
-      "title": "Giannis expected to return, setting up Heat NBA Cup showdown vs. LeBron, 76ers. www.sun-sentinel.com/2026/11/24/g... Plenty at play on Wednesday night in Philadelphia.",
-      "url": "https://bsky.app/profile/irawinderman.bsky.social/post/3n33d45hmzc2b",
-      "author": "Ira Winderman",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kq5obb3xiadd6jum34eeif4u/bafkreiefuyptx7y7gazxxon7scghyswor4x4ogac5m7dhwd6aayoacusce",
-      "body_excerpt": "Giannis expected to return, setting up Heat NBA Cup showdown vs. LeBron, 76ers. www.sun-sentinel.com/2026/11/24/g... Plenty at play on Wednesday night in Philadelphia.",
-      "players": [
-        "giannis-antetokounmpo",
-        "lebron-james"
-      ],
-      "teams": [
-        "miami-heat",
-        "philadelphia-76ers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.sun-sentinel.com/2026/11/24/giannis-expected-to-return-setting-up-heat-nba-cup-showdown-vs-lebron-76ers/",
-        "title": "Giannis expected to return, setting up Heat NBA Cup showdown vs. LeBron, 76ers",
-        "description": "All indications are that Giannis Antetokounmpo’s injury absence will remain a one-game absence, with the Heat forward indicating a Wednesday night return against the Philadelphia 76ers.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kq5obb3xiadd6jum34eeif4u/bafkreiefuyptx7y7gazxxon7scghyswor4x4ogac5m7dhwd6aayoacusce"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kq5obb3xiadd6jum34eeif4u/bafkreidk3gnax4picokf3v25t7injina2ohe52rizsmnfjtx2yrgda5cda",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.sun-sentinel.com/2026/11/24/giannis-expected-to-return-setting-up-heat-nba-cup-showdown-vs-lebron-76ers/"
-            }
-          ],
-          "index": {
-            "byteEnd": 116,
-            "byteStart": 80
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
