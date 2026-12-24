@@ -1,9 +1,71 @@
 {
   "slug": "golden-state-warriors",
   "name": "Golden State Warriors",
-  "generated_at": "2026-12-24T06:53:50Z",
+  "generated_at": "2026-12-24T07:14:05Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5fjjhsg6k2s",
+      "source": "bluesky",
+      "published_at": "2026-12-24T07:08:12Z",
+      "title": "@grantliffmann.bsky.social and @montepoole.bsky.social break down the Warriors' tough road loss to the Clippers.",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5fjjhsg6k2s",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+      "body_excerpt": "@grantliffmann.bsky.social and @montepoole.bsky.social break down the Warriors' tough road loss to the Clippers.\n\nWATCH HERE: shorturl.at/deHUk",
+      "players": [],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-clippers"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv/bafkreihxrpak26n7admlc7ywnbctjgbsspumjdgxu5xuni5jeibaqiscr4/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:jz4hdvavdnyqy3vwwiff5o4p"
+            }
+          ],
+          "index": {
+            "byteEnd": 26,
+            "byteStart": 0
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:nrzonytvdybfyy7t7b3jr6le"
+            }
+          ],
+          "index": {
+            "byteEnd": 54,
+            "byteStart": 31
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://shorturl.at/deHUk"
+            }
+          ],
+          "index": {
+            "byteEnd": 143,
+            "byteStart": 126
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-e68572cb9d2f50a9",
       "source": "google-news",
@@ -18599,22 +18661,6 @@
       "teams": [
         "golden-state-warriors",
         "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "gn-dd0b2eadb70f58c2",
-      "source": "google-news",
-      "published_at": "2026-11-30T16:32:04Z",
-      "title": "Stephen Curry IDs target date for Warriors return from oblique injury",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGJlZTA2aUI0bmV0MVVwR19PQVFMVmhnTnFYWmNvVHBvcXlxdUJvRHBBVmtMaW1yV2lYMGJhSnQtYUQ1UTVqNlYtSWxNQlBTS3ZWNlU2NGl4TXBfekpQMUgwR3FrZHVKLUhmeHZTVXc3blB1NF8wbUQ0c0syQmM4TFVEdjNjSW1vSXc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Stephen Curry IDs target date for Warriors return from oblique injury Yahoo Sports",
-      "players": [
-        "stephen-curry"
-      ],
-      "teams": [
-        "golden-state-warriors"
       ]
     }
   ]
