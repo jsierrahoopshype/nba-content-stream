@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-24T07:14:05Z",
+  "generated_at": "2026-12-24T07:23:08Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5fk77amx22i",
+      "source": "bluesky",
+      "published_at": "2026-12-24T07:20:21Z",
+      "title": "The win notes",
+      "url": "https://bsky.app/profile/nuggets.bsky.social/post/3n5fk77amx22i",
+      "author": "Denver Nuggets",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreiemiytufynrzc7ordu2j5nt42yfkj5dcm577x5uxejc2ehzxasdzy",
+      "body_excerpt": "The win notes\n\nRecap: nuggets.media/12-23LALR\n\n#DigDeep",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreiemiytufynrzc7ordu2j5nt42yfkj5dcm577x5uxejc2ehzxasdzy",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreihyzz7kcuxdc6cwsqul3bsokixgqr6eeissipm6hrotsaaoteqpyq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://nuggets.media/12-23LALR"
+            }
+          ],
+          "index": {
+            "byteEnd": 45,
+            "byteStart": 22
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "DigDeep"
+            }
+          ],
+          "index": {
+            "byteEnd": 55,
+            "byteStart": 47
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5fjjhsg6k2s",
       "source": "bluesky",
@@ -111,6 +160,21 @@
       ]
     },
     {
+      "id": "gn-6f93c55c327ef669",
+      "source": "google-news",
+      "published_at": "2026-12-24T07:02:00Z",
+      "title": "Warriors host the Nuggets in Christmas day action",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUw5dDMteHhHTUJFbkJhOW16d0ZqYWNqV1pWR0pNNjRGellVekVrS2hNVkhmcFJMbUV1SUdyeU96d2NCWlZ1ckM1T1VpSmp3WjQ3cFozSmFaNFgtWFphSXQ0X0NuZUNqU3hlVVpxbG5UdHlZUEltOWJXTVdQNDJ4VXVGOHdYM01JRlNScnJpZ2s5dy1xZlpr?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Warriors host the Nuggets in Christmas day action Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5fj2csy4c2u",
       "source": "bluesky",
       "published_at": "2026-12-24T06:59:43Z",
@@ -155,6 +219,22 @@
         }
       },
       "enriched": true
+    },
+    {
+      "id": "gn-2753e4187cfdb289",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:59:38Z",
+      "title": "Postgame Warriors Talk: Brandin Podziemski ‑ 12/23/2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkhLd2EwdVRaMzF6ZVdWamZFVGRHbWdlYUhybUVQTUZXU1BRVG5aOEZudDJQam9qQjg3R3J5enZJS2x4dlJpVnQ2N0xRaExSNEFwVklyb096Q1ZkNWpkN0JrVWt3VDVpOWYxcDNHajQ2LXVHeHZHZnY3Z0pTSjZFRUZwZmdIZXVzU2Y3aW9xdzVfQQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Postgame Warriors Talk: Brandin Podziemski ‑ 12/23/2026 NBA.com",
+      "players": [
+        "brandin-podziemski"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
     },
     {
       "id": "gn-d8c017a5c051f8a2",
@@ -302,6 +382,53 @@
       "teams": [
         "golden-state-warriors",
         "los-angeles-clippers"
+      ]
+    },
+    {
+      "id": "gn-bee8ac3ebaa22e99",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:48:00Z",
+      "title": "Cavs Top Wizards behind James Harden's Big Night",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVcxTHlad2dNOG5HWkhLV3AtUkF3bnFLeGdSZEJsRkc0RUxfc29HT2Jjbm1HVVBxZTlrYVhLdmlPTUh5M3NQUjdtekRUVUUwYW9HOFVzdWx1TkE3WHo4U3ZlQ1h2WjQ5LWpsMFF3cTNHaWRjV2Q0T29iYWdsS2V6TV9VMDBnWVFUUGc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cavs Top Wizards behind James Harden's Big Night Yahoo Sports",
+      "players": [
+        "james-harden"
+      ],
+      "teams": [
+        "cleveland-cavaliers",
+        "washington-wizards"
+      ]
+    },
+    {
+      "id": "gn-d1fef45ef14e70bb",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:43:33Z",
+      "title": "DEN vs. LAL Highlights",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1ZPVnJIMXNSQmM1dG1rUllDOXRDODJiQzI2emJMLWdjWWJaa0RvZUtDMXY2bEF0RUxuZWlVRUtwZ285allYeGZPWDljRXBReDhtTHJRenpwU3pMeDhuLVM0TnAtZ0xkQy1ZdWdrYXlzbHhkaHJtRWFydVEtMEpzM1lPZTFVNmh5NUFkTUx6WGc2Rmc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "DEN vs. LAL Highlights NBA.com",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-662ede3f8a2cc741",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:42:48Z",
+      "title": "Denver Nuggets 132 - Los Angeles Lakers 110: Final score, results, recap, box score, stats",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0taGdXV01FNDh4MHF1VEE5UGNRSWl5RFc3NHJTSk10cWllY0JHNGRyb2pTQkl4QUx1cHhtUURyRUpoUjF3a1pBOUtOck9aY01wblp3SGRDdlJEcEZ0cWVILW43OWxJYzdVY0MwWndjb1FYQXNZd0ZoUjdxUWMtaEU?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Denver Nuggets 132 - Los Angeles Lakers 110: Final score, results, recap, box score, stats Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
       ]
     },
     {
@@ -543,6 +670,20 @@
       ]
     },
     {
+      "id": "gn-6999be706fdfb17f",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:37:00Z",
+      "title": "Lu Dort’s humble reaction to 27-point explosion in dominant Pistons win",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3NNLXpyT0tKNUY4QVdWMUVTN2pYbHpiaGF0d1lUMjFFVGQ4OENZb0RVWTlzWGNoM1lZdzVoVjBRck51ck5JbUNlZkkxWFBsSmlDREVEWjRxbHFVRlRiTjRrRkpBclpwcngwUy1kN200Vm45ZWRRRFFmMEFiQktCUEhYYlR3QQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Lu Dort’s humble reaction to 27-point explosion in dominant Pistons win Yahoo Sports",
+      "players": [],
+      "teams": [
+        "detroit-pistons"
+      ]
+    },
+    {
       "id": "gn-ebc2b62e3f8b6059",
       "source": "google-news",
       "published_at": "2026-12-24T06:36:00Z",
@@ -648,6 +789,21 @@
       ]
     },
     {
+      "id": "gn-a9cd856304a635a9",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:25:59Z",
+      "title": "3 Eye-Catching Numbers from the Pistons Blowout Loss to the Hawks",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVmNXajBRQjRPZV95RzVmMHBsR2ROVG5ZV0JHbW5yZW14NFF2ZEk5VmFVa1JFM0l5SGpvQmo3UF85M2RmcEZIWFN2OVpCa1BvME1JejZvOGNZaS1LLVRIZ284QllUbWpqWWFUUUJwb2tPWFRjV01ienBvNk1fN2JjZk9zSHlDSWxlZFpkdE9YeHFac0JWZkt0RGdKcjYzRjBMdXg5WTdKLXBKRVkxbXRoa0hzUm0?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "3 Eye-Catching Numbers from the Pistons Blowout Loss to the Hawks Sports Illustrated",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "detroit-pistons"
+      ]
+    },
+    {
       "id": "gn-d3036b2782231321",
       "source": "google-news",
       "published_at": "2026-12-24T06:25:29Z",
@@ -661,6 +817,24 @@
         "golden-state-warriors",
         "los-angeles-clippers"
       ]
+    },
+    {
+      "id": "yt-4Tzk2vGSIz8",
+      "source": "youtube",
+      "published_at": "2026-12-24T06:24:46Z",
+      "title": "Three takeaways from the Lakers’ loss to the Nuggets",
+      "url": "https://www.youtube.com/watch?v=4Tzk2vGSIz8",
+      "author": "Jovan Buha",
+      "thumbnail": "https://i.ytimg.com/vi/4Tzk2vGSIz8/maxresdefault.jpg",
+      "body_excerpt": null,
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "video"
+      }
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5fh3bdgtk2s",
@@ -1032,6 +1206,23 @@
       ]
     },
     {
+      "id": "gn-e33bb23ed2cfdbdf",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:13:41Z",
+      "title": "What we learned as injured Steph Curry starts slow in Warriors' loss to Clippers",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnRMZjJVSlVpb215S2swUlVSV2EyR2pTN0ZYYkJUT2ZiUU5FeFlYQkVqcFBlZ0hxMTFnOGc3cWQ2eU82SUp2bExtcHBxV21aLU1VRkctRi1sNVROcUxEQXNGdVg4UW96Wlctd01XQlBMUHBDa0o0YjB1UlZLWW9JQ1l1TlRlODZHdkpHYk5GN1lmSzhNcTFZYWlHYmZJd29KenBYZFpNUnJrZHdWcElwbXlzQdIBuwFBVV95cUxPeGpWRGNMNWZjT0pKU1dpTnB1NldQNkVpdXUtcHk2QW9uUi1IMnpRemJqRXBUR1lQZGpuSVo5NVBBUnYyemMxUTdleGhvWURJMmZyRm5GS2R5QWtwOXhxcFlFTmJCSGxDWi11aXpZRjFCc0Nxd1UyT0taS3dTNVM5V3ZZN2J5SkxhN2paeENrX1FBdUZBSUpCc3FmeWtxNFpheVRlZl9UWUM2YzdDZTlDLXN3VTcxb0llQUV3?oc=5",
+      "author": "NBC Sports Bay Area & California",
+      "thumbnail": null,
+      "body_excerpt": "What we learned as injured Steph Curry starts slow in Warriors' loss to Clippers NBC Sports Bay Area & California",
+      "players": [
+        "stephen-curry"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-clippers"
+      ]
+    },
+    {
       "id": "gn-bf89543dcc8a0fe5",
       "source": "google-news",
       "published_at": "2026-12-24T06:12:00Z",
@@ -1242,6 +1433,21 @@
       ]
     },
     {
+      "id": "gn-1d8cf065926ea33d",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:05:00Z",
+      "title": "Curry Records Double-Double in Warriors' Loss to the Clippers",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Q09PcUM4SzRreE40T09zNjMwZUR0bEdXaUtUYWZvLWVhZGRJSnlSQUdkVHA5T0s1ZlhWSFlrcm11d3FLNno2Y2x6UGZRaER5aTFtaDNVWURDN2Y2WldHSG9lQjN3REk?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Curry Records Double-Double in Warriors' Loss to the Clippers NBA.com",
+      "players": [],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-clippers"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5ffxxucr22u",
       "source": "bluesky",
       "published_at": "2026-12-24T06:04:44Z",
@@ -1397,6 +1603,21 @@
       "players": [],
       "teams": [
         "brooklyn-nets"
+      ]
+    },
+    {
+      "id": "gn-81f289e19f6ad55a",
+      "source": "google-news",
+      "published_at": "2026-12-24T06:00:00Z",
+      "title": "‘Who Does Cam Johnson Think He Is?’ ‘Luka (Dončić) Such a Faker’ — Fans Divided After Bump Sparks Heated Exchange in Nuggets-Lakers Clash",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVdJdUg0SE5oUkUtVTNJV3FnVWhodzNmc21XeWZSS1lLYXdRNmpwMTlwQWFRUVJJckJYbUNNRDhUYVNVaW5xV1U5TnNQbWl3YzNiOGpLUVdSQWM4VGdqRUVYNDMwZERSWTl0TEJQSDJvOGViRHV5RC1OQ01IUVBnSmxRWFVDaEE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "‘Who Does Cam Johnson Think He Is?’ ‘Luka (Dončić) Such a Faker’ — Fans Divided After Bump Sparks Heated Exchange in Nuggets-Lakers Clash Yahoo Sports",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "los-angeles-lakers"
       ]
     },
     {
@@ -1641,6 +1862,20 @@
       ]
     },
     {
+      "id": "gn-c31fac4cbb0763ef",
+      "source": "google-news",
+      "published_at": "2026-12-24T05:49:25Z",
+      "title": "Max Christie drills the trey, 12/23/2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZzI3NjRnZEEyZzVGVDRuLWRnQnI1S1A0N3lUbFhScHk1djlwUXV6UFlUNVRuV1BaenJOYlZsdTlteWpyLTFDLWMxQUYwSG1QRnFDX09Kc2kwNHJ0ajhqd0ZjZzR1ZXpxSWhOOThKSGZzNDg2YWNkXzk4OWZrblJwVVVYUWlCdw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Max Christie drills the trey, 12/23/2026 Yahoo Sports",
+      "players": [
+        "max-christie"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-776d6689e02dedc2",
       "source": "google-news",
       "published_at": "2026-12-24T05:49:14Z",
@@ -1649,6 +1884,23 @@
       "author": "Sports Illustrated",
       "thumbnail": null,
       "body_excerpt": "Winner and Losers as Cooper Flagg Sets Two Career Highs, Mavericks Beat Kings Sports Illustrated",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "sacramento-kings"
+      ]
+    },
+    {
+      "id": "gn-048d038d02c63644",
+      "source": "google-news",
+      "published_at": "2026-12-24T05:49:14Z",
+      "title": "Winners and Losers as Cooper Flagg Sets Two Career Highs, Mavericks Beat Kings",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjlrVGwxeHlpcVVibkE2MkJXZ250N2pqR2ZkMlhLaWJ6cVlXYkVsZWZLQzJwN2JGU20zY2xoVlZXR3IyWEZLVTRxa19RWVk2OEtVeHRmeEh6LWpJcWt3ZnZiM3VBYUo2ZER1aHZUQkpyZlc0aGFUYW03ZFJlSk55UnlPM3hGSlpCb1pjYVdvRlAzY1VCV1A5a3FCVzNjd0RsRjdqWW9NbzI4RUM0WElVdGk0UWZ1OUM4Nkk1T3ZVelZ4dzRP?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Winners and Losers as Cooper Flagg Sets Two Career Highs, Mavericks Beat Kings Sports Illustrated",
       "players": [
         "cooper-flagg"
       ],
@@ -1684,230 +1936,6 @@
         "emanuel-sharp"
       ],
       "teams": []
-    },
-    {
-      "id": "gn-bf59cace214ac375",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:47:57Z",
-      "title": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbXRtSWhEYWFiNHN2RHRwTUN4cjNkRXhIcE5oU2dLTC1yQW4tVVAzZ0FRMHJwM083dEM0R0Q4MTdLLWd1YXpZd21ETDRxUkdJVkxiaWp1LVhTZEJlZUdhcllOSDE1T2lERC1hY1h3?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights ESPN",
-      "players": [],
-      "teams": [
-        "denver-nuggets",
-        "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "gn-c7c00dd67f70bd7d",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:47:00Z",
-      "title": "JB Bickerstaff has to give Hawks ‘credit’ for playing well vs. Pistons",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3JZbHBHWVRaa0hGbllUeFUtSUQwWWdTcE04b3oxb1FUQ19yUkhGN3JnZ2I0TF9EU3l5d29IWWZDT1FXcFJETExCVjBFTTJfc2dxOTBPNURpX1BsSFNtZkNfamtvT3U4ZW9tWFJYYjN6eUF5Q0Fpd3lGM0lNNmJlOUtka0NuUTBPZFE4ckd2eEU4UQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "JB Bickerstaff has to give Hawks ‘credit’ for playing well vs. Pistons Yahoo Sports",
-      "players": [],
-      "teams": [
-        "atlanta-hawks",
-        "detroit-pistons"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5fevs6ruc2z",
-      "source": "bluesky",
-      "published_at": "2026-12-24T05:45:37Z",
-      "title": "The rare occasions when I check in on X The Everything App are legitimately a portal to an alternate reality at this point.",
-      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5fevs6ruc2z",
-      "author": "Sean Highkin",
-      "thumbnail": null,
-      "body_excerpt": "The rare occasions when I check in on X The Everything App are legitimately a portal to an alternate reality at this point.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
-      "enriched": true
-    },
-    {
-      "id": "gn-e348897d7e5c089a",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:44:19Z",
-      "title": "Suns' Devin Booker: Scores game-high 26 points in defeat",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcV9jY0VIRTQtejRUS19RYmdVRm82Unpublp2Vmp1RU4yMGNCNEhjMjRFT1lPWENrNDR6bFNoNGxuQ1ZRZFotR1NtRjFhb1FfUUlMb3dndHVQazdmWDlCODRucjdvbUJuOFJMOEkteTl1NzlMYTRuZF96cWtTaVpsdDgwX05BNXF3clNtakpSeHFabTQ5OHVXUElkTWNad2xhajZwUURRSTM?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Suns' Devin Booker: Scores game-high 26 points in defeat CBS Sports",
-      "players": [
-        "devin-booker"
-      ],
-      "teams": [
-        "phoenix-suns"
-      ]
-    },
-    {
-      "id": "gn-da0713a043c7f617",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:41:06Z",
-      "title": "Kyshawn George Thrives, Trae Young Dives: What the Wizards' Box Score Won't Tell You",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTU5ZVZpTnpaaktzV2ZNcTh2cVJZd2ZPdDlGWUY3RWlNYXI2cUtDLVZFUGk0TXZLYUNFWDhuTklaaDNkb2JUMUxOcDZFT0dvWGhPWUlSYnRVNzVVV3g1OXNVMU95ZFZnME1pUjRadjY4ZTRtdVk1dHl4WmFUMUJ6d3JtN1d0N1ZSYXByXzliZ3lwMmlEVmVQV3NYSkFRckNaMmNnd3ZlYzk0NXVYTks3UUM2Smd2MVFmYzdMR185VGx1bnQtaVA0ejh3?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Kyshawn George Thrives, Trae Young Dives: What the Wizards' Box Score Won't Tell You Sports Illustrated",
-      "players": [
-        "kyshawn-george",
-        "trae-young"
-      ],
-      "teams": [
-        "washington-wizards"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5femqjlm22u",
-      "source": "bluesky",
-      "published_at": "2026-12-24T05:40:33Z",
-      "title": "Lakers head coach JJ Redick says he doesn’t have an update on Luka Dončić at this moment.",
-      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5femqjlm22u",
-      "author": "Edwin Garcia",
-      "thumbnail": null,
-      "body_excerpt": "Lakers head coach JJ Redick says he doesn’t have an update on Luka Dončić at this moment.",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "enriched": true
-    },
-    {
-      "id": "gn-4505fcaa1787b74f",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:40:00Z",
-      "title": "Greg Brittenham, longtime Knicks strength and conditioning coach, dies after cancer battle",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUTRxUHdyeEpEeFJQWTVuSVRTMEZsSzFXSEVZZ1lFdUtfY0kxb3BJenQ0QnAzSnRCcUJmcm1vc3ZycjBCVFJ4U3lEWjRlN1JOVlE5a09yTXFEVXNFWTRJVHFHaFpwdVluYTAzbDRFdjAyZHlIeGwwM19NXzYwbjI1QzFjYVg3Z0YyMlJsMi1BODhkc0xhVm5IS3E0aDBzbzZaRmlSM3MxdWFYUQ?oc=5",
-      "author": "New York Post",
-      "thumbnail": null,
-      "body_excerpt": "Greg Brittenham, longtime Knicks strength and conditioning coach, dies after cancer battle New York Post",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Adf2gzsny4y5khzaa5rsfrblr%2Fapp.bsky.feed.post%2F3n5fekecbyf2w",
-      "source": "bluesky",
-      "published_at": "2026-12-24T05:39:13Z",
-      "title": "Merry Christmas Kings fans, the refs got you a whistle. In a tightly called and contested game, the Kings were outshot at the line 38-16. Despite the disparity, the Kings hung around with the Mavs before falling by a final of 117-111. Here are six quick thoughts:",
-      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n5fekecbyf2w",
-      "author": "James Ham",
-      "thumbnail": null,
-      "body_excerpt": "Merry Christmas Kings fans, the refs got you a whistle. In a tightly called and contested game, the Kings were outshot at the line 38-16. Despite the disparity, the Kings hung around with the Mavs before falling by a final of 117-111. Here are six quick thoughts:",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreihd6r3qqcbqfpmfa624obuqiybrfzlz7ckrfc5364am5heocwqjla",
-      "enriched": true
-    },
-    {
-      "id": "gn-6575890728cf28a6",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:38:00Z",
-      "title": "Rockets’ Kevin Durant gives ‘Christmas’ Nike KD 19s to kids after beating 76ers",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY295dGU2R2tPT18zUGJXZGVDT2lWdWxQVFJsQk1hQVpXMkY2THF1dW5PTVphNDUwWWFBRy1BOGVrYzNKWmU3R3VtQVZhT25KbUVwS0s5VUV6a2NYSTV1REpNTFVrRXdCdTFqU1Nxd21xMzNnWV9kWE1TaXZJTG1wZHVsYURDOFBxVmxtVUVEU19nY1c0OE9IbHdGc2dhZEFTY1FJ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Rockets’ Kevin Durant gives ‘Christmas’ Nike KD 19s to kids after beating 76ers Yahoo Sports",
-      "players": [
-        "kevin-durant"
-      ],
-      "teams": [
-        "houston-rockets",
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5fehjifpc2j",
-      "source": "bluesky",
-      "published_at": "2026-12-24T05:37:38Z",
-      "title": "A refreshed Nikola Jokic who has sounded dejected and frustrated multiple times this year says after the Nuggets blowout the Lakers, \"To be honest, I think I could I could play another game. I lost a lot of pounds and I feel really good out there. So if we need, I can play one mo",
-      "url": "https://bsky.app/profile/shapalicious.bsky.social/post/3n5fehjifpc2j",
-      "author": "Jake Shapiro",
-      "thumbnail": null,
-      "body_excerpt": "A refreshed Nikola Jokic who has sounded dejected and frustrated multiple times this year says after the Nuggets blowout the Lakers, \"To be honest, I think I could I could play another game. I lost a lot of pounds and I feel really good out there. So if we need, I can play one more game right now.\"",
-      "players": [
-        "nikola-jokic"
-      ],
-      "teams": [
-        "denver-nuggets",
-        "los-angeles-lakers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
-      "enriched": true
-    },
-    {
-      "id": "gn-2d1cecccfde15c3e",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:37:19Z",
-      "title": "Minnesota Timberwolves 104 - Milwaukee Bucks 96: Final score, results, recap, box score, stats",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTc5bjh0Q3p1V2pldm85aEZFaWNKdERXZ2V3blVabTVNYzFFR2xUalVCVEFUVHRRUU9nUThNd18wdjJ4YVRiOG94VkFSaEE5Q2d5MDVzVVhQbUY0V2E0c2ZnSERrUWs3X1ZLWE1RZXpINERDcnlSNFBqYVZJSWtkTzBSUjNmQQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Minnesota Timberwolves 104 - Milwaukee Bucks 96: Final score, results, recap, box score, stats Yahoo Sports",
-      "players": [],
-      "teams": [
-        "milwaukee-bucks",
-        "minnesota-timberwolves"
-      ]
-    },
-    {
-      "id": "gn-e14377edc16fb1d6",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:36:52Z",
-      "title": "76ers' Dominick Barlow: Passive performance Wednesday",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRngwaTdmcFVlNFFNVHJYdnI4MGdZODBnaXB4OWNPMkNjeVJEUm5VNFJERURHTkNxYkJUNDZzY2M5OXI3bnU0WjNTX3llTi1DQUJLU0lLYy1BY0hTa2luc21PSm5ONGM4d0hjVGVqTU10WW9kSkhzdXdRcVFBN3BJQWZSWUZ5WEdhVVdJWDZPV1JCSkQ1LUh1SFh4UUZHLWRmdUVWWg?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "76ers' Dominick Barlow: Passive performance Wednesday CBS Sports",
-      "players": [
-        "dominick-barlow"
-      ],
-      "teams": [
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5fefbme5c2j",
-      "source": "bluesky",
-      "published_at": "2026-12-24T05:36:22Z",
-      "title": "Nikola Jokic highly complimentary of Jamal Murray postgame, says \"it's really good to have him as my partner in the crime.\"",
-      "url": "https://bsky.app/profile/shapalicious.bsky.social/post/3n5fefbme5c2j",
-      "author": "Jake Shapiro",
-      "thumbnail": null,
-      "body_excerpt": "Nikola Jokic highly complimentary of Jamal Murray postgame, says \"it's really good to have him as my partner in the crime.\"",
-      "players": [
-        "jamal-murray",
-        "nikola-jokic"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
-      "enriched": true
-    },
-    {
-      "id": "gn-bfd94a9b32dcf330",
-      "source": "google-news",
-      "published_at": "2026-12-24T05:36:13Z",
-      "title": "The Indiana Pacers overwhelm Phoenix with a dominant third-quarter surge.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkaWR4R0NweTF3LWZnaDVra2p2dUJUV290cFB3cFFNMHNNZ0JCQmlhQmdldnhBTFgtbkFEX1FLMmN4ZGFjdWx2X3FkRjAzVnhvX3VGVXpHczR5VUhOdFp5cVVwcTI4N1dzVVVDLUdFa0FVN3M?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "The Indiana Pacers overwhelm Phoenix with a dominant third-quarter surge. NBA.com",
-      "players": [],
-      "teams": [
-        "indiana-pacers"
-      ]
     }
   ],
   "recent_slice": true

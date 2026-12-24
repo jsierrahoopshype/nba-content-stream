@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "bluesky",
-  "generated_at": "2026-12-24T07:12:06Z",
+  "generated_at": "2026-12-24T07:21:28Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5cclivty22f",
@@ -29243,6 +29243,66 @@
           "index": {
             "byteEnd": 143,
             "byteStart": 126
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5fk77amx22i",
+      "source": "bluesky",
+      "published_at": "2026-12-24T07:20:21Z",
+      "ingested_at": "2026-12-24T07:20:28Z",
+      "url": "https://bsky.app/profile/nuggets.bsky.social/post/3n5fk77amx22i",
+      "title": "The win notes",
+      "author": {
+        "handle": "nuggets.bsky.social",
+        "display_name": "Denver Nuggets",
+        "url": "https://bsky.app/profile/nuggets.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreihyzz7kcuxdc6cwsqul3bsokixgqr6eeissipm6hrotsaaoteqpyq"
+      },
+      "body_excerpt": "The win notes\n\nRecap: nuggets.media/12-23LALR\n\n#DigDeep",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreiemiytufynrzc7ordu2j5nt42yfkj5dcm577x5uxejc2ehzxasdzy",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "denver-nuggets"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreiemiytufynrzc7ordu2j5nt42yfkj5dcm577x5uxejc2ehzxasdzy",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://nuggets.media/12-23LALR"
+            }
+          ],
+          "index": {
+            "byteEnd": 45,
+            "byteStart": 22
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "DigDeep"
+            }
+          ],
+          "index": {
+            "byteEnd": 55,
+            "byteStart": 47
           }
         }
       ]
