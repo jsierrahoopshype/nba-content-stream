@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "bluesky",
-  "generated_at": "2026-12-25T17:36:34Z",
+  "generated_at": "2026-12-25T17:51:06Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5esyjqyls2h",
@@ -27987,6 +27987,96 @@
           "index": {
             "byteEnd": 39,
             "byteStart": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j5auamo222",
+      "source": "bluesky",
+      "published_at": "2026-12-25T17:39:17Z",
+      "ingested_at": "2026-12-25T17:50:06Z",
+      "url": "https://bsky.app/profile/nba.com/post/3n5j5auamo222",
+      "title": "The Spurs are up 21-18 on the Knicks after the opening quarter!",
+      "author": {
+        "handle": "nba.com",
+        "display_name": "NBA",
+        "url": "https://bsky.app/profile/nba.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreib4dgpvejm3utzfzk6i7j3mbylqjsuoxuft4e44ewggj6j3ma2ldi"
+      },
+      "body_excerpt": "The Spurs are up 21-18 on the Knicks after the opening quarter!\n\nVictor Wembanyama: 10 PTS, 6-6 FT\nDevin Vassell: 8 PTS, 2 REB, 2 3PM\n\n📺 2nd quarter LIVE on ABC and ESPN: www.nba.com/how-to-watch...",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 0
+      },
+      "players": [
+        "devin-vassell",
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "new-york-knicks",
+        "san-antonio-spurs"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600010?partnerRef=NBA&platform=Bluesky&surface=Post"
+            }
+          ],
+          "index": {
+            "byteEnd": 201,
+            "byteStart": 174
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j5coh3cc2b",
+      "source": "bluesky",
+      "published_at": "2026-12-25T17:40:18Z",
+      "ingested_at": "2026-12-25T17:50:06Z",
+      "url": "https://bsky.app/profile/nba.com/post/3n5j5coh3cc2b",
+      "title": "The Spurs are up 21-18 on the Knicks after the opening quarter!",
+      "author": {
+        "handle": "nba.com",
+        "display_name": "NBA",
+        "url": "https://bsky.app/profile/nba.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreib4dgpvejm3utzfzk6i7j3mbylqjsuoxuft4e44ewggj6j3ma2ldi"
+      },
+      "body_excerpt": "The Spurs are up 21-18 on the Knicks after the opening quarter!\n\nVictor Wembanyama: 10 PTS, 6-6 FT\nDevin Vassell: 8 PTS, 2 REB, 2 3PM\n\n📺 2nd quarter LIVE on ABC and ESPN: www.nba.com/how-to-watch...",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 6,
+        "reposts": 1
+      },
+      "players": [
+        "devin-vassell",
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "new-york-knicks",
+        "san-antonio-spurs"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600010?partnerRef=NBA&platform=Bluesky&surface=Post"
+            }
+          ],
+          "index": {
+            "byteEnd": 201,
+            "byteStart": 174
           }
         }
       ]
