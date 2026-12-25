@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "bluesky",
-  "generated_at": "2026-12-25T04:37:32Z",
+  "generated_at": "2026-12-25T04:50:40Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5esyjqyls2h",
@@ -25063,6 +25063,59 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5hrlqcqtk2s",
+      "source": "bluesky",
+      "published_at": "2026-12-25T04:37:57Z",
+      "ingested_at": "2026-12-25T04:49:35Z",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5hrlqcqtk2s",
+      "title": "Some matchup items for 76ers at Los Angeles for Christmas",
+      "author": {
+        "handle": "lawmurraythenu.bsky.social",
+        "display_name": "Law Murray 📘",
+        "url": "https://bsky.app/profile/lawmurraythenu.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi"
+      },
+      "body_excerpt": "Some matchup items for 76ers at Los Angeles for Christmas\n\nIt's the Quentin Grimes #RevengeGame! And yeah, LeBron James is coming back to the downtown arena too. Last season, the 76ers blew double digit leads in both Lakers meetings, including trade deadline night with Luka Dončić leaving early.",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreibh63lk3kpz7cnr3repxjy6qyzrccut6nhbefr7hpvmqwj227n6nu",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "lebron-james",
+        "luka-doncic",
+        "quentin-grimes"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreibh63lk3kpz7cnr3repxjy6qyzrccut6nhbefr7hpvmqwj227n6nu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "RevengeGame"
+            }
+          ],
+          "index": {
+            "byteEnd": 95,
+            "byteStart": 83
+          }
+        }
+      ]
     }
   ]
 }
