@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "bluesky",
-  "generated_at": "2026-12-25T08:50:05Z",
+  "generated_at": "2026-12-25T09:11:39Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5esyjqyls2h",
@@ -25250,6 +25250,54 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Ai732zeq2rkbq2db66afktt5i%2Fapp.bsky.feed.post%2F3n5iaqeq4xc2j",
+      "source": "bluesky",
+      "published_at": "2026-12-25T09:08:59Z",
+      "ingested_at": "2026-12-25T09:10:38Z",
+      "url": "https://bsky.app/profile/hoopshypeofficial.bsky.social/post/3n5iaqeq4xc2j",
+      "title": "Dejounte Murray, Gary Trent Jr. and Trae Young are the latest to fall.",
+      "author": {
+        "handle": "hoopshypeofficial.bsky.social",
+        "display_name": "HoopsHype",
+        "url": "https://bsky.app/profile/hoopshypeofficial.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiab6v53leoxf5wdpoufi23thbm4ufuedfzcgvnindu2g65j7u2xpq"
+      },
+      "body_excerpt": "Dejounte Murray, Gary Trent Jr. and Trae Young are the latest to fall.\n\nhoopsmatic.com/last-nba-pla...",
+      "media": {
+        "type": "link",
+        "uri": "https://hoopsmatic.com/last-nba-player/",
+        "title": "Last NBA Man Standing: Who do you want eliminated?",
+        "description": "Every 12 hours the world votes one NBA player out. Only one will survive.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiaisywnihwgnsi2hc3aeagcpp6ptsi5udxhkjrpk6ynuy6ld6bh44"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "dejounte-murray",
+        "gary-trent-jr",
+        "trae-young"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiaisywnihwgnsi2hc3aeagcpp6ptsi5udxhkjrpk6ynuy6ld6bh44",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://hoopsmatic.com/last-nba-player/"
+            }
+          ],
+          "index": {
+            "byteEnd": 102,
+            "byteStart": 72
+          }
+        }
+      ]
     }
   ]
 }

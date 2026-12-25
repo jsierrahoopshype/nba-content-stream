@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-25T08:52:08Z",
+  "generated_at": "2026-12-25T09:13:13Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ai732zeq2rkbq2db66afktt5i%2Fapp.bsky.feed.post%2F3n5iaqeq4xc2j",
+      "source": "bluesky",
+      "published_at": "2026-12-25T09:08:59Z",
+      "title": "Dejounte Murray, Gary Trent Jr. and Trae Young are the latest to fall.",
+      "url": "https://bsky.app/profile/hoopshypeofficial.bsky.social/post/3n5iaqeq4xc2j",
+      "author": "HoopsHype",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiaisywnihwgnsi2hc3aeagcpp6ptsi5udxhkjrpk6ynuy6ld6bh44",
+      "body_excerpt": "Dejounte Murray, Gary Trent Jr. and Trae Young are the latest to fall.\n\nhoopsmatic.com/last-nba-pla...",
+      "players": [
+        "dejounte-murray",
+        "gary-trent-jr",
+        "trae-young"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://hoopsmatic.com/last-nba-player/",
+        "title": "Last NBA Man Standing: Who do you want eliminated?",
+        "description": "Every 12 hours the world votes one NBA player out. Only one will survive.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiaisywnihwgnsi2hc3aeagcpp6ptsi5udxhkjrpk6ynuy6ld6bh44"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiab6v53leoxf5wdpoufi23thbm4ufuedfzcgvnindu2g65j7u2xpq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://hoopsmatic.com/last-nba-player/"
+            }
+          ],
+          "index": {
+            "byteEnd": 102,
+            "byteStart": 72
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-280b2b0f40028741",
       "source": "google-news",
@@ -1781,20 +1820,6 @@
       ],
       "teams": [
         "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-da5aba87f08baa0d",
-      "source": "google-news",
-      "published_at": "2026-12-25T02:00:27Z",
-      "title": "Every player from California to play for the Golden State Warriors - Pete Verhoeven",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRUptMGJqcGNsaWg1MkZWdjdRdUlVLUcxakEyY2FsY3VsQVREU2FiZG43ek9XM2RobjNCZFhkbGhDelpualBCODB1RUp6NFY1ME1NODE2U1hvRmR6Y1N1Q1RmWnh6eGRIZWEtbE5PcUVqZ2JtMmxpMnBlSnFTdDc3Wjlkcy1JVG5jSXBnZjM0LXJCdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Every player from California to play for the Golden State Warriors - Pete Verhoeven Yahoo Sports",
-      "players": [],
-      "teams": [
-        "golden-state-warriors"
       ]
     }
   ],
