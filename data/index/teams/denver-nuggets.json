@@ -1,9 +1,58 @@
 {
   "slug": "denver-nuggets",
   "name": "Denver Nuggets",
-  "generated_at": "2026-12-25T16:38:18Z",
+  "generated_at": "2026-12-25T16:51:22Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Anlq6uv3pja3zg5y2cjfzl57c%2Fapp.bsky.feed.post%2F3n5j2c2tcvc2v",
+      "source": "bluesky",
+      "published_at": "2026-12-25T16:46:16Z",
+      "title": "Happy holidays, #Nuggets fans!",
+      "url": "https://bsky.app/profile/joelrushnba.bsky.social/post/3n5j2c2tcvc2v",
+      "author": "Joel Rush",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nlq6uv3pja3zg5y2cjfzl57c/bafkreiftjenreg3kxqvhov665xbtjnnzpudyom6q2vrj2vso5dbqvjbucu",
+      "body_excerpt": "Happy holidays, #Nuggets fans!\n\nLet's celebrate with a little nostalgia from when they won their first Championship:\n\nwww.youtube.com/watch?v=E8ZZ...",
+      "players": [],
+      "teams": [
+        "denver-nuggets"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.youtube.com/watch?v=E8ZZNkmt39c",
+        "title": "BEST Moments of the Denver Nuggets Championship Run!",
+        "description": "YouTube video by NBA",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nlq6uv3pja3zg5y2cjfzl57c/bafkreiftjenreg3kxqvhov665xbtjnnzpudyom6q2vrj2vso5dbqvjbucu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nlq6uv3pja3zg5y2cjfzl57c/bafkreidrykxm6nhhpynponrwgdsfp3bdnqkh5yxf7ofqy35i3kzrsn7zwe",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Nuggets"
+            }
+          ],
+          "index": {
+            "byteEnd": 24,
+            "byteStart": 16
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=E8ZZNkmt39c"
+            }
+          ],
+          "index": {
+            "byteEnd": 149,
+            "byteStart": 118
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-8c2c56cc304f03ac",
       "source": "google-news",
@@ -20211,21 +20260,6 @@
       "players": [],
       "teams": [
         "denver-nuggets"
-      ]
-    },
-    {
-      "id": "gn-848a06c5c7beca93",
-      "source": "google-news",
-      "published_at": "2026-11-28T15:13:33Z",
-      "title": "Nuggets Face Harsh NBA Cup Verdict Despite Win vs. Jazz",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOU5sVG91clFQZGR0RHJNX3ZyN0txazUzTmdma1JqblVSbTNUQXJMclMzWGFEOWpaTTVTNGZnOU5vQ19UTUV1QWJzaDh1dGJUdmFXZEpmSEJsREVtWHB4NXFIZy1wTWVMeXdTRmN0TVBuZ1VBZHQ2aWFNd295TzdOMDRtVkFrT1lwOTRKQk04cU5wQjhV?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Nuggets Face Harsh NBA Cup Verdict Despite Win vs. Jazz Sports Illustrated",
-      "players": [],
-      "teams": [
-        "denver-nuggets",
-        "utah-jazz"
       ]
     }
   ]
