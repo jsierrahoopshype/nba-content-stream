@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "bluesky",
-  "generated_at": "2026-12-25T02:37:48Z",
+  "generated_at": "2026-12-25T02:50:26Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5esyjqyls2h",
@@ -24631,6 +24631,50 @@
       "teams": [],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:wmqeyoxhxyod73wcot4sqhe7/bafkreifgony3e3er3aj7ewc4y75vgrvcp3wnchlisito3w3xfejzs4s2fu"
+    },
+    {
+      "id": "bs-did%3Aplc%3Aeltikd6go53huetqxq5hsikx%2Fapp.bsky.feed.post%2F3n5hl3zy3522v",
+      "source": "bluesky",
+      "published_at": "2026-12-25T02:41:48Z",
+      "ingested_at": "2026-12-25T02:49:23Z",
+      "url": "https://bsky.app/profile/norlander.bsky.social/post/3n5hl3zy3522v",
+      "title": "The best song on arguably the best Christmas record. Just thought you'd like to agree on this Christmas Eve.",
+      "author": {
+        "handle": "norlander.bsky.social",
+        "display_name": "Matt Norlander",
+        "url": "https://bsky.app/profile/norlander.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eltikd6go53huetqxq5hsikx/bafkreigseq2zcgxzj5hw6ee4c2ubh6i4ncil6lsmqt7jezkbnvulno7ckm"
+      },
+      "body_excerpt": "The best song on arguably the best Christmas record. Just thought you'd like to agree on this Christmas Eve.\n\nwww.youtube.com/watch?v=VVB1...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.youtube.com/watch?v=VVB18xbRMI4",
+        "title": "Vince Guaraldi Trio - Christmas Is Coming",
+        "description": "YouTube video by VinceGuaraldiVEVO",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:eltikd6go53huetqxq5hsikx/bafkreic7oh5c5buz6hz7eilkpdkchkxrtwdtu72cfijffp532a6d35reje"
+      },
+      "engagement": {
+        "likes": 11,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:eltikd6go53huetqxq5hsikx/bafkreic7oh5c5buz6hz7eilkpdkchkxrtwdtu72cfijffp532a6d35reje",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=VVB18xbRMI4"
+            }
+          ],
+          "index": {
+            "byteEnd": 141,
+            "byteStart": 110
+          }
+        }
+      ]
     }
   ]
 }
