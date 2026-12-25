@@ -1,7 +1,7 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-25T14:53:58Z",
+  "generated_at": "2026-12-25T15:11:14Z",
   "count": 1000,
   "items": [
     {
@@ -46,6 +46,24 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-c2ee3adef20d8a15",
+      "source": "google-news",
+      "published_at": "2026-12-25T14:22:45Z",
+      "title": "Luka Doncic out for Lakers Christmas Day game against 76ers, LeBron",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS250bXJnOXdjb19jUUhTUXpkOFJyUUplZzZsNVQxX25xQTZZbWZNa2dLSXM3a0ZRdWdmeE96eFdsNWZXcUNLdU9HX1ZkNUJIaDQ3dVoxb0hUUXJ4ZDhtSTQyR3MxZmFnT3dMbUVMeGxGYlF2clVRaGxFOTd2OXZoVzNwRi14akdoUlAxSlFR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Luka Doncic out for Lakers Christmas Day game against 76ers, LeBron Yahoo Sports",
+      "players": [
+        "lebron-james",
+        "luka-doncic"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n5irmu5oms2p",
@@ -19893,57 +19911,6 @@
       "teams": [
         "los-angeles-lakers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n4lqimkoqx2f",
-      "source": "bluesky",
-      "published_at": "2026-12-14T01:03:46Z",
-      "title": "#Lakers will be without Luka Doncic for a second straight game tomorrow against New Orleans.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n4lqimkoqx2f",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreih2xaqgk7ybikczbrowpprhatvwxhifmmgxjytctmklm7c3kjp5ni",
-      "body_excerpt": "#Lakers will be without Luka Doncic for a second straight game tomorrow against New Orleans.\nlakersnation.com/lakers-injur...",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/lakers-injury-report-luka-doncic-out-vs-pelicans/",
-        "title": "Update on Luka Doncic for Lakers' game against Pelicans",
-        "description": "The Los Angeles Lakers have listed Luka Doncic (right calf contusion) as out for Monday's game against the New Orleans Pelicans.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreih2xaqgk7ybikczbrowpprhatvwxhifmmgxjytctmklm7c3kjp5ni"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 7,
-            "byteStart": 0
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/lakers-injury-report-luka-doncic-out-vs-pelicans/"
-            }
-          ],
-          "index": {
-            "byteEnd": 125,
-            "byteStart": 93
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
