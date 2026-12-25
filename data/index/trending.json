@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:25:05Z",
+  "generated_at": "2026-12-25T18:38:26Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,96 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A3ptwjyxtszedewmllnzovqtd%2Fapp.bsky.feed.post%2F3n5jagdnz4c2c",
+      "source": "bluesky",
+      "published_at": "2026-12-25T18:36:02Z",
+      "title": "@michaellevin.bsky.social my brother has been disowned.",
+      "url": "https://bsky.app/profile/derekbodner.bsky.social/post/3n5jagdnz4c2c",
+      "author": "Derek Bodner",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3ptwjyxtszedewmllnzovqtd/bafkreieefz55uxmonar5mmfppbp6ho7qwcyp22qaqsuaz77r4r3c36r5bu",
+      "body_excerpt": "@michaellevin.bsky.social my brother has been disowned.",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3ptwjyxtszedewmllnzovqtd/bafkreieefz55uxmonar5mmfppbp6ho7qwcyp22qaqsuaz77r4r3c36r5bu",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3ptwjyxtszedewmllnzovqtd/bafkreihc57t73sapl66se75qvzituvxkv4rpmhsjdjxon5id5h7mzwtvly",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:oxklhlzcrpqd4ret43oclrct"
+            }
+          ],
+          "index": {
+            "byteEnd": 25,
+            "byteStart": 0
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3432
+    },
+    {
+      "id": "bs-did%3Aplc%3Adopbstmnsij5ipmn6sr3fd43%2Fapp.bsky.feed.post%2F3n5jaemqsnc2z",
+      "source": "bluesky",
+      "published_at": "2026-12-25T18:35:05Z",
+      "title": "listen I don’t expect the Knicks to win but Mitch Johnson and the bench players bowing their heads and clapping reassuringly as the Spurs’ lead dwindles into single digits still makes my heart race",
+      "url": "https://bsky.app/profile/sethrosenthal.bsky.social/post/3n5jaemqsnc2z",
+      "author": "Seth Rosenthal",
+      "thumbnail": null,
+      "body_excerpt": "listen I don’t expect the Knicks to win but Mitch Johnson and the bench players bowing their heads and clapping reassuringly as the Spurs’ lead dwindles into single digits still makes my heart race",
+      "players": [],
+      "teams": [
+        "new-york-knicks",
+        "san-antonio-spurs"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
+      "enriched": true,
+      "trending_score": 0.3392
+    },
+    {
+      "id": "gn-82dd5f68617aa7d3",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:21:42Z",
+      "title": "Victor Wembanyama throws it down",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PZmpEbFFSVGxBR25KNmJPcTVoREpKcjdfUmE1OGxfWWhTcTh5enVpNkZUYWxMVHk1RjZOZ2YtcmV6SUllLTdESFZvbkIySlFjLVZEQzg2SXdhZkZwc1hRUUl2MUgwbDdXQURNdmdiWW9TX1FHOGc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Victor Wembanyama throws it down NBA.com",
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "trending_score": 0.3197
+    },
+    {
+      "id": "gn-7b363f588de36dc7",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:20:25Z",
+      "title": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzhoY2J5LTVqSE5HaFliUFc1OW01Q0hEeC1iRFNLZU0zRHItTzl5Rm1WWW5oZUJETVlMSEN2NzFzRUFMMjNMeUxTOE9iNUtEZzVnWVBHWlUtTlhQaXhKazFZZTc4Y2l6eHFpR3F2YmJHc1FMU1c3alpwZll6OWgtRlVKaHgzcGhxNnY0czFSamc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups Yahoo Sports",
+      "players": [
+        "anfernee-simons",
+        "tyrese-maxey"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "trending_score": 0.3153
+    },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5j7jk7lok2s",
       "source": "bluesky",
@@ -23,7 +113,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3319
+      "trending_score": 0.2851
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j7gfrqvs2g",
@@ -49,7 +139,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.3251
+      "trending_score": 0.2798
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j7eo5l3k2g",
@@ -69,7 +159,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.3214
+      "trending_score": 0.2769
     },
     {
       "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n5j7czbfoc2e",
@@ -93,7 +183,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreigsdsi76pwfd4djiiibz7oeluixl4fqpbwx7moknvryv4bd5yvniu",
       "enriched": true,
-      "trending_score": 0.3179
+      "trending_score": 0.2742
     },
     {
       "id": "bs-did%3Aplc%3Azgw663lwxmujmen5k4jmjair%2Fapp.bsky.feed.post%2F3n5j7aysrrc2f",
@@ -110,7 +200,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
       "enriched": true,
-      "trending_score": 0.3138
+      "trending_score": 0.2709
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j7ai327k2b",
@@ -142,7 +232,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3128
+      "trending_score": 0.2701
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j7agkrc222",
@@ -174,7 +264,40 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3126
+      "trending_score": 0.2701
+    },
+    {
+      "id": "gn-7b3a0dd8ed153ea6",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:05:00Z",
+      "title": "Meet ‘Park Wemby,' the Wembanyama lookalike drawing attention on social media",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUXZSWWRMVFE2djRWdXhlNkVQX3IzLU5ONkptRkhaYkxZSWlYdjhacnRpenRIdno5T2xOMlNOS1JNWWJyNzNNYllQOE9KQk9fOERRYXFYZmx4S3FRNjFDYnFxbkUycTdtREZ1MFlWMi1fTTlKWEMtX2ZzN3hDOVFsYVBveFRVNEZlbTloa3VTdU1CR1E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Meet ‘Park Wemby,' the Wembanyama lookalike drawing attention on social media Yahoo Sports",
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "trending_score": 0.269
+    },
+    {
+      "id": "gn-126ccc09024efaf0",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:04:53Z",
+      "title": "‘I Missed Having That Type Of Fans’ – LeBron James Takes a Subtle Dig at Lakers Fans After Grateful Admission About 76ers’ Crowd",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekQ1Nkl2LV9QY2l1aU5lUkVHaTVVdHpKVjU1LTVWdkZsUXlQNjBReV9IQXczN2VzYXM1VUFBaXBpcXk4cDdzaVdMRVVlWTE1M2dneThRVUpyd3E1UVlCUjd0R2Y3Vnluck5TdUtKdDRYdjhhZHpyQnFGV2Z4dHAyME84al90UXVLaXFF?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "‘I Missed Having That Type Of Fans’ – LeBron James Takes a Subtle Dig at Lakers Fans After Grateful Admission About 76ers’ Crowd Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ],
+      "trending_score": 0.2687
     },
     {
       "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n5j77gpohn2t",
@@ -189,7 +312,57 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreie25sf2n2mx2ht6afy4ee5tleltyliuytufixcf4meo23dploz5iu",
       "enriched": true,
-      "trending_score": 0.3107
+      "trending_score": 0.2685
+    },
+    {
+      "id": "gn-d6d5ea41be16123e",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:02:10Z",
+      "title": "Jamal Murray Future With Nuggets Get Good News Amid Trade Rumors",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM1JhOVd2c1ZrOTh6TklIcGEwdm9jVkNIRWg3Um9Bd0RYWlNaUndVV2tXTjFPcXhqTjZZV1ZMQzZFd2dLUGRVbUFwSDFqaVQwZlMtTzRpVy11VHZYMGwtTVdGTGVIWC10R2ljWDdYeFBxSWpkYUdBcXhtRGlMWGNscTdob1k2Um5EcmdsLXRR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Jamal Murray Future With Nuggets Get Good News Amid Trade Rumors Yahoo Sports",
+      "players": [
+        "jamal-murray"
+      ],
+      "teams": [
+        "denver-nuggets"
+      ],
+      "trending_score": 0.2617
+    },
+    {
+      "id": "gn-5b828599edfc57f3",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:00:30Z",
+      "title": "Ex-Maverick Luka Doncic Out for Lakers' Christmas Day vs. 76ers",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSlpUZXR3QmhxOUNQOWg1Y1otd09PNzBxbk9KS2otc2ZVOGJoSUROQVVYdi1vT0tFUTN4YVdUdGpTWld2MDcxRm5NalVhZ2JTU0o1VnJFRzA1NXVyNzYxRGdYRzlwTE1qWGh6ZFNvYmZuMnUyVmdwQTIyaEViWC13VEZXa2Q3cVk3SV80?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Ex-Maverick Luka Doncic Out for Lakers' Christmas Day vs. 76ers Yahoo Sports",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ],
+      "trending_score": 0.2576
+    },
+    {
+      "id": "gn-b030ea51ea57c14c",
+      "source": "google-news",
+      "published_at": "2026-12-25T18:00:01Z",
+      "title": "Christmas Day Matchup Reminds Thunder How Far They Have Fallen",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUQ2WjF6TW1LbjNveVI5TXc1blk2dHB1S1lEUUE5Y1F1R2pNS2x0WXdOdWJKUVFrSE1uNjRGMmhYQ2o4MU9rSU5ZQjRfZVNGSC1GVXdNbldjczAzWkpsQzNRWDZvdjJwQ1o0cFdYb3JuLUhkVWlBTDFVcHB5VHg5bEJHMm1OSjJPNkZkLXJheDF0dEJQNHlMcmtwUUl6LWM?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Christmas Day Matchup Reminds Thunder How Far They Have Fallen Sports Illustrated",
+      "players": [],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2564
     },
     {
       "id": "gn-2911ca373c6355cc",
@@ -207,7 +380,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2925
+      "trending_score": 0.2563
     },
     {
       "id": "gn-62f3f5d001177bca",
@@ -223,7 +396,25 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2925
+      "trending_score": 0.2563
+    },
+    {
+      "id": "gn-0603bd067f28e8b0",
+      "source": "google-news",
+      "published_at": "2026-12-25T17:58:23Z",
+      "title": "Golden State Warriors Will Now Make BIG Trade After Karl-Anthony Towns Extension From NY Knicks?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTHAtM1JYbGF3bzdXcEdZNFJfcTlkNXMzcHhhakJrUDhQYWRXWmhBdXRQRnZhT1VNOXVxaWtxZG44S2c5QmNZR09vTHlCRktHUGZVWDJnQ2tBTWpRcmJhRjVsenpQbTFaSkFnSmtCcFlSQUVCdHN1LWtXeTBNZ3VVRmpIM2pPODNuX0E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Golden State Warriors Will Now Make BIG Trade After Karl-Anthony Towns Extension From NY Knicks? Yahoo Sports",
+      "players": [
+        "karl-anthony-towns"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2525
     },
     {
       "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5j6ubnvj72s",
@@ -262,25 +453,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2897
-    },
-    {
-      "id": "gn-0603bd067f28e8b0",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:58:23Z",
-      "title": "Golden State Warriors Will Now Make BIG Trade After Karl-Anthony Towns Extension From NY Knicks?",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTHAtM1JYbGF3bzdXcEdZNFJfcTlkNXMzcHhhakJrUDhQYWRXWmhBdXRQRnZhT1VNOXVxaWtxZG44S2c5QmNZR09vTHlCRktHUGZVWDJnQ2tBTWpRcmJhRjVsenpQbTFaSkFnSmtCcFlSQUVCdHN1LWtXeTBNZ3VVRmpIM2pPODNuX0E?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Golden State Warriors Will Now Make BIG Trade After Karl-Anthony Towns Extension From NY Knicks? Yahoo Sports",
-      "players": [
-        "karl-anthony-towns"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "new-york-knicks"
-      ],
-      "trending_score": 0.2877
+      "trending_score": 0.2519
     },
     {
       "id": "gn-9af7af3d7f2aa3a9",
@@ -295,7 +468,7 @@
       "teams": [
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2778
+      "trending_score": 0.2444
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5j6naixds2x",
@@ -312,7 +485,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.2776
+      "trending_score": 0.2424
     },
     {
       "id": "gn-ce19f82cd0c8084a",
@@ -327,7 +500,24 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.2744
+      "trending_score": 0.2417
+    },
+    {
+      "id": "gn-1afe8252741b9657",
+      "source": "google-news",
+      "published_at": "2026-12-25T17:52:57Z",
+      "title": "Iman Shumpert says quiet part out loud about LeBron James playing vs. Lakers on Christmas",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWJKNUZIS2VXSDBHM1psc3hCUEhZSExTT1pjZ1RiMzNoOHFsRlFOLXlXZXhVZGV6bS0zeU1CN1NkSTg3N3FSQk5iY3E0aXhtTWFUeF8xUXlBX3RBTmZXc3Zmd3kwc2hKcWxUQ3dIbURmUWFrck5YQndjSVFUdmZjVVd3ay14YlVHb1E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Iman Shumpert says quiet part out loud about LeBron James playing vs. Lakers on Christmas Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "trending_score": 0.2401
     },
     {
       "id": "gn-dc14c3df2ed7acd2",
@@ -343,7 +533,7 @@
         "indiana-pacers",
         "utah-jazz"
       ],
-      "trending_score": 0.2699
+      "trending_score": 0.2381
     },
     {
       "id": "bs-did%3Aplc%3Agqgnr2obuwossobfnxw5xnxg%2Fapp.bsky.feed.post%2F3n5j6hq7a6s2h",
@@ -369,7 +559,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
       "enriched": true,
-      "trending_score": 0.2688
+      "trending_score": 0.2353
     },
     {
       "id": "bs-did%3Aplc%3Akr33fajyxpy2voxwsthydewq%2Fapp.bsky.feed.post%2F3n5j6eghjuk2t",
@@ -397,7 +587,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kr33fajyxpy2voxwsthydewq/bafkreia7hovzss2b53qvolnrm2vn3dswc2ot2rowzbll3ntn32g7tajpsy",
       "enriched": true,
-      "trending_score": 0.2637
+      "trending_score": 0.2312
     },
     {
       "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n5j6dtziuw2v",
@@ -412,7 +602,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreie25sf2n2mx2ht6afy4ee5tleltyliuytufixcf4meo23dploz5iu",
       "enriched": true,
-      "trending_score": 0.2628
+      "trending_score": 0.2305
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j6ck4ros26",
@@ -436,7 +626,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.2608
+      "trending_score": 0.2289
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j6bskpsk26",
@@ -461,7 +651,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.2598
+      "trending_score": 0.2281
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j6ad7v7226",
@@ -484,7 +674,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.2576
+      "trending_score": 0.2263
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j6757dj226",
@@ -509,7 +699,43 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.2559
+      "trending_score": 0.2249
+    },
+    {
+      "id": "gn-5a9ad9b1ddde5beb",
+      "source": "google-news",
+      "published_at": "2026-12-25T17:45:20Z",
+      "title": "Spurs’ Victor Wembanyama joins elite company with 100+ blocks before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTRYUHpGR1NWbklKdF84ZlZFUUhPYlp1UVJsYlNZX08tMExsTDhYZ0ZkSm5DV2JyakJ3NmVSREJicHB2cFFjeVhlZUNtWGJZcEhOV2pZZkc0S3Ryb3ppTWlGZWxGX1B1bXBzU2NWX1ZVRFJIbWplWUhmaXpDRS1FTDc5WU10Z25GazNOa042SnVZUQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Spurs’ Victor Wembanyama joins elite company with 100+ blocks before Christmas Yahoo Sports",
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "san-antonio-spurs"
+      ],
+      "trending_score": 0.2245
+    },
+    {
+      "id": "gn-b246acaf123b1208",
+      "source": "google-news",
+      "published_at": "2026-12-25T17:44:48Z",
+      "title": "Timberwolves-Thunder Injury Report Includes Anthony Edwards, Jalen Williams",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGNvN1lPaS15REtjeXIyRUdaSTljWnprd0hrYzd2UXF6OGJ1XzhjSFNUZHJDT3JUVFhFNnpTQlVaVVUxMnUyX29aSXFlenpOUE1ldUgxN1R0UzRvY2hDVC1aU0dlcmtyZ1VabDBWY3NwNEpGaDlTLTdTcWFxRF9WNWdLaUY3RERiR2R0YjVMREpTcTFIWlE4S05YdTQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves-Thunder Injury Report Includes Anthony Edwards, Jalen Williams Yahoo Sports",
+      "players": [
+        "anthony-edwards",
+        "jalen-williams"
+      ],
+      "teams": [
+        "minnesota-timberwolves",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2234
     },
     {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5j65lhtrk26",
@@ -531,26 +757,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
       "enriched": true,
-      "trending_score": 0.2536
-    },
-    {
-      "id": "gn-b246acaf123b1208",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:44:48Z",
-      "title": "Timberwolves-Thunder Injury Report Includes Anthony Edwards, Jalen Williams",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGNvN1lPaS15REtjeXIyRUdaSTljWnprd0hrYzd2UXF6OGJ1XzhjSFNUZHJDT3JUVFhFNnpTQlVaVVUxMnUyX29aSXFlenpOUE1ldUgxN1R0UzRvY2hDVC1aU0dlcmtyZ1VabDBWY3NwNEpGaDlTLTdTcWFxRF9WNWdLaUY3RERiR2R0YjVMREpTcTFIWlE4S05YdTQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Timberwolves-Thunder Injury Report Includes Anthony Edwards, Jalen Williams Yahoo Sports",
-      "players": [
-        "anthony-edwards",
-        "jalen-williams"
-      ],
-      "teams": [
-        "minnesota-timberwolves",
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.2519
+      "trending_score": 0.2231
     },
     {
       "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5j63m5d5c2i",
@@ -574,7 +781,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
       "enriched": true,
-      "trending_score": 0.2508
+      "trending_score": 0.2209
     },
     {
       "id": "bs-did%3Aplc%3Aluofuy2uw7g4vsd2vbwidtel%2Fapp.bsky.feed.post%2F3n5j634x3l22o",
@@ -591,7 +798,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:luofuy2uw7g4vsd2vbwidtel/bafkreicvdayh6d2lkowdik5bvsakvqnw4c2y7ohsvrfhy5yhzgpm7ekjbm",
       "enriched": true,
-      "trending_score": 0.2502
+      "trending_score": 0.2204
     },
     {
       "id": "gn-ea89685b0e05fb1e",
@@ -608,7 +815,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.246
+      "trending_score": 0.2186
     },
     {
       "id": "gn-720ad8ae620bd390",
@@ -626,243 +833,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2414
-    },
-    {
-      "id": "gn-ae8ef9e6e3ca8a4f",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:40:10Z",
-      "title": "Miami Heat vs. Boston Celtics Live NBA Updates, Scores and Highlights",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2JrcmZFLXYwWnpPeU53OEFiR3Zrc2JkRG5DdDJKTXIzb1JmV1RPVW5ERTRGc1IzOVFqYW5tRFYwVVlOVEVmbFR6OUg3dnUwXzJvM3NjMkJiM3ZFcU9jTkwtVmNpZzhpZmVLcWVacTFBU091UVhDdDAzVnB3V0NJQ0ZYbHdYcFZVcThLVHdKVEZ6UUNmV0VkMDNfWkdGQy1UMk9wQWNCR0NNMEdFcFBBSzhUcw?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Miami Heat vs. Boston Celtics Live NBA Updates, Scores and Highlights Bleacher Report",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ],
-      "trending_score": 0.2414
-    },
-    {
-      "id": "gn-88e769e47187c58f",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:38:23Z",
-      "title": "Is Andrew Wiggins playing today? Heat vs. Celtics injury report",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmZzb0RQZ0g4VHZySFV6VTZsN1JOYjRHd3dlREdjMVR3NFJBUmtiT2x5dFg5WEhIMkhsckN5V09SdGdIVnY2aGpNamJWZU9XaW1RN0h3Z2JVNFFyVk9iN3g4dXJ3enMwcUtlUm12enloRnFIZkoxTThhUWFQTmEtN2VBRlFvVFhJb2RGM09INA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Is Andrew Wiggins playing today? Heat vs. Celtics injury report Yahoo Sports",
-      "players": [
-        "andrew-wiggins"
-      ],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ],
-      "trending_score": 0.2375
-    },
-    {
-      "id": "gn-6b2546aff875ce85",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:35:35Z",
-      "title": "Rich Paul Thinks 'There Was a Part Of' LeBron James That Felt 'Unappreciated' with Lakers",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3dldlBYUlRIaEYxUEIwNkdDQnJoSjB3ZXdJVXVDWmplTWh6SDI0aXc3Vy1rSFRMMC0tcXRvQ0N5ZGdkcjV1SkQyUmpzM25TV2hnZ0ZXN1gxMC16YTNoNFNNQTdNQmd3MHpvekdmdlE4NzlIUEstQ25SOGp6dkxRb29NQWRJN25mdk4zQTM5YTg5cm9KaWp5VUcyTG5DY0theFlYMmFBNkVjRFR5NjJoaXQ2ZTIyZw?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Rich Paul Thinks 'There Was a Part Of' LeBron James That Felt 'Unappreciated' with Lakers Bleacher Report",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "trending_score": 0.2317
-    },
-    {
-      "id": "gn-8b5a5233a2a6bb3d",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:35:00Z",
-      "title": "12/25 Game Preview: Heat at Celtics",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSGhxb0VSN0FaRERSc0I4eE5YQVdXY1RwVFNQVFVNTGNyX05RcWNqelBraFVQWTlUeW9UdldQaEozb3FnNnBKUEVvZkRyTU5BSmVTQ0NvSUtDQ05YMkR6NFdLN213YXFxYmRGVg?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "12/25 Game Preview: Heat at Celtics NBA.com",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ],
-      "trending_score": 0.2305
-    },
-    {
-      "id": "ss-basketballintelligence-basketball-intelligence-for-122526",
-      "source": "substack",
-      "published_at": "2026-12-25T17:14:36Z",
-      "title": "Basketball Intelligence For 12/25/26",
-      "url": "https://www.basketballintelligence.net/p/basketball-intelligence-for-122526",
-      "author": "Basketball Intelligence",
-      "thumbnail": null,
-      "body_excerpt": "This year’s Christmas Edition is on Free Friday! Happy Holidays to each of you! No paywall today! LEAGUEWIDE The proposed expansion draft off-ramp for deep current NBA teams is bad, and should be punted into the sun Tom Ziller, GMIB Stabilization Points and Shrinkage for Basic…",
-      "players": [],
-      "teams": [],
-      "trending_score": 0.2298
-    },
-    {
-      "id": "gn-07ff4243b524b6b5",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:32:01Z",
-      "title": "Jalen Brunson knows Knicks haven’t met expectations — here’s why",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVJoYmRDSnJSNS1UaDItbFlwMHZmRC1nSHdsYS1iQ2p2bklUWVNoSmFibVNYMFRoRmVZNGZvWEZqNGtWSWhWU1pFOVllcjg5Tk5iSWNCSHlxVFJsZURhZjlaVG0tNEpKdlBnYzR0d2s5Z042NmhwajNxV1pYSExnRTZZUmpEamdiSnhCYkJJTlR6alRwdFl0Y1A2ZEJhbjIwZnhldlozU0g0czFqbVVLY3B6LWhTNWlo?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Jalen Brunson knows Knicks haven’t met expectations — here’s why ClutchPoints",
-      "players": [
-        "jalen-brunson"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.2245
-    },
-    {
-      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j5coh3cc2b",
-      "source": "bluesky",
-      "published_at": "2026-12-25T17:40:18Z",
-      "title": "The Spurs are up 21-18 on the Knicks after the opening quarter!",
-      "url": "https://bsky.app/profile/nba.com/post/3n5j5coh3cc2b",
-      "author": "NBA",
-      "thumbnail": null,
-      "body_excerpt": "The Spurs are up 21-18 on the Knicks after the opening quarter!\n\nVictor Wembanyama: 10 PTS, 6-6 FT\nDevin Vassell: 8 PTS, 2 REB, 2 3PM\n\n📺 2nd quarter LIVE on ABC and ESPN: www.nba.com/how-to-watch...",
-      "players": [],
-      "teams": [
-        "new-york-knicks",
-        "san-antonio-spurs"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreib4dgpvejm3utzfzk6i7j3mbylqjsuoxuft4e44ewggj6j3ma2ldi",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600010?partnerRef=NBA&platform=Bluesky&surface=Post"
-            }
-          ],
-          "index": {
-            "byteEnd": 201,
-            "byteStart": 174
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2197
-    },
-    {
-      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5j5auamo222",
-      "source": "bluesky",
-      "published_at": "2026-12-25T17:39:17Z",
-      "title": "The Spurs are up 21-18 on the Knicks after the opening quarter!",
-      "url": "https://bsky.app/profile/nba.com/post/3n5j5auamo222",
-      "author": "NBA",
-      "thumbnail": null,
-      "body_excerpt": "The Spurs are up 21-18 on the Knicks after the opening quarter!\n\nVictor Wembanyama: 10 PTS, 6-6 FT\nDevin Vassell: 8 PTS, 2 REB, 2 3PM\n\n📺 2nd quarter LIVE on ABC and ESPN: www.nba.com/how-to-watch...",
-      "players": [],
-      "teams": [
-        "new-york-knicks",
-        "san-antonio-spurs"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreib4dgpvejm3utzfzk6i7j3mbylqjsuoxuft4e44ewggj6j3ma2ldi",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600010?partnerRef=NBA&platform=Bluesky&surface=Post"
-            }
-          ],
-          "index": {
-            "byteEnd": 201,
-            "byteStart": 174
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2177
-    },
-    {
-      "id": "gn-effdc187408b3439",
-      "source": "google-news",
-      "published_at": "2026-12-25T17:26:39Z",
-      "title": "Thunder’s Chet Holmgren Injury Return Timeline Reaches Christmas Day",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHVqZ21sV1k3LU5vdngxX1hzbi1Dd0VCVnVSM3JyWkQzZkxzZjZHSnZpYWUyVTJvejFKR3F6UDhjN3FZRmxqYjJpbE1FSlN6alk5NDB1Rnlzb25SdEx5TlRBbHJOc0NWejA5ZzIxaXZOdGhrZVhBRG1COHVIcXdqOHJqNlV0dFFfSzZxU3YwWklKdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Thunder’s Chet Holmgren Injury Return Timeline Reaches Christmas Day Yahoo Sports",
-      "players": [
-        "chet-holmgren"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.2145
-    },
-    {
-      "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5j4zolbxc2q",
-      "source": "bluesky",
-      "published_at": "2026-12-25T17:35:16Z",
-      "title": "What will tonight bring? 🎁",
-      "url": "https://bsky.app/profile/nuggets.bsky.social/post/3n5j4zolbxc2q",
-      "author": "Denver Nuggets",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiak73xkwyu4gdtjzdq4wigbp3ut54rz2w5qhuto3b5psw3calneeq/thumbnail.jpg",
-      "body_excerpt": "What will tonight bring? 🎁\n\n#DigDeep | @lexus",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiak73xkwyu4gdtjzdq4wigbp3ut54rz2w5qhuto3b5psw3calneeq/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiak73xkwyu4gdtjzdq4wigbp3ut54rz2w5qhuto3b5psw3calneeq/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "DigDeep"
-            }
-          ],
-          "index": {
-            "byteEnd": 39,
-            "byteStart": 31
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.21
-    },
-    {
-      "id": "bs-did%3Aplc%3Azgw663lwxmujmen5k4jmjair%2Fapp.bsky.feed.post%2F3n5j4rau7mk2c",
-      "source": "bluesky",
-      "published_at": "2026-12-25T17:30:33Z",
-      "title": "the james wiseman minutes are underway",
-      "url": "https://bsky.app/profile/danfavale.bsky.social/post/3n5j4rau7mk2c",
-      "author": "dan favale",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreigtdgwfao5xgclviaabykbwbxlkwzzfw2a2ktwupbc2z6lvs65way",
-      "body_excerpt": "the james wiseman minutes are underway",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreigtdgwfao5xgclviaabykbwbxlkwzzfw2a2ktwupbc2z6lvs65way",
-            "alt": "picture of a family, including their dog, praying"
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
-      "enriched": true,
-      "trending_score": 0.2016
+      "trending_score": 0.2148
     }
   ]
 }
