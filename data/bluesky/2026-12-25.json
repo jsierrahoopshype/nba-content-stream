@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "bluesky",
-  "generated_at": "2026-12-25T16:11:16Z",
+  "generated_at": "2026-12-25T16:21:46Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5esyjqyls2h",
@@ -26721,6 +26721,112 @@
           "index": {
             "byteEnd": 224,
             "byteStart": 158
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ays6maljnfqys326bbksy5qdt%2Fapp.bsky.feed.post%2F3n5iyhkinec2s",
+      "source": "bluesky",
+      "published_at": "2026-12-25T16:13:33Z",
+      "ingested_at": "2026-12-25T16:20:19Z",
+      "url": "https://bsky.app/profile/raulbarrigon.bsky.social/post/3n5iyhkinec2s",
+      "title": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody'",
+      "author": {
+        "handle": "raulbarrigon.bsky.social",
+        "display_name": "Barry",
+        "url": "https://bsky.app/profile/raulbarrigon.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ys6maljnfqys326bbksy5qdt/bafkreibfx5rcf2y34taavwasruxivalklwva77qa25kkw36g3imxajyyau"
+      },
+      "body_excerpt": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody'\n\nwww.hoopshype.com/story/sports...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/25/ben-saraf-qa-i-respect-everybody-but-im-not-a-fan-of-anybody/93376337007/",
+        "title": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody'",
+        "description": "Ben Saraf spoke to HoopsHype at this year's G League Winter Showcase in Orlando about what Brooklyn wants him to work on in the G League, what he's learned from head coach Jordi Fernåndez, his toughest matchup, his friendship with fellow Israeli Deni Avdija, and more.",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "ben-saraf"
+      ],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/25/ben-saraf-qa-i-respect-everybody-but-im-not-a-fan-of-anybody/93376337007/"
+            }
+          ],
+          "index": {
+            "byteEnd": 101,
+            "byteStart": 68
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5iytf2gvd2g",
+      "source": "bluesky",
+      "published_at": "2026-12-25T16:20:09Z",
+      "ingested_at": "2026-12-25T16:20:19Z",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5iytf2gvd2g",
+      "title": "🎥: youtu.be/QVozIEZhg7E?... ",
+      "author": {
+        "handle": "lakersnation.bsky.social",
+        "display_name": "LakersNation.com",
+        "url": "https://bsky.app/profile/lakersnation.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e"
+      },
+      "body_excerpt": "🎥: youtu.be/QVozIEZhg7E?... \n\nWe get you ready for the #Lakers big Christmas Day game against the 76ers, where LeBron James will return to L.A. and both teams will be without star players.",
+      "media": {
+        "type": "link",
+        "uri": "https://youtu.be/QVozIEZhg7E?si=ejRyrwaE1Bi7Ht6v",
+        "title": "Lakers vs 76ers! Injury Update & Keys To A Christmas Victory",
+        "description": "The Lakers look for a little Christmas magic today against the 76ers! Trevor Lane breaks down the latest injury report for both teams, the keys for an LA victory, and the X Factor....Create your free…",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreif3oyy5iwug626ab6nk7gdzptwxnu46ca6uecddcrlochhny2h2lu"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreif3oyy5iwug626ab6nk7gdzptwxnu46ca6uecddcrlochhny2h2lu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://youtu.be/QVozIEZhg7E?si=ejRyrwaE1Bi7Ht6v"
+            }
+          ],
+          "index": {
+            "byteEnd": 30,
+            "byteStart": 6
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 65,
+            "byteStart": 58
           }
         }
       ]
