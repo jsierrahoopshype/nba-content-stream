@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "bluesky",
-  "generated_at": "2026-12-26T07:50:25Z",
+  "generated_at": "2026-12-26T08:12:15Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5hdpb3fwc2i",
@@ -21701,6 +21701,55 @@
             "$type": "app.bsky.richtext.facet#byteSlice",
             "byteEnd": 156,
             "byteStart": 123
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5knqur5j225",
+      "source": "bluesky",
+      "published_at": "2026-12-26T08:07:14Z",
+      "ingested_at": "2026-12-26T08:11:24Z",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5knqur5j225",
+      "title": "\"When you make a move you kind of get that ‘new car smell’ energy, and that's always great for a team.\"",
+      "author": {
+        "handle": "nbcswarriors.bsky.social",
+        "display_name": "Warriors on NBC Sports Bay Area",
+        "url": "https://bsky.app/profile/nbcswarriors.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm"
+      },
+      "body_excerpt": "\"When you make a move you kind of get that ‘new car smell’ energy, and that's always great for a team.\"\n\nSteph Curry and Steve Kerr have seen enough to know this Warriors roster not “it” and have reached the point of subtle pleas (via @montepoole.bsky.social)",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-steve-kerr-trade-deadline-nuggets/1990943/",
+        "title": "Subtle pleas show Steph Curry, Warriors' leaders are aching for a roster boost before trade deadline",
+        "description": "Warriors coach Steve Kerr and superstar Stephen Curry have seen enough to know Golden State's current roster not “it.”",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiahi6464jo5o6zpnk3jr4dpzzetd6ncextvntoarqeyp5jfl5cwdm"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "stephen-curry"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiahi6464jo5o6zpnk3jr4dpzzetd6ncextvntoarqeyp5jfl5cwdm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:nrzonytvdybfyy7t7b3jr6le"
+            }
+          ],
+          "index": {
+            "byteEnd": 266,
+            "byteStart": 243
           }
         }
       ]
