@@ -1,9 +1,43 @@
 {
   "slug": "lamelo-ball",
   "name": "LaMelo Ball",
-  "generated_at": "2026-12-26T01:13:07Z",
+  "generated_at": "2026-12-26T01:22:44Z",
   "count": 186,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5jwwqnb5s2m",
+      "source": "bluesky",
+      "published_at": "2026-12-26T01:18:55Z",
+      "title": "LaMelo Ball and the Wolves square off with Shai Gilgeous-Alexander and the Thunder on Christmas Day!",
+      "url": "https://bsky.app/profile/nba.com/post/3n5jwwqnb5s2m",
+      "author": "NBA",
+      "thumbnail": null,
+      "body_excerpt": "LaMelo Ball and the Wolves square off with Shai Gilgeous-Alexander and the Thunder on Christmas Day!\n\n📺 Thunder/Timberwolves is LIVE on ABC and ESPN: www.nba.com/how-to-watch...",
+      "players": [
+        "lamelo-ball",
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "minnesota-timberwolves",
+        "oklahoma-city-thunder"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreib4dgpvejm3utzfzk6i7j3mbylqjsuoxuft4e44ewggj6j3ma2ldi",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600013?partnerRef=NBA&platform=Bluesky&surface=Post"
+            }
+          ],
+          "index": {
+            "byteEnd": 180,
+            "byteStart": 153
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-23649200d3cda2a4",
       "source": "google-news",
@@ -3400,31 +3434,6 @@
       "teams": [
         "oklahoma-city-thunder"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n36ivrmpl22g",
-      "source": "bluesky",
-      "published_at": "2026-11-26T01:18:10Z",
-      "title": "When I think of trying to defend LaMelo Ball, I think of this meme.",
-      "url": "https://bsky.app/profile/hoopinformatics.com/post/3n36ivrmpl22g",
-      "author": "Hoop Informatics",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreiepr225zlrpxg5sc2jci3g26pslwgqogjktzddgilo3s3a3bnordy",
-      "body_excerpt": "When I think of trying to defend LaMelo Ball, I think of this meme.",
-      "players": [
-        "lamelo-ball"
-      ],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreiepr225zlrpxg5sc2jci3g26pslwgqogjktzddgilo3s3a3bnordy",
-            "alt": "That meme of the queen of England on a checkerboard tile floor so it looks like she’s a chess piece perhaps. "
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreigsdsi76pwfd4djiiibz7oeluixl4fqpbwx7moknvryv4bd5yvniu",
-      "enriched": true
     }
   ]
 }
