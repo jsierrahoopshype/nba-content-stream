@@ -1,9 +1,58 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-26T03:52:21Z",
+  "generated_at": "2026-12-26T04:13:49Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5kabjxocu2a",
+      "source": "bluesky",
+      "published_at": "2026-12-26T04:06:00Z",
+      "title": "On this day in #Lakers history, Phil Jackson became the fastest coach to 1,000 career wins.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5kabjxocu2a",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiayqvxuim4wztff47xasgmmbmm74kndul4vmqvycljxukh2wliv6m",
+      "body_excerpt": "On this day in #Lakers history, Phil Jackson became the fastest coach to 1,000 career wins.\nlakersnation.com/this-day-lak...",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/this-day-lakers-history-phil-jackson-becomes-fastest-coach-1000-wins-celtics/",
+        "title": "This Day In Lakers History: Phil Jackson Becomes Fastest Coach To Win 1,000 Games",
+        "description": "On this day in 2008, Los Angeles Lakers head coach Phil Jackson became the fastest to win 1,000 games with a win over the Boston Celtics.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiayqvxuim4wztff47xasgmmbmm74kndul4vmqvycljxukh2wliv6m"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 22,
+            "byteStart": 15
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/this-day-lakers-history-phil-jackson-becomes-fastest-coach-1000-wins-celtics/"
+            }
+          ],
+          "index": {
+            "byteEnd": 124,
+            "byteStart": 92
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-60bc983031b49edd",
       "source": "google-news",
@@ -19272,26 +19321,6 @@
           }
         }
       ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n4tptedrjc26",
-      "source": "bluesky",
-      "published_at": "2026-12-17T05:13:11Z",
-      "title": "The Lakers escape with a 121-118 win over the Wolves on the road. Luka Dončić finished with 42 points. Austin Reaves had 35 points in the win. LA didn’t foul up by three on the final possession. Instead, they played good defense and secured the win.",
-      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n4tptedrjc26",
-      "author": "Edwin Garcia",
-      "thumbnail": null,
-      "body_excerpt": "The Lakers escape with a 121-118 win over the Wolves on the road. Luka Dončić finished with 42 points. Austin Reaves had 35 points in the win. LA didn’t foul up by three on the final possession. Instead, they played good defense and secured the win.",
-      "players": [
-        "austin-reaves",
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "minnesota-timberwolves"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true
     }
   ]
