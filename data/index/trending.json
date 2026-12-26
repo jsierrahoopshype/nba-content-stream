@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:52:27Z",
+  "generated_at": "2026-12-26T11:10:34Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -11,6 +11,62 @@
   "count": 40,
   "items": [
     {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5kxiz4vfk23",
+      "source": "bluesky",
+      "published_at": "2026-12-26T11:01:48Z",
+      "title": "Jamal Murray (27) and Nikola Jokić (22) each scored at least 20 points in the same game for the 193rd time, 12th-most such games in NBA history by a duo.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5kxiz4vfk23",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreicyjjpnqn5l44v4pdzyntx5lvtlu36spi2iera5lkt6abbzlglr6e",
+      "body_excerpt": "Jamal Murray (27) and Nikola Jokić (22) each scored at least 20 points in the same game for the 193rd time, 12th-most such games in NBA history by a duo.\n\n11. John Havlicek/Jojo White — 196\nT12. Damian Lillard/CJ McCollum — 193\nT12. Jokić/Murray — 193 ⬅️\n14. Robert Parish/Larry Bird — 192\n\n#NBA",
+      "players": [
+        "jamal-murray",
+        "nikola-jokic"
+      ],
+      "teams": [],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreicyjjpnqn5l44v4pdzyntx5lvtlu36spi2iera5lkt6abbzlglr6e",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 309,
+            "byteStart": 305
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.318
+    },
+    {
+      "id": "gn-9960bcabcc504a88",
+      "source": "google-news",
+      "published_at": "2026-12-26T10:50:00Z",
+      "title": "Golden State Warriors' 'best days are behind them', says Charles Barkley",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXE1dXh4aXZ2R1JjamFJU0dEeGdzSnBKRzF2dGE1aWxrV0JZQmV2eDNLbm1DTXA0QldtZnNjNWEtRFJuN3A0dmFSZkZDRWpSbjZlR01ma3pTZnMweDFiS19sUnc0Sl9VSFZRNVc1M3pfMnNDRWV5LUt4YU9wdWcxVzNHQzQzZw?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Golden State Warriors' 'best days are behind them', says Charles Barkley Yahoo",
+      "players": [],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.3067
+    },
+    {
       "id": "gn-10fcfbdba6749c3c",
       "source": "google-news",
       "published_at": "2026-12-26T10:12:00Z",
@@ -21,7 +77,7 @@
       "body_excerpt": "Winners and Losers From the NBA’s 2026 Christmas Day Slate Sports Illustrated",
       "players": [],
       "teams": [],
-      "trending_score": 0.2515
+      "trending_score": 0.2142
     },
     {
       "id": "gn-adb9ede7eac40b72",
@@ -37,7 +93,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2505
+      "trending_score": 0.2134
     },
     {
       "id": "gn-de6a243c24159c76",
@@ -53,7 +109,7 @@
         "new-york-knicks",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2504
+      "trending_score": 0.2134
     },
     {
       "id": "gn-b3e6bc55865a9b7a",
@@ -69,7 +125,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2504
+      "trending_score": 0.2134
     },
     {
       "id": "gn-45eaa7558aa8d300",
@@ -85,7 +141,25 @@
         "new-york-knicks",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2504
+      "trending_score": 0.2134
+    },
+    {
+      "id": "gn-7a8d959f37e693c8",
+      "source": "google-news",
+      "published_at": "2026-12-26T10:09:33Z",
+      "title": "PHI 126, LAL 104: Walker Kessler Postgame Media Availability",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnF6QVcxYkU1eFFWdy1mUlItTE51MVNIUnVQOVN5Vm55Q0czQkNqMmEyeFRkLXJVejYwQm5ZbHRmY2E3R3RmRnMtYWNnY09Ubkg4cGZiM1FLYmZWSXY4bldxWWpEcVRzOXFMaFo2alJzcXNQaWUxQUdZSlFmVV91S3FUMlV4TXNpQTB3MElOWGs4ZjJ2?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "PHI 126, LAL 104: Walker Kessler Postgame Media Availability NBA.com",
+      "players": [
+        "walker-kessler"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ],
+      "trending_score": 0.2099
     },
     {
       "id": "gn-b9d468f827f082a6",
@@ -101,7 +175,7 @@
         "boston-celtics",
         "miami-heat"
       ],
-      "trending_score": 0.2454
+      "trending_score": 0.2095
     },
     {
       "id": "gn-f730f9c8a660b9f8",
@@ -117,7 +191,7 @@
         "minnesota-timberwolves",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2454
+      "trending_score": 0.2095
     },
     {
       "id": "gn-25e64575d77478ed",
@@ -132,7 +206,7 @@
       "teams": [
         "cleveland-cavaliers"
       ],
-      "trending_score": 0.2338
+      "trending_score": 0.2006
     },
     {
       "id": "gn-735d340afc1070fe",
@@ -147,7 +221,7 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.2296
+      "trending_score": 0.1973
     },
     {
       "id": "gn-00f82fd12dbaf876",
@@ -164,7 +238,7 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.2059
+      "trending_score": 0.1787
     },
     {
       "id": "gn-fc187bc28419ac87",
@@ -179,7 +253,7 @@
         "kyrie-irving"
       ],
       "teams": [],
-      "trending_score": 0.1914
+      "trending_score": 0.1672
     },
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5kth7tplc2o",
@@ -203,7 +277,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
       "enriched": true,
-      "trending_score": 0.1874
+      "trending_score": 0.1627
     },
     {
       "id": "gn-a493b4d9f9261539",
@@ -218,7 +292,7 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.1383
+      "trending_score": 0.1239
     },
     {
       "id": "gn-0d2f1ccbf64fa8ab",
@@ -234,7 +308,7 @@
         "nikola-jokic"
       ],
       "teams": [],
-      "trending_score": 0.1352
+      "trending_score": 0.1213
     },
     {
       "id": "gn-73f1c4a9389880d9",
@@ -249,7 +323,7 @@
         "karl-anthony-towns"
       ],
       "teams": [],
-      "trending_score": 0.1333
+      "trending_score": 0.1198
     },
     {
       "id": "gn-7e90d5cb44ab0f35",
@@ -265,7 +339,7 @@
         "minnesota-timberwolves",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.1333
+      "trending_score": 0.1197
     },
     {
       "id": "gn-f5ad44d922b53ecf",
@@ -283,7 +357,7 @@
         "dallas-mavericks",
         "phoenix-suns"
       ],
-      "trending_score": 0.1295
+      "trending_score": 0.1166
     },
     {
       "id": "gn-e0f162078e72df47",
@@ -299,7 +373,7 @@
         "boston-celtics",
         "miami-heat"
       ],
-      "trending_score": 0.1285
+      "trending_score": 0.1158
     },
     {
       "id": "gn-716271f5dc42cb5b",
@@ -315,7 +389,7 @@
         "new-york-knicks",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.127
+      "trending_score": 0.1145
     },
     {
       "id": "gn-0a0ed5c66290132f",
@@ -331,7 +405,7 @@
         "boston-celtics",
         "miami-heat"
       ],
-      "trending_score": 0.127
+      "trending_score": 0.1145
     },
     {
       "id": "gn-fe8f8788c4d2e60b",
@@ -347,7 +421,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.127
+      "trending_score": 0.1145
     },
     {
       "id": "gn-8f52cc152a7ae9c5",
@@ -365,7 +439,7 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.1152
+      "trending_score": 0.1045
     },
     {
       "id": "bs-did%3Aplc%3Awuyvkmngenhr7pkzqmuetvbl%2Fapp.bsky.feed.post%2F3n5koya7m7s2f",
@@ -396,7 +470,7 @@
         }
       },
       "enriched": true,
-      "trending_score": 0.1088
+      "trending_score": 0.0985
     },
     {
       "id": "gn-2ddfbaf3634902d6",
@@ -415,7 +489,7 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1067
+      "trending_score": 0.0972
     },
     {
       "id": "gn-27e5df394a86aa4c",
@@ -430,7 +504,7 @@
         "victor-wembanyama"
       ],
       "teams": [],
-      "trending_score": 0.1048
+      "trending_score": 0.0956
     },
     {
       "id": "gn-edafe4542aed871b",
@@ -445,7 +519,7 @@
         "victor-wembanyama"
       ],
       "teams": [],
-      "trending_score": 0.1048
+      "trending_score": 0.0956
     },
     {
       "id": "gn-ae1e76c6c7f8f6ba",
@@ -460,7 +534,7 @@
         "nikola-jokic"
       ],
       "teams": [],
-      "trending_score": 0.1046
+      "trending_score": 0.0955
     },
     {
       "id": "gn-5aabb6bd9d494373",
@@ -477,7 +551,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.1042
+      "trending_score": 0.0951
     },
     {
       "id": "gn-5ffa1f0351b53828",
@@ -490,7 +564,7 @@
       "body_excerpt": "‘The NFL Officially Stole Christmas,’ ‘I Completely Forgot NBA Was On’ — Darius Butler, Fans Argue Football Overshadowed Basketball’s Big Day Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.1029
+      "trending_score": 0.094
     },
     {
       "id": "gn-d4f12053cbe7b50d",
@@ -506,7 +580,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.1019
+      "trending_score": 0.0932
     },
     {
       "id": "gn-03cfa1af88b060b7",
@@ -523,7 +597,7 @@
         "stephen-curry"
       ],
       "teams": [],
-      "trending_score": 0.1012
+      "trending_score": 0.0925
     },
     {
       "id": "gn-8a7635b891775459",
@@ -539,7 +613,7 @@
         "victor-wembanyama"
       ],
       "teams": [],
-      "trending_score": 0.0973
+      "trending_score": 0.0892
     },
     {
       "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5knqur5j225",
@@ -576,7 +650,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.0965
+      "trending_score": 0.088
     },
     {
       "id": "gn-01a1c9f9dd1d96c8",
@@ -591,7 +665,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.0935
+      "trending_score": 0.0858
     },
     {
       "id": "gn-4daaad1b767ebcf1",
@@ -608,7 +682,7 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.0935
+      "trending_score": 0.0858
     },
     {
       "id": "gn-036bb7624bee016e",
@@ -625,7 +699,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.0922
+      "trending_score": 0.0848
     },
     {
       "id": "gn-b97b0180efdd83b6",
@@ -640,80 +714,7 @@
         "cameron-johnson"
       ],
       "teams": [],
-      "trending_score": 0.0893
-    },
-    {
-      "id": "gn-1fc1a38a3d58877d",
-      "source": "google-news",
-      "published_at": "2026-12-26T07:31:18Z",
-      "title": "Assist of the Night: LeBron James - December 25",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaV8xWHZ3VkNaV0lzQm83cG5fTXFCb2ZKSEE2Tl9yNm43bkpNYXRDZUg0VjFfTFJRbkd0T0pXWnRkMkZiSnd4ZjZISVlOYm51WXJqdEQ1TTZOYlpiMmVDT1BzbXFISXF3MGE4WkY0LXdVYVcxOVlycGNhWHNsWWRZNUgwZDhTdlVkVjNOcXdXampPdHFpaWNZRVFWUmRXNEhKd2NiV0o3UHQxc0FMc2hZ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Assist of the Night: LeBron James - December 25 NBA.com",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [],
-      "trending_score": 0.0888
-    },
-    {
-      "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n5kmrxfoxsa5",
-      "source": "bluesky",
-      "published_at": "2026-12-26T07:49:57Z",
-      "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. ",
-      "url": "https://bsky.app/profile/basketballtalk.bsky.social/post/3n5kmrxfoxsa5",
-      "author": "Kurt Helin",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4",
-      "body_excerpt": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. \n\nwww.nbcsports.com/nba/news/win...",
-      "players": [
-        "chet-holmgren",
-        "lebron-james",
-        "victor-wembanyama"
-      ],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners",
-        "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
-        "description": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicew6cnah57fkltfde2ieoa2m62tiwjhewn7ptpayloebpzvm3k5a",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners"
-            }
-          ],
-          "index": {
-            "$type": "app.bsky.richtext.facet#byteSlice",
-            "byteEnd": 156,
-            "byteStart": 123
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.0883
-    },
-    {
-      "id": "gn-87afe7240fb560c1",
-      "source": "google-news",
-      "published_at": "2026-12-26T07:30:03Z",
-      "title": "Toronto Raptors vs Orlando Magic Dec 26, 2026 Game Summary",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xVWc3dUY4TWhFQzZ2VkMzX1lpUWQtaDJOOTRER040ZE1Kc29WZlhVQkdaU2g1TG9yeXpFU2pVRU5ROGVxWjE4OUh1UnM4ZHV1OW11cDJZOEhlZw?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Toronto Raptors vs Orlando Magic Dec 26, 2026 Game Summary NBA.com",
-      "players": [],
-      "teams": [
-        "orlando-magic",
-        "toronto-raptors"
-      ],
-      "trending_score": 0.0883
+      "trending_score": 0.0822
     }
   ]
 }
