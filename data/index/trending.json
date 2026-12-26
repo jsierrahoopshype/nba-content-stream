@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:11:36Z",
+  "generated_at": "2026-12-26T20:22:51Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,173 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lwqxhkek2d",
+      "source": "bluesky",
+      "published_at": "2026-12-26T20:21:00Z",
+      "title": "@chrisvannini.com need an entire investigative report on wtf those last two Virginia plays were",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5lwqxhkek2d",
+      "author": "John Hollinger",
+      "thumbnail": null,
+      "body_excerpt": "@chrisvannini.com need an entire investigative report on wtf those last two Virginia plays were",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:om5lcngd6ua2xteuswsusa4m"
+            }
+          ],
+          "index": {
+            "byteEnd": 17,
+            "byteStart": 0
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3455
+    },
+    {
+      "id": "bs-did%3Aplc%3Abvn5oncrh2mie4nxuzbiqjmi%2Fapp.bsky.feed.post%2F3n5lwq77t4s2b",
+      "source": "bluesky",
+      "published_at": "2026-12-26T20:20:35Z",
+      "title": "Looks like tonight is the night for Caleb Wilson to return.",
+      "url": "https://bsky.app/profile/juliapoe.bsky.social/post/3n5lwq77t4s2b",
+      "author": "Julia Poe",
+      "thumbnail": null,
+      "body_excerpt": "Looks like tonight is the night for Caleb Wilson to return.\n\nI am off for the evening (gotta love that timing) but looking forward to seeing the kid get back in the mix.",
+      "players": [
+        "caleb-wilson"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bvn5oncrh2mie4nxuzbiqjmi/bafkreih5ysaka7fgotfe2wpbs3dfjwjaiz62skmnqzvsejld26hnbcvuc4",
+      "enriched": true,
+      "trending_score": 0.3437
+    },
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lwp3x3yc2d",
+      "source": "bluesky",
+      "published_at": "2026-12-26T20:19:58Z",
+      "title": "That is the worst sequence of plays down six with 13 seconds left that I have ever seen. Literally no chance of reaching the end zone. ",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5lwp3x3yc2d",
+      "author": "John Hollinger",
+      "thumbnail": null,
+      "body_excerpt": "That is the worst sequence of plays down six with 13 seconds left that I have ever seen. Literally no chance of reaching the end zone. \n\nAnyway, Bowl games in the Bronx are overrated. Let's talk hoops!! #wahoowa",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "wahoowa"
+            }
+          ],
+          "index": {
+            "byteEnd": 211,
+            "byteStart": 203
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3411
+    },
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lwmyakv22d",
+      "source": "bluesky",
+      "published_at": "2026-12-26T20:18:47Z",
+      "title": "Six seconds for a three-yard completion. WOOF.",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5lwmyakv22d",
+      "author": "John Hollinger",
+      "thumbnail": null,
+      "body_excerpt": "Six seconds for a three-yard completion. WOOF.",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
+      "enriched": true,
+      "trending_score": 0.3363
+    },
+    {
+      "id": "gn-dfe9dd6a55405d4f",
+      "source": "google-news",
+      "published_at": "2026-12-26T20:06:46Z",
+      "title": "Tre Johnson drains 3-point shot vs. Portland Trail Blazers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0M3Q1M5cHA2a05UbzNQeUJ4TnRIZW5sRC1VQjRnWC1Zc1hRcU1pcHFfMVQ5ME9jYnljOUZTTW1pYnZBdmU0eU01MzRsNkNna2dZYWwtdEhySlFhclBTM1VWUUNzSXZ3MUxjN0VUaHUwSlpEYnV4ZzZoUVlraktBNDBON0FwYmVxLVl4eXF1Si1KNDE4QnZnYkF6YjZMNi16QTVJcWZ3?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Tre Johnson drains 3-point shot vs. Portland Trail Blazers ESPN",
+      "players": [
+        "tre-johnson"
+      ],
+      "teams": [
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.322
+    },
+    {
+      "id": "gn-485ecca1489ca596",
+      "source": "google-news",
+      "published_at": "2026-12-26T20:04:52Z",
+      "title": "Are Caleb Wilson, Patrick Williams playing tonight? Bulls vs. Pistons injury report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGNjNnY1TnJORjFWSktjTTZLSzg1dGlQQTkwOXRKYmZ3dW1rYjFwX0s1SFhHV05kNk9WVnRFaEt2a2FFYnFxSm9uLTZTaFB5ZDJEbEptT2FFdzZ2SEJYSW5wRHZOUl9sMHBUbUkzSXFiMXdCRFRtREYtUGpybzJoNEd3UEZTd3dyMWZJd29QeUpITmtX?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Are Caleb Wilson, Patrick Williams playing tonight? Bulls vs. Pistons injury report Yahoo Sports",
+      "players": [
+        "caleb-wilson",
+        "patrick-williams"
+      ],
+      "teams": [
+        "chicago-bulls",
+        "detroit-pistons"
+      ],
+      "trending_score": 0.3154
+    },
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lwcqs5cs2d",
+      "source": "bluesky",
+      "published_at": "2026-12-26T20:13:04Z",
+      "title": "yeah and Pribula probably could have ran in the last two instead of standing in",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5lwcqs5cs2d",
+      "author": "John Hollinger",
+      "thumbnail": null,
+      "body_excerpt": "yeah and Pribula probably could have ran in the last two instead of standing in",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
+      "quote": {
+        "author": "The Superhoo",
+        "handle": "thesuperhoo.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6m3kihukfvg5t4wdw5nsil76/bafkreibdbatmj7lzkrel6qiokbdzrhbtfbkemxek435q5abyvv4oif3mqm",
+        "text": "Our receivers got hands of stone this year",
+        "url": "https://bsky.app/profile/thesuperhoo.bsky.social/post/3n5lw5apzd227"
+      },
+      "enriched": true,
+      "trending_score": 0.3143
+    },
+    {
+      "id": "yt-1M_l4YPZ2cU",
+      "source": "youtube",
+      "published_at": "2026-12-26T19:45:22Z",
+      "title": "There’s one aspect of KD’s game that never gets mentioned 👀",
+      "url": "https://www.youtube.com/watch?v=1M_l4YPZ2cU",
+      "author": "ALL THE SMOKE",
+      "thumbnail": "https://i.ytimg.com/vi/1M_l4YPZ2cU/maxresdefault.jpg",
+      "body_excerpt": "Kevin Durant makes hoopin’ look easy, but there’s one aspect of his game that never really gets mentioned… Shaun Livingston reveals what it was like playing with KD and how unmatched he was when it came to his work ethic 🔥",
+      "players": [
+        "kevin-durant"
+      ],
+      "teams": [],
+      "media": {
+        "type": "video"
+      },
+      "trending_score": 0.3057
+    },
     {
       "id": "gn-1f2e3f2de84492b9",
       "source": "google-news",
@@ -25,7 +192,22 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3439
+      "trending_score": 0.3037
+    },
+    {
+      "id": "gn-d5be10ed60206df0",
+      "source": "google-news",
+      "published_at": "2026-12-26T20:00:01Z",
+      "title": "One Knicks Stat Shows Why a Trade for a Playmaker Could Happen",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE9MM3Y4Q2xxVGVyd1JCVl9ERWdGb1JRdGl6d3hkUURjZFlWODFUV2pjYzZKbk9nV1ZPcGUycGx2bzJIc0gtSTRSVzBpOVF3b2JScjVTNjhJb25acWxQYzVVT1l4VmtpSkhSS1lnVFRrVEliaWpoRDJ6QnBsZUJUV2hhNmIwNjBBX3lnQlVkUmZOSU5tUUxwVS1BZjBMM09qbGJISw?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "One Knicks Stat Shows Why a Trade for a Playmaker Could Happen Sports Illustrated",
+      "players": [],
+      "teams": [
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2994
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lw2ywby22d",
@@ -54,22 +236,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3412
-    },
-    {
-      "id": "gn-d5be10ed60206df0",
-      "source": "google-news",
-      "published_at": "2026-12-26T20:00:01Z",
-      "title": "One Knicks Stat Shows Why a Trade for a Playmaker Could Happen",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORE9MM3Y4Q2xxVGVyd1JCVl9ERWdGb1JRdGl6d3hkUURjZFlWODFUV2pjYzZKbk9nV1ZPcGUycGx2bzJIc0gtSTRSVzBpOVF3b2JScjVTNjhJb25acWxQYzVVT1l4VmtpSkhSS1lnVFRrVEliaWpoRDJ6QnBsZUJUV2hhNmIwNjBBX3lnQlVkUmZOSU5tUUxwVS1BZjBMM09qbGJISw?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "One Knicks Stat Shows Why a Trade for a Playmaker Could Happen Sports Illustrated",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.3386
+      "trending_score": 0.2992
     },
     {
       "id": "bs-did%3Aplc%3Apgok625ocobq7t3decm3o5vu%2Fapp.bsky.feed.post%2F3n5lvzbeu2cjb",
@@ -91,7 +258,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq",
       "enriched": true,
-      "trending_score": 0.3371
+      "trending_score": 0.2959
     },
     {
       "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5lvuuvv6k2u",
@@ -111,7 +278,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe",
       "enriched": true,
-      "trending_score": 0.3274
+      "trending_score": 0.288
     },
     {
       "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5lvujojp72o",
@@ -151,7 +318,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3266
+      "trending_score": 0.2874
     },
     {
       "id": "gn-3593144f1360a9bb",
@@ -169,7 +336,23 @@
         "chicago-bulls",
         "detroit-pistons"
       ],
-      "trending_score": 0.3218
+      "trending_score": 0.2857
+    },
+    {
+      "id": "gn-f74a2733991469db",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:54:10Z",
+      "title": "Erik Spoelstra views Heat-Celtics rivalry as starting with respect, and as being good for NBA",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVBDQTRfbWRHcVR1Ty0yRmNTU0drTFJRckFqdHVwTWJTN2N4Sk8tazd0RTFBLTZ6UE02ZUlkS0tOU2JDb3dzWG4wMHpFbHBKbGYwMW5LbEZEUnhpeUYzMll4THl1YU1TNTR4WFpOZkg1QXJTRVBsNFlGalExLW1oSmQ2d0dQZzc3TUNFRTVSekk?oc=5",
+      "author": "The Boston Globe",
+      "thumbnail": null,
+      "body_excerpt": "Erik Spoelstra views Heat-Celtics rivalry as starting with respect, and as being good for NBA The Boston Globe",
+      "players": [],
+      "teams": [
+        "boston-celtics",
+        "miami-heat"
+      ],
+      "trending_score": 0.2819
     },
     {
       "id": "bs-did%3Aplc%3Apg3zlnog4fdtsy4yu6nh46fi%2Fapp.bsky.feed.post%2F3n5lvqsppsc2a",
@@ -205,7 +388,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3188
+      "trending_score": 0.2811
     },
     {
       "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5lvq7rxz22c",
@@ -229,23 +412,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
       "enriched": true,
-      "trending_score": 0.3175
-    },
-    {
-      "id": "gn-f74a2733991469db",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:54:10Z",
-      "title": "Erik Spoelstra views Heat-Celtics rivalry as starting with respect, and as being good for NBA",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVBDQTRfbWRHcVR1Ty0yRmNTU0drTFJRckFqdHVwTWJTN2N4Sk8tazd0RTFBLTZ6UE02ZUlkS0tOU2JDb3dzWG4wMHpFbHBKbGYwMW5LbEZEUnhpeUYzMll4THl1YU1TNTR4WFpOZkg1QXJTRVBsNFlGalExLW1oSmQ2d0dQZzc3TUNFRTVSekk?oc=5",
-      "author": "The Boston Globe",
-      "thumbnail": null,
-      "body_excerpt": "Erik Spoelstra views Heat-Celtics rivalry as starting with respect, and as being good for NBA The Boston Globe",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ],
-      "trending_score": 0.3173
+      "trending_score": 0.2801
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5lvj3okxc27",
@@ -260,7 +427,40 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
       "enriched": true,
-      "trending_score": 0.3034
+      "trending_score": 0.2685
+    },
+    {
+      "id": "yt-rxSYWCtTgy0",
+      "source": "youtube",
+      "published_at": "2026-12-26T19:30:08Z",
+      "title": "The NBA Will Never Push Anthony Edwards..😳",
+      "url": "https://www.youtube.com/watch?v=rxSYWCtTgy0",
+      "author": "Gil's Arena",
+      "thumbnail": "https://i.ytimg.com/vi/rxSYWCtTgy0/maxresdefault.jpg",
+      "body_excerpt": "Presented by Polymarket - the world's largest prediction market. Use code ARENA when you sign up for a $25 bonus with a qualifying deposit of $10. https://app.polymarket.us/S8ac/ARENA 18+ Only. Restrictions and eligibility requirements apply. Not available in all jurisdictions.…",
+      "players": [
+        "anthony-edwards"
+      ],
+      "teams": [],
+      "media": {
+        "type": "video"
+      },
+      "trending_score": 0.2661
+    },
+    {
+      "id": "gn-707a4f1b94dd994b",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:48:02Z",
+      "title": "Kings' Fourth-Quarter Execution Remains a Problem",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVV9JaE1oV1AyY1NwNEpnRzZaNDZuekdLdWxMYkxYd2Q5bDVQNGd6NnBMNkYxbFF2Wm1iMEVHdFhsM2U3OE0xZUN4TFFjcnI3X19YcENLaVF4RmR3M3NPQ0ZoUS12SGlfSDFWcTR5Y0V1YU1DdlNMelBOTnU2a0w3d3FUa3drbWZwTjFDTk1TSXRXd3hrQ0E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kings' Fourth-Quarter Execution Remains a Problem Yahoo Sports",
+      "players": [],
+      "teams": [
+        "sacramento-kings"
+      ],
+      "trending_score": 0.2654
     },
     {
       "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5lvge6ej22u",
@@ -277,7 +477,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe",
       "enriched": true,
-      "trending_score": 0.2982
+      "trending_score": 0.2643
     },
     {
       "id": "gn-2703ae1af0977f13",
@@ -290,7 +490,7 @@
       "body_excerpt": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try CBS Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.2909
+      "trending_score": 0.2602
     },
     {
       "id": "gn-e5428143bc42bcd5",
@@ -308,7 +508,7 @@
         "boston-celtics",
         "miami-heat"
       ],
-      "trending_score": 0.2828
+      "trending_score": 0.2534
     },
     {
       "id": "bs-did%3Aplc%3Arrh5me656wmncolysevqhc4y%2Fapp.bsky.feed.post%2F3n5lv2dgb7c24",
@@ -330,7 +530,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rrh5me656wmncolysevqhc4y/bafkreic5e2dbeyhtbdt345o3qcnp36uydttbs6bstqatp6aketr6u6glva",
       "enriched": true,
-      "trending_score": 0.2771
+      "trending_score": 0.247
     },
     {
       "id": "gn-d989fa6bd3cdfd31",
@@ -346,7 +546,7 @@
         "brooklyn-nets",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.2746
+      "trending_score": 0.2466
     },
     {
       "id": "bs-did%3Aplc%3Avcumvue2gcsxexermtdg6cr7%2Fapp.bsky.feed.post%2F3n5luwm3g3c2m",
@@ -370,7 +570,24 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
       "enriched": true,
-      "trending_score": 0.2711
+      "trending_score": 0.242
+    },
+    {
+      "id": "gn-c5c5a84952108778",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:37:49Z",
+      "title": "Spurs' Julian Champagnie touts positive outlook heading into 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXZ3cDBfLWFGRTgzcXYyQXJBQnUwdWRyeTZyRnluNWV6aUNVRklUamg2SV9zUDl2MktIMHNFS3NFdUFNLXlEaG1DYXExWkVLQWdWVTVHb0pZNkVwSHItdEZjQkJmXzFyTkZKSll0bXRuZU90VHBxWEZWaHF6VXlqV3pmY2ZzQW4zVTlnYVNqNGgxM095MWc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Spurs' Julian Champagnie touts positive outlook heading into 2027 Yahoo Sports",
+      "players": [
+        "julian-champagnie"
+      ],
+      "teams": [
+        "san-antonio-spurs"
+      ],
+      "trending_score": 0.2411
     },
     {
       "id": "bs-did%3Aplc%3Agqgnr2obuwossobfnxw5xnxg%2Fapp.bsky.feed.post%2F3n5lurfjgj22x",
@@ -398,7 +615,24 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
       "enriched": true,
-      "trending_score": 0.2631
+      "trending_score": 0.2354
+    },
+    {
+      "id": "gn-6fcf79469cb7933d",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:34:49Z",
+      "title": "Alex Sarr throws down big dunk vs. Portland Trail Blazers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkV2b1FocXRsSTZrUmg5SVRnSEFKcjJNRGp5aGxUb3FHSVA5NElMOGN1a0dsdFRRbUp6bFZYUFpDa2pMYjY5RHVJRDNGaHEyNzZkaUo5X2o0YUNJZVg5eEY1UWJrVUdyZF9uaXI0SWlUVF9idHhxdkg0VVIzTGREWi1WUkxUNlJoYTVkREEzMVFsU0JUbG9Jejd3c21UQQ?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Alex Sarr throws down big dunk vs. Portland Trail Blazers ESPN",
+      "players": [
+        "alex-sarr"
+      ],
+      "teams": [
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.2347
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5luk7ckbk2q",
@@ -420,7 +654,24 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
       "enriched": true,
-      "trending_score": 0.2525
+      "trending_score": 0.2266
+    },
+    {
+      "id": "gn-4f5bdc01ffed4b2c",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:26:58Z",
+      "title": "‘Trying to Devalue Him’ – ESPN’s Stephen A. Smith Slams Knicks For ‘Disrespecting’ Karl-Anthony Towns With Rumored $200 Million Contract Offer",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2Izc0dRMWNrM2V6Y29qWl9pbXpYaEtPVEpKemNOd1Q4amlQTzNDcXRsOWVWNEx0NkhxeDc1OFdUVFVncmRwN1ZnNDZPVm5rYWF4RjhnSGMydk91QzNiY1NCaU1HOVdOb3FiMXpEZ1JjbjFzUDhLd1lTZ2RQVTNZelBXRlJPWXJOXzBBbw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "‘Trying to Devalue Him’ – ESPN’s Stephen A. Smith Slams Knicks For ‘Disrespecting’ Karl-Anthony Towns With Rumored $200 Million Contract Offer Yahoo Sports",
+      "players": [
+        "karl-anthony-towns"
+      ],
+      "teams": [
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2191
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ludl5vx22r",
@@ -467,24 +718,7 @@
         }
       },
       "enriched": true,
-      "trending_score": 0.2435
-    },
-    {
-      "id": "gn-4f5bdc01ffed4b2c",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:26:58Z",
-      "title": "‘Trying to Devalue Him’ – ESPN’s Stephen A. Smith Slams Knicks For ‘Disrespecting’ Karl-Anthony Towns With Rumored $200 Million Contract Offer",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2Izc0dRMWNrM2V6Y29qWl9pbXpYaEtPVEpKemNOd1Q4amlQTzNDcXRsOWVWNEx0NkhxeDc1OFdUVFVncmRwN1ZnNDZPVm5rYWF4RjhnSGMydk91QzNiY1NCaU1HOVdOb3FiMXpEZ1JjbjFzUDhLd1lTZ2RQVTNZelBXRlJPWXJOXzBBbw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "‘Trying to Devalue Him’ – ESPN’s Stephen A. Smith Slams Knicks For ‘Disrespecting’ Karl-Anthony Towns With Rumored $200 Million Contract Offer Yahoo Sports",
-      "players": [
-        "karl-anthony-towns"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.242
+      "trending_score": 0.219
     },
     {
       "id": "gn-d8351595d8d1fd01",
@@ -502,7 +736,54 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2333
+      "trending_score": 0.2118
+    },
+    {
+      "id": "yt-hqzArWHYREc",
+      "source": "youtube",
+      "published_at": "2026-12-26T19:00:25Z",
+      "title": "This might be the most INSANE 3 on 3 DEBATE EVER 👀",
+      "url": "https://www.youtube.com/watch?v=hqzArWHYREc",
+      "author": "To The Baha",
+      "thumbnail": "https://i.ytimg.com/vi/hqzArWHYREc/maxresdefault.jpg",
+      "body_excerpt": "BETR: the all-in-one super app where you can win up to 10,000x your entry. Use code BAHA when signing up to get 2 No Sweat tokens up to $100 each! If your picks don’t hit, get it back in Betr Bucks. Download the Betr app and use code BAHA or go to…",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "video"
+      },
+      "trending_score": 0.2097
+    },
+    {
+      "id": "gn-8f0b821c81392b43",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:21:20Z",
+      "title": "Spurs vs. Hawks: How to watch the game, who's starting, who's out",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3lwS3N2Q3hyLUE3MDZZeEZ2a05yU3VoSEpGaHVncEpiZWFsbFpmX1FBczJEM1ZTM3gwcDhDdkNkUmk2T1BqbTVWcXM2WTRYNkYxSjFTVkwyZVVzVUt2M1JkcjQ3VGJ2YU5JYTk0bndUbm5JdnlsUWlQeUx3eU9EZTBpUW4?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Spurs vs. Hawks: How to watch the game, who's starting, who's out Yahoo Sports",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "san-antonio-spurs"
+      ],
+      "trending_score": 0.209
+    },
+    {
+      "id": "gn-1a271413ca7337b8",
+      "source": "google-news",
+      "published_at": "2026-12-26T19:20:56Z",
+      "title": "Robert Williams III slams it home with authority",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ObkR5UGdSZTMwMGtmaTg5YVQ5cndIbXlfWElTdVZhbzhZS3RxakxoOHJXSlJVTWZDVE9mamQxMjBZc016cDZRN3hEWUZkR28wQUpUckdNa1NFdw?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Robert Williams III slams it home with authority ESPN",
+      "players": [
+        "robert-williams-iii"
+      ],
+      "teams": [],
+      "trending_score": 0.2083
     },
     {
       "id": "bs-did%3Aplc%3Afdw3hkjrul22w75bdw5pcsn3%2Fapp.bsky.feed.post%2F3n5ltzjw5sc2f",
@@ -554,59 +835,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2307
-    },
-    {
-      "id": "yt-hqzArWHYREc",
-      "source": "youtube",
-      "published_at": "2026-12-26T19:00:25Z",
-      "title": "This might be the most INSANE 3 on 3 DEBATE EVER 👀",
-      "url": "https://www.youtube.com/watch?v=hqzArWHYREc",
-      "author": "To The Baha",
-      "thumbnail": "https://i.ytimg.com/vi/hqzArWHYREc/maxresdefault.jpg",
-      "body_excerpt": "BETR: the all-in-one super app where you can win up to 10,000x your entry. Use code BAHA when signing up to get 2 No Sweat tokens up to $100 each! If your picks don’t hit, get it back in Betr Bucks. Download the Betr app and use code BAHA or go to…",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video"
-      },
-      "trending_score": 0.2285
-    },
-    {
-      "id": "bs-did%3Aplc%3Awlwlvnq25nzwvz43crqo7apu%2Fapp.bsky.feed.post%2F3n5ltw63vls2m",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:30:14Z",
-      "title": "I recognized 40/52 people in The 2026 Faces Quiz (using 0 hints). My best streak was 25 in a row. How many can you guess? www.nytimes.com/interactive/...",
-      "url": "https://bsky.app/profile/shrikhalpada.dev/post/3n5ltw63vls2m",
-      "author": "shri",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wlwlvnq25nzwvz43crqo7apu/bafkreiaz7dvdvlwrtbgxjgkxwerifxew4luvo27biqzjendezqlaous33i",
-      "body_excerpt": "I recognized 40/52 people in The 2026 Faces Quiz (using 0 hints). My best streak was 25 in a row. How many can you guess? www.nytimes.com/interactive/...",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html",
-        "title": "2026 Faces Quiz",
-        "description": "See how well you know the defining personalities of 2026 with The New York Times Faces Quiz.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wlwlvnq25nzwvz43crqo7apu/bafkreiaz7dvdvlwrtbgxjgkxwerifxew4luvo27biqzjendezqlaous33i"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlwlvnq25nzwvz43crqo7apu/bafkreiad3heiiemegdjzzwyur2icvjhw2kbjuszxc7ymvzoo5tldvmuae4",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html"
-            }
-          ],
-          "index": {
-            "byteEnd": 153,
-            "byteStart": 122
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2267
+      "trending_score": 0.2083
     },
     {
       "id": "gn-578b857d4a57b93d",
@@ -625,7 +854,7 @@
         "indiana-pacers",
         "utah-jazz"
       ],
-      "trending_score": 0.2257
+      "trending_score": 0.2053
     },
     {
       "id": "gn-759fd3685a6dbad8",
@@ -642,288 +871,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.2255
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ltth56ps2m",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:28:43Z",
-      "title": "Cameron Boozer is back today",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5ltth56ps2m",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Cameron Boozer is back today\nCaleb Wilson is back today\nKeaton Wagler is back today",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true,
-      "trending_score": 0.2235
-    },
-    {
-      "id": "gn-d24f9ad607c742d2",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:15:47Z",
-      "title": "Thunder’s Aday Mara Forcing Major Isaiah Hartenstein Change",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnhFMVJybWFHZU5XU3gxZ2Y1eDdTbHRjbzJJMi1XYy03MWpxZ3pJWnBPV2gtOElqTUhDVXU5ZG1zVDJNYlBpXy1FcDV3RktNV0pHY0hhT002TUtGSUlTVV9TLTlWZjQwdk1ZdjdIOWNVTXA0NXpCbHZQMnJ6UEhtZ2V5TmlFMlF0d0lYVA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Thunder’s Aday Mara Forcing Major Isaiah Hartenstein Change Yahoo Sports",
-      "players": [
-        "aday-mara",
-        "isaiah-hartenstein"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.2193
-    },
-    {
-      "id": "bs-did%3Aplc%3Ai2bbb5awcdev32y34gcfjhgz%2Fapp.bsky.feed.post%2F3n5ltpc4wjk2n",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:26:23Z",
-      "title": "Had a lot of fun breaking down Doomsday with @faignews.bsky.social and, as promised, we made it a separate video in case you’re interested. ",
-      "url": "https://bsky.app/profile/anthonyirwinla.bsky.social/post/3n5ltpc4wjk2n",
-      "author": "Anthony Irwin",
-      "thumbnail": null,
-      "body_excerpt": "Had a lot of fun breaking down Doomsday with @faignews.bsky.social and, as promised, we made it a separate video in case you’re interested. \n\nAVENGERS DOOMSDAY: How Will The Movie Age? (SPOILERS)\nyoutu.be/Z5rW_rUyqP8",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i2bbb5awcdev32y34gcfjhgz/bafkreienzwlts7gzglwzjnfxswdd2w6pb4gldveafemubgotmloxkuwja4",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#mention",
-              "did": "did:plc:ne344shcm2jowdwh5whzkgfn"
-            }
-          ],
-          "index": {
-            "byteEnd": 66,
-            "byteStart": 45
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://youtu.be/Z5rW_rUyqP8"
-            }
-          ],
-          "index": {
-            "byteEnd": 218,
-            "byteStart": 198
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2188
-    },
-    {
-      "id": "gn-a8fe83d7fb0ce6b7",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:15:27Z",
-      "title": "Luka Dončić Surprises 1,700 Arena Workers With $170,000 in Christmas Gifts and a Personal Thank-You",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlc1SExIbVNlOXlQWUNHUFctZFRPOXRMNmhCUTJtcVFBNWFERkprdjlXb2txXzREcGpfOFl2anZtQko1ZWFHd1dHY3JhVkM5eTNFOXhvSHV5MDlFUTZxNnRZcG5GRGVqV0pVcG5aaDdOcnJ6c3BQQzNVb3ZUVFVObGpuOA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Luka Dončić Surprises 1,700 Arena Workers With $170,000 in Christmas Gifts and a Personal Thank-You Yahoo Sports",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [],
-      "trending_score": 0.2186
-    },
-    {
-      "id": "bs-did%3Aplc%3Afdw3hkjrul22w75bdw5pcsn3%2Fapp.bsky.feed.post%2F3n5ltn3xnvc2q",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:25:10Z",
-      "title": "On how winning ugly is becoming the norm for the injury-depleted Spurs during these dog days of the season, or as Julian Champagnie put it, the time “when every day feels like a Wednesday.”",
-      "url": "https://bsky.app/profile/tomorsborn.bsky.social/post/3n5ltn3xnvc2q",
-      "author": "Tom Orsborn",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreictmrpauvgjxgpu54sppc3sho7dimwcm4fm5ufztkjt4kv654df4u",
-      "body_excerpt": "On how winning ugly is becoming the norm for the injury-depleted Spurs during these dog days of the season, or as Julian Champagnie put it, the time “when every day feels like a Wednesday.”\n\nwww.expressnews.com/sports/spurs...",
-      "players": [
-        "julian-champagnie"
-      ],
-      "teams": [
-        "san-antonio-spurs"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.expressnews.com/sports/spurs/article/spurs-embrace-need-win-ugly-22597792.php",
-        "title": "Spurs embrace winning-ugly approach",
-        "description": "In the dog days of the season while playing shorthanded due to injuries, the NBA's top team continues to win with a grind-it-out approach.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreictmrpauvgjxgpu54sppc3sho7dimwcm4fm5ufztkjt4kv654df4u"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidlg7iccs454n4bkidz2i7pvddgvohopvkl3ep5xyrpg4cmx45qta",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.expressnews.com/sports/spurs/article/spurs-embrace-need-win-ugly-22597792.php"
-            }
-          ],
-          "index": {
-            "byteEnd": 230,
-            "byteStart": 195
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2164
-    },
-    {
-      "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5ltkb7kas2w",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:23:34Z",
-      "title": "Setting a mental reminder in two weeks when the Mavericks and their head coach visit the Grizzlies to make a punny joke about “Dusty in Memphis.”",
-      "url": "https://bsky.app/profile/christopherhine.bsky.social/post/3n5ltkb7kas2w",
-      "author": "Chris Hine",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreib5phbdjpwh7avwf5gggo6sze6xdxnacf4esi6rlxp7vdosiegyly",
-      "body_excerpt": "Setting a mental reminder in two weeks when the Mavericks and their head coach visit the Grizzlies to make a punny joke about “Dusty in Memphis.”",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "memphis-grizzlies"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreib5phbdjpwh7avwf5gggo6sze6xdxnacf4esi6rlxp7vdosiegyly",
-            "alt": ""
-          },
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreialfszinh2xzw4qcfsnsbfhqzbpvl6dw6ndakzmmiast6lzfi7moa",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreifwzfgb34ucql5h5ivezbp53ugm5dhunolaawqttjyevaovqsn7jm",
-      "enriched": true,
-      "trending_score": 0.2133
-    },
-    {
-      "id": "gn-8c7b16636bbfc976",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:12:25Z",
-      "title": "Hornets Must Overcome Injuries To Keep Winning Streak Alive",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWdSREtVbjZfaGY0WnhDYnZFeC1FNjl5b19tLTEzWWwxdm5UZkhNcWZZTHNueTE1NHhXNXp5Sl9zV1ZqWWF4REw2aktTVG1CTE5DWmVyb3FZcjdzajV2WnJHU3NBTlNtWlRadW4tRzZNbmpEenVCcFdRQzBVOVFtUTUzSC02U0JkaWw5NVZKcGFFQQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Hornets Must Overcome Injuries To Keep Winning Streak Alive Yahoo Sports",
-      "players": [],
-      "teams": [
-        "charlotte-hornets"
-      ],
-      "trending_score": 0.2131
-    },
-    {
-      "id": "gn-a745e799674786ee",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:10:27Z",
-      "title": "Nets news: How Trey Murphy III truly felt about Pelicans-Brooklyn trade",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDQ5TlFyZzRieUI3aTJUWXNkY19WeVNiMlUwcmt2Q1NtQnlqa0ZtbjNOSXZfSHVaRkVnNjBlSHVOd29TckljLUJRd0FybHJ5aHFDbUtjbDFsZTlnb2R5YVpMNDV6b0RrdWFMZ3pzVjYxTFdoVzA3d3lHMGpBSWd6U2dIUDNOcWtGdEVfZ0pWYVNiR0w4ejNHMG5FWks4MUZpV0V4Mm5mdnBaMW1ZdHF0UFYzOA?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Nets news: How Trey Murphy III truly felt about Pelicans-Brooklyn trade ClutchPoints",
-      "players": [
-        "trey-murphy-iii"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.2097
-    },
-    {
-      "id": "gn-83f2e8d4304dc09c",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:09:52Z",
-      "title": "Pacers aim to clinch winning month at Jazz: Preview, Starters, Injuries, How to Watch",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV0pkM0hndGRmRWV3MXJuUHh2aVpVb1NwdzZCVzY0Q0Vpekw1bDVVT2MzbmtrNjduMXJVcnNBcDZZREdONXh1Q2I0RU1IaHliVUlmNkI5V1dFanZMUFRDX2NzWmI2Vmx3X1gzQ3BkM3M1TXhqM2laM1N6NHFTUHV5ZWlDc1p4RllQeUNVQTBYVlNJNV9VbDJaNThsb3Jub3N1RUxDbElGVUVQTUFhQU5ham5sVEUtZTdzcncxUTQxOHRQbEVfWlVnTldrYzgwWjFoODVCMU9TTV9hWHJ3cWd2Z3lnM1RJc0RMeTJ4WA?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Pacers aim to clinch winning month at Jazz: Preview, Starters, Injuries, How to Watch Sports Illustrated",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "utah-jazz"
-      ],
-      "trending_score": 0.2086
-    },
-    {
-      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5lte5lpsc2u",
-      "source": "bluesky",
-      "published_at": "2026-12-26T19:20:09Z",
-      "title": "Alex Sarr in the first half: 17 points, 6 rebounds, 1 steal, 2 blocks and lots of additional shot contests that led to Portland misses.",
-      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n5lte5lpsc2u",
-      "author": "Josh Robbins",
-      "thumbnail": null,
-      "body_excerpt": "Alex Sarr in the first half: 17 points, 6 rebounds, 1 steal, 2 blocks and lots of additional shot contests that led to Portland misses.",
-      "players": [
-        "alex-sarr"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe",
-      "enriched": true,
-      "trending_score": 0.207
-    },
-    {
-      "id": "gn-5fe0bd1e5e69a7e5",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:05:27Z",
-      "title": "Are Caleb Wilson, Patrick Williams playing tonight? Bulls vs. Pistons injury report",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOak9vSnBsVW13Z0M3LXJfeWtZUldWLS0zTi1FcHVvOGQ1dktSTWZWYlFoWGFJWU5EamF6clVTdThuTjQ4b1dXWG9vYW5XMXBGam5ncTlSamFuOGdDcHB2WThUT2JHVENxc2E1OTZNeW56V19mN0VPMk50c2VDZmxaSnlxNUY0Z3RxRjFnVm1HM1lYc3NDZjVnckZzOFlzRHljcjNPRTJDb1l2T2RYWXBfUllrNXBmSUVyTFRHcw?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Are Caleb Wilson, Patrick Williams playing tonight? Bulls vs. Pistons injury report ClutchPoints",
-      "players": [
-        "caleb-wilson",
-        "patrick-williams"
-      ],
-      "teams": [
-        "chicago-bulls",
-        "detroit-pistons"
-      ],
-      "trending_score": 0.2013
-    },
-    {
-      "id": "gn-c4545d8840ab85a1",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:05:16Z",
-      "title": "“Been Doing This for the Last 10 Years”: NBA Champion Accuses Rich Paul of Shady Business as Bucks Cut Gary Trent Jr.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmRwd21PUFUzYVFXazMzbi1YQnJWS3hUdVpzc1NZMm5CeklWSktfNXhmb2tYY1gyMmpUbjk0S1otMjJza0JhNXZ4M0N0dkVBQ01SdkZZcll1NDB3NWw0QXVVWV9yYS0talhLMjV0cjFDZGZPRWhubkx0SXJYcG1zUENB?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "“Been Doing This for the Last 10 Years”: NBA Champion Accuses Rich Paul of Shady Business as Bucks Cut Gary Trent Jr. Yahoo Sports",
-      "players": [
-        "gary-trent-jr"
-      ],
-      "teams": [
-        "milwaukee-bucks"
-      ],
-      "trending_score": 0.201
-    },
-    {
-      "id": "gn-22c989206f3917dd",
-      "source": "google-news",
-      "published_at": "2026-12-26T19:05:04Z",
-      "title": "Richard Jefferson Credits Warriors' Core in Kevin Durant Exchange",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQckxCdGdpaE56TkFDd0JUaXJXS2F0ZEkwWVpfRVFKUEp6aXBlZmVDMVpBc0JFMWE5aWNxd3A5ZlFvZlFwZF82U2FNSGtENnRNMHBZRHc0emRkY19GdDJNSXVxZGFKRkdialVlcDNlcnN2VzBYcWVlSFBwNDVwZm5zbUNGRzBocGVTVWtPYVlURW5MUkhRRFZJ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Richard Jefferson Credits Warriors' Core in Kevin Durant Exchange Yahoo Sports",
-      "players": [
-        "joshua-jefferson",
-        "kevin-durant"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.2006
+      "trending_score": 0.2051
     }
   ]
 }
