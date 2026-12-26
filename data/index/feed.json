@@ -1,8 +1,49 @@
 {
-  "generated_at": "2026-12-26T07:38:14Z",
+  "generated_at": "2026-12-26T07:52:02Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n5kmrxfoxsa5",
+      "source": "bluesky",
+      "published_at": "2026-12-26T07:49:57Z",
+      "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. ",
+      "url": "https://bsky.app/profile/basketballtalk.bsky.social/post/3n5kmrxfoxsa5",
+      "author": "Kurt Helin",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4",
+      "body_excerpt": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. \n\nwww.nbcsports.com/nba/news/win...",
+      "players": [
+        "chet-holmgren",
+        "lebron-james",
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners",
+        "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
+        "description": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicew6cnah57fkltfde2ieoa2m62tiwjhewn7ptpayloebpzvm3k5a",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 156,
+            "byteStart": 123
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-1fc1a38a3d58877d",
       "source": "google-news",
@@ -16,6 +57,37 @@
         "lebron-james"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-854fff0e1fc85393",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:15:00Z",
+      "title": "Shai Gilgeous-Alexander says 17-14 OKC Thunder 'staying present' amid injury woes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2JQS2RhWm5yNnlKZTVtVnBVd0dKa29qTTBJbDd4Z01hM1hic3p1dW5iVUI2SW1UTHl1cFJ4UVhlc25EdnNjemFNN2ZjWi1jZ2oxaUNSdGo1Rm1LdVdpaEEwSmJ6cG1oamVvV3J3WDF2SGJoQTZpYWRyaURTdl9RdnhpaUJiTm94a2RXVg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Shai Gilgeous-Alexander says 17-14 OKC Thunder 'staying present' amid injury woes Yahoo Sports",
+      "players": [
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-1fb126c17e88a265",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:13:20Z",
+      "title": "Thunder vs. Rockets (27 Dec, 2026) Pregame",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UbW5IMXRUQUZzcjQybDJlOER2MjlVakVlTVJJSll1QzlpYXRJdVpsTzNSdWxuV0d6bnZmTnZhNDVlMGFtWEJ1d2N2SlpibjFiajlLWVlkUWNkeTFwNG44S1BYc04?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Thunder vs. Rockets (27 Dec, 2026) Pregame ESPN",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "oklahoma-city-thunder"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kkowibj223",
@@ -107,6 +179,21 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
       "enriched": true
+    },
+    {
+      "id": "gn-da8f35ced223dc02",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:09:00Z",
+      "title": "LeBron James gifts Austin Reaves Christmas jersey",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVJHdW84dklmLTNBdGJILXlNVEtsWWtqVG9iNXRxZHZOOTBrbEdjczBvN2J2S18tNTBtQ0lRNDhseXY2ZlVyV2htbzMzLUkzdDllblN0UFRkNTBGaThQQWtfN1NvOEZqclRSNDh2dV9aN3JpZkp1bElWN0R1czBHR1hrUTRqVW1YZzZmXzdERkZRbUVDRHhyWnNR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "LeBron James gifts Austin Reaves Christmas jersey Yahoo Sports",
+      "players": [
+        "austin-reaves",
+        "lebron-james"
+      ],
+      "teams": []
     },
     {
       "id": "gn-590accf36da3c8c5",
@@ -613,6 +700,18 @@
       ]
     },
     {
+      "id": "gn-fa326231c810e44a",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:24:41Z",
+      "title": "Charles Barkley goes wild after getting ‘snowed’ on during broadcast",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LU1hzeTg3WW9faDVtVVVadnh2SC04c1F0bEJtVy1SYm9Fel9oYU5Ya2RJMXZHVm56X0R1M05YeUREUUV2TktEeWFRLUt0WTFQY09nVTV5UG1Od0NySjJ1MnRlOXl6YTQxNExRQ21GRlpSbWl4VnFVTg?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Charles Barkley goes wild after getting ‘snowed’ on during broadcast ClutchPoints",
+      "players": [],
+      "teams": []
+    },
+    {
       "id": "gn-c49ca131e68f671c",
       "source": "google-news",
       "published_at": "2026-12-26T06:23:00Z",
@@ -1042,6 +1141,20 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-d91fd25095981b86",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:06:06Z",
+      "title": "Caleb Wilson (hand) questionable vs. Detroit",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0ZCTFVIV282ZThtQWkxeUhnajdmRzJBWFd6NnIzMDBQTFVmeWxMd0cybVpySi1tRk5OWFdiQnhiM3lleVRXY3NTcUwzb0RVaGVDdlliaDBjajZQUGppSGtVVGhMU090am5YazNFa19hRmdvOFZocmZvS2JnZ21CZEQ5MjlyOW1NM21hWG9QUUl4ZEowNlZWcTZFZC1TckhGdl81eUJaQzl2UzdUMGc?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Caleb Wilson (hand) questionable vs. Detroit NBC Sports",
+      "players": [
+        "caleb-wilson"
+      ],
+      "teams": []
     },
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5kgvlqxh22r",
@@ -6371,6 +6484,20 @@
       "teams": [
         "minnesota-timberwolves",
         "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-25c2e8c6c8f5c50c",
+      "source": "google-news",
+      "published_at": "2026-12-26T01:46:00Z",
+      "title": "Sixers Bell Ringer: LeSanta gifts Philly a much-needed win, makes NBA history with Bronny",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbU04a1I5c2xkVU96UVMwemJFY3FrSmgybk9UTW50WC1PalktQU1pdWdKWTlrdFA4cUdHYm9qZVA0WFVER2pKWjMyTm9oRzQxOE9jbFBzZWQ5TWhpLUF4WTZOdk1yUG1JYXI1M3ZMbnlKdEtWREEzeFpFZUlxWWFyYWdBYWRRQzYwTTVpWERn?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Sixers Bell Ringer: LeSanta gifts Philly a much-needed win, makes NBA history with Bronny Yahoo Sports",
+      "players": [],
+      "teams": [
+        "philadelphia-76ers"
       ]
     },
     {
@@ -18231,118 +18358,6 @@
       "teams": [
         "new-york-knicks",
         "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-64600e4c2e625ff1",
-      "source": "google-news",
-      "published_at": "2026-12-25T21:02:08Z",
-      "title": "San Antonio Spurs 93 - New York Knicks 91: Final score, results, recap, box score, stats",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96dTN3UW4wSlIzWW52UEFXWnNaU0xiajBsbFNRMEtQUHhqYjdudGstRS1SUFA2blZfTWI4ZnRqd3JsajFNaXlBT28tdDM2cEt0VDVVdjY1aEI2NXhOa2FrUGlxNEJxOFV4RlF1V0RiUzBBT2xIbUZieFNHenp6QUU?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "San Antonio Spurs 93 - New York Knicks 91: Final score, results, recap, box score, stats Yahoo Sports",
-      "players": [],
-      "teams": [
-        "new-york-knicks",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Anatglytz2yjptlzsrl7r656m%2Fapp.bsky.feed.post%2F3n5jildcgb227",
-      "source": "bluesky",
-      "published_at": "2026-12-25T21:02:00Z",
-      "title": "A lot of game left, but it might be time to Start A Dialogue about Jayson Tatum.",
-      "url": "https://bsky.app/profile/tomwesterholm.bsky.social/post/3n5jildcgb227",
-      "author": "Tom Westerholm",
-      "thumbnail": null,
-      "body_excerpt": "A lot of game left, but it might be time to Start A Dialogue about Jayson Tatum.",
-      "players": [
-        "jayson-tatum"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:natglytz2yjptlzsrl7r656m/bafkreiem67zxhobeto2wjq35yikjc35lezywl4bccy3xt5r7jjwmhd4qdi",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5jijuhhhk2s",
-      "source": "bluesky",
-      "published_at": "2026-12-25T21:01:10Z",
-      "title": "The Philadelphia 76ers are the #1 clutch time team in the NBA",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5jijuhhhk2s",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiebbh3hqdumlruq5f7adz5sighpmxtiv5qmns77j6i75zefaiacru/thumbnail.jpg",
-      "body_excerpt": "The Philadelphia 76ers are the #1 clutch time team in the NBA\nThe Los Angeles Lakers are #2 in the NBA in clutch time this season and was #1 last season\n\nAsked JJ Redick about clutch time\n\nFor his team, JJ says that defense has been really good while offense is executing",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers"
-      ],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiebbh3hqdumlruq5f7adz5sighpmxtiv5qmns77j6i75zefaiacru/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiebbh3hqdumlruq5f7adz5sighpmxtiv5qmns77j6i75zefaiacru/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-950daf340656a0c8",
-      "source": "google-news",
-      "published_at": "2026-12-25T21:00:43Z",
-      "title": "Game Recap: Spurs 93, Knicks 91 (Dec. 25)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNE9KbC1hbzJvZnFQR3J3MTdna3Rsc0dUb1FvNGNCQlpCeW9tckc1b3lhdmtXNFhlQkRuaDNia0lWb2hkU0tIZEZhekNocjl3akpvMVVJZS1ZUk9maF94Z05lSkJVYVR0QUN5SGlZbElqUVhISDdEYlJ3bXdHcl9pODluUnZuWHcxYTVLSndxSHozMm1TZ2g5LWFDQkpteWxrOWpTR3BEVTlfTThLZ2c?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Game Recap: Spurs 93, Knicks 91 (Dec. 25) NBA.com",
-      "players": [],
-      "teams": [
-        "new-york-knicks",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-1360ac7bd9f96484",
-      "source": "google-news",
-      "published_at": "2026-12-25T21:00:33Z",
-      "title": "How to Watch 76ers vs. Lakers for Free: TV Channels, Live Stream Options",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjBJLVJ0dkw3YTIwNnJmaHBQWHNZZl9UQjA3STBrd3RFMlQ5T3RfbmNMOGxxcmtVMkdSYzdaT1ZLQzlENFRrZW1JMGo4Q3dlX1VnMm9hRUJ2VHhuNjd0YU5vVGRST3VPMFpPbnROVmhwUGFqdGFoaWZEMElBbl9MRXRtZkZDdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "How to Watch 76ers vs. Lakers for Free: TV Channels, Live Stream Options Yahoo Sports",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers",
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-23a4c75bf6ecdde0",
-      "source": "google-news",
-      "published_at": "2026-12-25T21:00:07Z",
-      "title": "Boston Celtics vs. Miami Heat - 1st Quarter Highlights",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW9qN2V0Mm1xVU8xMVAyRDctMF9QbkdJVFBNamYxVTVOVHB5UzBQQ0lQcXhfNWVrU3J1S01XSTBHSmRUaEtURXBjNnFXMV9vTTdGWjBTYy1CSW1NWncyYkEtRmE2aUstdXoySjJYdW50M2hldlRIUy15MmNxTjRnNndxblBwbGE0X3V2MU5xbmJrTXlFblhWc1Facl9mRHN3eWdsTWE2MGdrVm5kTllrSm52Y2haVGZjN2Vn?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Boston Celtics vs. Miami Heat - 1st Quarter Highlights NBA.com",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-e0c7d3217de0056d",
-      "source": "google-news",
-      "published_at": "2026-12-25T21:00:00Z",
-      "title": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUtQTDhWWHQ4NDZ3SFJtZEY0UzBfbDNoS0VaQkRXbjNDQlVyQ0ZDdnV6ejVpSUNWTm9rQVBoWWExSkJnTlFzdlE4WTlvYWFVUTVjY1hETzczengtdk9CelhPdEdKZ1VISDg2czdaQlI0dHh5LWt4VXBVSE5yVjBiQ2tOallZQVItSFhXcDA0cm8?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Here’s how to watch Thunder vs. Timberwolves for free on Christmas Day 2026 Yahoo Sports",
-      "players": [],
-      "teams": [
-        "minnesota-timberwolves",
-        "oklahoma-city-thunder"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "bluesky",
-  "generated_at": "2026-12-26T07:36:34Z",
+  "generated_at": "2026-12-26T07:50:25Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5hdpb3fwc2i",
@@ -21654,6 +21654,56 @@
       "teams": [],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreih57jxatcc2pjynmd3ugesvfe4ky5sj3k2w5hgykswkgphr3agxjy"
+    },
+    {
+      "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n5kmrxfoxsa5",
+      "source": "bluesky",
+      "published_at": "2026-12-26T07:49:57Z",
+      "ingested_at": "2026-12-26T07:49:35Z",
+      "url": "https://bsky.app/profile/basketballtalk.bsky.social/post/3n5kmrxfoxsa5",
+      "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. ",
+      "author": {
+        "handle": "basketballtalk.bsky.social",
+        "display_name": "Kurt Helin",
+        "url": "https://bsky.app/profile/basketballtalk.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicew6cnah57fkltfde2ieoa2m62tiwjhewn7ptpayloebpzvm3k5a"
+      },
+      "body_excerpt": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. \n\nwww.nbcsports.com/nba/news/win...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners",
+        "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
+        "description": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "chet-holmgren",
+        "lebron-james",
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 156,
+            "byteStart": 123
+          }
+        }
+      ]
     }
   ]
 }

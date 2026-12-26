@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:38:14Z",
+  "generated_at": "2026-12-26T07:52:02Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,48 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n5kmrxfoxsa5",
+      "source": "bluesky",
+      "published_at": "2026-12-26T07:49:57Z",
+      "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. ",
+      "url": "https://bsky.app/profile/basketballtalk.bsky.social/post/3n5kmrxfoxsa5",
+      "author": "Kurt Helin",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4",
+      "body_excerpt": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James made the nice list. As did Chet Holmgren's coat. \n\nwww.nbcsports.com/nba/news/win...",
+      "players": [
+        "chet-holmgren",
+        "lebron-james",
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners",
+        "title": "Winners, losers from NBA Christmas Day: Victor Wembanyama, LeBron James were winners",
+        "description": "In the Christmas spirit, we go heavy on winners, like Boston and Chet Holmgren's coat.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreihadebnscfsyf52vzvec7ozdivxpz4hg4vf2xdk2d5c3vz7zwxrk4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicew6cnah57fkltfde2ieoa2m62tiwjhewn7ptpayloebpzvm3k5a",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nbcsports.com/nba/news/winners-losers-from-nba-christmas-day-victor-wembanyama-lebron-james-were-winners"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 156,
+            "byteStart": 123
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3445
+    },
     {
       "id": "gn-1fc1a38a3d58877d",
       "source": "google-news",
@@ -23,7 +65,56 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.3574
+      "trending_score": 0.3062
+    },
+    {
+      "id": "gn-854fff0e1fc85393",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:15:00Z",
+      "title": "Shai Gilgeous-Alexander says 17-14 OKC Thunder 'staying present' amid injury woes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2JQS2RhWm5yNnlKZTVtVnBVd0dKa29qTTBJbDd4Z01hM1hic3p1dW5iVUI2SW1UTHl1cFJ4UVhlc25EdnNjemFNN2ZjWi1jZ2oxaUNSdGo1Rm1LdVdpaEEwSmJ6cG1oamVvV3J3WDF2SGJoQTZpYWRyaURTdl9RdnhpaUJiTm94a2RXVg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Shai Gilgeous-Alexander says 17-14 OKC Thunder 'staying present' amid injury woes Yahoo Sports",
+      "players": [
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2598
+    },
+    {
+      "id": "gn-1fb126c17e88a265",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:13:20Z",
+      "title": "Thunder vs. Rockets (27 Dec, 2026) Pregame",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UbW5IMXRUQUZzcjQybDJlOER2MjlVakVlTVJJSll1QzlpYXRJdVpsTzNSdWxuV0d6bnZmTnZhNDVlMGFtWEJ1d2N2SlpibjFiajlLWVlkUWNkeTFwNG44S1BYc04?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Thunder vs. Rockets (27 Dec, 2026) Pregame ESPN",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2557
+    },
+    {
+      "id": "gn-da8f35ced223dc02",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:09:00Z",
+      "title": "LeBron James gifts Austin Reaves Christmas jersey",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVJHdW84dklmLTNBdGJILXlNVEtsWWtqVG9iNXRxZHZOOTBrbEdjczBvN2J2S18tNTBtQ0lRNDhseXY2ZlVyV2htbzMzLUkzdDllblN0UFRkNTBGaThQQWtfN1NvOEZqclRSNDh2dV9aN3JpZkp1bElWN0R1czBHR1hrUTRqVW1YZzZmXzdERkZRbUVDRHhyWnNR?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "LeBron James gifts Austin Reaves Christmas jersey Yahoo Sports",
+      "players": [
+        "austin-reaves",
+        "lebron-james"
+      ],
+      "teams": [],
+      "trending_score": 0.2456
     },
     {
       "id": "gn-590accf36da3c8c5",
@@ -41,7 +132,20 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.2735
+      "trending_score": 0.2401
+    },
+    {
+      "id": "gn-e2ece5957c134488",
+      "source": "google-news",
+      "published_at": "2026-12-26T07:02:00Z",
+      "title": "Oklahoma City takes road win streak into matchup with Houston",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXY4N1RJWFpqQUV1WFBtbjEwaVF0YTlPMWdiZ19DbUdHczNrN2d2RENnOGVpWDFCd1I5NEVXSWpHMGs1TzhTVlR5dVhxNWdlRVo5a3lyWWxBUmVpd3h1blB5YS1ya2VOeElzcV83RWdFODdMUTdHb0RteWJwN1paTHAtMFhuRzlj?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Oklahoma City takes road win streak into matchup with Houston Yahoo Sports",
+      "players": [],
+      "teams": [],
+      "trending_score": 0.2306
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kkowibj223",
@@ -65,7 +169,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
       "enriched": true,
-      "trending_score": 0.264
+      "trending_score": 0.2306
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kknjhnvk23",
@@ -115,20 +219,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2619
-    },
-    {
-      "id": "gn-e2ece5957c134488",
-      "source": "google-news",
-      "published_at": "2026-12-26T07:02:00Z",
-      "title": "Oklahoma City takes road win streak into matchup with Houston",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXY4N1RJWFpqQUV1WFBtbjEwaVF0YTlPMWdiZ19DbUdHczNrN2d2RENnOGVpWDFCd1I5NEVXSWpHMGs1TzhTVlR5dVhxNWdlRVo5a3lyWWxBUmVpd3h1blB5YS1ya2VOeElzcV83RWdFODdMUTdHb0RteWJwN1paTHAtMFhuRzlj?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Oklahoma City takes road win streak into matchup with Houston Yahoo Sports",
-      "players": [],
-      "teams": [],
-      "trending_score": 0.2618
+      "trending_score": 0.2288
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kkjqzwks23",
@@ -148,7 +239,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
       "enriched": true,
-      "trending_score": 0.2564
+      "trending_score": 0.2244
     },
     {
       "id": "gn-489dcd7781a28f07",
@@ -167,7 +258,7 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.2451
+      "trending_score": 0.217
     },
     {
       "id": "gn-dda1578a9dce9a3c",
@@ -183,7 +274,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2411
+      "trending_score": 0.2138
     },
     {
       "id": "gn-34512ac9e3847121",
@@ -199,7 +290,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2411
+      "trending_score": 0.2137
     },
     {
       "id": "gn-5d08fdec1dc930bb",
@@ -215,7 +306,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2378
+      "trending_score": 0.2111
     },
     {
       "id": "gn-eba513501d8cc63c",
@@ -231,7 +322,7 @@
         "luka-doncic"
       ],
       "teams": [],
-      "trending_score": 0.2322
+      "trending_score": 0.2065
     },
     {
       "id": "gn-0ecef920c3bd204e",
@@ -248,7 +339,7 @@
       "teams": [
         "minnesota-timberwolves"
       ],
-      "trending_score": 0.2301
+      "trending_score": 0.2048
     },
     {
       "id": "gn-47fea8a0d39492b0",
@@ -264,7 +355,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2242
+      "trending_score": 0.1999
     },
     {
       "id": "gn-5ddb4aa06a8358a3",
@@ -280,23 +371,7 @@
         "shai-gilgeous-alexander"
       ],
       "teams": [],
-      "trending_score": 0.2185
-    },
-    {
-      "id": "gn-adafcba0f641f42c",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:40:53Z",
-      "title": "Three Takeaways From the Nuggets' Christmas Day Win vs. Warriors",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGp5SVBIZGxjT3NQdnZwc2JOMExsZ1JxQzRVbmtuS3NmWXZkZkxPNENRcVZHNl9OYkpwSUxPOFQtMl9Zc1duZmotMnRsazdFOHctbElIV1phWHFTQ1dFZHJndUlrdHRaeFVfS1h2UFExVmdhZlk0OUlqRXZpQmlsdVI3S0hDTWpEaWotY2lJbzVOTlFMTHZWTTFVUUN2Mlk?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Three Takeaways From the Nuggets' Christmas Day Win vs. Warriors Sports Illustrated",
-      "players": [],
-      "teams": [
-        "denver-nuggets",
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.2164
+      "trending_score": 0.1951
     },
     {
       "id": "yt--7gWVS56zI0",
@@ -314,20 +389,23 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.2147
+      "trending_score": 0.1942
     },
     {
-      "id": "gn-0f06f2e2df554c9a",
+      "id": "gn-adafcba0f641f42c",
       "source": "google-news",
-      "published_at": "2026-12-26T06:39:00Z",
-      "title": "Dallas gets updates as 8 players remain on injury report",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXIyU0RHRWdZOXRFc2NKMnNERm9RWTdqdzN1NjJKVFlEUl8wallDVV9JejA4LXZJa3l6ZnE3SEVNdkg3b2wzNV9rcER5WUhyeW9mY2NfOUlxZ1RxQXdmbTQ4aTcxRmc4RTZhOFFHSnVKdk4zTVBXc0xKWEFkaFlGNV9CWVcyLWRXeFE?oc=5",
-      "author": "Yahoo Sports",
+      "published_at": "2026-12-26T06:40:53Z",
+      "title": "Three Takeaways From the Nuggets' Christmas Day Win vs. Warriors",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGp5SVBIZGxjT3NQdnZwc2JOMExsZ1JxQzRVbmtuS3NmWXZkZkxPNENRcVZHNl9OYkpwSUxPOFQtMl9Zc1duZmotMnRsazdFOHctbElIV1phWHFTQ1dFZHJndUlrdHRaeFVfS1h2UFExVmdhZlk0OUlqRXZpQmlsdVI3S0hDTWpEaWotY2lJbzVOTlFMTHZWTTFVUUN2Mlk?oc=5",
+      "author": "Sports Illustrated",
       "thumbnail": null,
-      "body_excerpt": "Dallas gets updates as 8 players remain on injury report Yahoo Sports",
+      "body_excerpt": "Three Takeaways From the Nuggets' Christmas Day Win vs. Warriors Sports Illustrated",
       "players": [],
-      "teams": [],
-      "trending_score": 0.213
+      "teams": [
+        "denver-nuggets",
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.1934
     },
     {
       "id": "yt-wLayH8LtxRU",
@@ -345,7 +423,20 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.2119
+      "trending_score": 0.1918
+    },
+    {
+      "id": "gn-0f06f2e2df554c9a",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:39:00Z",
+      "title": "Dallas gets updates as 8 players remain on injury report",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbXIyU0RHRWdZOXRFc2NKMnNERm9RWTdqdzN1NjJKVFlEUl8wallDVV9JejA4LXZJa3l6ZnE3SEVNdkg3b2wzNV9rcER5WUhyeW9mY2NfOUlxZ1RxQXdmbTQ4aTcxRmc4RTZhOFFHSnVKdk4zTVBXc0xKWEFkaFlGNV9CWVcyLWRXeFE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Dallas gets updates as 8 players remain on injury report Yahoo Sports",
+      "players": [],
+      "teams": [],
+      "trending_score": 0.1906
     },
     {
       "id": "gn-5fc43b48d94bdbb5",
@@ -361,22 +452,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2116
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5kjelzomk2s",
-      "source": "bluesky",
-      "published_at": "2026-12-26T06:48:47Z",
-      "title": "never a bad night when the seahawks beat the sheep",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5kjelzomk2s",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "never a bad night when the seahawks beat the sheep",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true,
-      "trending_score": 0.2107
+      "trending_score": 0.1895
     },
     {
       "id": "gn-c09e7b0d6475abd1",
@@ -392,7 +468,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2095
+      "trending_score": 0.1877
     },
     {
       "id": "gn-9efa3994d2d4a8ed",
@@ -410,7 +486,22 @@
       "teams": [
         "denver-nuggets"
       ],
-      "trending_score": 0.2093
+      "trending_score": 0.1875
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5kjelzomk2s",
+      "source": "bluesky",
+      "published_at": "2026-12-26T06:48:47Z",
+      "title": "never a bad night when the seahawks beat the sheep",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5kjelzomk2s",
+      "author": "Law Murray 📘",
+      "thumbnail": null,
+      "body_excerpt": "never a bad night when the seahawks beat the sheep",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "enriched": true,
+      "trending_score": 0.1873
     },
     {
       "id": "gn-3686612a6fe61138",
@@ -428,7 +519,42 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2072
+      "trending_score": 0.1857
+    },
+    {
+      "id": "gn-b00bd865e392af89",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:34:00Z",
+      "title": "Why Thunder’s Christmas win was ‘one of the most special moments’ of Jared McCain’s life",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWRDS3ppc1VsVUpXZjcxdWtHd2dNeTc3VnZTb2VUUm5RNlA2TEF3MWY5V1ZaaXZNOEhEbWx4a2hfbUVTcFNXSkdwMzJueUJ4aDMwRzB5WFRRUTJXN2dPb1J6SFpzTjAyRlozQmtyY1NJajh6NzlaWG5NSWppWE1aN3U5NkVVQ19RQkE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Why Thunder’s Christmas win was ‘one of the most special moments’ of Jared McCain’s life Yahoo Sports",
+      "players": [
+        "jared-mccain"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.1834
+    },
+    {
+      "id": "gn-ef73bf8fb8d36260",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:34:00Z",
+      "title": "Heat’s Giannis Antetokounmpo Makes Clear Statement After Celtics Humbling",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLW1nY1hhMzJUUEVtMEN6Tk1uWlkwYnppMWdkUEFWcWpfRHN2RV94TmFub2tRaEZOYm13UExONWY5a0FwZDIxR29jc1MzWS1UYUl1SWg4UjBTazdnMGZqaGFwLWtLaWpBcE80RGsxV2tONDdjYnBwd1k0V3VOYllkMlRxLWFqVVpVS2hNdE9fN2lyYzBwNGc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Heat’s Giannis Antetokounmpo Makes Clear Statement After Celtics Humbling Yahoo Sports",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "boston-celtics",
+        "miami-heat"
+      ],
+      "trending_score": 0.1834
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kj7nn5b223",
@@ -448,42 +574,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
       "enriched": true,
-      "trending_score": 0.2056
-    },
-    {
-      "id": "gn-b00bd865e392af89",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:34:00Z",
-      "title": "Why Thunder’s Christmas win was ‘one of the most special moments’ of Jared McCain’s life",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWRDS3ppc1VsVUpXZjcxdWtHd2dNeTc3VnZTb2VUUm5RNlA2TEF3MWY5V1ZaaXZNOEhEbWx4a2hfbUVTcFNXSkdwMzJueUJ4aDMwRzB5WFRRUTJXN2dPb1J6SFpzTjAyRlozQmtyY1NJajh6NzlaWG5NSWppWE1aN3U5NkVVQ19RQkE?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Why Thunder’s Christmas win was ‘one of the most special moments’ of Jared McCain’s life Yahoo Sports",
-      "players": [
-        "jared-mccain"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.2044
-    },
-    {
-      "id": "gn-ef73bf8fb8d36260",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:34:00Z",
-      "title": "Heat’s Giannis Antetokounmpo Makes Clear Statement After Celtics Humbling",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLW1nY1hhMzJUUEVtMEN6Tk1uWlkwYnppMWdkUEFWcWpfRHN2RV94TmFub2tRaEZOYm13UExONWY5a0FwZDIxR29jc1MzWS1UYUl1SWg4UjBTazdnMGZqaGFwLWtLaWpBcE80RGsxV2tONDdjYnBwd1k0V3VOYllkMlRxLWFqVVpVS2hNdE9fN2lyYzBwNGc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Heat’s Giannis Antetokounmpo Makes Clear Statement After Celtics Humbling Yahoo Sports",
-      "players": [
-        "giannis-antetokounmpo"
-      ],
-      "teams": [
-        "boston-celtics",
-        "miami-heat"
-      ],
-      "trending_score": 0.2044
+      "trending_score": 0.1832
     },
     {
       "id": "gn-8fb93b68be616568",
@@ -501,7 +592,23 @@
         "minnesota-timberwolves",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2011
+      "trending_score": 0.1807
+    },
+    {
+      "id": "gn-8f4189240dbb1fb0",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:31:06Z",
+      "title": "Highlights: Golden State Warriors vs. Denver Nuggets | 12/25/26",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd19ab1pZQVpuRm5VdnB2czVUOGkwQUtmYU12ZkxGRVFfWVpXeVhwSXlCTWY3azNXWnFic1I0dVlDdlpNZEdTZUxXZk1DVm5oYkd4TlBuNFBZTDRaT2tBVjJhb0VHNk5LNFNoRmVkU3ZtX1VRamwwZkpVX3lwd0JrcGlRVEtJWmIyRDFqbTU0X3p2cjZONnpjY202RQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Highlights: Golden State Warriors vs. Denver Nuggets | 12/25/26 NBA.com",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.1795
     },
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5kj22k2q22u",
@@ -523,23 +630,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lymzh2dxwzgjibwhgvwxhwla/bafkreicw4cvc6ssn3mogzuaik5sogldkybfd5t6hsepitywq4ulhpszj34",
       "enriched": true,
-      "trending_score": 0.2001
-    },
-    {
-      "id": "gn-8f4189240dbb1fb0",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:31:06Z",
-      "title": "Highlights: Golden State Warriors vs. Denver Nuggets | 12/25/26",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd19ab1pZQVpuRm5VdnB2czVUOGkwQUtmYU12ZkxGRVFfWVpXeVhwSXlCTWY3azNXWnFic1I0dVlDdlpNZEdTZUxXZk1DVm5oYkd4TlBuNFBZTDRaT2tBVjJhb0VHNk5LNFNoRmVkU3ZtX1VRamwwZkpVX3lwd0JrcGlRVEtJWmIyRDFqbTU0X3p2cjZONnpjY202RQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Highlights: Golden State Warriors vs. Denver Nuggets | 12/25/26 NBA.com",
-      "players": [],
-      "teams": [
-        "denver-nuggets",
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.1997
+      "trending_score": 0.1787
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5kirhf7ts2z",
@@ -556,7 +647,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.1922
+      "trending_score": 0.1721
     },
     {
       "id": "gn-b7b954e20e118619",
@@ -574,7 +665,20 @@
         "los-angeles-lakers",
         "philadelphia-76ers"
       ],
-      "trending_score": 0.1903
+      "trending_score": 0.1716
+    },
+    {
+      "id": "gn-fa326231c810e44a",
+      "source": "google-news",
+      "published_at": "2026-12-26T06:24:41Z",
+      "title": "Charles Barkley goes wild after getting ‘snowed’ on during broadcast",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LU1hzeTg3WW9faDVtVVVadnh2SC04c1F0bEJtVy1SYm9Fel9oYU5Ya2RJMXZHVm56X0R1M05YeUREUUV2TktEeWFRLUt0WTFQY09nVTV5UG1Od0NySjJ1MnRlOXl6YTQxNExRQ21GRlpSbWl4VnFVTg?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Charles Barkley goes wild after getting ‘snowed’ on during broadcast ClutchPoints",
+      "players": [],
+      "teams": [],
+      "trending_score": 0.1712
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kio3pyrk23",
@@ -598,7 +702,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreig44cpoiyct4it7vgdm4qshseasvcnyyyf6hlxvijqr3urxsaqt3q",
       "enriched": true,
-      "trending_score": 0.1892
+      "trending_score": 0.1696
     },
     {
       "id": "gn-c49ca131e68f671c",
@@ -614,7 +718,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.1874
+      "trending_score": 0.1692
     },
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5kihlyyoc23",
@@ -648,44 +752,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1837
-    },
-    {
-      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5kigklg4c23",
-      "source": "bluesky",
-      "published_at": "2026-12-26T06:31:59Z",
-      "title": "The Joker who stole Christmas.",
-      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5kigklg4c23",
-      "author": "Warriors on NBC Sports Bay Area",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiex4ojckgz7lp4o2yzuuos2t7dq47ncwogf2h2h422rr3feqi6wxy",
-      "body_excerpt": "The Joker who stole Christmas.\n\n@daltonjohnson.bsky.social delivers the takeaways from the Warriors' loss to the Nuggets ⬇️",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-nikola-jokic-christmas-denver-nuggets/1990927/",
-        "title": "What we learned as Nikola Jokić, Nuggets spoil Christmas to force slumping Warriors below .500",
-        "description": "Dalton Johnson delivers the takeaways from the Golden State Warriors' loss to the Denver Nuggets on Christmas night at Chase Center.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiex4ojckgz7lp4o2yzuuos2t7dq47ncwogf2h2h422rr3feqi6wxy"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#mention",
-              "did": "did:plc:5dwbpojkp6wykwcafasvwroi"
-            }
-          ],
-          "index": {
-            "byteEnd": 58,
-            "byteStart": 32
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.1828
+      "trending_score": 0.165
     },
     {
       "id": "gn-7e7621802e8ba04a",
@@ -701,73 +768,7 @@
         "denver-nuggets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.182
-    },
-    {
-      "id": "gn-3fe921b15c7d4cb4",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:19:01Z",
-      "title": "Gui Santos with one of the day's best plays!",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRElZbjFGcEZ4Nm9qU2J5czIwWGNFX1VFWWFkYXVXTFZZRlRXU1g1SHlsV1hSM1hHV3BoLWkwZ3FveWpNdTN1dXZZRl81aVdQY1lKVHpsYlNwWmx3eGM3d1NMVi1lOEJTSzdsZTlaUGMtTUFGOXEybERob3JfZVRyNjk0aDViTW8?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Gui Santos with one of the day's best plays! NBA.com",
-      "players": [
-        "gui-santos"
-      ],
-      "teams": [],
-      "trending_score": 0.1818
-    },
-    {
-      "id": "gn-0d68aa615f1bd04a",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:17:07Z",
-      "title": "Stephen Curry from deep!",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUh0WjNXRlZLQVFiRFQtWUhzbk95T1NfcEZZdm51TUJMOUQyOFFNNTNQYTRGNUNyWV81XzN0aGljRVE1VkJ3ZGhrM28xU1UwSjBNTDFTampaY0huOFpOaVdFZjkwTEs4QlNmeWFKX0tmOXRJYUN0OUFtUHVEVDZjaDV0aGlPZ0ZzN1lmUlE3ME9Cbkw5NEE?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Stephen Curry from deep! NBA.com",
-      "players": [
-        "stephen-curry"
-      ],
-      "teams": [],
-      "trending_score": 0.1792
-    },
-    {
-      "id": "gn-97ca5e4010e520b7",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:15:00Z",
-      "title": "Nikola Jokic's triple-double powers Nuggets past Warriors",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2djUnhibURpSXM1eDcyYndsZXR2SEhucUdjamVrNEFqNjBtTlVLMGFIVktZRGZSWER4bFhuSmljZnhRVWVhVTZZUGxXMWpCY185bExGRXNLNC1FYXJZaGpXdzBpMVg3YXhDS05vWHB5UnF0TTBiNmtfZmJLQzZ0UmJWU1YtZjhPU3BOR2t5aml6TGFnNjdv?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nikola Jokic's triple-double powers Nuggets past Warriors CBS Sports",
-      "players": [
-        "nikola-jokic"
-      ],
-      "teams": [
-        "denver-nuggets",
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.1764
-    },
-    {
-      "id": "gn-89e175643609efe7",
-      "source": "google-news",
-      "published_at": "2026-12-26T06:14:00Z",
-      "title": "76ers’ LeBron James Has Plenty to Get off His Chest About the Lakers",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHh5cmJEYVE3eEsyUTIwaGxycDQ4VkF3WlNaaFJYcl9kVzBfRXBQdkVUTjc3NnBGektEek1tVFl5ektBbV9fMGZESGctUF9PejVhNzNpdkEtY3U5ekE4QWhvVlc4QjFETmtJQ1FrRDBPd0t4VDl5TDc5ejFaajVycTg1R2p0aS14V3c?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "76ers’ LeBron James Has Plenty to Get off His Chest About the Lakers Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "philadelphia-76ers"
-      ],
-      "trending_score": 0.1751
+      "trending_score": 0.1646
     }
   ]
 }
