@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "bluesky",
-  "generated_at": "2026-12-26T15:09:11Z",
+  "generated_at": "2026-12-26T15:20:26Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5hdpb3fwc2i",
@@ -22515,6 +22515,84 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Adopbstmnsij5ipmn6sr3fd43%2Fapp.bsky.feed.post%2F3n5lfk4hpfk2f",
+      "source": "bluesky",
+      "published_at": "2026-12-26T15:12:57Z",
+      "ingested_at": "2026-12-26T15:19:52Z",
+      "url": "https://bsky.app/profile/sethrosenthal.bsky.social/post/3n5lfk4hpfk2f",
+      "title": "wishing you all a",
+      "author": {
+        "handle": "sethrosenthal.bsky.social",
+        "display_name": "Seth Rosenthal",
+        "url": "https://bsky.app/profile/sethrosenthal.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q"
+      },
+      "body_excerpt": "wishing you all a",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreicluugriz6rpat6frhdrubal5b5yrvxjdmvn5amrkuk3aslbgihaa",
+            "alt": "Sheet music titled nuttin for Christmas"
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 16,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreicluugriz6rpat6frhdrubal5b5yrvxjdmvn5amrkuk3aslbgihaa"
+    },
+    {
+      "id": "bs-did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m%2Fapp.bsky.feed.post%2F3n5lfwaolms22",
+      "source": "bluesky",
+      "published_at": "2026-12-26T15:19:44Z",
+      "ingested_at": "2026-12-26T15:19:52Z",
+      "url": "https://bsky.app/profile/caitlinmaycooper.bsky.social/post/3n5lfwaolms22",
+      "title": "New Mailbag!!!",
+      "author": {
+        "handle": "caitlinmaycooper.bsky.social",
+        "display_name": "Caitlin Cooper",
+        "url": "https://bsky.app/profile/caitlinmaycooper.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7n6cs5ayz4tuab43rr5lh3m/bafkreicfoxyvbfa65zuaecox5d4cdvbkxky6xpqkgnrsvfn4ajhuxosnhq"
+      },
+      "body_excerpt": "New Mailbag!!!\n\n- EOG execution\n- What's with the slow starts?\n- Should Tyrese change how he plays?\n- Nembhard's ever-changing role\n- Christmas wishes for the wings\n- Roster needs\n- Zu improvement areas\n- Defensive sustainability + forcing more turnovers\n- More\n\nwww.patreon.com/basketballsh...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.patreon.com/basketballshewrote/posts/mailbag-on-way-179165639?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
+        "title": "Mailbag: On the Pacers finding a way without Tyrese Haliburton   | Basketball, She Wrote",
+        "description": "Covering what's changed without Haliburton, for better and/or worse, as well as what may need to change for Haliburton, ranging from staying",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7n6cs5ayz4tuab43rr5lh3m/bafkreigvngkijmfzvt5rb2yz24vmrcsqdsjfszfcwlnt2w5j3t6pk2c4nq"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "tyrese-haliburton"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7n6cs5ayz4tuab43rr5lh3m/bafkreigvngkijmfzvt5rb2yz24vmrcsqdsjfszfcwlnt2w5j3t6pk2c4nq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.patreon.com/basketballshewrote/posts/mailbag-on-way-179165639?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
+            }
+          ],
+          "index": {
+            "byteEnd": 294,
+            "byteStart": 263
+          }
+        }
+      ]
     }
   ]
 }
