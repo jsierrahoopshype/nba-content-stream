@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "source": "bluesky",
-  "generated_at": "2026-12-26T19:08:21Z",
+  "generated_at": "2026-12-26T19:20:51Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5hdpb3fwc2i",
@@ -25006,6 +25006,317 @@
           ]
         }
       }
+    },
+    {
+      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5lspcvv6k2z",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:08:30Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5lspcvv6k2z",
+      "title": "👁️",
+      "author": {
+        "handle": "highkin.bsky.social",
+        "display_name": "Sean Highkin",
+        "url": "https://bsky.app/profile/highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34"
+      },
+      "body_excerpt": "👁️",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 11,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "julio 🤙",
+        "handle": "juliocan2.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zexuzvbhkuvfyn6f62pmqipl/bafkreihfh7ifw4im6vjdod2oqze2c57am2exk72r3dyfae5j6jxb3doo7i",
+        "text": "Yang Hansen dime to Ja wouldnt surprise anyone who has listened to Rose Garden Report Podcast lately with @highkin.bsky.social and @erikg503.bsky.social ™️",
+        "url": "https://bsky.app/profile/juliocan2.bsky.social/post/3n5lsn465q22t",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:t2fqrxpw2yko4xlifv7y6hsi"
+              }
+            ],
+            "index": {
+              "byteEnd": 126,
+              "byteStart": 106
+            }
+          },
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:szxkt3ekyjatlwd7jknsmtv4"
+              }
+            ],
+            "index": {
+              "byteEnd": 152,
+              "byteStart": 131
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-did%3Aplc%3Ab6754hi2xy3rxuq4pbu62jgw%2Fapp.bsky.feed.post%2F3n5lsqqkams2g",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:09:18Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/paulhudrick.bsky.social/post/3n5lsqqkams2g",
+      "title": "This might be the best anti-AI argument I’ve ever seen.",
+      "author": {
+        "handle": "paulhudrick.bsky.social",
+        "display_name": "Paul Hudrick",
+        "url": "https://bsky.app/profile/paulhudrick.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b6754hi2xy3rxuq4pbu62jgw/bafkreifogllh2ipwqjck4ndq5csre3vjinl6gt5bj7pul52jvtlb5wfxea"
+      },
+      "body_excerpt": "This might be the best anti-AI argument I’ve ever seen.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 3,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Razzball",
+        "handle": "razzball.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6guagmhjwdanmotimn45j3pq/bafkreifevsrwg65kcm25ly74rpm255aw22lhnbs33opqcjma7l22lkuo3i",
+        "text": "Averaging more AI agents per game than points",
+        "url": "https://bsky.app/profile/razzball.bsky.social/post/3n5lrmes7xk23",
+        "media": {
+          "type": "image",
+          "images": [
+            {
+              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6guagmhjwdanmotimn45j3pq/bafkreicx4zhnh46is7tv4cygtzfm2q4h6iphl3wos22j7th3c5nrkwbytm",
+              "alt": "Kyle Kuzma says he has 18 AI agents working for him on Grok Bot and understands why companies are replacing employees with AI\n\n“I use Grok Bot. This is the best thing ever. I have 18 different agents that all work for me, and they all do different tasks. One is a chief of staff. And that chief of staff hires other employees for me 'cause I tell it, ‘I want an agent to be an inflowing information base for all my emails’”\n\n“So every time I get an email, this agent only works on it. I have another agent that works on, I want to buy some land right now. So it's a land scout, and it scouts land every single day and my preferences of where I'm trying to look at”\n\n“I have a wealth desk, which, yeah I have financial advisors. But then also, I made my own little financial advisor, plugged in all the numbers, where the projections are going, portfolio tracker, and so on and so forth, to one roof”\n\n“I get it why all these big companies are essentially firing people or laying people off, 'cause I'm doing everything with productivity on a thousand”\n"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5lsuo5cy224",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:11:30Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5lsuo5cy224",
+      "title": "Nobody else besides me and @erikg503.bsky.social sees the vision but we're right.",
+      "author": {
+        "handle": "highkin.bsky.social",
+        "display_name": "Sean Highkin",
+        "url": "https://bsky.app/profile/highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34"
+      },
+      "body_excerpt": "Nobody else besides me and @erikg503.bsky.social sees the vision but we're right.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 10,
+        "reposts": 2
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:szxkt3ekyjatlwd7jknsmtv4"
+            }
+          ],
+          "index": {
+            "byteEnd": 48,
+            "byteStart": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw%2Fapp.bsky.feed.post%2F3n5lsymjg4c23",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:13:42Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/nuggets.bsky.social/post/3n5lsymjg4c23",
+      "title": "Joker’d: Christmas edition",
+      "author": {
+        "handle": "nuggets.bsky.social",
+        "display_name": "Denver Nuggets",
+        "url": "https://bsky.app/profile/nuggets.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kdvkohfy7btmsdkg5mwuzjbw/bafkreidxcxzrl7lnw6nps3ljrydraenk5edofl6nkme2jcki4oxd7jcwju"
+      },
+      "body_excerpt": "Joker’d: Christmas edition",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiavptvy5hhwzjthlnfdhnmdueaxinotbo4nvsgzxzqdiqpoqm4xma/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiavptvy5hhwzjthlnfdhnmdueaxinotbo4nvsgzxzqdiqpoqm4xma/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Akdvkohfy7btmsdkg5mwuzjbw/bafkreiavptvy5hhwzjthlnfdhnmdueaxinotbo4nvsgzxzqdiqpoqm4xma/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5lsyx4gqk2r",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:13:53Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n5lsyx4gqk2r",
+      "title": "And then they go small and immediately it’s a layup line on defense. Unless they’re playing the Kings, Pelicans or other teams without real bigs they should keep that small lineup on the bench.",
+      "author": {
+        "handle": "erikg503.bsky.social",
+        "display_name": "Erik García Gundersen",
+        "url": "https://bsky.app/profile/erikg503.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4"
+      },
+      "body_excerpt": "And then they go small and immediately it’s a layup line on defense. Unless they’re playing the Kings, Pelicans or other teams without real bigs they should keep that small lineup on the bench.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "new-orleans-pelicans",
+        "sacramento-kings"
+      ],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Sean Highkin",
+        "handle": "highkin.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
+        "text": "Nobody else besides me and @erikg503.bsky.social sees the vision but we're right.",
+        "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5lsuo5cy224",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:szxkt3ekyjatlwd7jknsmtv4"
+              }
+            ],
+            "index": {
+              "byteEnd": 48,
+              "byteStart": 27
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n5lt4fil2s2k",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:15:49Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/hoopinformatics.com/post/3n5lt4fil2s2k",
+      "title": "Offensive Rating on Transition Plays ",
+      "author": {
+        "handle": "hoopinformatics.com",
+        "display_name": "Hoop Informatics",
+        "url": "https://bsky.app/profile/hoopinformatics.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreigsdsi76pwfd4djiiibz7oeluixl4fqpbwx7moknvryv4bd5yvniu"
+      },
+      "body_excerpt": "Offensive Rating on Transition Plays \n\nThe Rockets and Lakers have been the  most effiecient teams in transition this season scoring over 1.3 points per transition play.",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreihoo4xrcpo53lez3pamqkps3bvls2mj7rk7yi5v4bmx4gcvebwzge",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreihoo4xrcpo53lez3pamqkps3bvls2mj7rk7yi5v4bmx4gcvebwzge"
+    },
+    {
+      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5lt5jyxqc2u",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:16:27Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n5lt5jyxqc2u",
+      "title": "In the first half alone, AJ Dybantsa went 13 of 13 from the free-throw line. His previous high for free-throw attempts for an entire game was 11, set on Nov. 22 in a victory over Orlando. He went 8 of 11 on his free throws that game and finished with 16 points. He has 17 points a",
+      "author": {
+        "handle": "joshrobbins.bsky.social",
+        "display_name": "Josh Robbins",
+        "url": "https://bsky.app/profile/joshrobbins.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe"
+      },
+      "body_excerpt": "In the first half alone, AJ Dybantsa went 13 of 13 from the free-throw line. His previous high for free-throw attempts for an entire game was 11, set on Nov. 22 in a victory over Orlando. He went 8 of 11 on his free throws that game and finished with 16 points. He has 17 points already.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "aj-dybantsa"
+      ],
+      "teams": [],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5lte5lpsc2u",
+      "source": "bluesky",
+      "published_at": "2026-12-26T19:20:09Z",
+      "ingested_at": "2026-12-26T19:19:43Z",
+      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n5lte5lpsc2u",
+      "title": "Alex Sarr in the first half: 17 points, 6 rebounds, 1 steal, 2 blocks and lots of additional shot contests that led to Portland misses.",
+      "author": {
+        "handle": "joshrobbins.bsky.social",
+        "display_name": "Josh Robbins",
+        "url": "https://bsky.app/profile/joshrobbins.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe"
+      },
+      "body_excerpt": "Alex Sarr in the first half: 17 points, 6 rebounds, 1 steal, 2 blocks and lots of additional shot contests that led to Portland misses.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "alex-sarr"
+      ],
+      "teams": [],
+      "enriched": true
     }
   ]
 }
