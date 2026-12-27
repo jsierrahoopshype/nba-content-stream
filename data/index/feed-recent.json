@@ -1,8 +1,70 @@
 {
-  "generated_at": "2026-12-27T15:22:30Z",
+  "generated_at": "2026-12-27T15:38:09Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Al6xg2eoini254i5vndnt5spm%2Fapp.bsky.feed.post%2F3n5nx5t5c722s",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:33:31Z",
+      "title": "Caleb is raw. He's not ready to compete for a title today. That's ok.",
+      "url": "https://bsky.app/profile/willgottlieb.bsky.social/post/3n5nx5t5c722s",
+      "author": "Will Gottlieb",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreic6sbyfptpto5vrif6o5a7z5oary7iyy5ouazoiz5mhixqpcyoyh4",
+      "body_excerpt": "Caleb is raw. He's not ready to compete for a title today. That's ok.\n\nThe Bulls job to bring him along in a competitive environment so he may be ready for that one day. Win or lose.\n\n@chgo-bulls.bsky.social \nallchgo.com/bulls/caleb-...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://allchgo.com/bulls/caleb-wilson-returns-bulls-competing-agendas",
+        "title": "Gottlieb: Wilson returns, Bulls look to accomplish competing goals - CHGO Sports",
+        "description": "How the Bulls are handling Caleb Wilson, who has all the talent in the world, but is far away from reaching his ceiling.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreic6sbyfptpto5vrif6o5a7z5oary7iyy5ouazoiz5mhixqpcyoyh4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreien55vuvoxbhfsy2qmo43gwwiw6qd5w2yj4cb6voi4p6srbfw7nua",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:uvq4eydke6s6dmjtccqykgpn"
+            }
+          ],
+          "index": {
+            "byteEnd": 207,
+            "byteStart": 184
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://allchgo.com/bulls/caleb-wilson-returns-bulls-competing-agendas"
+            }
+          ],
+          "index": {
+            "byteEnd": 236,
+            "byteStart": 209
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-27de1b72a521a32e",
+      "source": "google-news",
+      "published_at": "2026-12-27T15:28:01Z",
+      "title": "Starting 5: Cooper Flagg's historic night, big-time jams across the league",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PRTFnNUloT2VUWEJpM2l4S1ZsT2pCWVkyQm5OUnI3elVaN2UySG1vU3BnRHN2LWFlWGhLbWdUTnpnWjd2S0ltbjNwZUhKVy0yZ3BGdHlRcEhaMVhCcURzQi13?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Starting 5: Cooper Flagg's historic night, big-time jams across the league NBA.com",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": []
+    },
     {
       "id": "gn-ee4caea94d49cded",
       "source": "google-news",
@@ -82,6 +144,52 @@
       "players": [
         "jaylen-brown",
         "jayson-tatum"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-ebe38248b4a9429f",
+      "source": "google-news",
+      "published_at": "2026-12-27T14:48:07Z",
+      "title": "Knicks Projected to Trade Josh Hart for High Upside Young Duo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVV3ekhMUFlxTzVxeTA1LS0waWdMNDAwWG1MNDEzTm41LUIxSzFiRlZ1NjBudUQ2Ymc0Zll3dlRkaXNEOU5vREVOM1NOdjNCMWR6U3ZoMmpoc3ZfUDdGcmJXblVKdTVMdlNSejhHVnlqNl9zTWZRWUFMMV81NDFWeF96V2xwSE1WdzNTT19n?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Knicks Projected to Trade Josh Hart for High Upside Young Duo Yahoo Sports",
+      "players": [
+        "josh-hart"
+      ],
+      "teams": [
+        "new-york-knicks"
+      ]
+    },
+    {
+      "id": "gn-51217d950b5ff348",
+      "source": "google-news",
+      "published_at": "2026-12-27T14:46:00Z",
+      "title": "Warriors’ Stephen Curry Sending ‘Message’ on Coming Trade",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRktueVoxLTQxWXRHWUE2a2lidHUwSWNIUHQ3T2FrNkJrYnFxYzZmLWFXS1YzaXhFMTNqeXYycV82RFdPTnpTSUlORmlSRVpaMG41dnR1VmQ0RGd2Wk9wVGNRMDdSWmpLdF9NdTJ6dFAwZFRPYnU5WW1HMkNtNnktcE5hcWhRUXB3YlZ4cWVsZUJBVjUtTGc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Warriors’ Stephen Curry Sending ‘Message’ on Coming Trade Yahoo Sports",
+      "players": [
+        "stephen-curry"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "gn-74cb9c9f17821c31",
+      "source": "google-news",
+      "published_at": "2026-12-27T14:36:57Z",
+      "title": "“You Don't Impact Winning”: Patrick Beverley & Trae Young Trade Brutal Shots in Heated Twitter Feud",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVFlQZzhiX1hBYmxaSVVRVlFpTHVfQ3FMNnQySy1Bdm9GWklCX0pLYTliaXpENkdEZHhKeUE2bHpwVkNZNVYyMkRiZWxXS011czNrbXpuNU45Nkk4NEZhLW1idElqTVc3OTE0cWdIZXN3aGptTDBNdFlZRkI3SUk2RWRvNENMbGwwZTJyd1p6bV9idk0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“You Don't Impact Winning”: Patrick Beverley & Trae Young Trade Brutal Shots in Heated Twitter Feud Yahoo Sports",
+      "players": [
+        "trae-young"
       ],
       "teams": []
     },
@@ -290,6 +398,22 @@
         "cooper-flagg"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-2f7f5749e9586954",
+      "source": "google-news",
+      "published_at": "2026-12-27T14:22:29Z",
+      "title": "‘He Looked Good,’ ‘Just Not Ready Yet’ — Mavericks HC Dusty May Downplays Concern Over Kyrie Irving’s Lingering Knee Struggles",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb01hdTdkSzlnWDlVYzRyN011NEE4d1hjcjczQ0tmZFg4bGt0YklfeVpuYUJRT3lLWlNBZ0VTRFZ6WWVHblJIS2RHRDF3b19RSHlFRWxvUnI2alJpaGY2dkxRZ0puUy1KSWZucVpEaUpNUnF6ellhUEowNHpSXzJlSm1ZSUdXdw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "‘He Looked Good,’ ‘Just Not Ready Yet’ — Mavericks HC Dusty May Downplays Concern Over Kyrie Irving’s Lingering Knee Struggles Yahoo Sports",
+      "players": [
+        "kyrie-irving"
+      ],
+      "teams": [
+        "dallas-mavericks"
+      ]
     },
     {
       "id": "gn-37e72c6be713ac95",
@@ -880,6 +1004,22 @@
       ]
     },
     {
+      "id": "gn-59810ae40477ad91",
+      "source": "google-news",
+      "published_at": "2026-12-27T13:42:53Z",
+      "title": "Dallas Mavericks Deliver Warning To The NBA About Cooper Flagg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTm5zeHFNSkp5Z3Z0amJDSkpWV0hrR2NwX1dUVHlfQjdzX3NRUHBqV0E2OFNGaE94eEtmaG1rWGc1X0J4cFNjNUdiN1lkVFRMcWFyd3pHS3dNUVd2cmtxZW8ySEVUMUhfTEVJbXBEbWs5enR5UmZ3VnhtRFMtWE5tQ1BlTzdZTTlvVVBNLWNvMVJtbXc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Dallas Mavericks Deliver Warning To The NBA About Cooper Flagg Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks"
+      ]
+    },
+    {
       "id": "gn-4ceeff12c2693e89",
       "source": "google-news",
       "published_at": "2026-12-27T13:37:47Z",
@@ -1201,6 +1341,20 @@
         "atlanta-hawks",
         "san-antonio-spurs"
       ]
+    },
+    {
+      "id": "gn-218043ac2684b752",
+      "source": "google-news",
+      "published_at": "2026-12-27T12:42:48Z",
+      "title": "Jamahl Mosley says Zion Williamson is 'playing All-Star level right now'",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTJnRjR3N1Rlb1pRbzlNVktkc2ZmQ2xJb0RlbnZOZUg3dGhjZDJiOXR4b2l4cEc4MldlNmFkUGhnMlVsZlZIMWRSSDh2a2Zlbmk5T1h2T3JjZzNObjBBVzhzRjFoNjZqOVYyRW1QdlI4Ny1ZTWt3VHE4bWpNd2NwQURzTGh1UExrRVE?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Jamahl Mosley says Zion Williamson is 'playing All-Star level right now' Yahoo",
+      "players": [
+        "zion-williamson"
+      ],
+      "teams": []
     },
     {
       "id": "gn-2880bbca31f8b670",
@@ -1805,127 +1959,6 @@
       "teams": [
         "golden-state-warriors"
       ]
-    },
-    {
-      "id": "gn-2724bf19cc43e927",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:43:33Z",
-      "title": "Brandon Miller tallies 19 points, seven assists",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN1hieHBXd0Q0eUlvNGxSSFhvR1ZRZGFGaS1fV1prZXRCNmhIR3pGOWdlclB3LV9JeGFIanV6bDEyTmc5QWo0bW1Gdnd3Z3o2bXEwaDVlekFjOWdpMDJxZW55bGo3cjNNMkc2VVFIbW5aSUxDZFdWb1RvM05DSFo0bW1SUWIyYXZ0QjdQUmxVM25BeUgwOUg5c1g1MmdiZjFxWmstMjVyR3dlV2xnTVhsWnBxeGg?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Brandon Miller tallies 19 points, seven assists NBC Sports",
-      "players": [
-        "brandon-miller"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-d237df49b004e81e",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:39:36Z",
-      "title": "Naz Reid posts 31/10/3/1 stat line vs. Atlanta",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnJ1VmVjTEx5NmRkbjktMWFobVV2MW9BMnlYbUZONUk5Vm9PY2xXUnVUclBQYldfZGZtb2lnVmZqcFplMkJUQjM0NEp3SG5EOWFaeC1lWW5UVDZGazE4eHhmX1h5ZlRORzNveEQ0X1JRX01PbXl1SGxyOGpkaDAycnFTeWNxWVlZZVFROWp2OWp3YWN5U1BxTFE2UVFTeTEwOGJrd0NzYjcwQkZZeDZmMVZ4Yw?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Naz Reid posts 31/10/3/1 stat line vs. Atlanta NBC Sports",
-      "players": [
-        "naz-reid"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-a996b5f051592e2a",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:32:36Z",
-      "title": "Jaren Jackson Jr. scores 15 in 21 minutes in loss",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTTZlSllTdjJWSHhuU01PaVhoRk9SSWx2YjZHVU0zZFBTR1lpazhFdXpWTm43dngyN3ZYMTF6Zm5MejVRb3lwTjFtQ0lDX2V3b3BqdldMZlo1NnBvVWRkeVo5aG0tMmFFdUZCbTJwaDFzWVpYZVcwUkFHZHVDX0kzNVJzOWJXZjNiVDdYdXFNUTZmR0hZeHBCMzhNb2x4YUJiWm9XSGRSMXFGdnQ1SFBIanhaT1BfZVU?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Jaren Jackson Jr. scores 15 in 21 minutes in loss NBC Sports",
-      "players": [
-        "jaren-jackson-jr"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-f80249bfff310ec4",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:30:00Z",
-      "title": "Ira Winderman: Now wobbling, Heat need to be prudent if only one bite at buyout apple",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGJqcnZhVlllZk9PbWdlbS1PdUFYU0NNLVdheGthejBpMENRNnBwMEFnaDA5NEx1Y0dSUmc3UzhfTGM3aEtBSzZkbHB5T1BrZU5lQW1KODQ1NzlPRFZCMjBkUkRBMGtnUVkxM19aSG02SHo0ZTVfSDhTckZUZDlEaXpLcGZ2Z0dfRm5TUQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Ira Winderman: Now wobbling, Heat need to be prudent if only one bite at buyout apple Yahoo Sports",
-      "players": [],
-      "teams": [
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-08d6c1f4f9eaa8c8",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:04:13Z",
-      "title": "State of the Teams: Celtics represent Boston’s lone legitimate hope at a championship among ‘Original Four’",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnJrdGp2RVR1azFHLUFYdE4xSm1JXzU0dWxxZVZZN1pwRnRBNGY2bHJDT1BDZmNKT2pfUXo1eFJ5bmMtd1MyU2EwMzN5aEYxVXN4ZnhBWkJPWEZDSmZEeFpIa2QzY01ZUTl3SlNZTzIxNzlIeEVyR2V0V1k0VjVxWi1kaG5mYjh2?oc=5",
-      "author": "The Boston Globe",
-      "thumbnail": null,
-      "body_excerpt": "State of the Teams: Celtics represent Boston’s lone legitimate hope at a championship among ‘Original Four’ The Boston Globe",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ]
-    },
-    {
-      "id": "gn-1a151972fc70519b",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:01:46Z",
-      "title": "Today in Boston Celtics history: Chaney-Washington-Scott trade; most FGAs in one game",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWng1ekd3cWl1d1pVV2FEQk5uc0tPVkhvV2R1XzdmX1E0ckhwYjdtMkpGOHJMQWtxUjljNXFWSzBRd25FbWMxMTBwVjNvVkRENGFSTWdGdUMzeHBJZzhEdkJ2Wk1xRTN5ejFrd3F1WFdpWnlHWUdRZkZpMGZkd2RLV0pqeFN0WjNEYVlaczhXdkdqdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Today in Boston Celtics history: Chaney-Washington-Scott trade; most FGAs in one game Yahoo Sports",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ]
-    },
-    {
-      "id": "gn-0063d10a70d93a6d",
-      "source": "google-news",
-      "published_at": "2026-12-27T10:00:00Z",
-      "title": "Michael Porter Jr. admits food has been a major issue since being traded to the Pelicans",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOF9iQlI1SUEyOVlXQVVvSU1hN0JOcWg3TXZqWmZyVnVZZTdBaXJhS0VKeFhzVDZxaDU0R1A4VTdJTjV5UDN1bjJOaDhnendadE1kV2Fsdlh1VnJVQ1FnU0J3X3J0WEhldmRyRWlQMzJ3RmRFVDRFMkdmeHZ5R25ZenZvNA?oc=5",
-      "author": "Yahoo",
-      "thumbnail": null,
-      "body_excerpt": "Michael Porter Jr. admits food has been a major issue since being traded to the Pelicans Yahoo",
-      "players": [
-        "michael-porter-jr"
-      ],
-      "teams": [
-        "new-orleans-pelicans"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5necmefbk22",
-      "source": "bluesky",
-      "published_at": "2026-12-27T09:56:11Z",
-      "title": "Taylor Hendricks went from being a top-ten pick in 2023",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5necmefbk22",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreia2r6oqjudvav22mnarujc6yqkvg2mf2toivoft3ws7vrmi42yi74/thumbnail.jpg",
-      "body_excerpt": "Taylor Hendricks went from being a top-ten pick in 2023\nto a severe leg injury in 2024\nto traded last season\nto resetting his career high in scoring for the second time this season\n\nAsked Hendricks about how he has bounced back mentally and emotionally from his 2024 injury",
-      "players": [
-        "taylor-hendricks"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreia2r6oqjudvav22mnarujc6yqkvg2mf2toivoft3ws7vrmi42yi74/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreia2r6oqjudvav22mnarujc6yqkvg2mf2toivoft3ws7vrmi42yi74/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
     }
   ],
   "recent_slice": true

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T15:20:57Z",
+  "generated_at": "2026-12-27T15:36:25Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -21178,6 +21178,65 @@
           "index": {
             "byteEnd": 294,
             "byteStart": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Al6xg2eoini254i5vndnt5spm%2Fapp.bsky.feed.post%2F3n5nx5t5c722s",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:33:31Z",
+      "ingested_at": "2026-12-27T15:35:11Z",
+      "url": "https://bsky.app/profile/willgottlieb.bsky.social/post/3n5nx5t5c722s",
+      "title": "Caleb is raw. He's not ready to compete for a title today. That's ok.",
+      "author": {
+        "handle": "willgottlieb.bsky.social",
+        "display_name": "Will Gottlieb",
+        "url": "https://bsky.app/profile/willgottlieb.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreien55vuvoxbhfsy2qmo43gwwiw6qd5w2yj4cb6voi4p6srbfw7nua"
+      },
+      "body_excerpt": "Caleb is raw. He's not ready to compete for a title today. That's ok.\n\nThe Bulls job to bring him along in a competitive environment so he may be ready for that one day. Win or lose.\n\n@chgo-bulls.bsky.social \nallchgo.com/bulls/caleb-...",
+      "media": {
+        "type": "link",
+        "uri": "https://allchgo.com/bulls/caleb-wilson-returns-bulls-competing-agendas",
+        "title": "Gottlieb: Wilson returns, Bulls look to accomplish competing goals - CHGO Sports",
+        "description": "How the Bulls are handling Caleb Wilson, who has all the talent in the world, but is far away from reaching his ceiling.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreic6sbyfptpto5vrif6o5a7z5oary7iyy5ouazoiz5mhixqpcyoyh4"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "chicago-bulls"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:l6xg2eoini254i5vndnt5spm/bafkreic6sbyfptpto5vrif6o5a7z5oary7iyy5ouazoiz5mhixqpcyoyh4",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:uvq4eydke6s6dmjtccqykgpn"
+            }
+          ],
+          "index": {
+            "byteEnd": 207,
+            "byteStart": 184
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://allchgo.com/bulls/caleb-wilson-returns-bulls-competing-agendas"
+            }
+          ],
+          "index": {
+            "byteEnd": 236,
+            "byteStart": 209
           }
         }
       ]
