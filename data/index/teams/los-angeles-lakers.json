@@ -1,9 +1,95 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-27T22:51:54Z",
+  "generated_at": "2026-12-27T23:11:39Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5oqgwzlpp2o",
+      "source": "bluesky",
+      "published_at": "2026-12-27T23:06:00Z",
+      "title": "On this day in #Lakers history, Ron Harper provided an unexpected boost in a win over the Mavericks.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5oqgwzlpp2o",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiel55zhjqybdtk2jykpwr3ygqvepmwom6yr7db4gee74cfcum5i5e",
+      "body_excerpt": "On this day in #Lakers history, Ron Harper provided an unexpected boost in a win over the Mavericks.\nlakersnation.com/this-day-lak...",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/this-day-lakers-history-ron-harper-provides-unexpected-boost-win-over-mavericks/",
+        "title": "This Day In Lakers History: Ron Harper Provides Unexpected Boost In Win Over Mavericks",
+        "description": "Ron Harper provided the boost the Los Angeles Lakers needed, scoring 17 points in a 108-106 win over the Dallas Mavericks.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiel55zhjqybdtk2jykpwr3ygqvepmwom6yr7db4gee74cfcum5i5e"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 22,
+            "byteStart": 15
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/this-day-lakers-history-ron-harper-provides-unexpected-boost-win-over-mavericks/"
+            }
+          ],
+          "index": {
+            "byteEnd": 133,
+            "byteStart": 101
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-21f8acaa4ea2deb4",
+      "source": "google-news",
+      "published_at": "2026-12-27T22:26:44Z",
+      "title": "JJ Redick Praises Bronny James After Lakers’ Loss to LeBron James, 76ers",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM3dSMUdWVkRGTUN5bHhFTlN4TVBqWjA3S1hObEtySVdQcE1pUjM5NHhDaHRRMGdpNnVZVGlLWVBUXzllTndtWEhFajlBN3JpalhlZDRGM0N4c2xRVVRadzZyX2JvUjIwRFI4TE5GZHpEdkg0Y09HWmpTODhkajVFeGNZNzhYemNBSXJF?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "JJ Redick Praises Bronny James After Lakers’ Loss to LeBron James, 76ers Yahoo Sports",
+      "players": [
+        "bronny-james",
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-ee4388bebaeab4ae",
+      "source": "google-news",
+      "published_at": "2026-12-27T22:22:55Z",
+      "title": "76ers’ LeBron James out vs. Clippers after Christmas triumph over Lakers",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmxQdWkzSENrWFdCUjZEQ3FtXzNodG5zaVJTMDFKRkU4WS1ITEdLTXd2WE9ZblpDSEpZalozalJsZ1QzV0xiMjhCbTFrSnhMQl80Z3Bmc1Y3eVlwckV5V0UxMHAwTjF0NTVmMlhHc1BXNmJ1djBHWWV5OTE2Nm5Cd0V2SmZfYlR5Rlk0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "76ers’ LeBron James out vs. Clippers after Christmas triumph over Lakers Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-clippers",
+        "los-angeles-lakers",
+        "philadelphia-76ers"
+      ]
+    },
     {
       "id": "gn-bd0c2f1a231cc277",
       "source": "google-news",
@@ -19074,114 +19160,6 @@
         "los-angeles-lakers",
         "minnesota-timberwolves"
       ]
-    },
-    {
-      "id": "gn-ffec77eaaef4de28",
-      "source": "google-news",
-      "published_at": "2026-12-19T03:44:00Z",
-      "title": "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVENiM09KRFR4SWF1Q3JNMmNuQllSU2ZPdC1QYWxJTzRrVDhoUHh3MnY1VjZILXJCOXA4aU84V19CWE5fS3oxa0laVFA2TXBjQkl6TW9ZV3B5QURkbGdEdENkRE5IaWdxVVRBMzhWMHRJcy15QVBoUHRYT3pxMEFleGNWOTR4bkFuNmFhbg?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Luka Doncic and Austin Reaves shine as Lakers sweep two-game Timberwolves test Yahoo Sports",
-      "players": [
-        "austin-reaves",
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "minnesota-timberwolves"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ard3xjqinklzohadsvnwyuui3%2Fapp.bsky.feed.post%2F3n4yl66rf2c26",
-      "source": "bluesky",
-      "published_at": "2026-12-19T03:33:04Z",
-      "title": "The Lakers are everything that's wrong with the world. Enjoy funding your ICE detention centers.",
-      "url": "https://bsky.app/profile/yoleo.bsky.social/post/3n4yl66rf2c26",
-      "author": "Leo S",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rd3xjqinklzohadsvnwyuui3/bafkreifiq6dmhdhtp74hrqy3qi7sdqvnyjj2ihmxcuqtgvpuxkvpkxdd3q",
-      "body_excerpt": "The Lakers are everything that's wrong with the world. Enjoy funding your ICE detention centers.\n\nmeidasnews.com/news/la-lake...",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://meidasnews.com/news/la-lakers-co-owners-firm-linked-to-proposed-80-million-ice-warehouse-deal-in-texas",
-        "title": "LA Lakers Co-Owner’s Firm Linked to Proposed $80 Million ICE Warehouse Deal in Texas",
-        "description": "The unwelcome facility would detain up to 9,500 people",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rd3xjqinklzohadsvnwyuui3/bafkreifiq6dmhdhtp74hrqy3qi7sdqvnyjj2ihmxcuqtgvpuxkvpkxdd3q"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rd3xjqinklzohadsvnwyuui3/bafkreifwcuw2zd6n6igceneze5joxitkqejbzn7sp2amnge75mydg6nozq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://meidasnews.com/news/la-lakers-co-owners-firm-linked-to-proposed-80-million-ice-warehouse-deal-in-texas"
-            }
-          ],
-          "index": {
-            "byteEnd": 128,
-            "byteStart": 98
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n4yl5w4lqa2q",
-      "source": "bluesky",
-      "published_at": "2026-12-19T03:32:54Z",
-      "title": "RECAP: Luka Doncic and Austin Reaves did their thing to lead the #Lakers to another win over the Timberwolves.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n4yl5w4lqa2q",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyl2czqosb6cl2ryodtq67jjd4lwccjgh35ik5kp6yhfk7246yme",
-      "body_excerpt": "RECAP: Luka Doncic and Austin Reaves did their thing to lead the #Lakers to another win over the Timberwolves.\nlakersnation.com/recap-luka-d...",
-      "players": [
-        "austin-reaves",
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers",
-        "minnesota-timberwolves"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/recap-luka-doncic-takes-over-late-to-lead-lakers-to-another-win-over-timberwolves/",
-        "title": "Recap: Luka Doncic Takes Over Late To Lead Lakers To Another Win Over Timberwolves",
-        "description": "The Los Angeles Lakers beat the Minnesota Timberwolves again with Luka Doncic taking over down the stretch.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigyl2czqosb6cl2ryodtq67jjd4lwccjgh35ik5kp6yhfk7246yme"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 72,
-            "byteStart": 65
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/recap-luka-doncic-takes-over-late-to-lead-lakers-to-another-win-over-timberwolves/"
-            }
-          ],
-          "index": {
-            "byteEnd": 143,
-            "byteStart": 111
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
