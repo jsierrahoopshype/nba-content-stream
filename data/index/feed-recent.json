@@ -1,8 +1,61 @@
 {
-  "generated_at": "2026-12-27T09:22:54Z",
+  "generated_at": "2026-12-27T09:38:25Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5nccwhsk22b",
+      "source": "bluesky",
+      "published_at": "2026-12-27T09:20:34Z",
+      "title": "🚨 STORY: Saturday night showed the LA Clippers the blueprint of what they could be sometime, hopefully, in the near future. The only problem is it came in the form of their opponent, a “pretty unique” Memphis Grizzlies squad that pantsed them, 122-100: justinrusso.substack.com/p/",
+      "url": "https://bsky.app/profile/flybyknite.bsky.social/post/3n5nccwhsk22b",
+      "author": "Justin Russo",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicy365csode26qpz2b6c5adnhvjyxyh7ifyv7fqon36jxg5r2sqnu",
+      "body_excerpt": "🚨 STORY: Saturday night showed the LA Clippers the blueprint of what they could be sometime, hopefully, in the near future. The only problem is it came in the form of their opponent, a “pretty unique” Memphis Grizzlies squad that pantsed them, 122-100: justinrusso.substack.com/p/seasons-be...",
+      "players": [],
+      "teams": [
+        "los-angeles-clippers",
+        "memphis-grizzlies"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://justinrusso.substack.com/p/seasons-beatings-clippers-mauled",
+        "title": "Season’s Beatings: Clippers mauled by ‘unique’ Grizzlies squad",
+        "description": "INGLEWOOD, Calif.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicy365csode26qpz2b6c5adnhvjyxyh7ifyv7fqon36jxg5r2sqnu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://justinrusso.substack.com/p/seasons-beatings-clippers-mauled"
+            }
+          ],
+          "index": {
+            "byteEnd": 300,
+            "byteStart": 260
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-17165a67c6e5814f",
+      "source": "google-news",
+      "published_at": "2026-12-27T09:04:16Z",
+      "title": "Denver Nuggets vs. Golden State Warriors",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGF0bDFzbzl0aC1pVHdMRm42YXlkeDF1U05Za3J5Tm10M3U4c2NjbExHMXZwNU9tek4tY0x4MkM2XzVGalNFMnZWcnhVc3BlNVZ3MXhSRHk2b0ZZSjVadGc5UWtIbUhyOWU0V3BfSWxBVDZ5QnBTWjNTYWZVWWhWOXdhRXVucGFGTGtnMzhyMndVQW5mdDMzeHM2eHQ4RHN5QXhwdHh5OV8?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Denver Nuggets vs. Golden State Warriors ESPN",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "golden-state-warriors"
+      ]
+    },
     {
       "id": "gn-bac58eddf25df6e7",
       "source": "google-news",
@@ -106,6 +159,20 @@
       ]
     },
     {
+      "id": "gn-e69245744a053e47",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:16:28Z",
+      "title": "Zion Williamson with the dunk",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84UG9IYUswM241NVVQbTNxaENMRGlIekJNT2szMkNubHpUc3A2Z3ozb2w4Mzg0NExLMjRBOElhZWhUNWVIakNfN1BHWFRUNEpNeVoybFRQNTBMd01icVZFUlIxcUpQN0tpNWpRaHFvd0VtZw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Zion Williamson with the dunk NBA.com",
+      "players": [
+        "zion-williamson"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-4a1335eccd0ee345",
       "source": "google-news",
       "published_at": "2026-12-27T08:16:25Z",
@@ -134,6 +201,18 @@
         "brooklyn-nets",
         "new-orleans-pelicans"
       ]
+    },
+    {
+      "id": "gn-cd6d27d88fbf1269",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:16:25Z",
+      "title": "Sounds of the Game - Sounds of the Week - December 23rd, 2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS2ZnbmZsRjRSLXh4b1diNkdRNEtDZl8tMzNoa00tb3l4WmRBb3phakYyakROZmk0cElJNG9lWWhXWmhWbGVXanZoZGtJMDh0ZDhjNDQ5SmxxdWllczJVMThjWGVSbnNBUF9ZVG1uQWphWE5JSHpfVDIwWGY5TUExQ1VELWQ0bm0zVngwMlRTUy1JUQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Sounds of the Game - Sounds of the Week - December 23rd, 2026 NBA.com",
+      "players": [],
+      "teams": []
     },
     {
       "id": "gn-7a0759d6c9da5649",
@@ -603,6 +682,22 @@
       ]
     },
     {
+      "id": "gn-0b28bb0deb72a2fa",
+      "source": "google-news",
+      "published_at": "2026-12-27T06:50:04Z",
+      "title": "Caleb Wilson registers 8 points, 4 rebounds and 2 blocks in return for Bulls",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa05JUFFGcHhfSUExU245SEtSQXQ1WDJIeU85bDlULXJWMlF0UXdDajVWSXV6UzJ3bXNqZGpvYS1LdXpndXYxazhrSXoyX29ETEltQTVYR2wyaFVpWUp5Nm5zOVdUSG5wck4zNjBTUDJ3S1JzVjB4MVVCcWc0aDQ3cWEzbw?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Caleb Wilson registers 8 points, 4 rebounds and 2 blocks in return for Bulls ESPN",
+      "players": [
+        "caleb-wilson"
+      ],
+      "teams": [
+        "chicago-bulls"
+      ]
+    },
+    {
       "id": "gn-616dfd119bd0dab0",
       "source": "google-news",
       "published_at": "2026-12-27T06:49:00Z",
@@ -616,6 +711,21 @@
       ],
       "teams": [
         "brooklyn-nets"
+      ]
+    },
+    {
+      "id": "gn-c27b140951c8c8a2",
+      "source": "google-news",
+      "published_at": "2026-12-27T06:47:38Z",
+      "title": "Game Recap: Grizzlies 122, Clippers 100 (Dec. 26)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVlqS2JzLVpkNzhBbjVqcjJxOE5XQXZWOVVQbC1KdEtuQV9KLWowODVfRHNYbENLUEtrY05sMk9aWUhzUEFnblN1dnlOeHE5UEp4UlR2bE5rc3N2a1JTcVVaTUlHaW9YdGF1bnFzajdXMW5MSU1RcnB2dlEzZGFJYUVn?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Game Recap: Grizzlies 122, Clippers 100 (Dec. 26) NBA.com",
+      "players": [],
+      "teams": [
+        "los-angeles-clippers",
+        "memphis-grizzlies"
       ]
     },
     {
@@ -822,6 +932,23 @@
       "teams": [
         "chicago-bulls",
         "detroit-pistons"
+      ]
+    },
+    {
+      "id": "gn-90d87065d6da7cf6",
+      "source": "google-news",
+      "published_at": "2026-12-27T06:23:00Z",
+      "title": "Trae Young’s father has words for Cooper Flagg after Mavericks star broke his son’s NBA record",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDlYbEJIWkxHZXdlVlA0Y1JsZjJ4eWI2dHRRbjM2aU4ycU9jR25hcUlrRVlCanF0bHJScm1ya3JrZlhZSXVyenNuc0ZPYWxMUTV5djhQenRXSTJJdHRNRzJWZUJ0cUlIaFkwbERSN1hnTzVIX21LT251SElGb3N4SWh2dnc?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Trae Young’s father has words for Cooper Flagg after Mavericks star broke his son’s NBA record Yahoo",
+      "players": [
+        "cooper-flagg",
+        "trae-young"
+      ],
+      "teams": [
+        "dallas-mavericks"
       ]
     },
     {
@@ -1498,6 +1625,22 @@
       "enriched": true
     },
     {
+      "id": "gn-b039a21bff533e76",
+      "source": "google-news",
+      "published_at": "2026-12-27T05:39:03Z",
+      "title": "Bulls' Caleb Wilson: Plays 22 minutes in return",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXp6NUkzdmRPWDlXWVFPV2J0WHgtalpxUlh4U2owZDI2VWEwSHhqUmlkYXlsU3F0NUdYcGNiSGQ3MDd4bjNJeEFxVGhmZ0k1Z2RILVpRVHRrc19PQ0lHWEY3dFpoMWFubXhGdmdRRGdyalBEQ3M4d2kwUzRmR2NCT0FQajZ6cTVTempiV2NtVjJHVGwwUWluT2RWcHQ?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Bulls' Caleb Wilson: Plays 22 minutes in return CBS Sports",
+      "players": [
+        "caleb-wilson"
+      ],
+      "teams": [
+        "chicago-bulls"
+      ]
+    },
+    {
       "id": "gn-c0e146e7457953bd",
       "source": "google-news",
       "published_at": "2026-12-27T05:39:00Z",
@@ -1528,132 +1671,6 @@
       ],
       "teams": [
         "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-0e332b921dd7e223",
-      "source": "google-news",
-      "published_at": "2026-12-27T05:37:19Z",
-      "title": "Bulls' Norman Powell: Leads Chicago in scoring",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVG5WS0NMdHVYTDA2Wk4tR0p6bTJQYlRKcnQ0RHRFODJCb1Yyc2xtbzcxMjZuRUNyWWhVdjJPY01TQldQZjUzbzBHRmkzRktnVnppX1A0MHF5NXFFZC03NTVjLU91ZklNNVJGbGhMZ3pDWnV2TzdnLWNfVTVCQjRLS1BWNkdHNzQ5dHhBZWlpS0xvR2xITm1IaC1FYw?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bulls' Norman Powell: Leads Chicago in scoring CBS Sports",
-      "players": [
-        "norman-powell"
-      ],
-      "teams": [
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "gn-c270522767167bbf",
-      "source": "google-news",
-      "published_at": "2026-12-27T05:36:00Z",
-      "title": "Bill Simmons gives ‘unbelievable’ Cooper Flagg endorsement after dropping 41 on Suns",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWG5NeUxTTllyMDh2N2xld1NfTEVtSm5xVjRYTjA5WXVsNmtwYTlQZmFwdElWWFBmM21ISE0tREgwekhXSlFabTluajJZQzhyOXZRZlRGMmVJOVRxeTB1OHVab3AxSWhjSjJmTlF3bl9kcVNGQ19IMjFDSHZKWlRTZmxJMkpWekJCdnJaTHFtYkV6Tm8ydnc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bill Simmons gives ‘unbelievable’ Cooper Flagg endorsement after dropping 41 on Suns Yahoo Sports",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [
-        "phoenix-suns"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5mvqyb74s22",
-      "source": "bluesky",
-      "published_at": "2026-12-27T05:35:47Z",
-      "title": "🏳️LAC 9:06",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5mvqyb74s22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "🏳️LAC 9:06\nCam Christie is in the game",
-      "players": [],
-      "teams": [
-        "los-angeles-clippers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-0bbad06ed04aa6be",
-      "source": "google-news",
-      "published_at": "2026-12-27T05:35:29Z",
-      "title": "Pistons' Isaiah Joe: Sets season highs in scoring, triples",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGI4XzBOLW5YZnFLYzlyTi05eXF2cmFQRTNRSFdET0dpSTZMTGlOYlBTNzBQY0I5dF91UFBDNFhSQU82emdEVERtYnJXZy1Rc0RPVDdhbW9FaFdLSzdKb3FUaThPRXA3XzUxaWN6elVycExaRGdnY2tqT3R5NThZNjRWRzFkMTctaVYzbF8wNDBjWVU2Xy1fWXp4LUxFNjVyc0VuWl9CNkNjdw?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pistons' Isaiah Joe: Sets season highs in scoring, triples CBS Sports",
-      "players": [
-        "isaiah-joe"
-      ],
-      "teams": [
-        "detroit-pistons"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5mvq7dsjk22",
-      "source": "bluesky",
-      "published_at": "2026-12-27T05:35:21Z",
-      "title": "Okay we can sim this one to end",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5mvq7dsjk22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Okay we can sim this one to end\n\nLA calls timeout with 9:06 left\n\nGrizzlies lead 104-79\n\nToo many stretches of unserious play from Clippers to compete tonight against a team that just brings waves of lineups in and get to the money possession after possession",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5mvpbp44s2s",
-      "source": "bluesky",
-      "published_at": "2026-12-27T05:34:50Z",
-      "title": "This Memphis Grizzlies team might not have an A1 star, but they look like they’ll be hell to play for seven games in a postseason series. Good luck to whoever draws them in that first round. You will not be envied.",
-      "url": "https://bsky.app/profile/flybyknite.bsky.social/post/3n5mvpbp44s2s",
-      "author": "Justin Russo",
-      "thumbnail": null,
-      "body_excerpt": "This Memphis Grizzlies team might not have an A1 star, but they look like they’ll be hell to play for seven games in a postseason series. Good luck to whoever draws them in that first round. You will not be envied.",
-      "players": [],
-      "teams": [
-        "memphis-grizzlies"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
-      "enriched": true
-    },
-    {
-      "id": "gn-1e696af9c0bc965d",
-      "source": "google-news",
-      "published_at": "2026-12-27T05:34:07Z",
-      "title": "Cam Spencer puts up 20/4/11/3 against Clippers",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYTJQclRVRUx3bjREY3dudGlEM0E0Z2d6VkpPT0ZIdkFqU1d0dmozSUFOc05fY2MzQzNDbmp3NjhVblNTVEFZNXllYnRLU2xvN0JzNTdxZmI4SGZVUkdMeEVSYkd0Yjdyd2RoX21mZi1BdlhjVTBSRkpGdGUyRkkzbFc1bVNWVHdVUzJrNlAta2k4M0pRck9BYk9hVGgyUU93N2VDSWpBVnQyeU9aV3hxSkpNU1Q?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cam Spencer puts up 20/4/11/3 against Clippers NBC Sports",
-      "players": [
-        "cam-spencer"
-      ],
-      "teams": [
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "gn-5c79f977c33d4c74",
-      "source": "google-news",
-      "published_at": "2026-12-27T05:31:44Z",
-      "title": "Pistons' Duncan Robinson: Drills four three-pointers Saturday",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlc4MWUxSmY5VDdwaUc1d1JzZllVVkNPUEcxLTZWekpRRE1PZ1hkaUwtUXUyc1dXZ0pWdlJhcG9kNTBlQkRZSlpIVWR6R0xOOEJrYkFZcFk3d2x5dUp1MFAzXzBrdkU4eHlkb0dqVjNTcjNCQnE3Z0VIWVluZTVlaVBxeXY5eXMyZVRELTNheEczT21oWlBWdTdIbXVmTThDOGlaaTB4dXE4d2k5Q0NJ?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pistons' Duncan Robinson: Drills four three-pointers Saturday CBS Sports",
-      "players": [
-        "duncan-robinson"
-      ],
-      "teams": [
-        "detroit-pistons"
       ]
     }
   ],
