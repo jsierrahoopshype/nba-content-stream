@@ -1,9 +1,74 @@
 {
   "slug": "toronto-raptors",
   "name": "Toronto Raptors",
-  "generated_at": "2026-12-27T04:38:21Z",
-  "count": 868,
+  "generated_at": "2026-12-27T04:52:23Z",
+  "count": 869,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5msg7kfb225",
+      "source": "bluesky",
+      "published_at": "2026-12-27T04:36:04Z",
+      "title": "My @orlandosentinel.com recap as the #Magic overtake the Raptors at Kia Center behind Desmond Bane's 29 points:",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5msg7kfb225",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreia2j6lngwxqibdgvwovy6kx5hmroqsqhy7kabfpql6744mes5gct4",
+      "body_excerpt": "My @orlandosentinel.com recap as the #Magic overtake the Raptors at Kia Center behind Desmond Bane's 29 points:\n\n“To hold those guys to 31 second-half points, I thought was tremendous,” Orlando coach Sean Sweeney said. www.orlandosentinel.com/2026/12/26/o...",
+      "players": [
+        "desmond-bane"
+      ],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/12/26/orlando-magic-toronto-raptors-desmond-bane-jalen-suggs-tristan-dasilva-nba-game-recap-kia-center-sean-sweeney/",
+        "title": "Beede’s Breakdown: Magic overtake Raptors behind Bane’s 29 points",
+        "description": "After hosting the Raptors on Saturday night, the Magic have a quick turnaround when they remain at Kia Center to face the Bucks on Sunday.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreia2j6lngwxqibdgvwovy6kx5hmroqsqhy7kabfpql6744mes5gct4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 23,
+            "byteStart": 3
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 43,
+            "byteStart": 37
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/12/26/orlando-magic-toronto-raptors-desmond-bane-jalen-suggs-tristan-dasilva-nba-game-recap-kia-center-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 262,
+            "byteStart": 223
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-388f0617cce284e8",
       "source": "google-news",
