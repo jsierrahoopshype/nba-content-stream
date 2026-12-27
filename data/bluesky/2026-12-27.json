@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T14:50:28Z",
+  "generated_at": "2026-12-27T15:09:29Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -21132,6 +21132,55 @@
         "text": "Thanks. This is a great article that answers a lot of the comparison questions I had.",
         "url": "https://bsky.app/profile/elgirrl.bsky.social/post/3n5nsisxvpc26"
       }
+    },
+    {
+      "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5nvntgiuc2p",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:06:41Z",
+      "ingested_at": "2026-12-27T15:08:11Z",
+      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5nvntgiuc2p",
+      "title": "Because of injuries, neither Cade Cunningham or Jalen Duren will be awards-eligible. Yet the Pistons are 18-13 overall, thanks to their third star.",
+      "author": {
+        "handle": "omarisankofa.bsky.social",
+        "display_name": "Omari Sankofa II",
+        "url": "https://bsky.app/profile/omarisankofa.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e"
+      },
+      "body_excerpt": "Because of injuries, neither Cade Cunningham or Jalen Duren will be awards-eligible. Yet the Pistons are 18-13 overall, thanks to their third star.\n\nAusar Thompson is keeping the Pistons afloat – and is making an All-Star case. “He’s been very versatile.”\n\nwww.freep.com/story/sports...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.freep.com/story/sports/nba/pistons/2026/12/27/detroit-pistons-ausar-thompson-making-nba-all-star-case-every-night/93386022007/",
+        "title": "",
+        "description": "",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "ausar-thompson",
+        "cade-cunningham",
+        "jalen-duren"
+      ],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.freep.com/story/sports/nba/pistons/2026/12/27/detroit-pistons-ausar-thompson-making-nba-all-star-case-every-night/93386022007/"
+            }
+          ],
+          "index": {
+            "byteEnd": 294,
+            "byteStart": 265
+          }
+        }
+      ]
     }
   ]
 }
