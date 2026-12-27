@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T13:36:07Z",
+  "generated_at": "2026-12-27T13:50:28Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -20437,6 +20437,100 @@
           "index": {
             "byteEnd": 125,
             "byteStart": 99
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Arldxxd4625riymt4b5bwbmpf%2Fapp.bsky.feed.post%2F3n5nqn4yv4cp2",
+      "source": "bluesky",
+      "published_at": "2026-12-27T13:36:49Z",
+      "ingested_at": "2026-12-27T13:49:16Z",
+      "url": "https://bsky.app/profile/statitudes.com/post/3n5nqn4yv4cp2",
+      "title": "Cooper Flagg was 🔥 last night:",
+      "author": {
+        "handle": "statitudes.com",
+        "display_name": "Justin Kubatko",
+        "url": "https://bsky.app/profile/statitudes.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreidkvpq6kddiqe44styal667xlhgi4t34gel7f25amid4xplxzoia4"
+      },
+      "body_excerpt": "Cooper Flagg was 🔥 last night:\n\n✅ 41 PTS\n✅ 15 AST\n✅ 15-16 FT\n\nHe's the youngest player in NBA history to record a 40p/15a game (20y-5d).\n\nHe's just the third player to record back-to-back 35p/15a games (Oscar Robertson and Nate Archibald).\n\nRead, share, subscribe ⬇️\nopen.substack.com/pub/statitud...",
+      "media": {
+        "type": "link",
+        "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-dec-26-2026?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web",
+        "title": "NBA Game Notes (Dec. 26, 2026)",
+        "description": "Here are the NBA game notes for games that were played on Dec. 26, 2026.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreih6qo5jryjhfiiqng6mhsnmn3y5xxb6tu3sxoipohs45bsqxpeola"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreih6qo5jryjhfiiqng6mhsnmn3y5xxb6tu3sxoipohs45bsqxpeola",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-dec-26-2026?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 313,
+            "byteStart": 280
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5nqytiknk23",
+      "source": "bluesky",
+      "published_at": "2026-12-27T13:43:22Z",
+      "ingested_at": "2026-12-27T13:49:16Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5nqytiknk23",
+      "title": "Teams with the best and worst guards (PGs and SGs) at 3P shooting...",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Teams with the best and worst guards (PGs and SGs) at 3P shooting...\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreig73jqrz4dvtzvk2lqdbenfd6c2t4fpkvcb2hivkgxgwtxw4bvhfm",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreig73jqrz4dvtzvk2lqdbenfd6c2t4fpkvcb2hivkgxgwtxw4bvhfm",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 74,
+            "byteStart": 70
           }
         }
       ]
