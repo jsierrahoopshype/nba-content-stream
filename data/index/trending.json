@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:29:58Z",
+  "generated_at": "2026-12-27T02:40:11Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -24,7 +24,81 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.4011
+      "trending_score": 0.3585
+    },
+    {
+      "id": "bs-did%3Aplc%3Akhkkkhl5yezvfymz4g4tnukt%2Fapp.bsky.feed.post%2F3n5mlrtzh6s2o",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:37:19Z",
+      "title": "After going 0-for-4 in Brooklyn today, the Pelicans are now...",
+      "url": "https://bsky.app/profile/johnschuhmann.bsky.social/post/3n5mlrtzh6s2o",
+      "author": "John Schuhmann",
+      "thumbnail": null,
+      "body_excerpt": "After going 0-for-4 in Brooklyn today, the Pelicans are now...\n\n2-for-48 (4%) on clutch 3-pointers this season.",
+      "players": [],
+      "teams": [
+        "new-orleans-pelicans"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nba.com/stats/teams/clutch-traditional?PerMode=Totals&dir=D&sort=FG3_PCT",
+        "title": "Teams Clutch Traditional | Stats | NBA.com",
+        "description": "A table featuring traditional clutch information for each team in the league based on selected filters.",
+        "thumb": null
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:khkkkhl5yezvfymz4g4tnukt/bafkreigez4sk24rikgcjnq3qou3hpmtnvi3c5xi43ginkbmnd3s3s7qhgy",
+      "enriched": true,
+      "trending_score": 0.3412
+    },
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5mllfkbis2b",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:33:42Z",
+      "title": "FINAL: #Magic 94, Raptors 84",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5mllfkbis2b",
+      "author": "Jason Beede",
+      "thumbnail": null,
+      "body_excerpt": "FINAL: #Magic 94, Raptors 84\n\nBane scores 29, Black 18 off the bench and da Silva adds 17 in the 10-point win.\n\nOrlando, which outscored Toronto 51-31 in the second half, hosts Milwaukee on Sunday night.",
+      "players": [],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 13,
+            "byteStart": 7
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3267
+    },
+    {
+      "id": "gn-4294dd8006f5b7d6",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:24:10Z",
+      "title": "Bulls F Caleb Wilson (hand) expected to return vs. Pistons",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUVCZmFHZFV4R0NFMDlNQktXOWhDR2lqMjhxZ1Rla0tCeVhnWEJjLUVxWU1GZ3lfX2x6allmMUZ5dnFocEJ6RUZGVVdRcjluTXd5QUdnTkhvMDV6Z0luWG1laHM4TFR2MWRZUlh5MERRNFQxOWpOckZxOG5td3lfY2lMQ3QzanV0Qjl2Vm9ZY3R5dUxtbHRfUGlNUjJhLXpRcWc?oc=5",
+      "author": "Reuters",
+      "thumbnail": null,
+      "body_excerpt": "Bulls F Caleb Wilson (hand) expected to return vs. Pistons Reuters",
+      "players": [
+        "caleb-wilson"
+      ],
+      "teams": [
+        "chicago-bulls",
+        "detroit-pistons"
+      ],
+      "trending_score": 0.3222
     },
     {
       "id": "gn-e00b36f5512d64e0",
@@ -40,7 +114,123 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.3616
+      "trending_score": 0.3216
+    },
+    {
+      "id": "gn-0927a4f74ec2cb9e",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:24:00Z",
+      "title": "John Collins injury update: Pistons F exits with ankle injury vs Bulls",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeW51QkJVRzE0c2dUZVdPZk1xTEhneFhqdUdlUG1YSmx2RFoydHlueHd4WkowRmZIbXN5TmxwTXJITGRKMHo2dlBnNFFOelFCNXRXcmVzc05TM25jc2FmYTFMdGs5WHpYZE9KZUV4VG5YU0JkOUYxY2VmMnRrbm55RVJjdjBQZWlRa0E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "John Collins injury update: Pistons F exits with ankle injury vs Bulls Yahoo Sports",
+      "players": [
+        "john-collins"
+      ],
+      "teams": [
+        "chicago-bulls",
+        "detroit-pistons"
+      ],
+      "trending_score": 0.3216
+    },
+    {
+      "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mliwsaus2j",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:32:20Z",
+      "title": "well that's a nice finish",
+      "url": "https://bsky.app/profile/stevejones20.bsky.social/post/3n5mliwsaus2j",
+      "author": "Steve Jones",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreihih34euhiq34wkxjttztwc7dqaqfo26su6ogmtlutj3dlc3ebefu/thumbnail.jpg",
+      "body_excerpt": "well that's a nice finish",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreihih34euhiq34wkxjttztwc7dqaqfo26su6ogmtlutj3dlc3ebefu/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreihih34euhiq34wkxjttztwc7dqaqfo26su6ogmtlutj3dlc3ebefu/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
+      "enriched": true,
+      "trending_score": 0.3214
+    },
+    {
+      "id": "gn-52a39a748c6ede45",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:22:00Z",
+      "title": "Nets hold off Pelicans for win in first showdown since blockbuster trade",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXg2ZmM2YzVVcUhGYVBYaUF5Sk9NRnJpUjBhR3VsbjU2a2pPSWdMWDVxdkwteEZKQ3FPM3FSSjkyaHZjblZCMlY5NmJYYXM5R1diVF8xcU1LYjZTSWVKMFg4X3M4aDhMWXlVY2hsbjZtOXd1VmRpNGp4dUVxdmFKdU1WZmp5VlJsUzctYTVwSEJyQVg4aUJXSEln?oc=5",
+      "author": "New York Post",
+      "thumbnail": null,
+      "body_excerpt": "Nets hold off Pelicans for win in first showdown since blockbuster trade New York Post",
+      "players": [],
+      "teams": [
+        "brooklyn-nets",
+        "new-orleans-pelicans"
+      ],
+      "trending_score": 0.3147
+    },
+    {
+      "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5mle2msvs2x",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:29:36Z",
+      "title": "Well, that was another abominable performance. Worst shooting night in a looooong day, Raptors lose 94-84 to Orlando.",
+      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n5mle2msvs2x",
+      "author": "Doug Smith",
+      "thumbnail": null,
+      "body_excerpt": "Well, that was another abominable performance. Worst shooting night in a looooong day, Raptors lose 94-84 to Orlando.\nIt's hard to only score 84 points in an NBA game these days, like really hard.\n\n10 of next 11 at home. With season circling the tank, it's gonna be a huge month in a lot of ways",
+      "players": [],
+      "teams": [
+        "toronto-raptors"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i",
+      "enriched": true,
+      "trending_score": 0.3114
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5mldrpky22m",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:29:27Z",
+      "title": "I'm careful about comparing developing players to all-time greats, but I've been eager to see how Cedric Coward's trajectory goes",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5mldrpky22m",
+      "author": "Law Murray 📘",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiblyyzonx3u27nfirxysa7ifpf5zobip6xvvidk6y5qef3ljzkfh4/thumbnail.jpg",
+      "body_excerpt": "I'm careful about comparing developing players to all-time greats, but I've been eager to see how Cedric Coward's trajectory goes\n\nAnd so I asked Tyronn Lue about similarities to Coward and Kawhi Leonard, because physically, Coward approximates Kawhi. And the skill is starting to get there too",
+      "players": [
+        "cedric-coward"
+      ],
+      "teams": [],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiblyyzonx3u27nfirxysa7ifpf5zobip6xvvidk6y5qef3ljzkfh4/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreiblyyzonx3u27nfirxysa7ifpf5zobip6xvvidk6y5qef3ljzkfh4/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "enriched": true,
+      "trending_score": 0.3109
+    },
+    {
+      "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mldm5bvk2j",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:29:21Z",
+      "title": "If you wonder why do teams opt to just switch everything at times it's to avoid the breakdown. Magic have WCJ/Bane screen for Black. Raptors handle the first action well. Bane screens, one thinking switch, one thinking slide....open 3.",
+      "url": "https://bsky.app/profile/stevejones20.bsky.social/post/3n5mldm5bvk2j",
+      "author": "Steve Jones",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreigom2w6auopif7fubrkqsactgtyotufa6yiiqdhf5x6pxysq45b4y/thumbnail.jpg",
+      "body_excerpt": "If you wonder why do teams opt to just switch everything at times it's to avoid the breakdown. Magic have WCJ/Bane screen for Black. Raptors handle the first action well. Bane screens, one thinking switch, one thinking slide....open 3.",
+      "players": [],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreigom2w6auopif7fubrkqsactgtyotufa6yiiqdhf5x6pxysq45b4y/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreigom2w6auopif7fubrkqsactgtyotufa6yiiqdhf5x6pxysq45b4y/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
+      "enriched": true,
+      "trending_score": 0.3105
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ml3m7ats2m",
@@ -62,7 +252,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3321
+      "trending_score": 0.2952
     },
     {
       "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5mkx5ro322x",
@@ -107,7 +297,7 @@
         }
       },
       "enriched": true,
-      "trending_score": 0.3225
+      "trending_score": 0.2873
     },
     {
       "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5mkwah2w22x",
@@ -152,22 +342,7 @@
         }
       },
       "enriched": true,
-      "trending_score": 0.3205
-    },
-    {
-      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5mktj4rwc2x",
-      "source": "bluesky",
-      "published_at": "2026-12-27T02:20:21Z",
-      "title": "Spending a few days at home has shown me just how in love all of Chicago is with Kyle Monangai.",
-      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5mktj4rwc2x",
-      "author": "Jim Owczarski",
-      "thumbnail": null,
-      "body_excerpt": "Spending a few days at home has shown me just how in love all of Chicago is with Kyle Monangai.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
-      "enriched": true,
-      "trending_score": 0.3149
+      "trending_score": 0.2857
     },
     {
       "id": "gn-3740755fa1315082",
@@ -184,7 +359,37 @@
       "teams": [
         "brooklyn-nets"
       ],
-      "trending_score": 0.3144
+      "trending_score": 0.2825
+    },
+    {
+      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5mktj4rwc2x",
+      "source": "bluesky",
+      "published_at": "2026-12-27T02:20:21Z",
+      "title": "Spending a few days at home has shown me just how in love all of Chicago is with Kyle Monangai.",
+      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5mktj4rwc2x",
+      "author": "Jim Owczarski",
+      "thumbnail": null,
+      "body_excerpt": "Spending a few days at home has shown me just how in love all of Chicago is with Kyle Monangai.",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
+      "enriched": true,
+      "trending_score": 0.281
+    },
+    {
+      "id": "gn-662c9455b8781848",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:10:11Z",
+      "title": "Ausar Thompson rocks the rim with slam",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZTN1Z0RsMUI2OWtSVFNTVkMxWWEyUmJTbVRBOUQ3dklNYWhmaE9fU3U2TlZoU00xaFA4eklycVhTWkR4VkV3WEI0bklHQmgzcjAtYnFZbzV0Z0FGdE55Z2F5TFZLcUh2M1VuVHNiYmlLVXJfa055Mk1pYnM3T25zclBuNA?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Ausar Thompson rocks the rim with slam ESPN",
+      "players": [
+        "ausar-thompson"
+      ],
+      "teams": [],
+      "trending_score": 0.2782
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5mkqgryns2b",
@@ -204,7 +409,25 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.3088
+      "trending_score": 0.2759
+    },
+    {
+      "id": "gn-d72379e7488d38b7",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:08:00Z",
+      "title": "Julius Randle, Trey Murphy power Nets past Pelicans 113-110",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXZWYk9fNkg3cXc2aTJPX0hCdnlzb0k1d2tXSzBMZUpwNFhvUkpTaVBfazRweVRsYi1KcXByX1BMTzVFT3V4dXk4RWpoZTFLMW0yYVVINzRLak5VWUItbXV5T0Z1dlcwVDA4dWNqU0N6WXFxb0hTYzM0NWE1YkFVZ1BIMDZBbnNETHEwUm9jWGZBa0ViRF9UYTFR?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Julius Randle, Trey Murphy power Nets past Pelicans 113-110 CBS Sports",
+      "players": [
+        "julius-randle"
+      ],
+      "teams": [
+        "brooklyn-nets",
+        "new-orleans-pelicans"
+      ],
+      "trending_score": 0.2723
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5mkn565f22b",
@@ -228,25 +451,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.3024
-    },
-    {
-      "id": "gn-d72379e7488d38b7",
-      "source": "google-news",
-      "published_at": "2026-12-27T02:08:00Z",
-      "title": "Julius Randle, Trey Murphy power Nets past Pelicans 113-110",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXZWYk9fNkg3cXc2aTJPX0hCdnlzb0k1d2tXSzBMZUpwNFhvUkpTaVBfazRweVRsYi1KcXByX1BMTzVFT3V4dXk4RWpoZTFLMW0yYVVINzRLak5VWUItbXV5T0Z1dlcwVDA4dWNqU0N6WXFxb0hTYzM0NWE1YkFVZ1BIMDZBbnNETHEwUm9jWGZBa0ViRF9UYTFR?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Julius Randle, Trey Murphy power Nets past Pelicans 113-110 CBS Sports",
-      "players": [
-        "julius-randle"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.3022
+      "trending_score": 0.2706
     },
     {
       "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5mkmofmc22x",
@@ -263,7 +468,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i",
       "enriched": true,
-      "trending_score": 0.3015
+      "trending_score": 0.2699
     },
     {
       "id": "bs-did%3Aplc%3Agqgnr2obuwossobfnxw5xnxg%2Fapp.bsky.feed.post%2F3n5mklnpzck2g",
@@ -291,7 +496,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
       "enriched": true,
-      "trending_score": 0.2996
+      "trending_score": 0.2683
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5mkl3dm7c2b",
@@ -313,7 +518,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.2985
+      "trending_score": 0.2674
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5mkj6u7lk2h",
@@ -345,7 +550,24 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.295
+      "trending_score": 0.2645
+    },
+    {
+      "id": "gn-d629505ded1430f9",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:05:00Z",
+      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMEdpOXE0OTNDZGgwY1VfQXJqRHItc3VkUUh3clRPOHlES3kxUWtPOTFHUTduNnljTEhpbmdYdENNSkZxOFZxeDVhT0JHMERBeDh6WkRpNi1leDFGMDMtY1NWZm93el82eml3cl9fR0hRUUQ5SW1NZGgxb0ZVOGNaUXM1dVF0ZjBIZHYzTFNXVEFmODFXcGR4VzY1UQ?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Pistons' John Collins exits with ankle injury, adding to team's injury woes ESPN",
+      "players": [
+        "john-collins"
+      ],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "trending_score": 0.2644
     },
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5mkij2x3k2z",
@@ -365,7 +587,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
       "enriched": true,
-      "trending_score": 0.2938
+      "trending_score": 0.2635
     },
     {
       "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mkifltgc2j",
@@ -387,24 +609,24 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
       "enriched": true,
-      "trending_score": 0.2936
+      "trending_score": 0.2633
     },
     {
-      "id": "gn-d629505ded1430f9",
+      "id": "gn-b10fd078b9f62e1d",
       "source": "google-news",
-      "published_at": "2026-12-27T02:05:00Z",
-      "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMEdpOXE0OTNDZGgwY1VfQXJqRHItc3VkUUh3clRPOHlES3kxUWtPOTFHUTduNnljTEhpbmdYdENNSkZxOFZxeDVhT0JHMERBeDh6WkRpNi1leDFGMDMtY1NWZm93el82eml3cl9fR0hRUUQ5SW1NZGgxb0ZVOGNaUXM1dVF0ZjBIZHYzTFNXVEFmODFXcGR4VzY1UQ?oc=5",
-      "author": "ESPN",
+      "published_at": "2026-12-27T02:04:00Z",
+      "title": "Jayson Tatum Surpasses Celtics Legend For Impressive Franchise Record",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWElRdWpvOWNvRktBeG1rVGlYeXRfcVpVSXNaT21vbXkxVHhZUlNrNE5kNFpsaUpZZkEyaUhhZi1QaE9mU3BkWnNIcGRJS3FiM1k1QjFraHRCOUl5SkFxbU10aV96WlR2VmlZaElRTHhRcGZEbEdrTllNc190a0JDZWdxaFE3RTZINXp3cDRGV1E4Qzk0?oc=5",
+      "author": "Yahoo Sports",
       "thumbnail": null,
-      "body_excerpt": "Pistons' John Collins exits with ankle injury, adding to team's injury woes ESPN",
+      "body_excerpt": "Jayson Tatum Surpasses Celtics Legend For Impressive Franchise Record Yahoo Sports",
       "players": [
-        "john-collins"
+        "jayson-tatum"
       ],
       "teams": [
-        "detroit-pistons"
+        "boston-celtics"
       ],
-      "trending_score": 0.2929
+      "trending_score": 0.2619
     },
     {
       "id": "gn-b0183d2e9ad1c8c3",
@@ -420,7 +642,7 @@
         "brooklyn-nets",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.2886
+      "trending_score": 0.2608
     },
     {
       "id": "gn-44e83482a377c7ba",
@@ -435,7 +657,7 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.2881
+      "trending_score": 0.2604
     },
     {
       "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mkd3fsxk2j",
@@ -457,7 +679,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
       "enriched": true,
-      "trending_score": 0.2842
+      "trending_score": 0.2554
     },
     {
       "id": "gn-2e6ae5f93d5212d5",
@@ -470,7 +692,55 @@
       "body_excerpt": "AND‑1! NBA.com",
       "players": [],
       "teams": [],
-      "trending_score": 0.2816
+      "trending_score": 0.2548
+    },
+    {
+      "id": "gn-92e35e278f6fadb5",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:00:00Z",
+      "title": "Every player from Washington DC to play for the Brooklyn Nets - Sherman Douglas",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUxSRnZXVlhXSFFHQ2J0a2Q1SEpDeGxDT1FWaU9pQUdwNS1qSlJCWmcwakhia0xfbVFKMFhlLVNJeV9RSXRuMjRkUDg2ZlE4WDRPVm40ZXJUMW92MWFaNUZoTEtJYU5jejRjaVhWXzFtT1lBWVM1VXhZazB4TDd4VDR4Y2hNdGJYSndtUg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Every player from Washington DC to play for the Brooklyn Nets - Sherman Douglas Yahoo Sports",
+      "players": [],
+      "teams": [
+        "brooklyn-nets"
+      ],
+      "trending_score": 0.2521
+    },
+    {
+      "id": "gn-8ec877449856aa94",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:00:00Z",
+      "title": "Nets Hold Off Pelicans on Big Nights From Randle and Murphy",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFBzaWNxMi1MMmc3cE12NkY1RzVudEFzSzZZSjVLUEhqZDZiM3N6RzlmVVFzSHltZklvMUdWWm1JVElOY1BVTEhla0dfLXFkZ3FYNTJVZFR0cVBxcnBhM1AwaFQweEJ6a3ZzWkR0MWIyZ1RSOEZDaDg4OVZqRS02NzFfMHg5Zw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Nets Hold Off Pelicans on Big Nights From Randle and Murphy Yahoo Sports",
+      "players": [
+        "julius-randle"
+      ],
+      "teams": [
+        "brooklyn-nets",
+        "new-orleans-pelicans"
+      ],
+      "trending_score": 0.2521
+    },
+    {
+      "id": "gn-628f58cd48b78d81",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:00:00Z",
+      "title": "Every player from California to play for the Golden State Warriors - Jim Walsh",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdDdZdmtGZ3NxRnd6WVVOSDJRR0dLN2s4N29KbDBnVERCYkpNS0o1Xy1XYXR5TExHenp0UXVNZUZvU2cxd0ZPZDlJWFo4TEpCNWIyS2Vqazc5NTdaczhRWkNmcUwwRE43Qkh5MlpzNWJFOG1tOVo2R0ZXal9Ja0pBcC1XbnMwRTFLRVBjUlVoVmt4QQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Every player from California to play for the Golden State Warriors - Jim Walsh Yahoo Sports",
+      "players": [],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.2521
     },
     {
       "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n5mka6audk2n",
@@ -485,7 +755,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreigsdsi76pwfd4djiiibz7oeluixl4fqpbwx7moknvryv4bd5yvniu",
       "enriched": true,
-      "trending_score": 0.2793
+      "trending_score": 0.2513
     },
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5mk7xxa6s2z",
@@ -502,7 +772,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
       "enriched": true,
-      "trending_score": 0.2789
+      "trending_score": 0.251
     },
     {
       "id": "gn-b8cd9b67c44a02b5",
@@ -518,7 +788,23 @@
         "chicago-bulls",
         "detroit-pistons"
       ],
-      "trending_score": 0.2729
+      "trending_score": 0.2475
+    },
+    {
+      "id": "gn-a1c11193bb9de9b0",
+      "source": "google-news",
+      "published_at": "2026-12-27T01:55:48Z",
+      "title": "Pistons vs. Bulls (27 Dec, 2026) Live Score",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0eWFrN0FPaW0wZENha0toSTRDV2NoOXI0ckdXZ1NoRmFvTUlFa3NjaEJFTlhmYm9BU3hheWNsbERYZTZMb3lWS1RJTEtfek5nbGtCVld0U3ZOakdncHc?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Pistons vs. Bulls (27 Dec, 2026) Live Score ESPN",
+      "players": [],
+      "teams": [
+        "chicago-bulls",
+        "detroit-pistons"
+      ],
+      "trending_score": 0.2425
     },
     {
       "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mjz5fr6c2j",
@@ -540,287 +826,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
       "enriched": true,
-      "trending_score": 0.2679
-    },
-    {
-      "id": "gn-263d737b332d6a25",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:53:43Z",
-      "title": "Caleb Martin hits the trey vs. Phoenix Suns",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2xQNmVVWTFSaE1fN2pOZTQ0dkJOTTQzLVBPZEZJOGppYmlNMDBqWWdRTzNDVXRaeGtoMFBNOVRrQmstQmhIOWZ4Y1lKbWNJeVVfczRNemhzanRHc2hZR3FNWnd6WHFrd2dYbk42MXBIRTZxVDZURm9HMEF0UnBWcjlfdi1fekNWV0xj?oc=5",
-      "author": "ESPN Philippines",
-      "thumbnail": null,
-      "body_excerpt": "Caleb Martin hits the trey vs. Phoenix Suns ESPN Philippines",
-      "players": [
-        "caleb-martin"
-      ],
-      "teams": [
-        "phoenix-suns"
-      ],
-      "trending_score": 0.2617
-    },
-    {
-      "id": "bs-did%3Aplc%3A7xcmvkawxqwarqmgcshdxh3c%2Fapp.bsky.feed.post%2F3n5mjtel6l22w",
-      "source": "bluesky",
-      "published_at": "2026-12-27T02:02:22Z",
-      "title": "Good for Joe Dumars recognizing and going all in on the new NBA market inefficiency: Galaxy brains",
-      "url": "https://bsky.app/profile/masonhg.bsky.social/post/3n5mjtel6l22w",
-      "author": "Mason",
-      "thumbnail": null,
-      "body_excerpt": "Good for Joe Dumars recognizing and going all in on the new NBA market inefficiency: Galaxy brains",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7xcmvkawxqwarqmgcshdxh3c/bafkreihvnkt67bwnyzjwgxpa74y7sfd3o6u3uhhvjjgfpfm4ajeirjtgma",
-      "quote": {
-        "author": "Michael Scotto",
-        "handle": "mikeascotto.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e3ktrbooe3mildj4hhwhsvtc/bafkreiegqo54izmuc42h4iy5zzmdw4gvwbtwiayjruoqxy3tifeofydl2q",
-        "text": "Michael Porter Jr on being traded to the Pelicans: “I’m on Uber Eats trying to figure out where can I get some good food? Not good food, just unfried food. That’s been the hardest adjustment. My body doesn’t feel optimal since this trade.” 😂",
-        "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5m72pfois2h",
-        "media": {
-          "type": "video",
-          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ae3ktrbooe3mildj4hhwhsvtc/bafkreifgccr3lrmkks3jjgxlq53qql5blrbohxmajvtblpfeqzdzgssiea/thumbnail.jpg",
-          "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ae3ktrbooe3mildj4hhwhsvtc/bafkreifgccr3lrmkks3jjgxlq53qql5blrbohxmajvtblpfeqzdzgssiea/playlist.m3u8"
-        }
-      },
-      "enriched": true,
-      "trending_score": 0.2592
-    },
-    {
-      "id": "bs-did%3Aplc%3Azgw663lwxmujmen5k4jmjair%2Fapp.bsky.feed.post%2F3n5mjtecwvk2c",
-      "source": "bluesky",
-      "published_at": "2026-12-27T02:02:22Z",
-      "title": "caleb martin having the mavs' first four-point play of the season is poetic",
-      "url": "https://bsky.app/profile/danfavale.bsky.social/post/3n5mjtecwvk2c",
-      "author": "dan favale",
-      "thumbnail": null,
-      "body_excerpt": "caleb martin having the mavs' first four-point play of the season is poetic",
-      "players": [
-        "caleb-martin"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
-      "enriched": true,
-      "trending_score": 0.2592
-    },
-    {
-      "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mjsnrot22j",
-      "source": "bluesky",
-      "published_at": "2026-12-27T02:01:58Z",
-      "title": "Caleb Wilson is back and you can see his potential on the defensive end",
-      "url": "https://bsky.app/profile/stevejones20.bsky.social/post/3n5mjsnrot22j",
-      "author": "Steve Jones",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreiahntswamxeqnlrnv7yc7mn5sxvofuujauxy5rret2wvvlzugxlou/thumbnail.jpg",
-      "body_excerpt": "Caleb Wilson is back and you can see his potential on the defensive end\n-Works into position as the low man into the paint and gets to a block\n-Looks like he's out of position and then he erases the space and contains",
-      "players": [
-        "caleb-wilson"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreiahntswamxeqnlrnv7yc7mn5sxvofuujauxy5rret2wvvlzugxlou/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Amx62ni2prhriaagd7jfa65zk/bafkreiahntswamxeqnlrnv7yc7mn5sxvofuujauxy5rret2wvvlzugxlou/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
-      "enriched": true,
-      "trending_score": 0.2581
-    },
-    {
-      "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5mjovqcyk2z",
-      "source": "bluesky",
-      "published_at": "2026-12-27T01:59:52Z",
-      "title": "Reed picked up his third foul 4:01 to go until halftime and subbed out for Tolu.",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5mjovqcyk2z",
-      "author": "Omari Sankofa II",
-      "thumbnail": null,
-      "body_excerpt": "Reed picked up his third foul 4:01 to go until halftime and subbed out for Tolu.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ozrhqae34vzv6mso2hsym65i/bafkreiemq66kvswjp3qlusu3l5o73hcfthlaskaisnu4lzxphaqtc2cg5e",
-      "enriched": true,
-      "trending_score": 0.2527
-    },
-    {
-      "id": "gn-70b6d5fc886c5395",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:50:00Z",
-      "title": "‘Just Keep Watching From the Sidelines,’ ‘You Don’t Impact Winning’ – Trae Young, Patrick Beverley Trade Shots Over Ja Morant Debate",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTVBaUFPZnBnc1VRR3g4VnYyOTVmVFU3TllROXZCVTBWSUhYTHRjb2ZUSXJpMl9EeEw5cHJPbEZlcXl5cTNvSUtRQ1R1UkZxbF9UZlJzZl9rQ25yOWtuMEViVDhQRUgwUTlFbm1fS3R6X2txZkI1SXZXVVFWTXNEc3FwRXQ1aVREaUVldFd3?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "‘Just Keep Watching From the Sidelines,’ ‘You Don’t Impact Winning’ – Trae Young, Patrick Beverley Trade Shots Over Ja Morant Debate Yahoo Sports",
-      "players": [
-        "ja-morant",
-        "trae-young"
-      ],
-      "teams": [],
-      "trending_score": 0.2527
-    },
-    {
-      "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5mjoikd3k2j",
-      "source": "bluesky",
-      "published_at": "2026-12-27T01:59:39Z",
-      "title": "The improved Bulls means more opportunities for Caleb Wilson in the open court and that feels like a good thing for everyone.",
-      "url": "https://bsky.app/profile/stevejones20.bsky.social/post/3n5mjoikd3k2j",
-      "author": "Steve Jones",
-      "thumbnail": null,
-      "body_excerpt": "The improved Bulls means more opportunities for Caleb Wilson in the open court and that feels like a good thing for everyone.",
-      "players": [
-        "caleb-wilson"
-      ],
-      "teams": [
-        "chicago-bulls"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
-      "enriched": true,
-      "trending_score": 0.2522
-    },
-    {
-      "id": "gn-e479e96bc46d56d1",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:46:23Z",
-      "title": "Five early points from Matas Buzelis!",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01WEVwVURpNmpTX2U0SzVaNVBDaG9iUTdiWEZabE5qMkxJUG1tQTE2M0d0NmZzblRrSjZ6UDlpaURXQ0kxcWVmdk1UT3lWelBsbGwwS2lFbUp3bmFubi0ydE8xWkhGNC1wWjh4QkVWYXJkek1PcXlHMQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Five early points from Matas Buzelis! NBA.com",
-      "players": [
-        "matas-buzelis"
-      ],
-      "teams": [],
-      "trending_score": 0.2443
-    },
-    {
-      "id": "gn-c92b6753d211bdf8",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:46:17Z",
-      "title": "Cooper Flagg with the slam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iWWZYQ0hXTHNmbUtPaWtReW9VN0lWdHQ3MGQ2YVk1NVIyUndmWGlhdzAyTzBTYmo0QnRnaUMyRTlsOHpUb2RQT3VFNUFuNGUzQ0hWUFJCS0tFYXZJRURmVnhTYXkxczRHN3EtU0xR?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Cooper Flagg with the slam NBA.com",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [],
-      "trending_score": 0.2441
-    },
-    {
-      "id": "gn-32c7511ac5a205da",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:45:34Z",
-      "title": "Day'Ron Sharpe throws it down!, 12/26/2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnZrUWpXbnVTeWVFc081TS1IY1RPb2hUbDBEdGpab0xPc1E1azdQYjBwLTJKbmZNZzE2U3VycXJUcTBIaXpCZnJpZFpOaWRUWTNYWkdaVkFpcXozNmN2c1BsUWl0ZUZ5TUNzbFRkRkNkTnpPUkQ2dGRVYVhiVHFCbEZmVWhDYm8?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Day'Ron Sharpe throws it down!, 12/26/2026 Yahoo Sports",
-      "players": [
-        "dayron-sharpe"
-      ],
-      "teams": [],
-      "trending_score": 0.2425
-    },
-    {
-      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5mjgwtejs2k",
-      "source": "bluesky",
-      "published_at": "2026-12-27T01:55:25Z",
-      "title": "To the 4th: #Magic 71, Raptors 66",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5mjgwtejs2k",
-      "author": "Jason Beede",
-      "thumbnail": null,
-      "body_excerpt": "To the 4th: #Magic 71, Raptors 66\n\nA more impactful stretch from Anthony Black helped Orlando outscore Toronto 28-13 in the third quarter. Bane has 21 points, TDS 17 and Black with 9.",
-      "players": [],
-      "teams": [
-        "orlando-magic",
-        "toronto-raptors"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Magic"
-            }
-          ],
-          "index": {
-            "byteEnd": 18,
-            "byteStart": 12
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.2419
-    },
-    {
-      "id": "gn-60dd3a63e0b9aaf6",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:45:08Z",
-      "title": "Brooklyn Nets vs. New Orleans Pelicans - Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlJ2Y2poSlBwUTY3dDhvM0RZa09WOGZmUFByQkhNcUFzQ2FuS3p5cHg3OFU1M3NsRW5xal85eEJaa0RScU9nLTVsbi1paFl5TFF3Q1RQNU9CUzRuRlNtN2xzNHcteTdmaHhqSkExVjJwRXEtb0Q1MlcyakNTWGI2Q01XVEVNT0xjbDQyaWFXNUM5UQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Brooklyn Nets vs. New Orleans Pelicans - Game Highlights Yahoo Sports",
-      "players": [],
-      "teams": [
-        "brooklyn-nets",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.2416
-    },
-    {
-      "id": "gn-6fb0a1634e997518",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:44:04Z",
-      "title": "Julius Randle with 33 points vs. New Orleans Pelicans, 12/26/2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHU5a3VvVmk4TmpVdjl2WVl2WWlibi00Rmt1WlZqaXZuUGVHSnYwckc0S2s3WHBTR3NKS2o0MmFROUJiakZUaWMzd2UyaklNS3BNcGtBT1VHVkVuX1lUV0tGLWJzS00tMlRFQ0s1a0xRSTZhTlhCSUpZdTliMlN6V29XcVp1N3NU?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Julius Randle with 33 points vs. New Orleans Pelicans, 12/26/2026 Yahoo Sports",
-      "players": [
-        "julius-randle"
-      ],
-      "teams": [
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.2392
-    },
-    {
-      "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n5mjecdny22x",
-      "source": "bluesky",
-      "published_at": "2026-12-27T01:53:57Z",
-      "title": "Raptors commit 7 ghastly turnovers in the third quarter; turn a 10-point halftime lead into a five-game deficit going into the fourth.",
-      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n5mjecdny22x",
-      "author": "Doug Smith",
-      "thumbnail": null,
-      "body_excerpt": "Raptors commit 7 ghastly turnovers in the third quarter; turn a 10-point halftime lead into a five-game deficit going into the fourth.",
-      "players": [],
-      "teams": [
-        "toronto-raptors"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i",
-      "enriched": true,
-      "trending_score": 0.2385
-    },
-    {
-      "id": "gn-db5a364a82ea1dcb",
-      "source": "google-news",
-      "published_at": "2026-12-27T01:42:25Z",
-      "title": "Caleb Wilson returns to Chicago Bulls after 20-game absence, coming off bench vs. Detroit Pistons",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3VFZWhSVUtORGdlWkdCeTFwVXFVMjRQVTBIdVFiYmRFRk41RDBBck93RWg0Q1hGamxxcVlIWWExQzQyNnZsYnhmWGpNQk8tVVdJSDVjRzJCYzVtSEszN2RyRmVlRWRQcDllX3VtYmNLQXFUMG1wV3FsUXRJSEh6TWJrV3RvR2pBOFl3OVpR?oc=5",
-      "author": "Chicago Tribune",
-      "thumbnail": null,
-      "body_excerpt": "Caleb Wilson returns to Chicago Bulls after 20-game absence, coming off bench vs. Detroit Pistons Chicago Tribune",
-      "players": [
-        "caleb-wilson"
-      ],
-      "teams": [
-        "chicago-bulls",
-        "detroit-pistons"
-      ],
-      "trending_score": 0.2357
+      "trending_score": 0.2418
     }
   ]
 }
