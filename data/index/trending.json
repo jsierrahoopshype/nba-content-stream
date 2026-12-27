@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:12:13Z",
+  "generated_at": "2026-12-27T20:22:56Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,52 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m%2Fapp.bsky.feed.post%2F3n5oh4mk6lc2w",
+      "source": "bluesky",
+      "published_at": "2026-12-27T20:19:11Z",
+      "title": "Let’s go!",
+      "url": "https://bsky.app/profile/caitlinmaycooper.bsky.social/post/3n5oh4mk6lc2w",
+      "author": "Caitlin Cooper",
+      "thumbnail": null,
+      "body_excerpt": "Let’s go!",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7n6cs5ayz4tuab43rr5lh3m/bafkreicfoxyvbfa65zuaecox5d4cdvbkxky6xpqkgnrsvfn4ajhuxosnhq",
+      "quote": {
+        "author": "Ned Ludd Enthusiast",
+        "handle": "misterfrumble.blog",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xasyjid4xzvlky46ogisgw4y/bafkreigqcpezknb4puvudji6wypdbusrxuyouteqkcxgisfgmhqhh7cwsu",
+        "text": "And repping @caitlinmaycooper.bsky.social merch at the Boom game, too.",
+        "url": "https://bsky.app/profile/misterfrumble.blog/post/3n5oh2yenrk2a",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:e7n6cs5ayz4tuab43rr5lh3m"
+              }
+            ],
+            "index": {
+              "byteEnd": 41,
+              "byteStart": 12
+            }
+          }
+        ],
+        "media": {
+          "type": "image",
+          "images": [
+            {
+              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:xasyjid4xzvlky46ogisgw4y/bafkreias7whsudmbew33xjwd63jxfj5sfnrwmnrujti2t4qit6rltkdxoy",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      "enriched": true,
+      "trending_score": 0.3376
+    },
     {
       "id": "gn-54f3bcf75871d6e2",
       "source": "google-news",
@@ -25,7 +71,68 @@
       "teams": [
         "san-antonio-spurs"
       ],
-      "trending_score": 0.3605
+      "trending_score": 0.319
+    },
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5ogrvetb22s",
+      "source": "bluesky",
+      "published_at": "2026-12-27T20:13:11Z",
+      "title": "Cade Klubnik is teaching this Jets team how to win",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5ogrvetb22s",
+      "author": "John Hollinger",
+      "thumbnail": null,
+      "body_excerpt": "Cade Klubnik is teaching this Jets team how to win",
+      "players": [
+        "cade-cunningham"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
+      "enriched": true,
+      "trending_score": 0.3144
+    },
+    {
+      "id": "bs-did%3Aplc%3A6ahv2jk7wea2fql74oiisng6%2Fapp.bsky.feed.post%2F3n5ogniokyk2z",
+      "source": "bluesky",
+      "published_at": "2026-12-27T20:10:43Z",
+      "title": "Pacers down three starters tonight in Denver on the second night of a back-to-back.",
+      "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n5ogniokyk2z",
+      "author": "Scott Agness",
+      "thumbnail": null,
+      "body_excerpt": "Pacers down three starters tonight in Denver on the second night of a back-to-back.\n\nPascal Siakam (personal reasons) and Aaron Nesmith (right ankle soreness) ruled out. (Plus Haliburton)\n\nMcConnell and Furphy, both of whom are working their way to 100%, are questionable.",
+      "players": [],
+      "teams": [
+        "indiana-pacers"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6ahv2jk7wea2fql74oiisng6/bafkreieffqhybolyulhec5j5zhlhtqdcvqtqhgs774fyy7ha5j2k462szi",
+      "enriched": true,
+      "trending_score": 0.3057
+    },
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5ogncov7c2f",
+      "source": "bluesky",
+      "published_at": "2026-12-27T20:10:37Z",
+      "title": "And officially: no Aaron Nesmith or Pascal Siakam tonight. T.J. McConnell and Johnny Furphy are questionable.",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5ogncov7c2f",
+      "author": "Tony East",
+      "thumbnail": null,
+      "body_excerpt": "And officially: no Aaron Nesmith or Pascal Siakam tonight. T.J. McConnell and Johnny Furphy are questionable.",
+      "players": [
+        "aaron-nesmith",
+        "johnny-furphy",
+        "pascal-siakam",
+        "tj-mcconnell"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
+      "quote": {
+        "author": "Tony East",
+        "handle": "tonyreast.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
+        "text": "Tonight will be the Pacers eighth back to back this season with eight more to go. Six of their eight played have been in the last 35 days.\n\nIncluding tonight's upcoming game, 12 of the Pacers last 16 games have been either end of a back-to-back. Injury report out within the hour.",
+        "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5odbf56q22n"
+      },
+      "enriched": true,
+      "trending_score": 0.3053
     },
     {
       "id": "gn-9a794ad5482532da",
@@ -42,7 +149,7 @@
       "teams": [
         "toronto-raptors"
       ],
-      "trending_score": 0.3363
+      "trending_score": 0.2992
     },
     {
       "id": "gn-fb15385ce988a209",
@@ -60,7 +167,7 @@
         "milwaukee-bucks",
         "orlando-magic"
       ],
-      "trending_score": 0.3362
+      "trending_score": 0.2992
     },
     {
       "id": "gn-bd32ede6c42714ab",
@@ -77,7 +184,7 @@
       "teams": [
         "portland-trail-blazers"
       ],
-      "trending_score": 0.3362
+      "trending_score": 0.2992
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5oggxjo5c2s",
@@ -92,7 +199,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
       "enriched": true,
-      "trending_score": 0.3319
+      "trending_score": 0.2935
     },
     {
       "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5ogdvkjit2a",
@@ -131,7 +238,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3252
+      "trending_score": 0.288
     },
     {
       "id": "gn-da0ee155c9b6bc53",
@@ -147,7 +254,7 @@
         "houston-rockets",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3212
+      "trending_score": 0.2867
     },
     {
       "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5ogat3pqs2a",
@@ -171,7 +278,60 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
       "enriched": true,
-      "trending_score": 0.3187
+      "trending_score": 0.2827
+    },
+    {
+      "id": "gn-799036369d3ad723",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:50:53Z",
+      "title": "Hornets vs. Heat injury report: Is Naz Reid playing after torching Hawks?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVVVnRTU1d1hFLVFLamtiQTNjcl93eHNfaVowRFJodG1VcnFUeTMzY0ZHSkZnNDBsVXZxZ3ZiSXhScXdIZnhTTGJSUTh5aVpKcDhoTkZCTXpSZC0wb3lLNEhmcHpEMk5ISzB6cmxXc18tRk1mdzJXOWhfZktEdVJMQ0JDQTdwNVdWcXc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hornets vs. Heat injury report: Is Naz Reid playing after torching Hawks? Yahoo Sports",
+      "players": [
+        "naz-reid"
+      ],
+      "teams": [
+        "atlanta-hawks",
+        "charlotte-hornets",
+        "miami-heat"
+      ],
+      "trending_score": 0.2727
+    },
+    {
+      "id": "gn-d313796b50dc220e",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:50:31Z",
+      "title": "Wizards vs. Cavs injury report: Is Anthony Davis back in lineup?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1BEa2VVTFFsdXJkMGw5d3luSG55bFJpNTBVUXExSTdsTm55MGRrWXFGejkyRnY1NWtxd0V0MG41QTgxUkExMHNCbWNWNHhhYjM5Qnh6UkFndEUtQ0RLRGJUclVxTE5LM3Q4VzBGUV93NXB2clJmV3BhcEJqeXJIUTczUDRqMGJDa1E?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Wizards vs. Cavs injury report: Is Anthony Davis back in lineup? Yahoo Sports",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "cleveland-cavaliers",
+        "washington-wizards"
+      ],
+      "trending_score": 0.2717
+    },
+    {
+      "id": "gn-789d799705b39fb4",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:49:21Z",
+      "title": "“Julius Makes That, Bartholomew Bricked It” – NBA Fans in Stitches as DeAndre Jordan Tries to Distract Julius Randle With Made-Up Middle Name at FT Line",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTRCdE1RRTRmVjNsWnpyN0JNVlFWLTRhRDJHMDhMTlVkalRwMnZQa3JJelQxMjctQWpLbGxPOEZPeERXT2ViY0hEbW9fS0dQemROTHpmSVFNQ0ZDVUtUOUZqd01NR2FGSmJVakhmWHI0bTVwVWdPNVVkOFp0MVNYU1VIamV3eHJobGFoTUdpUnBfakU?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“Julius Makes That, Bartholomew Bricked It” – NBA Fans in Stitches as DeAndre Jordan Tries to Distract Julius Randle With Made-Up Middle Name at FT Line Yahoo Sports",
+      "players": [
+        "deandre-jordan",
+        "julius-randle"
+      ],
+      "teams": [],
+      "trending_score": 0.2686
     },
     {
       "id": "bs-did%3Aplc%3Aeltikd6go53huetqxq5hsikx%2Fapp.bsky.feed.post%2F3n5ofxu24cc2t",
@@ -186,7 +346,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eltikd6go53huetqxq5hsikx/bafkreigseq2zcgxzj5hw6ee4c2ubh6i4ncil6lsmqt7jezkbnvulno7ckm",
       "enriched": true,
-      "trending_score": 0.3009
+      "trending_score": 0.2681
     },
     {
       "id": "gn-acd2244bb01e5615",
@@ -204,7 +364,7 @@
         "brooklyn-nets",
         "new-york-knicks"
       ],
-      "trending_score": 0.2941
+      "trending_score": 0.2642
     },
     {
       "id": "bs-did%3Aplc%3Apgok625ocobq7t3decm3o5vu%2Fapp.bsky.feed.post%2F3n5ofi7sl3kjb",
@@ -219,7 +379,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq",
       "enriched": true,
-      "trending_score": 0.2737
+      "trending_score": 0.2455
     },
     {
       "id": "gn-fd568e21a88cbbb4",
@@ -237,7 +397,7 @@
         "sacramento-kings",
         "utah-jazz"
       ],
-      "trending_score": 0.2644
+      "trending_score": 0.2392
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5oeyz62rk2k",
@@ -275,7 +435,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2508
+      "trending_score": 0.2263
     },
     {
       "id": "gn-ab8d669aef62243e",
@@ -291,7 +451,7 @@
         "houston-rockets",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2487
+      "trending_score": 0.2259
     },
     {
       "id": "gn-a9466fb831349649",
@@ -308,7 +468,7 @@
       "teams": [
         "dallas-mavericks"
       ],
-      "trending_score": 0.2485
+      "trending_score": 0.2257
     },
     {
       "id": "bs-did%3Aplc%3Av54k3gt2dcjehyd33xmsbwqe%2Fapp.bsky.feed.post%2F3n5oev66q4c2n",
@@ -323,7 +483,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v54k3gt2dcjehyd33xmsbwqe/bafkreic5kbs2bxifrtvpis5nii3ozmiv4hs3au5zppqxjivh25kiuspjhq",
       "enriched": true,
-      "trending_score": 0.2456
+      "trending_score": 0.2219
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5oesj26ks2d",
@@ -340,7 +500,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.242
+      "trending_score": 0.2189
     },
     {
       "id": "bs-did%3Aplc%3Acmbfgddrx6ryytozlpbmp54t%2Fapp.bsky.feed.post%2F3n5oeo4tvzc2q",
@@ -364,7 +524,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cmbfgddrx6ryytozlpbmp54t/bafkreiebwhbxscaauzi63oxlnic45ymq5yqjjibg7paruisrzz2ojzsvou",
       "enriched": true,
-      "trending_score": 0.2364
+      "trending_score": 0.2141
     },
     {
       "id": "bs-did%3Aplc%3Av54k3gt2dcjehyd33xmsbwqe%2Fapp.bsky.feed.post%2F3n5oend7vrs2n",
@@ -379,7 +539,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v54k3gt2dcjehyd33xmsbwqe/bafkreic5kbs2bxifrtvpis5nii3ozmiv4hs3au5zppqxjivh25kiuspjhq",
       "enriched": true,
-      "trending_score": 0.2354
+      "trending_score": 0.2132
     },
     {
       "id": "gn-8b16816fd6f661f6",
@@ -396,7 +556,43 @@
       "teams": [
         "phoenix-suns"
       ],
-      "trending_score": 0.2331
+      "trending_score": 0.2125
+    },
+    {
+      "id": "gn-46991a18ec92ff17",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:21:52Z",
+      "title": "Mavericks' Dereck Lively II assigned to G League in another step toward return",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjNIQWI4SkZtaE9iMVJhd3o3aXJrLTBLYlY1VnhaMVlZVnR4TklURmhqOWNqQ0lacFA4MXItXzdYbnBGWFd1ank1MVFaTzZKTHdnam03blo5eUFsanNHLTBkS2dEVFNqeTFXTmFFa0Jibl9JcVZxbVBzNVg5bXFUNDJOZUhmVGt2WUJsVjRtd2l6dw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mavericks' Dereck Lively II assigned to G League in another step toward return Yahoo Sports",
+      "players": [
+        "dereck-lively-ii"
+      ],
+      "teams": [
+        "dallas-mavericks"
+      ],
+      "trending_score": 0.2098
+    },
+    {
+      "id": "yt-J3MkZOmgBUs",
+      "source": "youtube",
+      "published_at": "2026-12-27T19:00:26Z",
+      "title": "AJ Dybantsa is BETTER than Trae Young TODAY",
+      "url": "https://www.youtube.com/watch?v=J3MkZOmgBUs",
+      "author": "To The Baha",
+      "thumbnail": "https://i.ytimg.com/vi/J3MkZOmgBUs/maxresdefault.jpg",
+      "body_excerpt": "BETR: the all-in-one super app where you can win up to 10,000x your entry. Use code BAHA when signing up to get 2 No Sweat tokens up to $100 each! If your picks don’t hit, get it back in Betr Bucks. Download the Betr app and use code BAHA or go to…",
+      "players": [
+        "aj-dybantsa",
+        "trae-young"
+      ],
+      "teams": [],
+      "media": {
+        "type": "video"
+      },
+      "trending_score": 0.2097
     },
     {
       "id": "bs-did%3Aplc%3Ank756gkpj52ryc6gaorkvctp%2Fapp.bsky.feed.post%2F3n5oeiko22k2e",
@@ -416,7 +612,22 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nk756gkpj52ryc6gaorkvctp/bafkreieq3iqdy6qdoesofi4f472fwr4vyjo2u43ttwf2uwp7kz6ghu73ra",
       "enriched": true,
-      "trending_score": 0.2295
+      "trending_score": 0.2083
+    },
+    {
+      "id": "gn-533836b755d1a636",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:20:30Z",
+      "title": "Pistons Rumored $179 Million Trade Target Sends Message On Future",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcVdYeF95dG1CM3VRcGdocEd2MnVCa3NlUXlSa05DdVBSQ0FENkt1LUVRM0NDWmFucXJVNXBwVW9PbmNkanZiYmZQTmJHcURXWHNqTnd4bVpkN3ZRaHlSel9HUkNfVWJ6MjJFZGwwMFpsM2dqOFRzOXBaeWUtMjR2MzF5dkNxSGZ6cmZlRmxXYw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons Rumored $179 Million Trade Target Sends Message On Future Yahoo Sports",
+      "players": [],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "trending_score": 0.2075
     },
     {
       "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n5oehqqoyk2b",
@@ -454,7 +665,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2286
+      "trending_score": 0.2074
     },
     {
       "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5oehqmtx22u",
@@ -478,26 +689,7 @@
         "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5ocqll4vs2u"
       },
       "enriched": true,
-      "trending_score": 0.2286
-    },
-    {
-      "id": "yt-J3MkZOmgBUs",
-      "source": "youtube",
-      "published_at": "2026-12-27T19:00:26Z",
-      "title": "AJ Dybantsa is BETTER than Trae Young TODAY",
-      "url": "https://www.youtube.com/watch?v=J3MkZOmgBUs",
-      "author": "To The Baha",
-      "thumbnail": "https://i.ytimg.com/vi/J3MkZOmgBUs/maxresdefault.jpg",
-      "body_excerpt": "BETR: the all-in-one super app where you can win up to 10,000x your entry. Use code BAHA when signing up to get 2 No Sweat tokens up to $100 each! If your picks don’t hit, get it back in Betr Bucks. Download the Betr app and use code BAHA or go to…",
-      "players": [
-        "aj-dybantsa",
-        "trae-young"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video"
-      },
-      "trending_score": 0.2275
+      "trending_score": 0.2074
     },
     {
       "id": "gn-5dd97adf5f70c8bf",
@@ -514,7 +706,27 @@
       "teams": [
         "dallas-mavericks"
       ],
-      "trending_score": 0.2267
+      "trending_score": 0.207
+    },
+    {
+      "id": "gn-39c34bd18b6c0729",
+      "source": "google-news",
+      "published_at": "2026-12-27T19:18:02Z",
+      "title": "Blazers vs. Pistons injury report: John Collins joins Cade Cunningham, Jalen Duren on sidelines",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelE1MzJRblRZM2c3bGFaOS1YZVpvT0xwUGFFdWEteXJyc194NTJEdUtBWllLU0VzcjdkNGxmMTE3NjFxcnNZVzZUd2N3OTlTTnJLNUxJeEwyYTNQU2UyY09iN21idkE2TmM2UDRacVhZU1AtWW5WSTl4c2RLUEdJQkZGM01TeURHY3RmN1NtSUE5TUtfN1laMFNmZjgtWVh5WEtPMEtTYnVUWVp2S0lCay14dWtxb3JSVTgwZE51eXN2dXV3MlczV1ltZw?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Blazers vs. Pistons injury report: John Collins joins Cade Cunningham, Jalen Duren on sidelines ClutchPoints",
+      "players": [
+        "cade-cunningham",
+        "jalen-duren",
+        "john-collins"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.2033
     },
     {
       "id": "gn-c453d636c33ad8d6",
@@ -532,7 +744,7 @@
         "detroit-pistons",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2216
+      "trending_score": 0.2027
     },
     {
       "id": "gn-611c3aef1c07f559",
@@ -550,7 +762,7 @@
         "atlanta-hawks",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2181
+      "trending_score": 0.1997
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5odtotphs26",
@@ -608,7 +820,7 @@
         }
       },
       "enriched": true,
-      "trending_score": 0.2065
+      "trending_score": 0.1886
     },
     {
       "id": "gn-db5b61cdb1c10471",
@@ -626,7 +838,7 @@
         "milwaukee-bucks",
         "orlando-magic"
       ],
-      "trending_score": 0.2044
+      "trending_score": 0.1878
     },
     {
       "id": "gn-fbb25046f7566079",
@@ -642,173 +854,7 @@
         "charlotte-hornets",
         "miami-heat"
       ],
-      "trending_score": 0.2021
-    },
-    {
-      "id": "gn-2b08bfb5affd0f14",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:06:10Z",
-      "title": "'Worst in My Life' | Wemby Out After Spraining Ankle on Bad Fouls by KAT, Knicks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3MtaDUyOHYyeVdwWEhRd0kwbFJyOUcyZWR5NndHUmlreUpYUFNzYWs2emtqOUdEWEJFWVJaOEI2U1V3UHo3eDVPM1pZWENXVTgxeEx2Q2d2b3M4MFRhYjB3bnVSb2dwcjVJTVEtVW11Wm52ZE9ZVWZrY0lTTzVkMXU2T1Q3enpVMzNoNFVnUjdJbXV5T01RZy1DS1AtRXprQlkyaFp0REo4enVDdmc?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "'Worst in My Life' | Wemby Out After Spraining Ankle on Bad Fouls by KAT, Knicks Sports Illustrated",
-      "players": [
-        "karl-anthony-towns",
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.2014
-    },
-    {
-      "id": "bs-did%3Aplc%3Afdw3hkjrul22w75bdw5pcsn3%2Fapp.bsky.feed.post%2F3n5odohjlgs2v",
-      "source": "bluesky",
-      "published_at": "2026-12-27T19:17:35Z",
-      "title": "Spurs will face Hawks without Wemby after club downgraded him ftom doubtful to out.",
-      "url": "https://bsky.app/profile/tomorsborn.bsky.social/post/3n5odohjlgs2v",
-      "author": "Tom Orsborn",
-      "thumbnail": null,
-      "body_excerpt": "Spurs will face Hawks without Wemby after club downgraded him ftom doubtful to out.",
-      "players": [
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "atlanta-hawks",
-        "san-antonio-spurs"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidlg7iccs454n4bkidz2i7pvddgvohopvkl3ep5xyrpg4cmx45qta",
-      "enriched": true,
-      "trending_score": 0.2014
-    },
-    {
-      "id": "gn-a21d1eb832b31c26",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:06:00Z",
-      "title": "Heat Coach Spoelstra Demands Physicality After Two Blowout Losses",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTc4WjljM1Byb0tHY0sxUDZYaVBZUzVsc2FCUVJCZXV4MGlCSVNyMWNPVGg4SnV2SnEyakZrdkVNNFNVMkdMZVlmbHhCNXVKbWZEd3NINUZYYlpjcHpPbGJjbHJkcnBrd1EwMkJUNVpSei1wNGpwelZocjFVNk1qU0FDSHcxcF9vb0V2QTBiVGYzX09yQWMxTw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Heat Coach Spoelstra Demands Physicality After Two Blowout Losses Yahoo Sports",
-      "players": [],
-      "teams": [
-        "miami-heat"
-      ],
-      "trending_score": 0.2012
-    },
-    {
-      "id": "gn-3682e9c6e46991a3",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:04:46Z",
-      "title": "New Orleans Pelicans Benched Yves Missi Against Brooklyn Nets, Start DeAndre Jordan",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzRsNXBfX3IzdkYzaEJIWll3b1FlZzEtckI5amVrN3dta0dsMHRPazFlNl9qenFuODM4LVdxWGZHeXg3UkdrQy0xaWlnQ3llMHNYdHpvRTZlVENPXzM0Tm5ERnA1Ujg2VHFvV096dHo2ODAzRG9WeldrcnlxOEV4djU1S2dFSEJuY3FOQUk1U0tUdw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "New Orleans Pelicans Benched Yves Missi Against Brooklyn Nets, Start DeAndre Jordan Yahoo Sports",
-      "players": [
-        "deandre-jordan",
-        "yves-missi"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.1992
-    },
-    {
-      "id": "gn-4b9dcf4c59c09d52",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:04:10Z",
-      "title": "Onyeka Okongwu Explains His Apology to Kingston Flemings",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVdNb3VWZ1p1TFVsSzV6TUtxRVRTVTFUalZQMkcwVlJ1S0ZEcUd5czFfMjFPeHdvV19pYXIxRVcwdGoyT1RiaENxRFdnWEdkLXVlaXRwOXdnS01QZkNpZmpyQ0lUWW1nSlBmTS1wclZzMGNCN2FzMGFya3Vfdmk1RE0wLXQ0WWQzSm9FbTluNGZSdjhSZFMxNQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Onyeka Okongwu Explains His Apology to Kingston Flemings Yahoo Sports",
-      "players": [
-        "kingston-flemings",
-        "onyeka-okongwu"
-      ],
-      "teams": [],
-      "trending_score": 0.1982
-    },
-    {
-      "id": "ss-basketballintelligence-basketball-intelligence-for-122726",
-      "source": "substack",
-      "published_at": "2026-12-27T18:40:54Z",
-      "title": "Basketball Intelligence For 12/27/26",
-      "url": "https://www.basketballintelligence.net/p/basketball-intelligence-for-122726",
-      "author": "Basketball Intelligence",
-      "thumbnail": null,
-      "body_excerpt": "LEAGUEWIDE Rating 2026 offseason moves 10 weeks into the season Above The Rim Christmas Games Scouting Notes: Spurs-Knicks, Celtics-Heat Sam Vecenie, Game Theory NBA Power Rankings Khobi Price, NY Post TEAM-SPECIFIC BKN: Nets Would Benefit More From Applying New Murphy’s Law…",
-      "players": [],
-      "teams": [],
-      "trending_score": 0.1967
-    },
-    {
-      "id": "gn-e257ba9524f9edb3",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:01:28Z",
-      "title": "3 Grizzlies Takeaways From 122-100 Win vs. Clippers",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEdFVUhqLVBCM0RwS3dUaW5QNnpETlB5LTFGOFBkYmVWa3VJdlhiQ0h3c3FIemJnUEdsZ0k4aTd3dVNsazUyZ3NhNUI0dmtjNE1NSXJCV0t3RE5KcVNuVWwzTkRaYVlINkplb1d4QWJWeDdnajZ6Y3dUaUg0NmR0THBVc1pFek55aWc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "3 Grizzlies Takeaways From 122-100 Win vs. Clippers Yahoo Sports",
-      "players": [],
-      "teams": [
-        "los-angeles-clippers",
-        "memphis-grizzlies"
-      ],
-      "trending_score": 0.194
-    },
-    {
-      "id": "gn-1dd24f1369b5c25b",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:00:49Z",
-      "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGEyekQ1SHljdmtJZTlGNUFvOW50ZEIya0dOMXFvSWlQV1ZUOEQ0Tnlzd0dSNXRwaTdXZkpyUGFfckFSZVByaExpM0JfUnc0c3h6aF9FX3dJZHBtZU9kVGhwUV9mSGNjZFdBRk0xN2QzTktkb0Qyclc5cmduYlVMUXd1NDludWdxejlJejRSR2NBZXc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks Yahoo Sports",
-      "players": [
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "atlanta-hawks",
-        "new-york-knicks",
-        "san-antonio-spurs"
-      ],
-      "trending_score": 0.1931
-    },
-    {
-      "id": "gn-eef771c6cbf5141a",
-      "source": "google-news",
-      "published_at": "2026-12-27T19:00:00Z",
-      "title": "Knicks' Shooting Concerns Should Lead Them to a Specific Type of Trade Target",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3FFMzVkeTAzNVNSUFNzTV9vLUZ6TVJwVnl0ZlRGT21tMktjcm5zck45QXhqZWxIdjFjMFZvNmFVaTBKUnRSUWNrTmE3cE54MzRwUFFhbnc1QWE3dGVURXpLajU5cC1wQmJxWEV2ZjlEVXRjZ01yLTFMQjBnaDY2X1NtT3p3eXZ0eGhlTVJyblZ3X3ZKZFBrbmVyNWJScTFoeXBxdEkwamEzclU5RkVYZw?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Knicks' Shooting Concerns Should Lead Them to a Specific Type of Trade Target Sports Illustrated",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ],
-      "trending_score": 0.1918
-    },
-    {
-      "id": "gn-3000e97205b3ca5d",
-      "source": "google-news",
-      "published_at": "2026-12-27T18:58:27Z",
-      "title": "Coach Woodson - 12/23/26 vs Mavericks",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGFDb1ZCLTM3TFJLbFJGWmlGTFZSZjNOMXk5LUtnOTcybTBUVUowdVJSSUJpZDktRWVoMWJLVnBjTTZpdkh6cjY1WWhrLWt3Rm9DS2phU1Zwc09wb3Q5WS1JTjZ1b2VZRTFSTl82Q0lybEI0cUo2bmlzdVBROENiMjMyZ0NveDNOT2RvNmNBalF2eFV5cFBSYnVaODZDMmtIdnZyOHpycjFpMkpxdnpsTXNFTQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Coach Woodson - 12/23/26 vs Mavericks NBA.com",
-      "players": [],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "trending_score": 0.1895
+      "trending_score": 0.1858
     }
   ]
 }
