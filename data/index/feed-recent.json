@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-27T11:22:59Z",
+  "generated_at": "2026-12-27T11:38:15Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n5nj3ve6622j",
+      "source": "bluesky",
+      "published_at": "2026-12-27T11:21:54Z",
+      "title": "Some early Sunday reading.",
+      "url": "https://bsky.app/profile/iztokfranko.bsky.social/post/3n5nj3ve6622j",
+      "author": "Iztok Franko",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni",
+      "body_excerpt": "Some early Sunday reading.\n\nTwo blowout losses. Luka doubtful. Two of the NBA’s most physical teams up next.\n\nThe Lakers are facing their first real adversity.\n\nHow will JJ Redick and his group respond?👇\ndigginbasketball.substack.com/p/2026-2027-...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies",
+        "title": "Lakers Game Preview: Game 32 vs Grizzlies",
+        "description": "Rage Against the Machine, Part II",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreidq4pmvbp3kavx67wfm2mz6wwwpmcseelrjiyubujdwqjqbo4uzpm",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies"
+            }
+          ],
+          "index": {
+            "byteEnd": 254,
+            "byteStart": 209
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "ss-digginbasketball-2026-2027-preview-g32-grizzlies",
       "source": "substack",
@@ -16,6 +51,23 @@
       "teams": [
         "los-angeles-lakers",
         "memphis-grizzlies"
+      ]
+    },
+    {
+      "id": "gn-857bae8b587c4a4e",
+      "source": "google-news",
+      "published_at": "2026-12-27T11:04:52Z",
+      "title": "2 Eye-Catching Numbers From Raptors Loss to Desmond Bane, Magic",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUktBWTZXQ2txNHMzVlZ4b0lMQnpGVkREcXFRMlN1MUxzUTB6YzZGc0IxVEdta09qUmkzRlhiWUVZR3ctTEh5YkhJVjhRUVIybnB3RVdFRE02dDBuSmZERDNkaHp1TnlsdXc5MDJGdjRJekFRdkNsLWMzdF9YbTdnZFFIZXA1LUJDZ2xHWF9XV1lESUpYTnFmdWRuNDBGOG8?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "2 Eye-Catching Numbers From Raptors Loss to Desmond Bane, Magic Sports Illustrated",
+      "players": [
+        "desmond-bane"
+      ],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
       ]
     },
     {
@@ -62,6 +114,20 @@
       "media": {
         "type": "video"
       }
+    },
+    {
+      "id": "gn-7b07502893cbaa5f",
+      "source": "google-news",
+      "published_at": "2026-12-27T11:00:05Z",
+      "title": "Takeaways: Washington Wizards youth movement Leads win vs Portland",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVoyMUctNFFKYWxKUkRrbzltYnk0ZkhlLVBFUDUwVGIzWXJTNUV2dHhhS0pIRmtGeDVQdHlzQlFJVHNveE1hcnBMQkkxZ0xielg4UmE3UWR5Q0Y2Q3lHTDE2a1V2UVpaY2xJNjlHOVVFWFJkRXMtRWdOMnZYaUFfRnFPZW5nREVoRXd6RnI3NDB3RXhGM1c0eGhjdVU?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Takeaways: Washington Wizards youth movement Leads win vs Portland Yahoo Sports",
+      "players": [],
+      "teams": [
+        "washington-wizards"
+      ]
     },
     {
       "id": "gn-819e28d55c6bcb00",
@@ -331,6 +397,22 @@
       ]
     },
     {
+      "id": "gn-6af4da69e31e1c33",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:30:14Z",
+      "title": "Hawks' Luguentz Dort: Drains four treys in Saturday's loss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3BUelgxQVpua2Z0ZG4zMWtfek5WeGpreS1vNzdORkdmYXZHVUpKb3hvTmE0Mi1oX1JhaTAza0s3T0dtQVRJUVVUTEZBV19vRk1KUDA1d0FwZ1NEZGlXVHNsalgwWHRKN0JDUkIzQV9YQUs5NHBmc0haOVBHbENobk1tQnpFSHlrU0ZSOTI2WGJhT2lfTVJUU2l2TkdaU3lqUFUwaG9qdlZwZw?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hawks' Luguentz Dort: Drains four treys in Saturday's loss CBS Sports",
+      "players": [
+        "luguentz-dort"
+      ],
+      "teams": [
+        "atlanta-hawks"
+      ]
+    },
+    {
       "id": "gn-3e1a857550d99da4",
       "source": "google-news",
       "published_at": "2026-12-27T08:16:28Z",
@@ -491,6 +573,20 @@
         "denver-nuggets",
         "golden-state-warriors"
       ]
+    },
+    {
+      "id": "gn-90112305661e43ce",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:15:17Z",
+      "title": "Zach Edey with the slam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvTm0wN0FOOXBkblktaEhYeWpGZHdkdGM0dlVHYnhjazFvT3JaRURCQi0tY1F1OUxFMmFRQmRoazlnWkhid0dtTnBMa29NUjc4ajl3Z3FleUxkVWlLSWc0Z2ZIRnQzOEhpWWc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Zach Edey with the slam NBA.com",
+      "players": [
+        "zach-edey"
+      ],
+      "teams": []
     },
     {
       "id": "gn-6ffbf8ff959076c2",
@@ -1067,6 +1163,22 @@
       "teams": []
     },
     {
+      "id": "gn-9a80b9f0e7872e6f",
+      "source": "google-news",
+      "published_at": "2026-12-27T06:47:00Z",
+      "title": "Why Mavericks star Cooper Flagg’s 41-15 double-double is ‘very scary’ for rest of the NBA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEpXTXRjamhBdFRDNXFUWm55emdGN2psWEhCZmZhNzV2UFl1NzFFVW9MVU9DWXJ4eFlENWxETTBvTTVZY2VnTHI1VDEwdktueGRsa2hJWUluNlVzbHctTHdEMTBfcHF1cVJWc0I0NWo1QXpTZVZwb0g5M3pyc3FLTXUzVmtHS3BSOVJFcg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Why Mavericks star Cooper Flagg’s 41-15 double-double is ‘very scary’ for rest of the NBA Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks"
+      ]
+    },
+    {
       "id": "gn-78442e545bf687e4",
       "source": "google-news",
       "published_at": "2026-12-27T06:45:35Z",
@@ -1519,128 +1631,6 @@
       ],
       "teams": [
         "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5mxjsmxw22y",
-      "source": "bluesky",
-      "published_at": "2026-12-27T06:07:34Z",
-      "title": "Considering I just wrote something similar after the Bucks crippled themselves just a week ago…not a great holiday season for Wisconsin winter sports fans…",
-      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5mxjsmxw22y",
-      "author": "Jim Owczarski",
-      "thumbnail": null,
-      "body_excerpt": "Considering I just wrote something similar after the Bucks crippled themselves just a week ago…not a great holiday season for Wisconsin winter sports fans…",
-      "players": [],
-      "teams": [
-        "milwaukee-bucks"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
-      "quote": {
-        "author": "Tom Silverstein, Milwaukee Journal Sentinel",
-        "handle": "tspoon62.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ggdq45znwj4qpjy2sawgjzgf/bafkreigtrfao3bdethy3dc7i3b7lfczy5t3ryzfkdhwctbllvyx47xanda",
-        "text": "Check out this article from Milwaukee Journal Sentinel:\n\nIf this loss doesn’t spur changes in Packers organization, nothing will | Analysis\n\nwww.jsonline.com/story/sports...",
-        "url": "https://bsky.app/profile/tspoon62.bsky.social/post/3n5lchviebc2t",
-        "facets": [
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://www.jsonline.com/story/sports/nfl/packers/silverstein/2026/12/25/hard-truths-await-green-bay-packers-after-another-chicago-bears-loss/93371705007/"
-              }
-            ],
-            "index": {
-              "byteEnd": 175,
-              "byteStart": 143
-            }
-          }
-        ],
-        "media": {
-          "type": "link",
-          "uri": "https://www.jsonline.com/story/sports/nfl/packers/silverstein/2026/12/25/hard-truths-await-green-bay-packers-after-another-chicago-bears-loss/93371705007/",
-          "title": "",
-          "description": "",
-          "thumb": null
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-c37964d4c714603b",
-      "source": "google-news",
-      "published_at": "2026-12-27T06:07:07Z",
-      "title": "Grizzlies' Cam Spencer: Posts second straight double-double",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHp4R3pkbjFnRG9oRktTZ0I4WWdPdENDS0NJR3VjQkR4aFBieklTU1VVZ0xjRHdIZEtSSUpKaklEOWlQWGl4aG91M2ItT3MxajNoc080ak40cGM3T0ljdGpYRkdYb05QS0Qxb3YyZWl3cVM4UlBEa2lqTjVoS0FjN0Z0UXJxUlRTdnFfT29Od0pxMlV3bUVlOTEwMjBsTzF6eDNYaHBvQURtNVNy?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Grizzlies' Cam Spencer: Posts second straight double-double CBS Sports",
-      "players": [
-        "cam-spencer"
-      ],
-      "teams": [
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "gn-37869f17be50190f",
-      "source": "google-news",
-      "published_at": "2026-12-27T06:06:59Z",
-      "title": "Jalen Pickett knocks it down from deep",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWE9FSXZ4ejYxbFdQQWNqVWFnV2dnekxvMGJMYkhBSG5yYzNJbXpOaVotaUNlSTg0ZHFKejhaa3BFcFJob1dlYnBLMHJYU05jOURmY0RuOWFtdVRvb0NvWVB6dnk1YXlIN2hEc0o5QlVFa3Q2bVAyQ2FIa2U1OHQtT29JazY1MWlpUDV0eXBMbHBKZTJORng2RDRXNjIyZmIwY1pVekRZWGlZOTA?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Jalen Pickett knocks it down from deep NBA.com",
-      "players": [
-        "jalen-pickett"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-2264ae82a43c0804",
-      "source": "google-news",
-      "published_at": "2026-12-27T06:04:33Z",
-      "title": "LA Clippers vs. Memphis Grizzlies - Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDRqZE9aQllETjVnRGVrTHJWM3FuWDlXUW11QUppWXRkQVNLc2ZPNVFlY3NiRXRnNnRFTnVZa0xmOXh5THIwNzZwXzFwdGVIdkpGSXI2SVY1bzVhZ0JGbnBVcmxiUVFVYmE4ZWt0MXJvSDRQUk11SURwN1AzYV9Rd1U1R3ZzMzdNMnhWY3VDZWE?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "LA Clippers vs. Memphis Grizzlies - Game Highlights Yahoo Sports",
-      "players": [],
-      "teams": [
-        "los-angeles-clippers",
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "gn-6d0ba172021c31f3",
-      "source": "google-news",
-      "published_at": "2026-12-27T06:04:30Z",
-      "title": "New York Knicks Change Landry Shamet’s Injury Status vs Nets",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMnpwckpJV3hnQUg4cllnVHdoQTRBN1lraWRNUVNzOThKM2RQNjY4Zkg0NGFXZEJEUUZWeGdac3lidjFKdHhKb2FYMVktaTNpZW9IeC1XekJKS29qVllrUktKS2NEVnpwaFdKRFFOS1FxVlUzREptVm1DYlNzMGMydU9NelRYU0tKdDUyQ0FB?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "New York Knicks Change Landry Shamet’s Injury Status vs Nets Yahoo Sports",
-      "players": [
-        "landry-shamet"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "gn-af45a22e84439be0",
-      "source": "google-news",
-      "published_at": "2026-12-27T06:04:05Z",
-      "title": "Kelly Oubre Jr. had eight rebounds in win over UTA",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQUEyU1M4SzQwZDJFaWMwekpYM0VpajY3ZWhwNWg3d2xOeFdDRmFmRFVHSTc2U3FRencyZXRQUW1Ba3N1azBRTWhydWZHOEVwZ3RfZ1ljNUdRMTV0STNCcUtYT29GSUFsbDlQQnRLVHlxUlhOWTVLV1FOOHJZRzJsQi1sYU1FSC01emtLcGhtUFBYOU1YbUNUZExIQ1RHRnVpWnk0NXUxNzlXaXJMemZPVDBLYTVJYzhK?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Kelly Oubre Jr. had eight rebounds in win over UTA NBC Sports",
-      "players": [
-        "kelly-oubre-jr"
-      ],
-      "teams": [
-        "utah-jazz"
       ]
     }
   ],

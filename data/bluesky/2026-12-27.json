@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T11:21:22Z",
+  "generated_at": "2026-12-27T11:36:33Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -20206,6 +20206,52 @@
       "teams": [],
       "enriched": true,
       "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreia2r6oqjudvav22mnarujc6yqkvg2mf2toivoft3ws7vrmi42yi74/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n5nj3ve6622j",
+      "source": "bluesky",
+      "published_at": "2026-12-27T11:21:54Z",
+      "ingested_at": "2026-12-27T11:35:28Z",
+      "url": "https://bsky.app/profile/iztokfranko.bsky.social/post/3n5nj3ve6622j",
+      "title": "Some early Sunday reading.",
+      "author": {
+        "handle": "iztokfranko.bsky.social",
+        "display_name": "Iztok Franko",
+        "url": "https://bsky.app/profile/iztokfranko.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreidq4pmvbp3kavx67wfm2mz6wwwpmcseelrjiyubujdwqjqbo4uzpm"
+      },
+      "body_excerpt": "Some early Sunday reading.\n\nTwo blowout losses. Luka doubtful. Two of the NBA’s most physical teams up next.\n\nThe Lakers are facing their first real adversity.\n\nHow will JJ Redick and his group respond?👇\ndigginbasketball.substack.com/p/2026-2027-...",
+      "media": {
+        "type": "link",
+        "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies",
+        "title": "Lakers Game Preview: Game 32 vs Grizzlies",
+        "description": "Rage Against the Machine, Part II",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies"
+            }
+          ],
+          "index": {
+            "byteEnd": 254,
+            "byteStart": 209
+          }
+        }
+      ]
     }
   ]
 }

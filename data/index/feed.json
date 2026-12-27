@@ -1,8 +1,43 @@
 {
-  "generated_at": "2026-12-27T11:22:59Z",
+  "generated_at": "2026-12-27T11:38:15Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n5nj3ve6622j",
+      "source": "bluesky",
+      "published_at": "2026-12-27T11:21:54Z",
+      "title": "Some early Sunday reading.",
+      "url": "https://bsky.app/profile/iztokfranko.bsky.social/post/3n5nj3ve6622j",
+      "author": "Iztok Franko",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni",
+      "body_excerpt": "Some early Sunday reading.\n\nTwo blowout losses. Luka doubtful. Two of the NBA’s most physical teams up next.\n\nThe Lakers are facing their first real adversity.\n\nHow will JJ Redick and his group respond?👇\ndigginbasketball.substack.com/p/2026-2027-...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies",
+        "title": "Lakers Game Preview: Game 32 vs Grizzlies",
+        "description": "Rage Against the Machine, Part II",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreie3ywitewe22bzem5mdwy75lt25ixobe5bx6wvkwlmo3ec6sx5lni"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreidq4pmvbp3kavx67wfm2mz6wwwpmcseelrjiyubujdwqjqbo4uzpm",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://digginbasketball.substack.com/p/2026-2027-preview-g32-grizzlies"
+            }
+          ],
+          "index": {
+            "byteEnd": 254,
+            "byteStart": 209
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "ss-digginbasketball-2026-2027-preview-g32-grizzlies",
       "source": "substack",
@@ -16,6 +51,23 @@
       "teams": [
         "los-angeles-lakers",
         "memphis-grizzlies"
+      ]
+    },
+    {
+      "id": "gn-857bae8b587c4a4e",
+      "source": "google-news",
+      "published_at": "2026-12-27T11:04:52Z",
+      "title": "2 Eye-Catching Numbers From Raptors Loss to Desmond Bane, Magic",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUktBWTZXQ2txNHMzVlZ4b0lMQnpGVkREcXFRMlN1MUxzUTB6YzZGc0IxVEdta09qUmkzRlhiWUVZR3ctTEh5YkhJVjhRUVIybnB3RVdFRE02dDBuSmZERDNkaHp1TnlsdXc5MDJGdjRJekFRdkNsLWMzdF9YbTdnZFFIZXA1LUJDZ2xHWF9XV1lESUpYTnFmdWRuNDBGOG8?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "2 Eye-Catching Numbers From Raptors Loss to Desmond Bane, Magic Sports Illustrated",
+      "players": [
+        "desmond-bane"
+      ],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
       ]
     },
     {
@@ -62,6 +114,20 @@
       "media": {
         "type": "video"
       }
+    },
+    {
+      "id": "gn-7b07502893cbaa5f",
+      "source": "google-news",
+      "published_at": "2026-12-27T11:00:05Z",
+      "title": "Takeaways: Washington Wizards youth movement Leads win vs Portland",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVoyMUctNFFKYWxKUkRrbzltYnk0ZkhlLVBFUDUwVGIzWXJTNUV2dHhhS0pIRmtGeDVQdHlzQlFJVHNveE1hcnBMQkkxZ0xielg4UmE3UWR5Q0Y2Q3lHTDE2a1V2UVpaY2xJNjlHOVVFWFJkRXMtRWdOMnZYaUFfRnFPZW5nREVoRXd6RnI3NDB3RXhGM1c0eGhjdVU?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Takeaways: Washington Wizards youth movement Leads win vs Portland Yahoo Sports",
+      "players": [],
+      "teams": [
+        "washington-wizards"
+      ]
     },
     {
       "id": "gn-819e28d55c6bcb00",
@@ -331,6 +397,22 @@
       ]
     },
     {
+      "id": "gn-6af4da69e31e1c33",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:30:14Z",
+      "title": "Hawks' Luguentz Dort: Drains four treys in Saturday's loss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3BUelgxQVpua2Z0ZG4zMWtfek5WeGpreS1vNzdORkdmYXZHVUpKb3hvTmE0Mi1oX1JhaTAza0s3T0dtQVRJUVVUTEZBV19vRk1KUDA1d0FwZ1NEZGlXVHNsalgwWHRKN0JDUkIzQV9YQUs5NHBmc0haOVBHbENobk1tQnpFSHlrU0ZSOTI2WGJhT2lfTVJUU2l2TkdaU3lqUFUwaG9qdlZwZw?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hawks' Luguentz Dort: Drains four treys in Saturday's loss CBS Sports",
+      "players": [
+        "luguentz-dort"
+      ],
+      "teams": [
+        "atlanta-hawks"
+      ]
+    },
+    {
       "id": "gn-3e1a857550d99da4",
       "source": "google-news",
       "published_at": "2026-12-27T08:16:28Z",
@@ -491,6 +573,20 @@
         "denver-nuggets",
         "golden-state-warriors"
       ]
+    },
+    {
+      "id": "gn-90112305661e43ce",
+      "source": "google-news",
+      "published_at": "2026-12-27T08:15:17Z",
+      "title": "Zach Edey with the slam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvTm0wN0FOOXBkblktaEhYeWpGZHdkdGM0dlVHYnhjazFvT3JaRURCQi0tY1F1OUxFMmFRQmRoazlnWkhid0dtTnBMa29NUjc4ajl3Z3FleUxkVWlLSWc0Z2ZIRnQzOEhpWWc?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Zach Edey with the slam NBA.com",
+      "players": [
+        "zach-edey"
+      ],
+      "teams": []
     },
     {
       "id": "gn-6ffbf8ff959076c2",
@@ -1065,6 +1161,22 @@
         "isaiah-stewart"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-9a80b9f0e7872e6f",
+      "source": "google-news",
+      "published_at": "2026-12-27T06:47:00Z",
+      "title": "Why Mavericks star Cooper Flagg’s 41-15 double-double is ‘very scary’ for rest of the NBA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEpXTXRjamhBdFRDNXFUWm55emdGN2psWEhCZmZhNzV2UFl1NzFFVW9MVU9DWXJ4eFlENWxETTBvTTVZY2VnTHI1VDEwdktueGRsa2hJWUluNlVzbHctTHdEMTBfcHF1cVJWc0I0NWo1QXpTZVZwb0g5M3pyc3FLTXUzVmtHS3BSOVJFcg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Why Mavericks star Cooper Flagg’s 41-15 double-double is ‘very scary’ for rest of the NBA Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks"
+      ]
     },
     {
       "id": "gn-78442e545bf687e4",
@@ -2503,6 +2615,22 @@
       "teams": []
     },
     {
+      "id": "gn-f833b3ab980eb830",
+      "source": "google-news",
+      "published_at": "2026-12-27T05:16:00Z",
+      "title": "Pelicans' Jeremiah Fears: Solid offensive showing in loss",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFY3TDJUZVl3a2RPWEY5VEtwcVdSd1p1SXpybEU4eHJjMTJhXzVlcW96V055eVRIbDRnZkxObG5KYW1nUjdsaG5rY2RYa0tKRVZGZDNWTjRRVno3bmhNQm1aMEVGdEZ4aHNuZmNKa2I1TzliME9ibm5lQTJZb2JDLWQ3MGFTNkNkNUFWZUE4UUJzZmNLanZOMUNqREYyLThkMlIyTVUtUGpMdw?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pelicans' Jeremiah Fears: Solid offensive showing in loss CBS Sports",
+      "players": [
+        "jeremiah-fears"
+      ],
+      "teams": [
+        "new-orleans-pelicans"
+      ]
+    },
+    {
       "id": "gn-3a9a8f2d0c50967b",
       "source": "google-news",
       "published_at": "2026-12-27T05:15:38Z",
@@ -3779,6 +3907,20 @@
       ]
     },
     {
+      "id": "gn-4fa161e56ae1dc37",
+      "source": "google-news",
+      "published_at": "2026-12-27T04:16:07Z",
+      "title": "Zach Edey connects on alley-oop dunk",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0JPLTg2T1BlREd2OS1TWHNQWUg3SG00Z3hnM2VTVGlhN3NqTC05a2Q2YVB3R091eGxXMXJLU3c4aTI0UVZYNlZmQkZmWnJUNW5oR2RsNEVqX2pReVdmMkpYNERVRUwyeTN0UnZWbGdycHd5aGVQd1ZYTDJocDgyWEhSZ1dCUQ?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Zach Edey connects on alley-oop dunk ESPN",
+      "players": [
+        "zach-edey"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-efae7230361d27af",
       "source": "google-news",
       "published_at": "2026-12-27T04:16:00Z",
@@ -4715,6 +4857,21 @@
       ]
     },
     {
+      "id": "gn-1ff7dcb70469a81f",
+      "source": "google-news",
+      "published_at": "2026-12-27T03:48:39Z",
+      "title": "Game Recap: Magic 94, Raptors 84 (Dec. 26)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02YnRuUEhXeDNZb1JtSjl5bldMc3ZBUkpNdmhUbGd3VW5IVTAwR1BDRHdNVDRhNldCams0enBTUVVUM1dWa195cS1iSzN6d1h3UldibWEyZjRTbm1WTjZNN1Uxci1hdTd3bXByeGIxU3QzaXlSb0JXUw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Game Recap: Magic 94, Raptors 84 (Dec. 26) NBA.com",
+      "players": [],
+      "teams": [
+        "orlando-magic",
+        "toronto-raptors"
+      ]
+    },
+    {
       "id": "gn-6c4edb563c759266",
       "source": "google-news",
       "published_at": "2026-12-27T03:48:21Z",
@@ -5194,6 +5351,22 @@
         "naji-marshall"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-8055cb54087dba61",
+      "source": "google-news",
+      "published_at": "2026-12-27T03:44:00Z",
+      "title": "Cooper Flagg with 41 points vs. Phoenix Suns",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYVlEcnpwWktwOWtsM3BQckI3NzRrLTBrb2xhTlVFQkFlMnpmcFk4b0lUM3EwSTJFRXVic1BOeFJfR1A2T0d0dGk3ZUwtX2dVaUkzMHpMTnBoRURLQTNfVzJXV3dpdE9ZQ2EwS3c5SUdxVjZxV0FxY2JFRnFWQnpoSE1adUJKVTQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg with 41 points vs. Phoenix Suns Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "phoenix-suns"
+      ]
     },
     {
       "id": "gn-f3cafdf1c7c35332",
@@ -6783,6 +6956,20 @@
         "orlando-magic",
         "toronto-raptors"
       ]
+    },
+    {
+      "id": "gn-370b50dc80d821a0",
+      "source": "google-news",
+      "published_at": "2026-12-27T02:48:00Z",
+      "title": "Kevin Durant 'Shocked and Saddended' By Nike Ending Their Partnership",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeGRFaGRqRnlwdC1DbmRZSHV3OTEwbXRubDhFU1kwSU02T3lxcktyN0VmQm1PR0tmZ004YUFuSnJoWVE2SXg4N0kzenBpa0NKNFd2RUJKQlNVNFhtYTRPem9XWHJJQkcwUDRLR3otTlJZUXdTR284Z3U2RWtkR3ZPcXVkcXJFSU1yX2piTlJYNG5XWGpvRnV2b25oeXRDY3FJNkE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kevin Durant 'Shocked and Saddended' By Nike Ending Their Partnership Yahoo Sports",
+      "players": [
+        "kevin-durant"
+      ],
+      "teams": []
     },
     {
       "id": "gn-12b348ab8fc5e5d4",
@@ -16522,184 +16709,6 @@
       "teams": [
         "milwaukee-bucks"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5m5tyfzvc2c",
-      "source": "bluesky",
-      "published_at": "2026-12-26T22:27:58Z",
-      "title": "This isn't the WHOLE story for the bench, but it will be tough for units to be effective when Kispert and Dennis combine to shoot 1-12 from the floor.",
-      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5m5tyfzvc2c",
-      "author": "Brad Rowland",
-      "thumbnail": null,
-      "body_excerpt": "This isn't the WHOLE story for the bench, but it will be tough for units to be effective when Kispert and Dennis combine to shoot 1-12 from the floor.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
-      "quote": {
-        "author": "Brad Rowland",
-        "handle": "btrowland.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
-        "text": "It has not been a banner game for the Hawks bench on the whole.",
-        "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5m56hq2322c"
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-979ce014b0770e6a",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:27:53Z",
-      "title": "Draymond Green Hints At Retirement As Warriors Face Crucial Trade Crossroads",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3RUOVFPOVZWdC1lN3JMaEJTOXlmaDJVc0VVZXhfUXBuR0VfT1l4YmtxazZDM05Ub1lRcWFFbllyWXhvcVZ0X3ZzRzJRUFdQS1ZUd1FXdnVHVEZvRi1PcDBsV1RTZzA3N2RoU0w3LThTM09lU1I2cDNQNHllVGtuNktfX05GTklST09paGpDWl9MUWstWjExRA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Draymond Green Hints At Retirement As Warriors Face Crucial Trade Crossroads Yahoo Sports",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5m5szkuzk2n",
-      "source": "bluesky",
-      "published_at": "2026-12-26T22:27:26Z",
-      "title": "Johnny Furphy everyone on defense. Now, finishing a lob from T.J. Mcconnell in transtion. He's been fearless.",
-      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5m5szkuzk2n",
-      "author": "Tony East",
-      "thumbnail": null,
-      "body_excerpt": "Johnny Furphy everyone on defense. Now, finishing a lob from T.J. Mcconnell in transtion. He's been fearless.",
-      "players": [
-        "johnny-furphy",
-        "tj-mcconnell"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
-      "enriched": true
-    },
-    {
-      "id": "gn-481cfbf327f4223f",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:27:11Z",
-      "title": "Bucks' Nate Ament: Absent from injury report",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkNRX0NuZC1EWmZhMUJJMlpTUnZfTGdzTG9SaGllanMxOXlBNkRWbnQxNlJ1TFMxLTd2QUhZYVp3Wm9NLUZzaVRYbEY1T1hxekluYk9zdW51aHAzMi01eXktWjNoazZsRV9zV2pJVWRzbmF5VXV4T2lqR0VFcUlfdFNSQ1dQWjRBVW5zR2hPV3VYRGxIdnVYdw?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bucks' Nate Ament: Absent from injury report CBS Sports",
-      "players": [
-        "nate-ament"
-      ],
-      "teams": [
-        "milwaukee-bucks"
-      ]
-    },
-    {
-      "id": "gn-0819fc599c106093",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:27:09Z",
-      "title": "Bucks' Caris LeVert: Trending toward playing",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHFSR3R6UE92SHdheUIxS21OeDl0T0g1M1pESEF2M0Y1RFNOb3FQaTVlZWM2T2xfWVJmb05VWUxLTmRJdHpXcmJpZDFtVFFxZ0VlX2Z5cTRPei1oUm5aRU1UMUtuU3ZiMGl0ajBKMVhzNUNtd0RNamZhRzdGUUo2ekVwNmQwWklzbDZIblhfUWNKZUtuelRCTA?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bucks' Caris LeVert: Trending toward playing CBS Sports",
-      "players": [
-        "caris-levert"
-      ],
-      "teams": [
-        "milwaukee-bucks"
-      ]
-    },
-    {
-      "id": "gn-6e9fb1353fcee434",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:26:34Z",
-      "title": "Celtics Land Notable Jayson Tatum News Amid 11-Game Win Streak",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzZoUWNEMFVaWjQxbV9UZWR6WnJuVzNWU2hhV1IzQ2lnZnZfaTlqWnZiUkNRZ3dyaUJzbU5NdkRvekptcnNyMEk1T0FWZS1jZmZ3cjNHb2RtYkZ5dWYtVzVIa0VxQ2ZTRGFnZTJnOXk0UG9fblYxV3AtdERnaVdXTHRkQVFyUTlJRnN5VEd2VQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Celtics Land Notable Jayson Tatum News Amid 11-Game Win Streak Yahoo Sports",
-      "players": [
-        "jayson-tatum"
-      ],
-      "teams": [
-        "boston-celtics"
-      ]
-    },
-    {
-      "id": "gn-1f7f4c28427324c4",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:26:00Z",
-      "title": "Bucks' Ousmane Dieng: Ruled out for Sunday",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVh5NFhOU3k0bHM3WUZHYjVWMnE0aUtFMDYtYW5OazlSSW92blh3Um4wVWlqUGNWZlEyN3J2VlBpZDJ3Q0E1MGFoYVE5NkpEbkVSRFd2Z1ptalJZaG00bm1NY05ROFZGWUZyVlprbFdES2pncE42VFdNOG8xY1lnOUZHeFNtMHZBTlpvUjNwT0E2S0dtb1BWa2wzNmlHSzA?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bucks' Ousmane Dieng: Ruled out for Sunday CBS Sports",
-      "players": [
-        "ousmane-dieng"
-      ],
-      "teams": [
-        "milwaukee-bucks"
-      ]
-    },
-    {
-      "id": "gn-2861f52cf6abce01",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:25:59Z",
-      "title": "Ivica Zubac connects on alley-oop slam",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWt4VmJOM0J2NDJrcVRLQmJNY0N3RDJPZElyWWdQUGQ2QnR4a0s0RmxUa1R0RW9iTWtpOW1NS2pxR2taelJZY2dKMkZNOXZTQVJlN2x0TmdQZ1ZqMVp3X3lBeENnZjhYR2trZF9SMlRXTmhXNW15cUNfemVnSjNkQjdEMUVpVkFf?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Ivica Zubac connects on alley-oop slam ESPN",
-      "players": [
-        "ivica-zubac"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-5c570073ab256741",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:25:46Z",
-      "title": "Bucks' Kel'el Ware: Questionable for Sunday",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0dhMXRFVW1Qa3JPUVdIQnNRY1g3djRYd1dzb3VkcHE2NWItZVk5WHN2R3VENjdDZzJHRE9Gd0RWUTRKMXh0QlljTEJ4V004Yi12My1aNjQydWNDaXRRejdFNW53dENRZUhxY2podW00b2M5VmdqSHNtNDlwOXNBUy1vYXdFU0Nma2tUWlJkRHJ1ZnNIUEE?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bucks' Kel'el Ware: Questionable for Sunday CBS Sports",
-      "players": [
-        "kelel-ware"
-      ],
-      "teams": [
-        "milwaukee-bucks"
-      ]
-    },
-    {
-      "id": "gn-49acb6571b0cbfa3",
-      "source": "google-news",
-      "published_at": "2026-12-26T22:25:33Z",
-      "title": "Dyson Daniels gets up for the beautiful flush",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeTBBbGdYa3dNWnNhdEl6U2VncTJmV2JWZGdKZUlvbnBTWFRWZmV5QnBwVU9NVW8wQmFyZWxMb1pDbnVDblpzaEtMZkFaUFR5ZXNPUW8zdVIwa0tYYlIweG5iLWo1MGx4SHdTUGc5Z05wQzVndjhnZEY2c1pyaTNqc2JXOXlDZ0k?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Dyson Daniels gets up for the beautiful flush ESPN",
-      "players": [
-        "dyson-daniels"
-      ],
-      "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5m5ovvtnc2c",
-      "source": "bluesky",
-      "published_at": "2026-12-26T22:25:08Z",
-      "title": "Dyson Daniels has a new season high with 22 points.",
-      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5m5ovvtnc2c",
-      "author": "Brad Rowland",
-      "thumbnail": null,
-      "body_excerpt": "Dyson Daniels has a new season high with 22 points.",
-      "players": [
-        "dyson-daniels"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
-      "enriched": true
     }
   ]
 }
