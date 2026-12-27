@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T15:36:25Z",
+  "generated_at": "2026-12-27T15:49:54Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -21237,6 +21237,115 @@
           "index": {
             "byteEnd": 236,
             "byteStart": 209
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afn2d4f2fdyghzild2opwssaa%2Fapp.bsky.feed.post%2F3n5nxdavgys26",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:36:34Z",
+      "ingested_at": "2026-12-27T15:49:22Z",
+      "url": "https://bsky.app/profile/drew-h-stevens.bsky.social/post/3n5nxdavgys26",
+      "title": "Peace be with you.",
+      "author": {
+        "handle": "drew-h-stevens.bsky.social",
+        "display_name": "Drew",
+        "url": "https://bsky.app/profile/drew-h-stevens.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fn2d4f2fdyghzild2opwssaa/bafkreidjkdq3z4xj2lbcijgpm5cipz2uezqzzi2iitbkgttur2ms5ap7qy"
+      },
+      "body_excerpt": "Peace be with you.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apgok625ocobq7t3decm3o5vu%2Fapp.bsky.feed.post%2F3n5nxkobuwsjb",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:40:43Z",
+      "ingested_at": "2026-12-27T15:49:22Z",
+      "url": "https://bsky.app/profile/jadubin5.bsky.social/post/3n5nxkobuwsjb",
+      "title": "We dropping like a $30M bag on Mensah?",
+      "author": {
+        "handle": "jadubin5.bsky.social",
+        "display_name": "Jared Dubin",
+        "url": "https://bsky.app/profile/jadubin5.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq"
+      },
+      "body_excerpt": "We dropping like a $30M bag on Mensah?",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreif5ioyy3kqgsuw6fgdjxxzt5ke4frllnlkky77b7srqvkx6o3ap64",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreif5ioyy3kqgsuw6fgdjxxzt5ke4frllnlkky77b7srqvkx6o3ap64"
+    },
+    {
+      "id": "bs-did%3Aplc%3Afor72tiy5r7qmr4yq44372dd%2Fapp.bsky.feed.post%2F3n5nxk3cet52q",
+      "source": "bluesky",
+      "published_at": "2026-12-27T15:50:00Z",
+      "ingested_at": "2026-12-27T15:49:22Z",
+      "url": "https://bsky.app/profile/basketball-reference.com/post/3n5nxk3cet52q",
+      "title": "2026-2027 NBA Eastern Conference Playoff Odds:",
+      "author": {
+        "handle": "basketball-reference.com",
+        "display_name": "Basketball Reference",
+        "url": "https://bsky.app/profile/basketball-reference.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:for72tiy5r7qmr4yq44372dd/bafkreid57cbqxvcloqhzzkusowhg3acbcwsxd6u2dn376r6wpi5lv4r3vi"
+      },
+      "body_excerpt": "2026-2027 NBA Eastern Conference Playoff Odds:\n\nBOS - 100%\nDET - 99%\nATL - 99%\nMIA - 94%\nPHI - 94%\nNYK - 78%\nORL - 73%\nIND - 69%\nCLE - 34%\nTOR - 27%\nCHI - 18%\nCHO - 4.8%\nBRK - 4.3%\nWAS - 2.2%\nMIL - 0.0%\n\nAll Playoff Odds: https://www.basketball-reference.com/friv/playoff_prob.html",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "boston-celtics",
+        "chicago-bulls",
+        "cleveland-cavaliers",
+        "detroit-pistons",
+        "indiana-pacers",
+        "miami-heat",
+        "milwaukee-bucks",
+        "new-york-knicks",
+        "orlando-magic",
+        "philadelphia-76ers",
+        "toronto-raptors"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.basketball-reference.com/friv/playoff_prob.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 281,
+            "byteStart": 222
           }
         }
       ]
