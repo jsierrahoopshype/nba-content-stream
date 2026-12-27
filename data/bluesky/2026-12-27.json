@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T11:36:33Z",
+  "generated_at": "2026-12-27T11:50:27Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -20249,6 +20249,60 @@
           "index": {
             "byteEnd": 254,
             "byteStart": 209
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5njxbdzp223",
+      "source": "bluesky",
+      "published_at": "2026-12-27T11:37:13Z",
+      "ingested_at": "2026-12-27T11:49:19Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5njxbdzp223",
+      "title": "The Pistons' Duncan Robinson reached 1,500 career 3-pointers.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "The Pistons' Duncan Robinson reached 1,500 career 3-pointers.\n\nHe is the 60th player ever to reach that milestone. Robinson has played 524 games, the fewest of anyone in the 1,500 club.\n\nNext in line:\nKhris Middleton (1,489)\nJamal Murray (1,483)\nJordan Clarkson (1,478)\nFred VanVleet (1,450)\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifjbxf6ap7ztibe7tbi3yzflmniixgjmrwuw45pnr7xnbu6unauia",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 0
+      },
+      "players": [
+        "duncan-robinson",
+        "fred-vanvleet",
+        "jamal-murray",
+        "jordan-clarkson",
+        "khris-middleton"
+      ],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifjbxf6ap7ztibe7tbi3yzflmniixgjmrwuw45pnr7xnbu6unauia",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 297,
+            "byteStart": 293
           }
         }
       ]

@@ -1,9 +1,50 @@
 {
   "slug": "detroit-pistons",
   "name": "Detroit Pistons",
-  "generated_at": "2026-12-27T11:38:15Z",
+  "generated_at": "2026-12-27T11:52:28Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5njxbdzp223",
+      "source": "bluesky",
+      "published_at": "2026-12-27T11:37:13Z",
+      "title": "The Pistons' Duncan Robinson reached 1,500 career 3-pointers.",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5njxbdzp223",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifjbxf6ap7ztibe7tbi3yzflmniixgjmrwuw45pnr7xnbu6unauia",
+      "body_excerpt": "The Pistons' Duncan Robinson reached 1,500 career 3-pointers.\n\nHe is the 60th player ever to reach that milestone. Robinson has played 524 games, the fewest of anyone in the 1,500 club.\n\nNext in line:\nKhris Middleton (1,489)\nJamal Murray (1,483)\nJordan Clarkson (1,478)\nFred VanVleet (1,450)\n\n#NBA",
+      "players": [
+        "duncan-robinson"
+      ],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifjbxf6ap7ztibe7tbi3yzflmniixgjmrwuw45pnr7xnbu6unauia",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 297,
+            "byteStart": 293
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-4a1335eccd0ee345",
       "source": "google-news",
@@ -35,14 +76,14 @@
       ]
     },
     {
-      "id": "gn-ba198f456a9ef007",
+      "id": "gn-7c17824a89455fbd",
       "source": "google-news",
-      "published_at": "2026-12-27T06:56:57Z",
+      "published_at": "2026-12-27T07:21:00Z",
       "title": "Pistons Power Through Another Injury In 115-106 Over Bulls",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGRTVnFSdVlxODdpY2hCbTZGVExYejdaeElITThYTDN6eDQyV3JRWTBuSGJxbDViOG5rczlObU1KM0JLTXRnWlVDNE0tLWExQ2E1emlOb2V3U0NyY28wZFBFYkpIVWhIZGpBbVQzdm5IaWgwTk11MU5qQnhkcE5lN3ZsalB1UHpKcG9PTUdjU2ItMmFRT3FjZjNEdHFXOWFUS3g1Y3NfQ21pUFk?oc=5",
-      "author": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObTlpQ3lmY29qTXlJUGRYaVlEVHVBVzU4NUE0a25DUURXcVA0djZoaV84QTJFbmtESWZlVnlsWnN4QVlXdjk4OFVUbXozU0VwQ1E1U0xEWkJRUUgwZ3Rfbzdad3c5LXlhVlJieks0ZDhhbjlGMi0zdEl2bWR4U3hockxPS01BT3gzTkdyeF9B?oc=5",
+      "author": "Yahoo Sports",
       "thumbnail": null,
-      "body_excerpt": "Pistons Power Through Another Injury In 115-106 Over Bulls Sports Illustrated",
+      "body_excerpt": "Pistons Power Through Another Injury In 115-106 Over Bulls Yahoo Sports",
       "players": [],
       "teams": [
         "chicago-bulls",
@@ -17787,21 +17828,6 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "gn-e4ce98e93dbeae7d",
-      "source": "google-news",
-      "published_at": "2026-11-28T03:16:08Z",
-      "title": "Milwaukee Bucks vs. Detroit Pistons: Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFbFJFSjUyVENhaUlSVEhDYV9yaTJTb3U1OWdyMDdIb2JYd2Q0U3E5V2F5Y1REU0hQMkxSVUkzSjlNUUw1X1piZHJDWUpWQTk0NWJqbS0xd1UzcENqN09Fdzg5YWlOaThpT08wRw?oc=5",
-      "author": "ESPN Philippines",
-      "thumbnail": null,
-      "body_excerpt": "Milwaukee Bucks vs. Detroit Pistons: Game Highlights ESPN Philippines",
-      "players": [],
-      "teams": [
-        "detroit-pistons",
-        "milwaukee-bucks"
-      ]
     }
   ]
 }
