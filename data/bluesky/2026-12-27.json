@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "source": "bluesky",
-  "generated_at": "2026-12-27T17:08:40Z",
+  "generated_at": "2026-12-27T17:20:53Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Alymzh2dxwzgjibwhgvwxhwla%2Fapp.bsky.feed.post%2F3n5jtzregk22u",
@@ -22055,6 +22055,66 @@
       ],
       "enriched": true,
       "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreiagszsyv2ga36d7ifb7xhfzopusgs7ienzcudoo4eeinzv4pnbjoi/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5o4izdhvr2e",
+      "source": "bluesky",
+      "published_at": "2026-12-27T17:09:15Z",
+      "ingested_at": "2026-12-27T17:19:36Z",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5o4izdhvr2e",
+      "title": "JJ Redick credited LeBron James for bringing relevancy back to the #Lakers.",
+      "author": {
+        "handle": "lakersnation.bsky.social",
+        "display_name": "LakersNation.com",
+        "url": "https://bsky.app/profile/lakersnation.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e"
+      },
+      "body_excerpt": "JJ Redick credited LeBron James for bringing relevancy back to the #Lakers.\nlakersnation.com/jj-redick-le...",
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/jj-redick-lebron-james-brought-relevancy-back-to-lakers/",
+        "title": "JJ Redick discusses LeBron James' Lakers legacy",
+        "description": "JJ Redick spoke on LeBron James' legacy with the Los Angeles Lakers, believing he brought relevancy back to the franchise.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreicriosuhkjwwv24ocyozhwbstpi4uh4gd2xw3dit6vpxjdzjcauoy"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreicriosuhkjwwv24ocyozhwbstpi4uh4gd2xw3dit6vpxjdzjcauoy",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 74,
+            "byteStart": 67
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/jj-redick-lebron-james-brought-relevancy-back-to-lakers/"
+            }
+          ],
+          "index": {
+            "byteEnd": 108,
+            "byteStart": 76
+          }
+        }
+      ]
     }
   ]
 }
