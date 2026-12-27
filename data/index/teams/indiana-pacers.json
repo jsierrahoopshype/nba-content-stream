@@ -1,9 +1,63 @@
 {
   "slug": "indiana-pacers",
   "name": "Indiana Pacers",
-  "generated_at": "2026-12-27T18:52:43Z",
+  "generated_at": "2026-12-27T19:10:22Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5oc6clgn22n",
+      "source": "bluesky",
+      "published_at": "2026-12-27T18:50:39Z",
+      "title": "And today's podcast on Pacers-Jazz. The good: The Pacers starting five, which was great. And Johnny Furphy, who was awesome. The bad: Every other combo of players.",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5oc6clgn22n",
+      "author": "Tony East",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreihkbicyjz3w7dbgqgkazzti3fzg6ngh44k727gizx56awktrredvu",
+      "body_excerpt": "And today's podcast on Pacers-Jazz. The good: The Pacers starting five, which was great. And Johnny Furphy, who was awesome. The bad: Every other combo of players.\n\nListen: locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com\nWatch: www.youtube.com/watch?v=T8X3...",
+      "players": [
+        "johnny-furphy"
+      ],
+      "teams": [
+        "indiana-pacers",
+        "utah-jazz"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreihkbicyjz3w7dbgqgkazzti3fzg6ngh44k727gizx56awktrredvu",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com/"
+            }
+          ],
+          "index": {
+            "byteEnd": 240,
+            "byteStart": 173
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=T8X3-aWa92Y"
+            }
+          ],
+          "index": {
+            "byteEnd": 279,
+            "byteStart": 248
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5obzvze5s2n",
       "source": "bluesky",
@@ -19371,25 +19425,6 @@
       "teams": [
         "indiana-pacers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A6ahv2jk7wea2fql74oiisng6%2Fapp.bsky.feed.post%2F3n3pexgftek26",
-      "source": "bluesky",
-      "published_at": "2026-12-02T18:22:46Z",
-      "title": "Pacers guards Tyrese Haliburton, T.J. McConnell will NOT play tonight in Atlanta on the second night of a back-to-back. Fully expected as both players work their way back from hamstring strains.",
-      "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3pexgftek26",
-      "author": "Scott Agness",
-      "thumbnail": null,
-      "body_excerpt": "Pacers guards Tyrese Haliburton, T.J. McConnell will NOT play tonight in Atlanta on the second night of a back-to-back. Fully expected as both players work their way back from hamstring strains.\n\nIt was originally scheduled for Thu., but moved up to accommodate Hawks in NBA Cup Knockout Round.",
-      "players": [
-        "tj-mcconnell",
-        "tyrese-haliburton"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6ahv2jk7wea2fql74oiisng6/bafkreieffqhybolyulhec5j5zhlhtqdcvqtqhgs774fyy7ha5j2k462szi",
-      "enriched": true
     }
   ]
 }
