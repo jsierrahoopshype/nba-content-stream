@@ -1,9 +1,47 @@
 {
   "slug": "indiana-pacers",
   "name": "Indiana Pacers",
-  "generated_at": "2026-12-28T13:52:24Z",
+  "generated_at": "2026-12-28T14:14:38Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3As2ahnyyou2ocsnkyjai3u3na%2Fapp.bsky.feed.post%2F3n5qcevybis2m",
+      "source": "bluesky",
+      "published_at": "2026-12-28T13:59:40Z",
+      "title": "Last night the Indiana Pacers got blown out by the Denver Nuggets, falling 125-102.",
+      "url": "https://bsky.app/profile/alexgoldennba.bsky.social/post/3n5qcevybis2m",
+      "author": "Alex Golden",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreien3bxwsqf75zgze6h54cjhzkhulcblykbnuzx3a7ft7t6e6kieti",
+      "body_excerpt": "Last night the Indiana Pacers got blown out by the Denver Nuggets, falling 125-102.\n\nWith several players injured, it allowed for more depth pieces to get run.\n\n12 Pacers played & I graded each of their performances.\n\nA - 3\nB - 3\nC - 4\nD - 0\nF - 2\n\nRead👇\nwww.si.com/nba/pacers/o...",
+      "players": [],
+      "teams": [
+        "denver-nuggets",
+        "indiana-pacers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.si.com/nba/pacers/onsi/pacers-report-card-nembhard-struggles-huff-shines-in-blowout-loss-to-jokic-nuggets-01may5a908a5",
+        "title": "Pacers Report Card: Nembhard Struggles, Huff Shines in Blowout loss to Jokic, Nuggets",
+        "description": "Already without Tyrese Haliburton, Pascal Siakam and Aaron Nesmith joined the injury report for the Indiana Pacers last night, leaving the blue-and-gold with an",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreien3bxwsqf75zgze6h54cjhzkhulcblykbnuzx3a7ft7t6e6kieti"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreifjxzdseagu5z2afcys3p55aqchnuifez4jmeiuhpbkxsajhmuo5u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.si.com/nba/pacers/onsi/pacers-report-card-nembhard-struggles-huff-shines-in-blowout-loss-to-jokic-nuggets-01may5a908a5"
+            }
+          ],
+          "index": {
+            "byteEnd": 284,
+            "byteStart": 258
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-44edb757e8cbceeb",
       "source": "google-news",
@@ -19191,43 +19229,6 @@
       "teams": [
         "indiana-pacers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3As2ahnyyou2ocsnkyjai3u3na%2Fapp.bsky.feed.post%2F3n3um2hvzhc25",
-      "source": "bluesky",
-      "published_at": "2026-12-04T20:13:03Z",
-      "title": "Another Pacers guard to miss significant time with an injury. ",
-      "url": "https://bsky.app/profile/alexgoldennba.bsky.social/post/3n3um2hvzhc25",
-      "author": "Alex Golden",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreiee5jr5bvwgyjo2yqulsrzwx7isxjuynb42abkny6weixrkdntctu",
-      "body_excerpt": "Another Pacers guard to miss significant time with an injury. \n\nRead more👇\nwww.si.com/nba/pacers/o...",
-      "players": [],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.si.com/nba/pacers/onsi/pacers-suffer-another-injury-blow-just-as-team-begins-to-find-footing-01m917epc1sk",
-        "title": "Pacers suffer crushing injury blow just as team begins to find its footing",
-        "description": "The Indiana Pacers cannot seem to escape the injury bug. Just as the team was beginning to get healthier and build some positive momentum, another key contribut",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreiee5jr5bvwgyjo2yqulsrzwx7isxjuynb42abkny6weixrkdntctu"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreifjxzdseagu5z2afcys3p55aqchnuifez4jmeiuhpbkxsajhmuo5u",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.si.com/nba/pacers/onsi/pacers-suffer-another-injury-blow-just-as-team-begins-to-find-footing-01m917epc1sk"
-            }
-          ],
-          "index": {
-            "byteEnd": 104,
-            "byteStart": 78
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
