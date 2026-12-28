@@ -1,7 +1,7 @@
 {
   "slug": "los-angeles-clippers",
   "name": "LA Clippers",
-  "generated_at": "2026-12-28T00:52:36Z",
+  "generated_at": "2026-12-28T01:14:04Z",
   "count": 980,
   "items": [
     {
@@ -41,6 +41,23 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-9440498006bdca2b",
+      "source": "google-news",
+      "published_at": "2026-12-28T00:31:53Z",
+      "title": "LeBron James (back) ruled out as 76ers visit Clippers",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3dfZ2p0b1FRdVdBN0lPSGVzeHNucTdYTXBEdVhCcnlJU0VEUWNKNW5GZWFkeldnUU1aMkNmQUZaMjJuUVdpVmZsbVJscWw0UW9KcHFVLTloa3NKUkM3R05QS1pJcThfYlhzZEhjQVFEOGU5TlhBd1J0ZW9yYjJTejFjVHBKaFBJTjY5YU1qcU9TM1ZUV0hfN0dYVGs?oc=5",
+      "author": "Reuters",
+      "thumbnail": null,
+      "body_excerpt": "LeBron James (back) ruled out as 76ers visit Clippers Reuters",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "los-angeles-clippers",
+        "philadelphia-76ers"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5ougcqx4c2i",
@@ -18585,44 +18602,6 @@
       "teams": [
         "los-angeles-clippers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n3djddzc3k22",
-      "source": "bluesky",
-      "published_at": "2026-11-28T01:09:04Z",
-      "title": "Tyronn Lue PREGAME | LA Clippers vs New Orleans Pelicans | Nov. 27, 2026: youtu.be/niz1hZR1svs",
-      "url": "https://bsky.app/profile/flybyknite.bsky.social/post/3n3djddzc3k22",
-      "author": "Justin Russo",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreie6jpaiigovbjlt5kdbzbaxnqrvrmu466gbuxoullco6avlgjue4e",
-      "body_excerpt": "Tyronn Lue PREGAME | LA Clippers vs New Orleans Pelicans | Nov. 27, 2026: youtu.be/niz1hZR1svs",
-      "players": [],
-      "teams": [
-        "los-angeles-clippers",
-        "new-orleans-pelicans"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://youtu.be/niz1hZR1svs",
-        "title": "Tyronn Lue PREGAME | LA Clippers vs New Orleans Pelicans | Nov. 27, 2026",
-        "description": "YouTube video by Justin Russo",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreie6jpaiigovbjlt5kdbzbaxnqrvrmu466gbuxoullco6avlgjue4e"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://youtu.be/niz1hZR1svs"
-            }
-          ],
-          "index": {
-            "byteEnd": 94,
-            "byteStart": 74
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
