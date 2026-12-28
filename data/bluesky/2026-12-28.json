@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "source": "bluesky",
-  "generated_at": "2026-12-28T12:14:53Z",
+  "generated_at": "2026-12-28T12:30:49Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5meiwvvtk2n",
@@ -23978,6 +23978,102 @@
       "teams": [],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dwbpojkp6wykwcafasvwroi/bafkreia3dbmalmibwa4i4az2uclqwxpzbuzye7j52eng5wxk2mubsgnada"
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5q4lbuvjs23",
+      "source": "bluesky",
+      "published_at": "2026-12-28T12:15:51Z",
+      "ingested_at": "2026-12-28T12:29:51Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5q4lbuvjs23",
+      "title": "Darius Acuff Jr. is the first player since 1969-70 to have 700 points and 200 assists in their first 30 career games.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Darius Acuff Jr. is the first player since 1969-70 to have 700 points and 200 assists in their first 30 career games.\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifdtg2lb5nrcmyw3ul36swohoz5rsuon47zyblz3mb26g37ltexg4",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 0
+      },
+      "players": [
+        "darius-acuff"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifdtg2lb5nrcmyw3ul36swohoz5rsuon47zyblz3mb26g37ltexg4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 123,
+            "byteStart": 119
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5q5dxbnbs23",
+      "source": "bluesky",
+      "published_at": "2026-12-28T12:29:39Z",
+      "ingested_at": "2026-12-28T12:29:51Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5q5dxbnbs23",
+      "title": "Since 2022-23, the Celtics are 70-18 (.795).",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Since 2022-23, the Celtics are 70-18 (.795).\n\nThat includes 47-10 in games he missed as a Celtic (12-0 in the 2023-24 title season) and 23-8 since he was traded to Philadelphia.\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreia7vq4nv46tlvvsnelecv7kahbvtrdwfiu6i7zasbxosnr4zsfnz4",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreia7vq4nv46tlvvsnelecv7kahbvtrdwfiu6i7zasbxosnr4zsfnz4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 183,
+            "byteStart": 179
+          }
+        }
+      ]
     }
   ]
 }

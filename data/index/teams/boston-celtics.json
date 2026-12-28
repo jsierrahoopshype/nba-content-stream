@@ -1,9 +1,48 @@
 {
   "slug": "boston-celtics",
   "name": "Boston Celtics",
-  "generated_at": "2026-12-28T12:16:58Z",
+  "generated_at": "2026-12-28T12:32:39Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5q5dxbnbs23",
+      "source": "bluesky",
+      "published_at": "2026-12-28T12:29:39Z",
+      "title": "Since 2022-23, the Celtics are 70-18 (.795).",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5q5dxbnbs23",
+      "author": "NBA Stat",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreia7vq4nv46tlvvsnelecv7kahbvtrdwfiu6i7zasbxosnr4zsfnz4",
+      "body_excerpt": "Since 2022-23, the Celtics are 70-18 (.795).\n\nThat includes 47-10 in games he missed as a Celtic (12-0 in the 2023-24 title season) and 23-8 since he was traded to Philadelphia.\n\n#NBA",
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreia7vq4nv46tlvvsnelecv7kahbvtrdwfiu6i7zasbxosnr4zsfnz4",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 183,
+            "byteStart": 179
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-efa3cb8b526f1ffc",
       "source": "google-news",
@@ -18198,48 +18237,6 @@
       "teams": [
         "boston-celtics"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Amtyaifw46xppbvcxeo6tl6wf%2Fapp.bsky.feed.post%2F3n4ibqakosm2k",
-      "source": "bluesky",
-      "published_at": "2026-12-12T16:01:37Z",
-      "title": "104–85 in true shots. Boston committed just five turnovers, and San Antonio grabbed only 11.4% of its own misses with Wembanyama on the floor. We break down how the Celtics won the possession game.",
-      "url": "https://bsky.app/profile/nateduncannba.bsky.social/post/3n4ibqakosm2k",
-      "author": "Nate Duncan",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mtyaifw46xppbvcxeo6tl6wf/bafkreihmh76tnmbloljfvmbbkerlm6h4frsrts7yfsfky6siqrnfwczeye",
-      "body_excerpt": "104–85 in true shots. Boston committed just five turnovers, and San Antonio grabbed only 11.4% of its own misses with Wembanyama on the floor. We break down how the Celtics won the possession game.\n\nDunc’d On Prime: duncdon.supportingcast.fm",
-      "players": [
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "boston-celtics",
-        "san-antonio-spurs"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mtyaifw46xppbvcxeo6tl6wf/bafkreihmh76tnmbloljfvmbbkerlm6h4frsrts7yfsfky6siqrnfwczeye",
-            "alt": "NBA Cup final true shots: Boston 104, San Antonio 85. Discussed at 0:57 on Dunc’d On Prime."
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mtyaifw46xppbvcxeo6tl6wf/bafkreicxkelrnf5doagusmk536brudxpbwcdv5tn37au3uzdgg26o3f5oa",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://duncdon.supportingcast.fm"
-            }
-          ],
-          "index": {
-            "byteEnd": 245,
-            "byteStart": 220
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
