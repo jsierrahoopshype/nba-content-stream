@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "bluesky",
-  "generated_at": "2026-12-29T15:37:11Z",
+  "generated_at": "2026-12-29T15:50:24Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5ov5wkmjc22",
@@ -28758,6 +28758,53 @@
       ],
       "enriched": true,
       "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreig3nwxq5wtwqlfs3zx6pdyzsnties3jvsxsurb5bvpmrc4s25k4ly/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3Ashbrsjbjrqrsnjxwniprp6s6%2Fapp.bsky.feed.post%2F3n5syccnqjs2y",
+      "source": "bluesky",
+      "published_at": "2026-12-29T15:37:14Z",
+      "ingested_at": "2026-12-29T15:49:27Z",
+      "url": "https://bsky.app/profile/rickyodonn.bsky.social/post/3n5syccnqjs2y",
+      "title": "There have been six seasons since 2003 with 65% true shooting, 26 points per 100 possessions, and 11 assists per 100: ",
+      "author": {
+        "handle": "rickyodonn.bsky.social",
+        "display_name": "Ricky O'Donnell",
+        "url": "https://bsky.app/profile/rickyodonn.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreid5363tyzbbk5j43jy4i6og7nhxjgemgvycb4ftdozqfcxdjk73su"
+      },
+      "body_excerpt": "There have been six seasons since 2003 with 65% true shooting, 26 points per 100 possessions, and 11 assists per 100: \n\nNikola Jokic 5x\nCam Spencer this season\n\nI wrote about Cam Spencer going from 0-star recruit to one of the NBA's best offensive players:\nwww.sbnation.com/nba/1141318/...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.sbnation.com/nba/1141318/cam-spencer-went-from-0-star-recruit-to-one-of-the-nbas-best-offensive-players",
+        "title": "Cam Spencer went from 0-star recruit to one of the NBA’s best offensive players",
+        "description": "Cam Spencer wasn’t supposed to make the NBA. Now he’s one of its most unlikely stars.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreicqj4qn2bxr6fz6bm6svohqu652opww6z3cn63324ccqjhtnajcsy"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "cam-spencer",
+        "nikola-jokic"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:shbrsjbjrqrsnjxwniprp6s6/bafkreicqj4qn2bxr6fz6bm6svohqu652opww6z3cn63324ccqjhtnajcsy",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.sbnation.com/nba/1141318/cam-spencer-went-from-0-star-recruit-to-one-of-the-nbas-best-offensive-players"
+            }
+          ],
+          "index": {
+            "byteEnd": 289,
+            "byteStart": 257
+          }
+        }
+      ]
     }
   ]
 }
