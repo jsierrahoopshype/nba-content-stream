@@ -1,8 +1,396 @@
 {
-  "generated_at": "2026-12-29T20:24:16Z",
+  "generated_at": "2026-12-29T20:38:34Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Aluofuy2uw7g4vsd2vbwidtel%2Fapp.bsky.feed.post%2F3n5tiy5ldl22l",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:35:47Z",
+      "title": "LIVE @frontofficeshow.bsky.social starts NOW! Join @trevorlanenba.bsky.social and I to discuss the Warriors-Wizards trade and all the latest around the NBA!",
+      "url": "https://bsky.app/profile/keithsmithnba.bsky.social/post/3n5tiy5ldl22l",
+      "author": "KeithSmithNBA",
+      "thumbnail": null,
+      "body_excerpt": "LIVE @frontofficeshow.bsky.social starts NOW! Join @trevorlanenba.bsky.social and I to discuss the Warriors-Wizards trade and all the latest around the NBA!\n\nwww.youtube.com/live/y_3TBal...",
+      "players": [],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.youtube.com/live/y_3TBalyvog?si=bOgleXcmqF1q7YS5",
+        "title": "",
+        "description": "YouTube video",
+        "thumb": null
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:luofuy2uw7g4vsd2vbwidtel/bafkreicvdayh6d2lkowdik5bvsakvqnw4c2y7ohsvrfhy5yhzgpm7ekjbm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:quqv5mwk67iwqlb6mugpl7yo"
+            }
+          ],
+          "index": {
+            "byteEnd": 33,
+            "byteStart": 5
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:gn4eskqocck46zf2phqjusuc"
+            }
+          ],
+          "index": {
+            "byteEnd": 77,
+            "byteStart": 51
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/live/y_3TBalyvog?si=bOgleXcmqF1q7YS5"
+            }
+          ],
+          "index": {
+            "byteEnd": 189,
+            "byteStart": 158
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5tixqzysc26",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:35:34Z",
+      "title": "Warriors land Anthony Davis 🤯",
+      "url": "https://bsky.app/profile/jeskeets.bsky.social/post/3n5tixqzysc26",
+      "author": "J.E. Skeets",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreievboiigybunygtu3oksmgv5e6pkpd2eqdxh2chcgtxk5jz4luqmy",
+      "body_excerpt": "Warriors land Anthony Davis 🤯\n\nYouTube 📺: bit.ly/4ujmmPE\nApple 🍎: apple.co/3CUsJOD\nSpotify ✳️: bit.ly/44kso6Y",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreievboiigybunygtu3oksmgv5e6pkpd2eqdxh2chcgtxk5jz4luqmy",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidntfbgr4kn6b2nevpvhddp5xltzzb24dgq7msnh52llmzzqzi6r4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/4ujmmPE"
+            }
+          ],
+          "index": {
+            "byteEnd": 62,
+            "byteStart": 48
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://apple.co/3CUsJOD"
+            }
+          ],
+          "index": {
+            "byteEnd": 91,
+            "byteStart": 75
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/44kso6Y"
+            }
+          ],
+          "index": {
+            "byteEnd": 122,
+            "byteStart": 108
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "ss-houseofstrauss-ai-backlash-why-wed-hate-a-better",
+      "source": "substack",
+      "published_at": "2026-12-29T20:32:53Z",
+      "title": "AI Backlash: Why We’d Hate a Better Version of This Beloved NBA Commercial",
+      "url": "https://www.houseofstrauss.com/p/ai-backlash-why-wed-hate-a-better",
+      "author": "House of Strauss",
+      "thumbnail": null,
+      "body_excerpt": "Audio version of this article is up. Read more",
+      "players": [],
+      "teams": []
+    },
+    {
+      "id": "bs-did%3Aplc%3A3iu4lqha2u6ucmxmtds2j4sf%2Fapp.bsky.feed.post%2F3n5tirsryfc2f",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:32:14Z",
+      "title": "Sign me up!",
+      "url": "https://bsky.app/profile/justinquinnn.bsky.social/post/3n5tirsryfc2f",
+      "author": "Dr. Justin Quinn",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreia2gefscn7gzm63injyo3ucueikzdayty5ip5xclxsqjwm2j7wgtu",
+      "body_excerpt": "Sign me up!",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://static.klipy.com/ii/39f2394ae36df6e199be9eb7c9fa1012/67/b6/AnFZDFct.gif?hh=469&ww=498&mp4=Q4lS9YfCW8ndTCwbL&webm=Vk9N6gpyCUjO",
+        "title": "Al Horford Blows a Kiss - Celtics",
+        "description": "ALT: Al Horford Blows a Kiss - Celtics",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreia2gefscn7gzm63injyo3ucueikzdayty5ip5xclxsqjwm2j7wgtu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3iu4lqha2u6ucmxmtds2j4sf/bafkreifvdphgklvtbok2urcycmf6kyetk6e66weozkpxx6oob4lrivbhke",
+      "quote": {
+        "author": "Skull Berg",
+        "handle": "bassontatum.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rpzb3r7zvawspiqm66dvnsra/bafkreiajj6gysnekz4u2kuqn56tnusppovkr2veh22vdfpnemgl66grxfa",
+        "text": "Ppl talking about bringing back kristaps, but there is another stretch big that was a huge part of bostons title team that feels like he would be more gettable and valuable for this team imo….",
+        "url": "https://bsky.app/profile/bassontatum.bsky.social/post/3n5ti2u73os26"
+      },
+      "enriched": true
+    },
+    {
+      "id": "gn-8d6a317c15794498",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:29:55Z",
+      "title": "OKC Thunder Make An Interesting Add to G League Roster",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMGRTUng5d1BZMDhFeWdzTFBKODBKYVVDVVM5ajdpSWxVbVRybmM4UEhtdUQ5Rm5fOTg5azFaMHkyT0xNNXFoY29peEt5WGhFNmk0Nk8zX054Wmo3eHpWWEgza3pBcW9PRndKVHFLYm9yN05PeDU5TkczSlpXV3FJa0JmYzh1V1Q1ZVNvUzE1dDNBZ0hsbEVUOFprcE5KcW5OUWFvTXlB?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "OKC Thunder Make An Interesting Add to G League Roster Sports Illustrated",
+      "players": [],
+      "teams": [
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5tijhsskk2b",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:27:35Z",
+      "title": "The Warriors, after completing the blockbuster trade for Anthony Davis, are open to a long-term extension with the star, league sources told @montepoole.bsky.social",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5tijhsskk2b",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiarudofpup76cmtjlmg7veuwf5ugppru76y44yc5qaqmxohshkj2e",
+      "body_excerpt": "The Warriors, after completing the blockbuster trade for Anthony Davis, are open to a long-term extension with the star, league sources told @montepoole.bsky.social",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/anthony-davis-contract-extension-trade/1991733/",
+        "title": "Source: Warriors open to long-term contract extension with Anthony Davis after blockbuster trade",
+        "description": "The Golden State Warriors have interest in a contract extension with Anthony Davis after the blockbuster trade, a source told NBC Sports Bay Area.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiarudofpup76cmtjlmg7veuwf5ugppru76y44yc5qaqmxohshkj2e"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:nrzonytvdybfyy7t7b3jr6le"
+            }
+          ],
+          "index": {
+            "byteEnd": 164,
+            "byteStart": 141
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-00f3c952620c5b77",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:25:29Z",
+      "title": "NBA teammates break out each other’s celebrations",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVhLYUFVYXhTNEQ0S2FFcEZaRktCY1hnaFk2UWVIV0pBbjA4dElSeWh5dUxNR013d3htVUdjTFBNWHhUelNvM25COG8ya1FWdkkyRE9taDBidHNTUDE1TEFwQjBBRWVoa2l4bDJoWmEtTEQ0SFBxV2NoTFBvU1ZzcnB5ZFNMVDc3aUJqT3RWUVAtdHRoZ28xVk5yN01VVW9INEFiUnJyc3BkWE1ERkhBV3JJa0drZzdSZXY0?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "NBA teammates break out each other’s celebrations NBA.com",
+      "players": [],
+      "teams": []
+    },
+    {
+      "id": "gn-af15ae585202658e",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:25:00Z",
+      "title": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNTJIN2ptQW0zUjg2OEVVcFp5Nm1zc0k3aHh4SDZ6b0VGbDRFOE5IenVqR203STdqYy1PUk9seDIyZVUtcHcxZFZzSXYzd2czNHhLTTRIWllNS2RvcTZrdzdjX19rQUNVNDNteFJqN0dYWEFQNUdpWnZ2bVlZWE1zd0p2RzBZU3o0YU9NTGxrb2k4OENnMUpZYUJpbmo5eU5mUFE?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions ESPN",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Akvf6pnfrtgek6jqlkpqhgacv%2Fapp.bsky.feed.post%2F3n5tidogfjw2k",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:24:20Z",
+      "title": "LIVE: Anthony Davis traded to the Warriors reaction, Draymond Green destinations, & Kristaps Porzingis buyout  | Third Apron Podcast with Yossi Gozlan and Sam Quinn",
+      "url": "https://bsky.app/profile/yossigozlan.bsky.social/post/3n5tidogfjw2k",
+      "author": "Yossi Gozlan",
+      "thumbnail": null,
+      "body_excerpt": "LIVE: Anthony Davis traded to the Warriors reaction, Draymond Green destinations, & Kristaps Porzingis buyout  | Third Apron Podcast with Yossi Gozlan and Sam Quinn\n\nyoutube.com/live/TPoB3lV...",
+      "players": [
+        "anthony-davis",
+        "draymond-green",
+        "kristaps-porzingis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://youtube.com/live/TPoB3lV0Ge4",
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "thumb": null
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kvf6pnfrtgek6jqlkpqhgacv/bafkreihdcpnidk5avxf7rlzcamycvhlujrgyl7ujriydh7cvhgipfvmefq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://youtube.com/live/TPoB3lV0Ge4"
+            }
+          ],
+          "index": {
+            "byteEnd": 193,
+            "byteStart": 166
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5tiatwyd22f",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:22:45Z",
+      "title": "Warriors trade for Anthony Davis!",
+      "url": "https://bsky.app/profile/jeskeets.bsky.social/post/3n5tiatwyd22f",
+      "author": "J.E. Skeets",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreih4iy53quajqs3uub4zedpaasf3ilwu7mbhqeltlywp3cs7wlchoq",
+      "body_excerpt": "Warriors trade for Anthony Davis!\n🚨 Emergency pod from the boys 🚨\n\nYouTube 📺: bit.ly/4ujmmPE\nApple 🍎: apple.co/3CUsJOD\nSpotify ✳️: bit.ly/44kso6Y",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreih4iy53quajqs3uub4zedpaasf3ilwu7mbhqeltlywp3cs7wlchoq",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v6xd7qcm4tsgb4ndo547vh4n/bafkreidntfbgr4kn6b2nevpvhddp5xltzzb24dgq7msnh52llmzzqzi6r4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/4ujmmPE"
+            }
+          ],
+          "index": {
+            "byteEnd": 101,
+            "byteStart": 87
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://apple.co/3CUsJOD"
+            }
+          ],
+          "index": {
+            "byteEnd": 130,
+            "byteStart": 114
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://bit.ly/44kso6Y"
+            }
+          ],
+          "index": {
+            "byteEnd": 161,
+            "byteStart": 147
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Akw5xaqu7idurpzymhgokwmw7%2Fapp.bsky.feed.post%2F3n5tia2nmvs2p",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:22:19Z",
+      "title": "That 2032 pick could be very valuable down the road",
+      "url": "https://bsky.app/profile/talkinnba.bsky.social/post/3n5tia2nmvs2p",
+      "author": "𝐓𝐚𝐥𝐤𝐢𝐧' 𝐍𝐁𝐀",
+      "thumbnail": null,
+      "body_excerpt": "That 2032 pick could be very valuable down the road",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kw5xaqu7idurpzymhgokwmw7/bafkreigwcramjc7z2na3752j7e2bkl33rjydrpee3yfif5aduvgb3p6xsq",
+      "quote": {
+        "author": "Shams Charania Tweets",
+        "handle": "shamsbot.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreia3wn6jntgttuf3wogeyx32epvpdupys5t3qul6sdj62q2tfw2pni",
+        "text": "BLOCKBUSTER: The Washington Wizards are trading 10-time NBA All-Star Anthony Davis to the Golden State Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, sources tell ESPN.",
+        "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5tbqyly5e26",
+        "media": {
+          "type": "image",
+          "images": [
+            {
+              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa73fbx3vxzh2fw5pu5wmief/bafkreihjgp3pl7dxftaby2zlj3zsbd4ll7n2onbikmhpyyfchpdwsevqtm",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5ti5426y22b",
       "source": "bluesky",
@@ -90,6 +478,21 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v54k3gt2dcjehyd33xmsbwqe/bafkreic5kbs2bxifrtvpis5nii3ozmiv4hs3au5zppqxjivh25kiuspjhq",
       "enriched": true
+    },
+    {
+      "id": "gn-82b9b6d279f34efb",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:18:00Z",
+      "title": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmNpelllblpIcDZfOGJwNDNCWFpWYWVLSnpUVUlPUkRBcmFLMkZUdFJubEVtZlFXMXVEYjZKcXhpdmYzZk9oTXVhcWk4UkhPSElGQm9LTzdDVjRVT1VHeHQwTnR3SDRQUEIxbk1QT1VxWHpBVWxTT05fYkZ2a0U3SU9DZlRjakt2bWNXcUVSWFo3NVFGZWVnMjduTno0RWJS?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Anthony Davis, Draymond Green blockbuster trade shocks the sports world ESPN",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": []
     },
     {
       "id": "yt-8Y4Qlnve4vI",
@@ -255,6 +658,36 @@
       "enriched": true
     },
     {
+      "id": "gn-e135b417608ba69c",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:10:43Z",
+      "title": "Suns Reportedly Tried to Trade for Anthony Davis",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLW1oTjVQNEVnS1FZdGI2em55VC1FRU9POU1RcmkzNzg4amw3S3dkS3ctWktaVVJDbjBVaHVyYkE3ZGpzaVhvNXRnYzNLd3ZPZkFUUHBIMVNDellxY3dHQW5kWUd4VnlIMm5mOVkxU0VqZE5janUzYXlHalMxRHVuUlNrZ2N1S09GSUREbzRn?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Suns Reportedly Tried to Trade for Anthony Davis Sports Illustrated",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "phoenix-suns"
+      ]
+    },
+    {
+      "id": "gn-4bf3d6a038f61aaa",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:07:58Z",
+      "title": "Thunder and OG&E Honor Mounds Fire Chief",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OZnc5Z0lTYnk5enVvb0dYUDkyYlNWc0F6ZkZNZHNTWDZLbWNaVmJ0YXRMekhJOERYUnpLSkFvUGM4YlJRYmFMR18wbVZXMWg5bV9jTGYtSGlkRVdSUkl6WjZ2aEZWam9YcUE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Thunder and OG&E Honor Mounds Fire Chief NBA.com",
+      "players": [],
+      "teams": [
+        "oklahoma-city-thunder"
+      ]
+    },
+    {
       "id": "gn-4a1dc897bed02a92",
       "source": "google-news",
       "published_at": "2026-12-29T20:07:40Z",
@@ -349,6 +782,24 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-254ef69423b0cacd",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:07:00Z",
+      "title": "Anthony Davis-Draymond Green trade grades: Who won Warriors-Wizards deal?",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOemk4N2dTVDJ2ZTA2d192aFBGNWM2ZXhpWnRWUF9TUno2YnFqcmJCQXNqR0o0ODhlVHF0M3pGZGhFU3VvV3owS0tKeEF5XzdSblZCZTBaR1JiOTVIZTR4ODlNdkZsYU85Z19FNXN6a3ZDR2g2ZDh3Q3R6ZHRtb25HVW9iMm04MkFzZ2hHd0VDaTNmZkVOcjMtd2NSdzU3b29kZFhoSE1xWGd2V2Y1UGNMMTJabU9zdllLZEZjbGc5MDRjcTltUHNJREpzR1Y1Zw?oc=5",
+      "author": "USA Today",
+      "thumbnail": null,
+      "body_excerpt": "Anthony Davis-Draymond Green trade grades: Who won Warriors-Wizards deal? USA Today",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Attdh7r3vieg47hyuc6a77eau%2Fapp.bsky.feed.post%2F3n5thcswhbc2j",
@@ -497,6 +948,22 @@
       }
     },
     {
+      "id": "gn-bc7afe7e990435e3",
+      "source": "google-news",
+      "published_at": "2026-12-29T20:00:00Z",
+      "title": "Three Teams That Could Play Spoiler to Potential DeMar DeRozan Raptors Reunion",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZnM4aENWV2Q2bGgwT0FQQVBwRXJJR0hfSDVrbC1lNTdqZjZKZGJ3QnExRjAySy1NdENHaWpXU3BDamZ3QldVbFlZblo1RENrakVTRzRhV1QzazJhNU5YQ1FaaGx1Q1lDY0E3cjA2NGZiYzRoRXZMbFRYNjFJdmxHc1Y2MllVQjhTMWRsZ1U2ZTJ0OVd6OWlGbmVBVi1vQnRyTnpBWDBYazRyMjM4Ync?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Three Teams That Could Play Spoiler to Potential DeMar DeRozan Raptors Reunion Sports Illustrated",
+      "players": [
+        "demar-derozan"
+      ],
+      "teams": [
+        "toronto-raptors"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5tgxff7qk22",
       "source": "bluesky",
       "published_at": "2026-12-29T19:59:34Z",
@@ -621,6 +1088,22 @@
       "teams": [
         "golden-state-warriors",
         "washington-wizards"
+      ]
+    },
+    {
+      "id": "gn-6f6e42670efadc6f",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:57:00Z",
+      "title": "Utah Jazz Film Study: Keyonte George’s Playmaking Evolution",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWXp3VFMzX0NEWlJ2WFlSSW84UDBVSlFvaDhoc2x4OTRwS3k3eHBPSGZTNTBYdFFZWjNNRHYydzlwLWU0cEh4cUEzZ1pxLVozWnZ3NEZZSF9sYTFWRW9tcDAzVUh5VUZQQlRaLXNqdEFSYmdJRVpBbDNxbEhRUFpyUnN3V0FDMkQ3aVM4?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Utah Jazz Film Study: Keyonte George’s Playmaking Evolution NBA.com",
+      "players": [
+        "keyonte-george"
+      ],
+      "teams": [
+        "utah-jazz"
       ]
     },
     {
@@ -803,6 +1286,41 @@
       "teams": [
         "charlotte-hornets",
         "orlando-magic"
+      ]
+    },
+    {
+      "id": "gn-e514c720236092df",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:49:21Z",
+      "title": "76ers rumors: Philly insiders immediately suggest Draymond Green possibility after Anthony Davis trade",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNvUVBxRzQ2ZkxPNVRDNFhPUlFIRzhuM19MeTVyai05OTJESUJ1TGhVeU9lNVU3XzcxQVhhMUE1YWVmcFhHdjZaOS1TWlJVcFNyd29TMVAtSy1zNzF1UkFNZjVoclR5Tlp3VzJQaGdZQ0luWEpMM05OMzhiaFNiNkpTckxaVXljV3pIU2xwYVFmTGNERGJmOQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "76ers rumors: Philly insiders immediately suggest Draymond Green possibility after Anthony Davis trade Yahoo Sports",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-d33c8c4d81e12bd1",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:47:56Z",
+      "title": "Warriors deal Draymond Green to Wizards in package for Anthony Davis",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR3NOMUtMOGNkWUZTZ2g1QkNtU0VOUW1uZTROcUZIenBjNWxKdjdNbGs2U05KZWxNeWxIeFhtMVJsWkw4RkYxUjFUMV9kbnE5X2xXYkg3OV9xZmRoR3pldlpkVl9iUzAyQlV3YXlwU2UtelZQM3JNQ19hdDdLZ29vUjN1aGYydGJCdGk2ZUJZRXc?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Warriors deal Draymond Green to Wizards in package for Anthony Davis Yahoo",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
       ]
     },
     {
@@ -1083,6 +1601,40 @@
       "enriched": true
     },
     {
+      "id": "gn-55c9f6fec17fb6a3",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:39:33Z",
+      "title": "NBA world reacts to Warriors-Wizards deal involving Anthony Davis, Draymond Green",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjl4NzBsV09odnc5VmM0ZldZbmNrVVhvMnd0OXRWUUVob3dBT0F0dmFxQWg2b1VkWXlhYnlhdF9ubnZjemh1N0JSVTRDQXRmaGZWOVBuMU04WmFHUkFHcnQwNDJYVVpOdUotMTRRREJqRG5UMTBtaGJrRHdyc29zUk1uQkRmZzI1d3VHdXF5MA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "NBA world reacts to Warriors-Wizards deal involving Anthony Davis, Draymond Green Yahoo Sports",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
+      "id": "gn-921e88bb224625ec",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:39:22Z",
+      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFg3RktwS1pyN3pYUEtxM2xlNmNtVWxmV1hiVmgxUllCeVJpemhJVWNOVjhqU3BCTGFsV0lpZExIZmF4SklXVU03VDBIVjlUQUt4R2ctcnFEUTU3Z0QzUks5ckd2aXhZaThRNWprbDJNcUt0OG9jYTUzbFZXMHozQUlLQ2xBVkloeGgtaw?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards CBS Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "washington-wizards"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5tfsky3ec22",
       "source": "bluesky",
       "published_at": "2026-12-29T19:38:59Z",
@@ -1246,6 +1798,23 @@
       "enriched": true
     },
     {
+      "id": "gn-148b3d83f3bf0012",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:34:47Z",
+      "title": "Ranking the Warriors Trade Chips Recouped by Anthony Davis' Wizards Departure",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUmFkeTl4bkpfYV9PWXh3SFo0SDVXY2h0azUyVlAzNEktSC1FNWlGRFBOb2ZZa2VLOXNZM2RpV1habGFEX2pMZndzWTFWOTViRVJJbkR1bXNsZ3NzQUtuTThhTVVJdHRkMXZ4ZGhBYWpQTjVkSGZIRkpQbkJKVnlPaV9XYnBxYW9Jd1AwcW5zVTFoeXZLX1EzbUhxSmNXU25NSHljZVkwYXlSaVYtaV8yb0kxV2VqOWZQNXpScHg5Z2Z6NVE?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Ranking the Warriors Trade Chips Recouped by Anthony Davis' Wizards Departure Sports Illustrated",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
       "id": "gn-587ead7dc0e95ab2",
       "source": "google-news",
       "published_at": "2026-12-29T19:34:44Z",
@@ -1354,6 +1923,23 @@
       ],
       "teams": [
         "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
+      "id": "gn-ee18c0a21fc0ff0d",
+      "source": "google-news",
+      "published_at": "2026-12-29T19:32:00Z",
+      "title": "Wizards starting lineup after Anthony Davis - Draymond Green trade",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVJDZlE1NDQ1WXBGMWZPSGdXZFlwMzhNOS1RbjFyMk8xbllXbkt1NnBXS09RekVKWFkzZjFydUpfMTE2ZjNIc2toY3JOOU8teWVqR1l6UEdibzFBOTN1M2ZqdnYyNGVfckFxTlRxT0pvT0duRVF2czB5bndHVDBBalZNbEVtVnJOa200WXI0SDJoMUFUQWJkVGRoR3JseWd6VExqbEFLMElNUEF5OXkwRmktX3MyVndRZjM2S2VXaFJOenNib21LYlhQdnRhZw?oc=5",
+      "author": "USA Today",
+      "thumbnail": null,
+      "body_excerpt": "Wizards starting lineup after Anthony Davis - Draymond Green trade USA Today",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
         "washington-wizards"
       ]
     },
@@ -1669,441 +2255,6 @@
           "index": {
             "byteEnd": 111,
             "byteStart": 104
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Awmqeyoxhxyod73wcot4sqhe7%2Fapp.bsky.feed.post%2F3n5tf4lzwuc2q",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:26:42Z",
-      "title": "Warriors should offer to trade Anthony Davis to the Lakers for Luka Doncic",
-      "url": "https://bsky.app/profile/jonhamm.bsky.social/post/3n5tf4lzwuc2q",
-      "author": "Jon Hamm",
-      "thumbnail": null,
-      "body_excerpt": "Warriors should offer to trade Anthony Davis to the Lakers for Luka Doncic",
-      "players": [
-        "anthony-davis",
-        "luka-doncic"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "los-angeles-lakers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wmqeyoxhxyod73wcot4sqhe7/bafkreicgbxcxaroryqulu7dexbv7y4c7fepcct46s7zi3cvstkwaov23um",
-      "enriched": true
-    },
-    {
-      "id": "gn-b5fddeac95a5902d",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:26:25Z",
-      "title": "Coby White (groin) to miss two weeks",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSF9TY3hweFhGXzc1dUhpRl9xV3N0YVRzbFUxU1EzbDlXU1h5ZDVYQXViUFFRUS1nQUNWOTlWdGhzenoyajNXVHdaRHNJSWh6eVlmcVV0SGV4cDlDMVdnOTJUSm50clVla2hZbWdablhuYmhZLTlmd05sMzVtWXRDTzl4czBtbDNYdlNGRjhOVmo5RGozLTFhQXFKcWw2eDBzUWhWMQ?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Coby White (groin) to miss two weeks NBC Sports",
-      "players": [
-        "coby-white"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-6b327a225f3f2bd3",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:25:20Z",
-      "title": "The wildest NBA endings of 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmtnR3Y5VmNoN1FCMG9wLVNqQUF5eF8zT2Q3cllXRXFQMG91bS1JNm5mcWt2RDd1Yi1wUU5sNHl0MThfUGJvTGQ3Qjl5a3R6LVRkNFlGZ3hrQzRDTFdIOUJzSTlpU3BCa2RMSy1JSEJyX1g3b2poT1ZoYncwdHN5UXJ4RlktSmdWU2phVFdoUVVTRFA5cVJRU2hWZlRiMHVSTkN2aA?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "The wildest NBA endings of 2026 NBA.com",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5teye6ug222",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:24:19Z",
-      "title": "Last month in Houston, Alperen Sengun put the Lakers away by scoring 13 of his game-high 27 points in the 4th quarter",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5teye6ug222",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifoeqyxkzqobyabr6jp4snfixncp5leon7xgikje63agfw7kxlz7i/thumbnail.jpg",
-      "body_excerpt": "Last month in Houston, Alperen Sengun put the Lakers away by scoring 13 of his game-high 27 points in the 4th quarter\n\nAsked Walker Kessler, who was a game-worst -12 and was pulled from that contest, about the unique challenge of Sengun",
-      "players": [
-        "alperen-sengun"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifoeqyxkzqobyabr6jp4snfixncp5leon7xgikje63agfw7kxlz7i/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifoeqyxkzqobyabr6jp4snfixncp5leon7xgikje63agfw7kxlz7i/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-09e3acd74164f166",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:23:17Z",
-      "title": "Heat Interested in Acquiring Pacers Forward",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0lSdDE0SGExUG1jdTRrRXZRQ2NVanBhTGZaUXhPU3ppa2xJR05hZDl6dERRdktNMHlpa1ZHQ0ZzVFJ1cFBXMGpyb3JJOVBMZFRYcHN3S21fb3pDb3dUbU1ON3p5Q2E4b0xmTVRldHI1RUNCa1ZpeGl3NmdNUFFTeXVGaFdkLVVqYnNhWWF5WmxrYV96b1JYTw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Heat Interested in Acquiring Pacers Forward Yahoo Sports",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-0199b54d9b172df0",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:22:55Z",
-      "title": "NBA Blockbuster: Warriors Land Anthony Davis, Send Draymond Green To Wizards",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVmNtMEtFNDJIZmotWjFfQ1lFR2dwenI2WlktMW5kN3FUeW5EMkpfQUpNOGJMWG9LYkhnRU5FdVNkOW1BRmQwUjkxcUltMnU2SnJhRTZ5OGZoSEx3VTRBc0RfQUZ1VWFKMmFLTVA3czR6aGZ0WDIxUU9wZWFyRVB6eXlidW1ETk5UNWpFVjNNSklGZFZXM3hybXJKS1g0bkNVNU9CelhEOGtqZ1gxdUFxcVlJaVZFT182TklwYkhSZEdmWklUTmc?oc=5",
-      "author": "Forbes",
-      "thumbnail": null,
-      "body_excerpt": "NBA Blockbuster: Warriors Land Anthony Davis, Send Draymond Green To Wizards Forbes",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "washington-wizards"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5teuawefk2r",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:22:01Z",
-      "title": "Draymond Green’s legacy can’t get lost in all of this. Don’t judge him on who he has been at 36 years old. That man is a Warriors legend forever and deserves to be treated as such ",
-      "url": "https://bsky.app/profile/daltonjohnson.bsky.social/post/3n5teuawefk2r",
-      "author": "Dalton Johnson",
-      "thumbnail": null,
-      "body_excerpt": "Draymond Green’s legacy can’t get lost in all of this. Don’t judge him on who he has been at 36 years old. That man is a Warriors legend forever and deserves to be treated as such \n\nIn so many ways, he’s his own 1 of 1 bound for the Hall of Fame",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dwbpojkp6wykwcafasvwroi/bafkreidhwdyekurk3jktwzgtwhupkld4cqnttl7no4vahioehgjhignf3m",
-      "enriched": true
-    },
-    {
-      "id": "gn-356ab10603701f6a",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:20:46Z",
-      "title": "Pair of NY Knicks Stars Land in Top 10 of First Set of 2027 NBA All-Star Voting Results",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHVxaGxtejlYUEtDOVdhV3U4TWJ2VmFPa3doQkhiWm9HQnNfUHktRmpJWElpb1JmV1FZMkRsYUg1d1g2LUZ3R0E3N0F4aXBPSWp4M3BfSVBwNGtOWTJSQy1QaTEwNmRaZmlkR09GUENvWXl6T1NKSG1aWV80LWszclpIOW8?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pair of NY Knicks Stars Land in Top 10 of First Set of 2027 NBA All-Star Voting Results Yahoo Sports",
-      "players": [],
-      "teams": [
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3All23rgrkk7tvdjey3kflygoq%2Fapp.bsky.feed.post%2F3n5teoxkbzc2a",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:19:04Z",
-      "title": "The Warriors are trading for Anthony Davis. It costs them Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 unprotected first rounder.",
-      "url": "https://bsky.app/profile/anthonyvslater.bsky.social/post/3n5teoxkbzc2a",
-      "author": "Anthony Slater",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ll23rgrkk7tvdjey3kflygoq/bafkreigajqqjvkjgymrhlzcxfuo7btzrbixguovsatgvnl5rycqnck23lm",
-      "body_excerpt": "The Warriors are trading for Anthony Davis. It costs them Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 unprotected first rounder.\n\nInitial ESPN story",
-      "players": [
-        "anthony-davis",
-        "draymond-green",
-        "kristaps-porzingis",
-        "moses-moody"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-        "title": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-        "description": "The Warriors have acquired Anthony Davis in a blockbuster deal that sends Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ll23rgrkk7tvdjey3kflygoq/bafkreigajqqjvkjgymrhlzcxfuo7btzrbixguovsatgvnl5rycqnck23lm"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ll23rgrkk7tvdjey3kflygoq/bafkreiboudagjsnpjnz7nixe53q3scq2ngyozyoxehb5rgywfh26exkq5e",
-      "enriched": true
-    },
-    {
-      "id": "gn-5fe2667fe4f67dc6",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:18:45Z",
-      "title": "Warriors rumors: Anthony Davis contract extension on way after blockbuster trade involving Draymond Green",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWg1eVU4RmNUSVRBdFpheXdySF9rcUgxR0wwQzdtQWdzeC1yTFhKVi1yTzdIMTB5OTBwcC1NT1c0S2hhaDcwcUlpMW5YMkROd19GYjRxZFhzN0wzdWcwUDRkdy00d3dlS18tTDBVQjB0QzlqcFlHVTZNRGZsTUhaeDN2VTdkOTlTUUtmQ1YwSGpRY2FOOXNaUTUwbjdQSlQ5QTVBcW82MVBEdGV4UDFxUjN0MFp0T1dwZEJHNllJekdlUFVsdl8zVzBn?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Warriors rumors: Anthony Davis contract extension on way after blockbuster trade involving Draymond Green ClutchPoints",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-da3d6b390e171eaf",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:18:44Z",
-      "title": "Is CJ McCollum playing tonight? Hawks vs. Bulls injury report",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORFRyOXVSTEp4c1BRNGJLeG84YW43Tzh2OGRLYk9DYUVteExqTXRmY1U1aFFQMVZzb2RFWXRqWnhlQ0taNzhoWm5FcnNza2xhUTFIVTlxVkJpYkM1MGxuSDBrMndxQi0wOFFjRmZ4RjBxRnd1TVkzNWtQQnNBNkdmeWs0QTFlbDRpdURNWmlJWQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Is CJ McCollum playing tonight? Hawks vs. Bulls injury report Yahoo Sports",
-      "players": [
-        "cj-mccollum"
-      ],
-      "teams": [
-        "atlanta-hawks",
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "gn-6cd866212ed7aa94",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:16:42Z",
-      "title": "Knicks Face Major Josh Hart Decision That Could Unlock $16 Million",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0w3cHpSZDByaDY5bGFLTURLcTRIa3FDYUJwejZYZDdZalg0NzUzN0RaOFFBenAxa0xoWHltWGVPUXI2clVnYUZQZEJpTG13WndfWEx3Uzkzam04U2hjVXJqVVRQanN5LVA3T1R5Zk1GZWVOZzlHd2NGOVd6aVNfRWZqajF3SjA?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Knicks Face Major Josh Hart Decision That Could Unlock $16 Million Yahoo Sports",
-      "players": [
-        "josh-hart"
-      ],
-      "teams": [
-        "new-york-knicks"
-      ]
-    },
-    {
-      "id": "gn-92168223f58d8bfa",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:16:18Z",
-      "title": "Celtics win streak hasn't changed message from Joe Mazzulla",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDFILUpJNDhEZENNMjdJME9RdnljWTU1S19ueUhGOWx5M24wRlFtNHZOOS02LXNXY3NqT1JVamg4a2I2Z0RTVzd5V3FLUzhObEJQZXhKS0FWNUhwaUdVQWQ5Q2FacERqX3d3ZkFDT0gtaXpjeGZHSXJhS19sMTBfOXJGODNzNUhoNDBQalp3?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Celtics win streak hasn't changed message from Joe Mazzulla Yahoo Sports",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ]
-    },
-    {
-      "id": "gn-ee45d9fa06593c2a",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:16:05Z",
-      "title": "Trae Young, Aaron Gordon, Naz Reid's Updated NBA Landing Spots After Anthony Davis Trade",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR05rX013OFp4Szd3dUl1RzdudHE0YmV0aEVheElVRGo2TERNTE1YU2hNTGVsbEtuQ1lFTUJfSFNoMHY0MUhpbmk0TTRPVGpDc1Y0cTNMS3o5eU9vdW1zTlRETDNLNUZUUHU3Z3Nfa0g5ZHNuQXFTZldYbGNQR2hZUFMyNkhoRFg4emk3eTdvU2dXcHFKbFZQcU9PcGdBbTZ4NVZVektRZVQzcDhDdjVBNU51ZmM3a2MzQk9SZEtaeGU2V0w4T3pPVFB3?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Trae Young, Aaron Gordon, Naz Reid's Updated NBA Landing Spots After Anthony Davis Trade Bleacher Report",
-      "players": [
-        "aaron-gordon",
-        "anthony-davis",
-        "naz-reid",
-        "trae-young"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-58c7670875ad1a46",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:15:49Z",
-      "title": "Julian Phillips out for Rockets at Lakers",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEpTZnl4SkttbXJBREFtNnNoTHU3VWVqX20tajVabXRWT01RQm1ySjZDNXRfb1FoaTFFZjA0ZEd4SlIzcnF2T3FXUzUxMmhyb2JBREFyU3VvLXVvVGFjM3FjdGJ0UTJPSmRFRGowUGs2dWtuUndUZlJNNzZRTGc4cmRjRmJRMVNBZWpn?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Julian Phillips out for Rockets at Lakers Yahoo Sports",
-      "players": [
-        "julian-phillips"
-      ],
-      "teams": [
-        "houston-rockets",
-        "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "yt-KSLfr-hnmrs",
-      "source": "youtube",
-      "published_at": "2026-12-29T19:15:27Z",
-      "title": "Jeff says Austin Reaves is the 2nd best NBA shooting guard 👀 #shorts #basketball #sports #debate",
-      "url": "https://www.youtube.com/watch?v=KSLfr-hnmrs",
-      "author": "Club 520 Podcast",
-      "thumbnail": "https://i.ytimg.com/vi/KSLfr-hnmrs/maxresdefault.jpg",
-      "body_excerpt": "Jeff says Austin Reaves is the 2nd best NBA shooting guard 👀 #shorts #basketball #sports #debate #nba #basketball #jeffteague #story #stories #sports #podcast #storytime",
-      "players": [
-        "austin-reaves"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-ae2e1feb3f885704",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:13:50Z",
-      "title": "Clippers vs Pacers Injury Report: Darius Garland, Pascal Siakam Statuses Revealed",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXBVRUl0amZEb1JTSVFrSkw5dlVJZjNHemluMEtkbWticC1TZlBuYjVWdXpNXy1GNUItVzMxdWpwZ1dZUFdSRzJmaUo5bHYtTmFkSkxpYjhjVlVOTGhXNjBjRlFzTEg5TzVJbXNYWjNBc0lIZnowdmlJdkJuYXRlSHB3bmpIQmtOb3N1dmV3?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Clippers vs Pacers Injury Report: Darius Garland, Pascal Siakam Statuses Revealed Yahoo Sports",
-      "players": [
-        "darius-garland",
-        "pascal-siakam"
-      ],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5tef5r7ks2x",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:13:35Z",
-      "title": "Steph and AD on the same team...",
-      "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5tef5r7ks2x",
-      "author": "Oh No He Didn't 🤯",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreifydeava2oyqjazgbnbqavi2m2b3wcjsfacfiowirorzech3z2jau",
-      "body_excerpt": "Steph and AD on the same team...",
-      "players": [
-        "anthony-davis",
-        "stephen-curry"
-      ],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreifydeava2oyqjazgbnbqavi2m2b3wcjsfacfiowirorzech3z2jau",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
-      "enriched": true
-    },
-    {
-      "id": "gn-2527e0cbf077611b",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:13:28Z",
-      "title": "Paul George has high praise for Celtics Neemias Queta",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFhXVjBIc0NNOEZFSzVYV3VYamFIQ0M2elUxTC1jcGFjMVlIazYxOTNvQnE5SFY1dmY4dTQ0NEtmTjl4Vk9ITW1xazhXTThKSnBTMldGZm00TlI0dXNMOVY3dF9YWlJZVUczTENDQVhZT1QxOTB6ejBtUVVXSEZTMDRZbjlUTUdNMUtWbQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Paul George has high praise for Celtics Neemias Queta Yahoo Sports",
-      "players": [
-        "neemias-queta",
-        "paul-george"
-      ],
-      "teams": [
-        "boston-celtics"
-      ]
-    },
-    {
-      "id": "gn-202cb5247f634bec",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:13:12Z",
-      "title": "Draymond Green Traded to Wizards After 15 Years with Warriors in Seismic NBA Move",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFlENkVlN2lJcHVJWV9qSUFRRzdCZWNhbDVVc2VQRmJUWFJzanRNMXc4VUlFU1JFMWFxQ0FuUFgyNzRUcUlETmJObmN3RmduSU9IRnZaZUNkcG4yR2F1cWFOOV81TE5JaEtRNDNZeWZwa05Vb3kyMVpFYlZGczdzRHFaVnVXSnVCTFJibFF3?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Draymond Green Traded to Wizards After 15 Years with Warriors in Seismic NBA Move Yahoo Sports",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "washington-wizards"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n5teed5iok2c",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:13:07Z",
-      "title": "If healthy Porzingis was expected to be a starting level player but his career is over due to health",
-      "url": "https://bsky.app/profile/hoopinformatics.com/post/3n5teed5iok2c",
-      "author": "Hoop Informatics",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreic2lnhzsyzlmwzflacssmbwffjouu6r2ytpuyc5k5qbeai7nip2ze",
-      "body_excerpt": "If healthy Porzingis was expected to be a starting level player but his career is over due to health\n\nExpected EPM has Moody as high end rotation and Draymond Green is a deep bench level player\n\nWarriors may get better simply by not having to play Draymond, plus add upper end starter in AD",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreic2lnhzsyzlmwzflacssmbwffjouu6r2ytpuyc5k5qbeai7nip2ze",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreicemjv3gfnnmswrbgpaqufi7467da4axd2peens3wsftrqd65gbee",
-      "enriched": true
-    },
-    {
-      "id": "gn-78145ebfb908c8e5",
-      "source": "google-news",
-      "published_at": "2026-12-29T19:12:47Z",
-      "title": "Anthony Davis Traded to Warriors for Draymond Green, Live Updates and Analysis",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1lEMm4xMENoNnpPMWoxQVQ5ZVYwbGxrYThVQllyNXRjNGJvUFlUMUl6WkxIZXB1TUZXS2FZZ0oxeEtVOTU4N1BtN3E1OWxaOEw2UFVrNWF2LVZPakdYQTRQenA1RTMyRUJ4ZFdXVENVZUtmX040TFdSTzJkb0NoRTNyVGd0M2pvU1ZpUkxZYTNYc1BuVFB3cDdnNllVLUg1Qkd1VTJqbFQ4dGtYSFNuczBVdXVnZDQ?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Anthony Davis Traded to Warriors for Draymond Green, Live Updates and Analysis Bleacher Report",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ays6maljnfqys326bbksy5qdt%2Fapp.bsky.feed.post%2F3n5tecrih322l",
-      "source": "bluesky",
-      "published_at": "2026-12-29T19:12:15Z",
-      "title": "Social media reacts to Warriors acquiring Anthony Davis: 'It's a wrap for Draymond Green'",
-      "url": "https://bsky.app/profile/raulbarrigon.bsky.social/post/3n5tecrih322l",
-      "author": "Barry",
-      "thumbnail": null,
-      "body_excerpt": "Social media reacts to Warriors acquiring Anthony Davis: 'It's a wrap for Draymond Green'\n\nwww.hoopshype.com/story/sports...",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/29/social-media-reacts-to-warriors-acquiring-anthony-davis-its-a-wrap-for-draymond-green/93412186007/",
-        "title": "Social media reacts to Warriors acquiring Anthony Davis: 'It's a wrap for Draymond Green'",
-        "description": "End on an era: Draymond Green has been traded to Washington for Anthony Davis. Check out how social media reacted to the shocking news.",
-        "thumb": null
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ys6maljnfqys326bbksy5qdt/bafkreibfx5rcf2y34taavwasruxivalklwva77qa25kkw36g3imxajyyau",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.hoopshype.com/story/sports/nba/2026/12/29/social-media-reacts-to-warriors-acquiring-anthony-davis-its-a-wrap-for-draymond-green/93412186007/"
-            }
-          ],
-          "index": {
-            "byteEnd": 124,
-            "byteStart": 91
           }
         }
       ],
