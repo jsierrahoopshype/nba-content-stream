@@ -1,7 +1,7 @@
 {
   "slug": "san-antonio-spurs",
   "name": "San Antonio Spurs",
-  "generated_at": "2026-12-29T21:39:11Z",
+  "generated_at": "2026-12-29T21:52:43Z",
   "count": 1000,
   "items": [
     {
@@ -42,6 +42,22 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-e42889c0e68ee030",
+      "source": "google-news",
+      "published_at": "2026-12-29T21:26:51Z",
+      "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHdrZ0syenc3UkE3WUhYN1BsTXpwa3VvOFozOUFYTTB6YThEcGxONEV4Mk5oM0gxMjlrT2laYkUzRi01TkZoYlhYSVM1VnIxWjU3blBramxEZVdLaGxHSDdpOUt5cUJLRUtOQ1I0UXdEMi0zdHBWUmxLd2l4QUFZTktySzVRSTRsQlBrcXlia3R0Zw?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury Yahoo",
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "san-antonio-spurs"
+      ]
     },
     {
       "id": "gn-81bdd38821c81945",
@@ -18664,55 +18680,6 @@
         "memphis-grizzlies",
         "san-antonio-spurs"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Afdw3hkjrul22w75bdw5pcsn3%2Fapp.bsky.feed.post%2F3n47udbzjos22",
-      "source": "bluesky",
-      "published_at": "2026-12-09T07:40:26Z",
-      "title": "The (back in the Cup championship) #Spurs takeaways:",
-      "url": "https://bsky.app/profile/tomorsborn.bsky.social/post/3n47udbzjos22",
-      "author": "Tom Orsborn",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreif5rblzaii33ams7jxdx6ll6nhuoxxgndmoim66f7wvxrh4cpjaxe",
-      "body_excerpt": "The (back in the Cup championship) #Spurs takeaways:\n\n1.\tSpurs don’t mind the grueling schedule.\n2.\tExpect Harper to bounce back quickly again.\n3.\tReed looked solid backing up Wembanyama.\n\nwww.expressnews.com/sports/spurs...",
-      "players": [],
-      "teams": [
-        "san-antonio-spurs"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.expressnews.com/sports/spurs/article/3-takeaways-wembanyama-s-35-points-leads-spurs-22571652.php",
-        "title": "3 takeaways as Wembanyama's 35 points leads Spurs to NBA Cup title game",
-        "description": "The defending Western Conference champions will play the Boston Celtics on Friday in Indianapolis after finishing last year's in-season tournament as the runner-up.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreif5rblzaii33ams7jxdx6ll6nhuoxxgndmoim66f7wvxrh4cpjaxe"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidlg7iccs454n4bkidz2i7pvddgvohopvkl3ep5xyrpg4cmx45qta",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Spurs"
-            }
-          ],
-          "index": {
-            "byteEnd": 41,
-            "byteStart": 35
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.expressnews.com/sports/spurs/article/3-takeaways-wembanyama-s-35-points-leads-spurs-22571652.php"
-            }
-          ],
-          "index": {
-            "byteEnd": 226,
-            "byteStart": 191
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
