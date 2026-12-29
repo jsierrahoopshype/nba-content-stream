@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "bluesky",
-  "generated_at": "2026-12-29T21:10:30Z",
+  "generated_at": "2026-12-29T21:20:47Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5ov5wkmjc22",
@@ -36462,6 +36462,89 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3At5pdaa4ft35prjjwt22aw5fj%2Fapp.bsky.feed.post%2F3n5tkx6vjx22d",
+      "source": "bluesky",
+      "published_at": "2026-12-29T21:11:02Z",
+      "ingested_at": "2026-12-29T21:20:01Z",
+      "url": "https://bsky.app/profile/nekiasnba.bsky.social/post/3n5tkx6vjx22d",
+      "title": "Upgrade the Kornet spot!",
+      "author": {
+        "handle": "nekiasnba.bsky.social",
+        "display_name": "Nuh-KAI-us Duncan",
+        "url": "https://bsky.app/profile/nekiasnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t5pdaa4ft35prjjwt22aw5fj/bafkreihbhw2eotfqvc2ma7teeomwinzxpgpmfse2dnctlpt65fcdmji5wq"
+      },
+      "body_excerpt": "Upgrade the Kornet spot!",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 3,
+        "reposts": 2
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Peter Carlson",
+        "handle": "peterdcarlson.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:reys5m3lvgoqt3dfyrfu2yhf/bafkreig26tpwic66vmmgolsyuv27das2c2enzgadlo4acorgcl6j4boxpa",
+        "text": "my god @nekiasnba.bsky.social pitched Draymond to the Spurs on The Dunker Spot hoo boy",
+        "url": "https://bsky.app/profile/peterdcarlson.bsky.social/post/3n5tklnamkk2u",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:t5pdaa4ft35prjjwt22aw5fj"
+              }
+            ],
+            "index": {
+              "byteEnd": 29,
+              "byteStart": 7
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://youtu.be/cdxrFw8LXPw?si=adJBprr4GW0IujBi",
+          "title": "Anthony Davis traded to Warriors! Draymond Green heads to Wizards (INSTANT REACTION)",
+          "description": "YouTube video by Yahoo! Sports NBA",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:reys5m3lvgoqt3dfyrfu2yhf/bafkreignte4ycrfagtlm7bhlzt2fxypx6zjpfvtitk5ys2baq76h5aub7i"
+        }
+      }
+    },
+    {
+      "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5tl6rezns2k",
+      "source": "bluesky",
+      "published_at": "2026-12-29T21:15:17Z",
+      "ingested_at": "2026-12-29T21:20:01Z",
+      "url": "https://bsky.app/profile/sunsphx.bsky.social/post/3n5tl6rezns2k",
+      "title": "When preparation meets opportunity 🔥",
+      "author": {
+        "handle": "sunsphx.bsky.social",
+        "display_name": "Phoenix Suns",
+        "url": "https://bsky.app/profile/sunsphx.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264"
+      },
+      "body_excerpt": "When preparation meets opportunity 🔥",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreieyi5cy3tsppxx5rlvvvl5uh2mm2noestwxi6uf7tig5ap76cm6tu/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreieyi5cy3tsppxx5rlvvvl5uh2mm2noestwxi6uf7tig5ap76cm6tu/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreieyi5cy3tsppxx5rlvvvl5uh2mm2noestwxi6uf7tig5ap76cm6tu/thumbnail.jpg"
     }
   ]
 }
