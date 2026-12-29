@@ -1,9 +1,49 @@
 {
   "slug": "golden-state-warriors",
   "name": "Golden State Warriors",
-  "generated_at": "2026-12-29T16:53:34Z",
+  "generated_at": "2026-12-29T17:12:11Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5t4hwwxi22b",
+      "source": "bluesky",
+      "published_at": "2026-12-29T16:51:58Z",
+      "title": "Though Brandon Williams' career game last night was a pleasant surprise, the Warriors still have larger issues to overcome (via @daltonjohnson.bsky.social)",
+      "url": "https://bsky.app/profile/nbcswarriors.bsky.social/post/3n5t4hwwxi22b",
+      "author": "Warriors on NBC Sports Bay Area",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiaynzgapl5owzgcbwxvaiqm5s3bj53eu7s6ojsyferev2dofvj4ni",
+      "body_excerpt": "Though Brandon Williams' career game last night was a pleasant surprise, the Warriors still have larger issues to overcome (via @daltonjohnson.bsky.social)",
+      "players": [
+        "brandon-williams"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/brandon-williams-big-picture-problems-suns/1991669/",
+        "title": "Brandon Williams' big night, Warriors' bench effort vs. Suns can't mask bigger-picture problems",
+        "description": "Though Brandon Williams' career-high 34 points vs. the Suns was a pleasant surprise, the Golden State Warriors still have larger issues to overcome.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreiaynzgapl5owzgcbwxvaiqm5s3bj53eu7s6ojsyferev2dofvj4ni"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crcybmshorvvegmbkp5rvgjv/bafkreicnwnxnmxmxr2uko53p2eh7hv7sebqduk3c72vrxykxk2y3hschrm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:5dwbpojkp6wykwcafasvwroi"
+            }
+          ],
+          "index": {
+            "byteEnd": 154,
+            "byteStart": 128
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Ank756gkpj52ryc6gaorkvctp%2Fapp.bsky.feed.post%2F3n5t3untaps2u",
       "source": "bluesky",
@@ -16874,39 +16914,6 @@
         "golden-state-warriors",
         "toronto-raptors"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n4ya3v4eck2r",
-      "source": "bluesky",
-      "published_at": "2026-12-19T00:14:56Z",
-      "title": "The Warriors and Raptors are underway in Toronto, with Stephen Curry seven points shy of passing Hakeem Olajuwon in NBA career regular-season scoring.",
-      "url": "https://bsky.app/profile/nba.com/post/3n4ya3v4eck2r",
-      "author": "NBA",
-      "thumbnail": null,
-      "body_excerpt": "The Warriors and Raptors are underway in Toronto, with Stephen Curry seven points shy of passing Hakeem Olajuwon in NBA career regular-season scoring.\n\n📺 Warriors/Raptors is LIVE on Prime: www.nba.com/how-to-watch...",
-      "players": [
-        "stephen-curry"
-      ],
-      "teams": [
-        "golden-state-warriors",
-        "toronto-raptors"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreie2wkyorlhiqcykdphcm7co3t2u2bsrm7zfrp6i6i44mt7eeg2kpq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600390?partnerRef=NBA&platform=Bluesky&surface=Post"
-            }
-          ],
-          "index": {
-            "byteEnd": 219,
-            "byteStart": 192
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
