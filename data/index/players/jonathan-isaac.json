@@ -1,9 +1,74 @@
 {
   "slug": "jonathan-isaac",
   "name": "Jonathan Isaac",
-  "generated_at": "2026-12-29T22:10:48Z",
-  "count": 6,
+  "generated_at": "2026-12-29T22:22:49Z",
+  "count": 7,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5toa5y2ac2s",
+      "source": "bluesky",
+      "published_at": "2026-12-29T22:09:45Z",
+      "title": "My new #Magic notes for @orlandosentinel.com with the latest on Jonathan Isaac, Sean Sweeney’s coach’s challenges and Franz Wagner netting All-Star votes: www.orlandosentinel.com/2026/12/29/o...",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5toa5y2ac2s",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic4nh4tfogrwzoubxttl545tcn2ghujhiozinfzhpcg7hsjekyrj4",
+      "body_excerpt": "My new #Magic notes for @orlandosentinel.com with the latest on Jonathan Isaac, Sean Sweeney’s coach’s challenges and Franz Wagner netting All-Star votes: www.orlandosentinel.com/2026/12/29/o...",
+      "players": [
+        "franz-wagner",
+        "jonathan-isaac"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/12/29/orlando-magic-charlotte-hornets-jonathan-isaac-injury-update-nba-coaches-challenges-franz-wagner-all-star-voting-fan-returns-spectrum-center-sean-sweeney/",
+        "title": "Magic notes: Isaac update, Sweeney’s challenges, Wagner nets All-Star votes",
+        "description": "Magic forward Jonathan Isaac believes the extended rehab of his left knee is “trending in the right direction.”",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic4nh4tfogrwzoubxttl545tcn2ghujhiozinfzhpcg7hsjekyrj4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 13,
+            "byteStart": 7
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 44,
+            "byteStart": 24
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/12/29/orlando-magic-charlotte-hornets-jonathan-isaac-injury-update-nba-coaches-challenges-franz-wagner-all-star-voting-fan-returns-spectrum-center-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 198,
+            "byteStart": 159
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-5dc1fda021c2a8c3",
       "source": "google-news",
