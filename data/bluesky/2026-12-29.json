@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "bluesky",
-  "generated_at": "2026-12-29T19:51:15Z",
+  "generated_at": "2026-12-29T20:11:53Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5ov5wkmjc22",
@@ -34842,6 +34842,586 @@
       "teams": [
         "golden-state-warriors",
         "washington-wizards"
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3A6md2o5aobb6i5rvbpx35g5yq%2Fapp.bsky.feed.post%2F3n5tglt43uk2s",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:53:06Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/wtevs.bsky.social/post/3n5tglt43uk2s",
+      "title": "lol what",
+      "author": {
+        "handle": "wtevs.bsky.social",
+        "display_name": "Katie Heindl",
+        "url": "https://bsky.app/profile/wtevs.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6md2o5aobb6i5rvbpx35g5yq/bafkreihoxkxe7oajxn4hzfib7icbnekg3bop72ej7z4c4yqi2w3pxqwlfi"
+      },
+      "body_excerpt": "lol what",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 10,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5tgpbltgc2p",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:55:02Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5tgpbltgc2p",
+      "title": "Believe that is the Boom record for points in a half, up 84-38 at the break.",
+      "author": {
+        "handle": "tonyreast.bsky.social",
+        "display_name": "Tony East",
+        "url": "https://bsky.app/profile/tonyreast.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei"
+      },
+      "body_excerpt": "Believe that is the Boom record for points in a half, up 84-38 at the break.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Tony East",
+        "handle": "tonyreast.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
+        "text": "Unrelated to individual performance: The Boom are ahead 68-25 in the second quarter. No typo.",
+        "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5tfqbjepc2o"
+      }
+    },
+    {
+      "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n5tgpine3u2q",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:55:09Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/realgmnba.bsky.social/post/3n5tgpine3u2q",
+      "title": "Anthony Davis, Warriors Interested In Long-Term Deal After Trade https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
+      "author": {
+        "handle": "realgmnba.bsky.social",
+        "display_name": "RealGM",
+        "url": "https://bsky.app/profile/realgmnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:635cuwuwdmeaqrubnkorrcjj/bafkreihphtdom6qobdx2q7ug5jcupvxd56u37byhsmdseguhezdkp6m7ui"
+      },
+      "body_excerpt": "Anthony Davis, Warriors Interested In Long-Term Deal After Trade https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
+      "media": {
+        "type": "link",
+        "uri": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
+        "title": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
+        "description": "Invalid response status code (403)",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade"
+            }
+          ],
+          "index": {
+            "byteEnd": 173,
+            "byteStart": 65
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ai732zeq2rkbq2db66afktt5i%2Fapp.bsky.feed.post%2F3n5tgsifqrc2g",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:56:50Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/hoopshypeofficial.bsky.social/post/3n5tgsifqrc2g",
+      "title": "Warriors depth chart if everybody is healthy.",
+      "author": {
+        "handle": "hoopshypeofficial.bsky.social",
+        "display_name": "HoopsHype",
+        "url": "https://bsky.app/profile/hoopshypeofficial.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreiab6v53leoxf5wdpoufi23thbm4ufuedfzcgvnindu2g65j7u2xpq"
+      },
+      "body_excerpt": "Warriors depth chart if everybody is healthy.\n\nA big if, if you ask me.",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreidmwzait7gqiphhzh4haue3y5z3z7yopu35nh64gpm66vcamueyfi",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 3,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:i732zeq2rkbq2db66afktt5i/bafkreidmwzait7gqiphhzh4haue3y5z3z7yopu35nh64gpm66vcamueyfi"
+    },
+    {
+      "id": "bs-did%3Aplc%3Ax5ws4443357brulpdp7zl2qt%2Fapp.bsky.feed.post%2F3n5tgvdl66s2k",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:58:25Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/mikefinger.bsky.social/post/3n5tgvdl66s2k",
+      "title": "We have to stop sending podcasters to DC.",
+      "author": {
+        "handle": "mikefinger.bsky.social",
+        "display_name": "Mike Finger",
+        "url": "https://bsky.app/profile/mikefinger.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x5ws4443357brulpdp7zl2qt/bafkreifxwlc4xazbdd3f4hf2yp77njyedfaou67caxdofl2wftlg637tzu"
+      },
+      "body_excerpt": "We have to stop sending podcasters to DC.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5tgwdpra22j",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:58:59Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/christopherhine.bsky.social/post/3n5tgwdpra22j",
+      "title": "Anthony Davis speculation season is over for the 76ers. Now enjoy its spinoff, Draymond Green speculation season: www.inquirer.com/sixers/sixer...",
+      "author": {
+        "handle": "christopherhine.bsky.social",
+        "display_name": "Chris Hine",
+        "url": "https://bsky.app/profile/christopherhine.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreifwzfgb34ucql5h5ivezbp53ugm5dhunolaawqttjyevaovqsn7jm"
+      },
+      "body_excerpt": "Anthony Davis speculation season is over for the 76ers. Now enjoy its spinoff, Draymond Green speculation season: www.inquirer.com/sixers/sixer...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.inquirer.com/sixers/sixers-draymond-green-anthony-davis-lebron-james-joel-embiid-trade-deadline-buyout-20261229.html",
+        "title": "The Sixers are searching for a big man on the buyout market. Could Draymond Green fill that need?",
+        "description": "There are still some steps before any of that happens. The Wizards have to keep exploring the trade market, where a good offer could materialize.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreiecl45tmd5x4ece7swe3neupjni7752dvmzedssjrypzp2cnaoldu"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreiecl45tmd5x4ece7swe3neupjni7752dvmzedssjrypzp2cnaoldu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.inquirer.com/sixers/sixers-draymond-green-anthony-davis-lebron-james-joel-embiid-trade-deadline-buyout-20261229.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 146,
+            "byteStart": 114
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5tgwkc2ps2x",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:59:06Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5tgwkc2ps2x",
+      "title": "Game 32 of 82.",
+      "author": {
+        "handle": "btrowland.bsky.social",
+        "display_name": "Brad Rowland",
+        "url": "https://bsky.app/profile/btrowland.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i"
+      },
+      "body_excerpt": "Game 32 of 82.",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreia5cj44wvmypmcafquptr3eobsajlropip7w5izgzevukwjpk3kqm",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreia5cj44wvmypmcafquptr3eobsajlropip7w5izgzevukwjpk3kqm"
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5tgxff7qk22",
+      "source": "bluesky",
+      "published_at": "2026-12-29T19:59:34Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5tgxff7qk22",
+      "title": "Anthony Davis is going from the NBA team that passes the second-fewest times per game in the league (Wizards ahead of only the Kings) to the team that passes the second-most times per game in the league (Warriors behind only the Pacers)",
+      "author": {
+        "handle": "lawmurraythenu.bsky.social",
+        "display_name": "Law Murray 📘",
+        "url": "https://bsky.app/profile/lawmurraythenu.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi"
+      },
+      "body_excerpt": "Anthony Davis is going from the NBA team that passes the second-fewest times per game in the league (Wizards ahead of only the Kings) to the team that passes the second-most times per game in the league (Warriors behind only the Pacers)",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "indiana-pacers",
+        "sacramento-kings",
+        "washington-wizards"
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Aizehxvvqo37nfna3245hhtt3%2Fapp.bsky.feed.post%2F3n5th4ld6os2s",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:02:28Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/stephnoh.bsky.social/post/3n5th4ld6os2s",
+      "title": "My Warriors and Wizards grades for the Anthony Davis trade: www.sportingnews.com/us/nba/news/...",
+      "author": {
+        "handle": "stephnoh.bsky.social",
+        "display_name": "Steph Noh",
+        "url": "https://bsky.app/profile/stephnoh.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:izehxvvqo37nfna3245hhtt3/bafkreid3iwb4lrrfhpnhazki2o5jhre3zoqkdr5wvdemeww626ixxbyhmm"
+      },
+      "body_excerpt": "My Warriors and Wizards grades for the Anthony Davis trade: www.sportingnews.com/us/nba/news/...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.sportingnews.com/us/nba/news/anthony-davis-draymond-green-trade-grades-warriors-wizards/3bd3d18af6ccdfbfefa45ba8",
+        "title": "Anthony Davis-Draymond Green trade grades: Warriors get upgrade with some risks, Wizards gain great asset | Sporting News",
+        "description": "How the Warriors and Wizards each did in the Anthony Davis-for-Draymond Green swap",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:izehxvvqo37nfna3245hhtt3/bafkreic33uv2oen6cplscxkpsrsvs5kq7qouwlxfkxoddlbwdwpohtbapq"
+      },
+      "engagement": {
+        "likes": 5,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:izehxvvqo37nfna3245hhtt3/bafkreic33uv2oen6cplscxkpsrsvs5kq7qouwlxfkxoddlbwdwpohtbapq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.sportingnews.com/us/nba/news/anthony-davis-draymond-green-trade-grades-warriors-wizards/3bd3d18af6ccdfbfefa45ba8"
+            }
+          ],
+          "index": {
+            "byteEnd": 96,
+            "byteStart": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Apgrqrtjyigyi3h4ygzkhxwkj%2Fapp.bsky.feed.post%2F3n5thcjrbgk2o",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:05:48Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/mikevorkunov.bsky.social/post/3n5thcjrbgk2o",
+      "title": "A reminder, for all the Draymond Green buyout dreamers, NBA teams over the first apron can't sign a player who made more than the non-taxpayer MLE ($15.044 mil) before he got bought out. Right now those are the Knicks, Timberwolves, Warriors, Magic, Thunder, Nuggets and Suns",
+      "author": {
+        "handle": "mikevorkunov.bsky.social",
+        "display_name": "Mike Vorkunov",
+        "url": "https://bsky.app/profile/mikevorkunov.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/bafkreicdumllig6oujl6ukh77j4ssr2utyqudic6qzbhy3mxelwyn4pkcq"
+      },
+      "body_excerpt": "A reminder, for all the Draymond Green buyout dreamers, NBA teams over the first apron can't sign a player who made more than the non-taxpayer MLE ($15.044 mil) before he got bought out. Right now those are the Knicks, Timberwolves, Warriors, Magic, Thunder, Nuggets and Suns",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/bafkreihcokwrcg2zd6gonkpqvr7x3yq2bhbguptr5exylx5rfvheza3ajm",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 10,
+        "reposts": 3
+      },
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "denver-nuggets",
+        "golden-state-warriors",
+        "milwaukee-bucks",
+        "minnesota-timberwolves",
+        "new-york-knicks",
+        "oklahoma-city-thunder",
+        "orlando-magic",
+        "phoenix-suns"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/bafkreihcokwrcg2zd6gonkpqvr7x3yq2bhbguptr5exylx5rfvheza3ajm"
+    },
+    {
+      "id": "bs-did%3Aplc%3Attdh7r3vieg47hyuc6a77eau%2Fapp.bsky.feed.post%2F3n5thcswhbc2j",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:05:58Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/taylorsnarr.bsky.social/post/3n5thcswhbc2j",
+      "title": "Warriors go from 12th to 7th in Team EPM after trade (+1.2 increase). Top 10 teams right now:",
+      "author": {
+        "handle": "taylorsnarr.bsky.social",
+        "display_name": "Taylor Snarr",
+        "url": "https://bsky.app/profile/taylorsnarr.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ttdh7r3vieg47hyuc6a77eau/bafkreicow7rya3ga4uahkntzkn5q65omw46u7wuy6mwgs3zsqzcswayfsa"
+      },
+      "body_excerpt": "Warriors go from 12th to 7th in Team EPM after trade (+1.2 increase). Top 10 teams right now:",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ttdh7r3vieg47hyuc6a77eau/bafkreic7bhyuh3qfrtezlhamyx5h44ndepebou6qwve64xcgjwpkasbfge",
+            "alt": "top 10 teams in Team EPM: Celtics, Spurs, Rockets, Nuggets, Pistons, Timberwolves, Warriors, Lakers, Cavs, Thunder"
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ttdh7r3vieg47hyuc6a77eau/bafkreic7bhyuh3qfrtezlhamyx5h44ndepebou6qwve64xcgjwpkasbfge"
+    },
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5thexid6u2w",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:07:09Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5thexid6u2w",
+      "title": "WATCH: Walker Kessler reacts to Anthony Davis being traded to Warriors.",
+      "author": {
+        "handle": "lakersnation.bsky.social",
+        "display_name": "LakersNation.com",
+        "url": "https://bsky.app/profile/lakersnation.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e"
+      },
+      "body_excerpt": "WATCH: Walker Kessler reacts to Anthony Davis being traded to Warriors.\nlakersnation.com/lakers-video...",
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/lakers-video-walker-kessler-reacts-to-anthony-davis-being-traded-to-warriors/",
+        "title": "Lakers center Walker Kessler reacts to Anthony Davis trade to Warriors",
+        "description": "Los Angeles Lakers video of Walker Kessler reacting to Anthony Davis getting traded to the Golden State Warriors.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreibsrzs3j6feudqcgziz3txdqaxvyjlkqabu3ktnfnqmhowxctntpa"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis",
+        "walker-kessler"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreibsrzs3j6feudqcgziz3txdqaxvyjlkqabu3ktnfnqmhowxctntpa",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/lakers-video-walker-kessler-reacts-to-anthony-davis-being-traded-to-warriors/"
+            }
+          ],
+          "index": {
+            "byteEnd": 104,
+            "byteStart": 72
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Arrh5me656wmncolysevqhc4y%2Fapp.bsky.feed.post%2F3n5thfrswb22m",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:07:37Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/adamaaronson.bsky.social/post/3n5thfrswb22m",
+      "title": "On the Sixers' angle of the Anthony Davis trade – mostly focused on Draymond Green.",
+      "author": {
+        "handle": "adamaaronson.bsky.social",
+        "display_name": "Adam Aaronson",
+        "url": "https://bsky.app/profile/adamaaronson.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rrh5me656wmncolysevqhc4y/bafkreic5e2dbeyhtbdt345o3qcnp36uydttbs6bstqatp6aketr6u6glva"
+      },
+      "body_excerpt": "On the Sixers' angle of the Anthony Davis trade – mostly focused on Draymond Green.\n\nThe mechanics + possible timing if Green wants to join LeBron James – and why I view sooner as better given the critical basketball questions I have, also outlined inside: www.phillyvoice.com/draymond-gre...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.phillyvoice.com/draymond-green-sixers-joel-embiid-staying-put-breaking-down-anthony-davis-trade/",
+        "title": "Draymond Green to Sixers? Joel Embiid stays? More on the Anthony Davis trade",
+        "description": "Could the Golden State Warriors' decision to trade for Anthony Davis lead to Draymond Green joining LeBron James' Sixers?",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rrh5me656wmncolysevqhc4y/bafkreibp62cby35ynhfpbkw72unuwrgkeq73u5xoyjyi7l5ii3fmxfo5c4"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis",
+        "draymond-green",
+        "lebron-james"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rrh5me656wmncolysevqhc4y/bafkreibp62cby35ynhfpbkw72unuwrgkeq73u5xoyjyi7l5ii3fmxfo5c4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.phillyvoice.com/draymond-green-sixers-joel-embiid-staying-put-breaking-down-anthony-davis-trade/"
+            }
+          ],
+          "index": {
+            "byteEnd": 296,
+            "byteStart": 261
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n5thlwgicc25",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:11:03Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/realgmnba.bsky.social/post/3n5thlwgicc25",
+      "title": "Draymond Green Cannot Return To Warriors This Season https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
+      "author": {
+        "handle": "realgmnba.bsky.social",
+        "display_name": "RealGM",
+        "url": "https://bsky.app/profile/realgmnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:635cuwuwdmeaqrubnkorrcjj/bafkreihphtdom6qobdx2q7ug5jcupvxd56u37byhsmdseguhezdkp6m7ui"
+      },
+      "body_excerpt": "Draymond Green Cannot Return To Warriors This Season https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
+      "media": {
+        "type": "link",
+        "uri": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
+        "title": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
+        "description": "Invalid response status code (403)",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season"
+            }
+          ],
+          "index": {
+            "byteEnd": 150,
+            "byteStart": 53
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5thm3vto22p",
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:11:09Z",
+      "ingested_at": "2026-12-29T20:10:10Z",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5thm3vto22p",
+      "title": "Braden Smith and Kobe Brown are done for the day. Just the first half for each. Pacers play later.",
+      "author": {
+        "handle": "tonyreast.bsky.social",
+        "display_name": "Tony East",
+        "url": "https://bsky.app/profile/tonyreast.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei"
+      },
+      "body_excerpt": "Braden Smith and Kobe Brown are done for the day. Just the first half for each. Pacers play later.\n\nSmith: 7 points (3/3) and 9 assists in 15 minutes.\n\nBrown: 7 points (3/7), 3 rebounds, 5 assists in 16 minutes.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "braden-smith",
+        "kobe-brown"
+      ],
+      "teams": [
+        "indiana-pacers"
       ],
       "enriched": true
     }
