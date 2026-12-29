@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "bluesky",
-  "generated_at": "2026-12-29T11:09:50Z",
+  "generated_at": "2026-12-29T11:21:13Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5ov5wkmjc22",
@@ -27323,6 +27323,60 @@
       ],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5sjsc25zc23",
+      "source": "bluesky",
+      "published_at": "2026-12-29T11:17:44Z",
+      "ingested_at": "2026-12-29T11:20:17Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5sjsc25zc23",
+      "title": "Payton Pritchard passes Antoine Walker and Derrick White in all-time 7+ three-pointer games for the Celtics:",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Payton Pritchard passes Antoine Walker and Derrick White in all-time 7+ three-pointer games for the Celtics:\n\n1. Jayson Tatum — 19\n2. Sam Hauser — 10\nT3. Payton Pritchard — 9 ⬅️\nT3. Jaylen Brown — 9\nT5. Antoine Walker — 8\nT5. Derrick White — 8\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreibkijrrau55nrmle7jehcl5jvf6uaf6jh6hpmistfhx2hvcvrgkai",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "derrick-white",
+        "jaylen-brown",
+        "jayson-tatum",
+        "payton-pritchard",
+        "sam-hauser"
+      ],
+      "teams": [
+        "boston-celtics"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreibkijrrau55nrmle7jehcl5jvf6uaf6jh6hpmistfhx2hvcvrgkai",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 265,
+            "byteStart": 261
+          }
+        }
+      ]
     }
   ]
 }
