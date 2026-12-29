@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "source": "bluesky",
-  "generated_at": "2026-12-29T11:50:58Z",
+  "generated_at": "2026-12-29T12:14:45Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5ov5wkmjc22",
@@ -27374,6 +27374,63 @@
           "index": {
             "byteEnd": 265,
             "byteStart": 261
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5slzbviwc23",
+      "source": "bluesky",
+      "published_at": "2026-12-29T11:57:27Z",
+      "ingested_at": "2026-12-29T12:14:00Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5slzbviwc23",
+      "title": "Most games with a player hitting 5+ threes this season:",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Most games with a player hitting 5+ threes this season:\n\nLakers 21\nWarriors 19\nMagic 16\nCeltics 16\nPistons, Blazers, Hornets, Jazz 15\n\nLuka has 16 of the Lakers' 21. At the bottom: the Rockets and Pelicans, with 5 each.\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreihinme32k75xxtbi35y3uji2g2qokyexe2y5b4tqr3t3kcfxuxck4",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [
+        "boston-celtics",
+        "charlotte-hornets",
+        "detroit-pistons",
+        "golden-state-warriors",
+        "houston-rockets",
+        "los-angeles-lakers",
+        "new-orleans-pelicans",
+        "orlando-magic",
+        "portland-trail-blazers",
+        "utah-jazz"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreihinme32k75xxtbi35y3uji2g2qokyexe2y5b4tqr3t3kcfxuxck4",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 225,
+            "byteStart": 221
           }
         }
       ]
