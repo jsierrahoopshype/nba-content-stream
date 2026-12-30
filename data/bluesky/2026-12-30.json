@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T22:21:14Z",
+  "generated_at": "2026-12-30T22:36:41Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -42742,6 +42742,54 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Ap4bdafxchicaouixvkysn5ua%2Fapp.bsky.feed.post%2F3n5w7dgg6q22w",
+      "source": "bluesky",
+      "published_at": "2026-12-30T22:21:07Z",
+      "ingested_at": "2026-12-30T22:35:41Z",
+      "url": "https://bsky.app/profile/alexmcdaniel.co/post/3n5w7dgg6q22w",
+      "title": "not gonna bully y’all into it like I did with shoresy ",
+      "author": {
+        "handle": "alexmcdaniel.co",
+        "display_name": "Alex McDaniel",
+        "url": "https://bsky.app/profile/alexmcdaniel.co",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p4bdafxchicaouixvkysn5ua/bafkreigasn6whw4ox2qqh3wn4j2vkl2or7ehzibp4thvzgp3fxp3bxkdiq"
+      },
+      "body_excerpt": "not gonna bully y’all into it like I did with shoresy \n\nbut stick is wonderful, watch it or else",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Ian Hudson",
+        "handle": "iphudson.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:swwh5722qamkogzadks5kvbv/bafkreibaizqa3ucwmvjjggjklf74hs2lb6ei7gpc74vyrhzuppbpqb3frm",
+        "text": "@kylebandujo.bsky.social Kyle I’m sure I’m not alone when I insist that you cover Stick for the pod- it’s a goddamn delight, the golf is great, and there’s some serious heat being thrown by Owen Wilson, Marc Maron, and in the most recent season, Timothy Olyphant and Rhea Seahorn",
+        "url": "https://bsky.app/profile/iphudson.bsky.social/post/3n5o53meqgk2h",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#mention",
+                "did": "did:plc:bxzbvsln4zfdgexsogwf7h3q"
+              }
+            ],
+            "index": {
+              "byteEnd": 24,
+              "byteStart": 0
+            }
+          }
+        ]
+      }
     }
   ]
 }
