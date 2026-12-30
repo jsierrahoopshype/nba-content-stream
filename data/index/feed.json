@@ -1,8 +1,290 @@
 {
-  "generated_at": "2026-12-30T14:24:49Z",
+  "generated_at": "2026-12-30T14:39:17Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5vf3tev4k2s",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:31:35Z",
+      "title": "Same",
+      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5vf3tev4k2s",
+      "author": "Jim Owczarski",
+      "thumbnail": null,
+      "body_excerpt": "Same",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
+      "quote": {
+        "author": "ACARS Drama",
+        "handle": "acarsdrama.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:h45npzawmwlb4xcqqxk6fiec/bafkreicx242zzmjxt4yq6heoklbxyr3b2hqltbdulvbwmupzn7ckzisnfu",
+        "text": "Air to Ground Message: \n\nBRO THIS IS NOT THE DAY I WANTED TODAY \n\nArea: Virginia, USA \nType: Bombardier CRJ900\nA: #a02a2c1e730 \nF: #faa596683a7",
+        "url": "https://bsky.app/profile/acarsdrama.bsky.social/post/3n5vdlfr3ws2j",
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "a02a2c1e730"
+              }
+            ],
+            "index": {
+              "byteEnd": 126,
+              "byteStart": 114
+            }
+          },
+          {
+            "$type": "app.bsky.richtext.facet",
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "faa596683a7"
+              }
+            ],
+            "index": {
+              "byteEnd": 143,
+              "byteStart": 131
+            }
+          }
+        ]
+      },
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Adl5qk5kkrd4tcdskgc5soow2%2Fapp.bsky.feed.post%2F3n5vezy6kxc2h",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:30:33Z",
+      "title": "Streaking #Hornets are close to welcoming Kon Knueppel back into the rotation:",
+      "url": "https://bsky.app/profile/rodboone.bsky.social/post/3n5vezy6kxc2h",
+      "author": "Rod Boone",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dl5qk5kkrd4tcdskgc5soow2/bafkreic4vdjyzk5hso7mug2mkraorbp35c4ukwiplasiteulzm2nnhu7vm",
+      "body_excerpt": "Streaking #Hornets are close to welcoming Kon Knueppel back into the rotation:\n\ntinyurl.com/4r4jn534\n#nbasky",
+      "players": [
+        "kon-knueppel"
+      ],
+      "teams": [
+        "charlotte-hornets"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://tinyurl.com/4r4jn534",
+        "title": "Kon Knueppel’s return is near and streaking Charlotte Hornets may finally be whole soon",
+        "description": "Rising star has played only a half-dozen minutes in his second season in the NBA.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dl5qk5kkrd4tcdskgc5soow2/bafkreic4vdjyzk5hso7mug2mkraorbp35c4ukwiplasiteulzm2nnhu7vm"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl5qk5kkrd4tcdskgc5soow2/bafkreibsit7dclh6v3forewi26dtrrmselyvnuwix7kndwtqbpwfq7chgu",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Hornets"
+            }
+          ],
+          "index": {
+            "byteEnd": 18,
+            "byteStart": 10
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://tinyurl.com/4r4jn534"
+            }
+          ],
+          "index": {
+            "byteEnd": 100,
+            "byteStart": 80
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "nbasky"
+            }
+          ],
+          "index": {
+            "byteEnd": 108,
+            "byteStart": 101
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-d514e3525e78f91e",
+      "source": "google-news",
+      "published_at": "2026-12-30T14:30:27Z",
+      "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUlLb3JlWEt5ZkgtZ3lVZFpwMEtCV3dLVDRfcGZRYldfWFVfR01EM0JLclhCNjRScXN6bkc3SEpfaEdxZ0FEUjAtd3lyLXdqazkwV2U5bnJvVGdITnBDWVBlT0FPN0xZVUZOZ2hRTEtzQnI2eE1NYUhZcDdwcjR0Nkt4djI?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move CBS Sports",
+      "players": [
+        "anthony-davis",
+        "stephen-curry"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Avcumvue2gcsxexermtdg6cr7%2Fapp.bsky.feed.post%2F3n5vesxeupk2h",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:26:37Z",
+      "title": "🚨 New Words 🚨",
+      "url": "https://bsky.app/profile/tommybeernba.bsky.social/post/3n5vesxeupk2h",
+      "author": "Tommy Beer",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreif66fd7gmpgjglcfvqt2jmfvhpvfu5ruwhk77utfxv4vauk6yysny",
+      "body_excerpt": "🚨 New Words 🚨\n\nKnicks 2027 Trade Deadline Primer\n\nWhat does Leon Rose have to work with, who might be on the move, and how much should the Knicks be willing to sacrifice to improve their chances of repeating as NBA champs?\n\n📬 Freshly Delivered to Inboxes 📬\n\ntommybeer.substack.com/p/knicks-202...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://tommybeer.substack.com/p/knicks-2027-trade-deadline-primer",
+        "title": "Knicks 2027 Trade Deadline Primer",
+        "description": "What does Leon Rose have to work with, who might be on the move, and how much should the Knicks be willing to sacrifice to improve their chances of repeating as NBA champs?",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreif66fd7gmpgjglcfvqt2jmfvhpvfu5ruwhk77utfxv4vauk6yysny"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://tommybeer.substack.com/p/knicks-2027-trade-deadline-primer"
+            }
+          ],
+          "index": {
+            "byteEnd": 308,
+            "byteStart": 270
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-3f8b565f074ec98a",
+      "source": "google-news",
+      "published_at": "2026-12-30T14:24:34Z",
+      "title": "Houston Might Have a Problem as Anthony Davis Joins Another Rockets' Rival",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdzI5NmZ5d0Y2akdvSC1mamFkRjE1U1NHRzlwbThyWGdmaDRtWTZqUy1GZVJQZ2NwcWF6Sy1SRFR4ZUtGUVVQdE1HR2FUZ1kwTFY2LWtpZGtzOEhTam51N3M2WWxiTURPTDhaWURZRWRfY3dITEd5M01WaDdHVVd3VjV4VUlxZ0FUNG1fc3JmVU1rY2ROWE8ydUhNQ0xIbzE2TjZaNDRXZ1FfWEVzbElJelYxWXJ0TnliMF85RllmOA?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Houston Might Have a Problem as Anthony Davis Joins Another Rockets' Rival Sports Illustrated",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "houston-rockets"
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5vep6wdyc2s",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:24:31Z",
+      "title": "Don’t worry he’ll be able pick his preferred, winning destination when he’s bought out.🙄",
+      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5vep6wdyc2s",
+      "author": "Jim Owczarski",
+      "thumbnail": null,
+      "body_excerpt": "Don’t worry he’ll be able pick his preferred, winning destination when he’s bought out.🙄",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
+      "quote": {
+        "author": "NBA Stat",
+        "handle": "nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u",
+        "text": "Zach LaVine was −27 in 20 min. in the Kings' loss to the 76ers, passing Bismack Biyombo for 3rd-worst career +/- since 1996-97.\n\nLaVine is now at −2,319. Only Shareef Abdur-Rahim (−2,904) and Ricky Davis are lower.\n\nHe's been a minus in 12 of 13 seasons, only exception being +18 in 2022-23.\n\n#NBA",
+        "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5vehbhj4c23",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#tag",
+                "tag": "NBA"
+              }
+            ],
+            "index": {
+              "byteEnd": 303,
+              "byteStart": 299
+            }
+          }
+        ],
+        "media": {
+          "type": "image",
+          "images": [
+            {
+              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigla7balohe7pemic3jzlrrhbz2ssrgujplwoty7zkc6gl776awj4",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Aoj5blc3orcaoahohplfbaoz2%2Fapp.bsky.feed.post%2F3n5vensacbc2i",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:23:44Z",
+      "title": "Since Keldon went down, Carter Bryant has netted 10 points, 3.6 boards, hit 51.4% of his shots, including 40.4% of his triples, all while playing better-than-expected defense.",
+      "url": "https://bsky.app/profile/msjnba.bsky.social/post/3n5vensacbc2i",
+      "author": "Morten Stig Jensen",
+      "thumbnail": null,
+      "body_excerpt": "Since Keldon went down, Carter Bryant has netted 10 points, 3.6 boards, hit 51.4% of his shots, including 40.4% of his triples, all while playing better-than-expected defense.\n\nSaving grace, indeed.",
+      "players": [
+        "carter-bryant"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oj5blc3orcaoahohplfbaoz2/bafkreigdw2qkaiqe2br44havisc7kwfa6btfyuphz6bxshggwmldjtx5va",
+      "quote": {
+        "author": "Morten Stig Jensen",
+        "handle": "msjnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oj5blc3orcaoahohplfbaoz2/bafkreigdw2qkaiqe2br44havisc7kwfa6btfyuphz6bxshggwmldjtx5va",
+        "text": "This is Carter Bryant's chance. He's been underwhelming this year, so this could be his saving grace.",
+        "url": "https://bsky.app/profile/msjnba.bsky.social/post/3n4dthcipnk2a"
+      },
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m%2Fapp.bsky.feed.post%2F3n5vem7xguk2w",
+      "source": "bluesky",
+      "published_at": "2026-12-30T14:22:51Z",
+      "title": "I wrote about the return of the Zombie Pacers - who picked up in the backcourt on 34% of their defensive possessions in the 4Q, compared to 14% prior to. ",
+      "url": "https://bsky.app/profile/caitlinmaycooper.bsky.social/post/3n5vem7xguk2w",
+      "author": "Caitlin Cooper",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m/bafkreih7optf54co6ifa45rwo3aqbciorgtoxlsf47xysqfzkv6qr3fkgy/thumbnail.jpg",
+      "body_excerpt": "I wrote about the return of the Zombie Pacers - who picked up in the backcourt on 34% of their defensive possessions in the 4Q, compared to 14% prior to. \n\nOn forcing a longer process from longer tenured players, and all the other details from a 26-8 run (no paywall): www.patreon.com/basketballsh...",
+      "players": [],
+      "teams": [
+        "indiana-pacers"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m/bafkreih7optf54co6ifa45rwo3aqbciorgtoxlsf47xysqfzkv6qr3fkgy/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ae7n6cs5ayz4tuab43rr5lh3m/bafkreih7optf54co6ifa45rwo3aqbciorgtoxlsf47xysqfzkv6qr3fkgy/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7n6cs5ayz4tuab43rr5lh3m/bafkreicfoxyvbfa65zuaecox5d4cdvbkxky6xpqkgnrsvfn4ajhuxosnhq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.patreon.com/basketballshewrote/posts/on-return-of-179804961"
+            }
+          ],
+          "index": {
+            "byteEnd": 300,
+            "byteStart": 269
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5vehbhj4c23",
       "source": "bluesky",
@@ -157,6 +439,20 @@
       "enriched": true
     },
     {
+      "id": "gn-9db05ac6414b9dfb",
+      "source": "google-news",
+      "published_at": "2026-12-30T14:14:44Z",
+      "title": "Spurs Head To Charlotte With Six-Game Win Streak Intact",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWp1RVlkUkUtRjhlTmNlTU5VX21OdGZEY1Y0SnNBY25ZbFJBVWYwNGlzdWI1Wlp6U3d1Y0tBWVVhdFdualg5SXdLVXRKd2lyM2FXOGwydWFIZGdWWUswLW1QQnJ2Z3R6bzJuS05EdEd2T1k4NW9Ya3U4WW9zelV3NnBPU1VuYlY0T2c?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Spurs Head To Charlotte With Six-Game Win Streak Intact Yahoo Sports",
+      "players": [],
+      "teams": [
+        "san-antonio-spurs"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aoj5blc3orcaoahohplfbaoz2%2Fapp.bsky.feed.post%2F3n5vdudk64s2i",
       "source": "bluesky",
       "published_at": "2026-12-30T14:09:30Z",
@@ -171,6 +467,23 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oj5blc3orcaoahohplfbaoz2/bafkreigdw2qkaiqe2br44havisc7kwfa6btfyuphz6bxshggwmldjtx5va",
       "enriched": true
+    },
+    {
+      "id": "gn-43878f710c4a1620",
+      "source": "google-news",
+      "published_at": "2026-12-30T14:06:44Z",
+      "title": "Mavs' Cooper Flagg injures arm in triple-double performance vs. Heat",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzJkVm9fTG02MFAtempzei1kb290aU9tamtkWXN1S3BPTU94UThyMEZzUVBPUW80Z2lWWXExbjVUSFhNaFZOa3ZUdnZ3T3Ftb3NsZm9aVlFEaEZLV0I5VXQ2dUFwZHU3YUxzZUV4dmZIRV9zYm9IbVFGNGpHNE04cFEta0VtMU9jeVE?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mavs' Cooper Flagg injures arm in triple-double performance vs. Heat Yahoo Sports Cooper Flagg injured late in Dallas Mavericks' win over Miami Heat USA Today Mavs’ rapid recovery from unconscionable Luka trade starts and ends with Cooper Flagg Dallas News",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Akq5obb3xiadd6jum34eeif4u%2Fapp.bsky.feed.post%2F3n5vdkd6blc22",
@@ -444,6 +757,21 @@
       "teams": [
         "philadelphia-76ers",
         "sacramento-kings"
+      ]
+    },
+    {
+      "id": "gn-7765feb6b3cb1ad3",
+      "source": "google-news",
+      "published_at": "2026-12-30T13:57:55Z",
+      "title": "Pelicans vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 30",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcV9wZklGclM4NFRVb0JCZ3Fvc2VjQkFWV1N0SWxLSjc0d0M0MnlfbjZGQ2x3aWhKZ2RyQ2ZNcFBuOGg1VUlZZGhiX090TTJ1RGRLQUt5NE1BdXVXWUk5a3F3ZjBZWFI2YkR4NGxLRDJWVXhyMjV2cmtNN1NUR2diTE9PMnhMVVk2Q3dnX0p5YjVTekRfT3k0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pelicans vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 30 Yahoo Sports",
+      "players": [],
+      "teams": [
+        "detroit-pistons",
+        "new-orleans-pelicans"
       ]
     },
     {
@@ -769,6 +1097,22 @@
       "teams": [
         "houston-rockets",
         "los-angeles-lakers"
+      ]
+    },
+    {
+      "id": "gn-b0a8bd2695113e83",
+      "source": "google-news",
+      "published_at": "2026-12-30T13:39:25Z",
+      "title": "Why the Celtics Are Actually the Perfect Landing Spot for Draymond Green",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZk50RDktaUZncXdiQmlDb25md3F5LXhBZmJtNTlnd0w2dUVnNTJ2eFh5YWZHRjl5eU9QeXdLdlFvYTBvbm1ISVU1Znh3MkRGXzM5UmdNeEhHNXpmSFVaaGJ2OXIxWFdnQkdhNjZyRVptUTQ4alpvMDZBRG9VWmFDRVNRQ0VhS0pUUmdDR04xb3JaNHc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Why the Celtics Are Actually the Perfect Landing Spot for Draymond Green Yahoo Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "boston-celtics"
       ]
     },
     {
@@ -1620,6 +1964,23 @@
       ]
     },
     {
+      "id": "gn-85d7b4afdd09efbc",
+      "source": "google-news",
+      "published_at": "2026-12-30T12:31:49Z",
+      "title": "Why Celtics will not trade for Draymond Green after Anthony Davis deal",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGdNbjd2RXE0RS1PUkkwOHF4S0JjNkNOa3dJN3VvQjZmbmNaclBxN3BMNFQwS1hxbjRIQllvd2dpQWQ3RU5CblMwTnhUQmJNZEczbHdLX01EQkhnQVRaWDNRS2FaN1drWjR6bmlaMVhTbzNrbDB4NzRwdGY2b0JGeXpTUGN0T0NZdllF?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Why Celtics will not trade for Draymond Green after Anthony Davis deal Yahoo Sports Why Anthony Davis trade to Warriors is good news for Celtics future MassLive How would Draymond Green fit the Celtics if the Wizards buy him out? The New York Times",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "boston-celtics"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5v6du6mo22a",
       "source": "bluesky",
       "published_at": "2026-12-30T12:30:48Z",
@@ -2379,6 +2740,23 @@
       ]
     },
     {
+      "id": "gn-4618887d0c7b9f78",
+      "source": "google-news",
+      "published_at": "2026-12-30T10:34:00Z",
+      "title": "\"Another level of greatness and preparation\" - LeBron James reveals how the Pistons and Celtics shaped his career",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdmhUUVE5OWRvYVlOLXJrZzZ5UGYtaDZqOWhOdFVFVXg3MmlpdVJaajlqUXlpbmRLMWtvNFpHMVF4MUxFOGhTUHdSSmlXZEN1anh4azNrOW9yU3lybktTalM0S1Byd0VPVUtHTDBBeGFMZ1J6aUdEWWJ6NHk0aGFCUUMyYlFzMGxtZ0d2a2pjMkJPX0hhYy1ZLWtlQQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "\"Another level of greatness and preparation\" - LeBron James reveals how the Pistons and Celtics shaped his career Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "boston-celtics",
+        "detroit-pistons"
+      ]
+    },
+    {
       "id": "gn-23e438c01dc9ae86",
       "source": "google-news",
       "published_at": "2026-12-30T10:31:28Z",
@@ -2451,6 +2829,20 @@
       "body_excerpt": "Justin Edwards with the slam NBA.com",
       "players": [
         "justin-edwards"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-b2a7bfde0138baf5",
+      "source": "google-news",
+      "published_at": "2026-12-30T10:26:56Z",
+      "title": "Daeqwon Plowden hits from way downtown",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByZ0Fob2t5NjIxRXF3d0E3RWZRYXZEVHJScGtkQS1jbmRVYThrS25kY1o2Vllna21qRnRCcU5sZTdTaEg5bWl5Z3JyVjhRYWtwNF9KZmpWWTBRSnNCeE5yS1ByczBOaUV6V2FLOVpYSk96c1dyUUhuU2RR?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Daeqwon Plowden hits from way downtown NBA.com",
+      "players": [
+        "daeqwon-plowden"
       ],
       "teams": []
     },
@@ -3280,6 +3672,20 @@
       "teams": [
         "los-angeles-lakers"
       ]
+    },
+    {
+      "id": "gn-88613e02f4d5e873",
+      "source": "google-news",
+      "published_at": "2026-12-30T08:12:48Z",
+      "title": "Norman Powell",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUQzRjg5RUJsX0dyazktTE5mSWVVQy1ERzF6MUczQmpFNG5ObU1rU2xjZHB1YlZIVE5DWldDbHFBNHpURFE1amMwNHRkcDNKanBsaWEySDdBQUhIbmJVM3d0c01UUFJOY1oxTGRvUEtWZVI4c3JNNkw4SmRnUzhGVGRLeEhHcVRhVVFpelkxWUhRZy1BQS1EbHM4SjNJZGJMTVNXdkNJNTlZOEl3RkJ1dVJZMjNRZVFKdnRjMUtpdjlka1BhZk95UA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Norman Powell NBA.com",
+      "players": [
+        "norman-powell"
+      ],
+      "teams": []
     },
     {
       "id": "gn-77c677b22b42ba05",
@@ -16909,6 +17315,21 @@
       "enriched": true
     },
     {
+      "id": "gn-0af70fea4d66deb3",
+      "source": "google-news",
+      "published_at": "2026-12-30T02:53:23Z",
+      "title": "Chicago Bulls vs Atlanta Hawks Dec 29, 2026 NBA Blueprint",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kWUhSY2o3b1NHVkVhZExYSS13aXl0a0dQejVJTzhBLTQ3dzRmY3ZJa1NLUUhkbFJydUxXRHNmS0NEMjlQclF0bmF1Qy0wWGtScFRoRkpzZ2NYU1ViUzN0MVJUOHBHOTA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Chicago Bulls vs Atlanta Hawks Dec 29, 2026 NBA Blueprint NBA.com",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ]
+    },
+    {
       "id": "gn-e85e022d2f4fbd4a",
       "source": "google-news",
       "published_at": "2026-12-30T02:53:22Z",
@@ -17071,294 +17492,6 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
       "enriched": true
-    },
-    {
-      "id": "gn-0d9967b5b9e79008",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:51:00Z",
-      "title": "LeBron James defends wife Savannah in strong IG post after viral podcast clips draw criticism",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVhFOG9EOFFOSEhlb3lIUWd6SERtMUp3VkI2T1g5T1FvNEIyRFRaOURSWjRJMTlQOS1GanBHOVBCcV91ZXVKU1kxR3ZiSVBETWo4NjNFMEptc2FpWWtMeHN3bXZfakpPRkpBNks2TFlwV2QzQ0FtSmxQMEQwS3N3ejNRWVVmVmxVUURjNENjNno?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James defends wife Savannah in strong IG post after viral podcast clips draw criticism Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "gn-290a336da998dca5",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:51:00Z",
-      "title": "How the Pacers completed a 23-point comeback to beat the Clippers on a Kelly Oubre 3",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVE5lNlR3RjNpVXBzb1NUbVpiUGNQZnJ1QmFEQWlXUEZjZEdPdFhEalNheERtV2lRU2VEZ1NwLVZCSWk0WDRzVmE2UllYTEUyT3kxV2phTWZXemZlRm9KUFJ5WllkNjhib1RzQUhUZkg2Z3o1d0pNclU4aGpnaFBoTHVsanJ3akU3VnNBckttODE?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "How the Pacers completed a 23-point comeback to beat the Clippers on a Kelly Oubre 3 Yahoo Sports LA Clippers vs Indiana Pacers Dec 29, 2026 Box Scores NBA.com Kelly Oubre's three gives Pacers improbable comeback over Clippers Sports Illustrated",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "gn-fc03fb7fb797baf1",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:50:54Z",
-      "title": "Keaton Wagler scores 21 on nine shot attempts",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFBzOE42S1c4VXAxak9OdnBNaHhyM0JkdDczYWFuVC1nbkJ4ZDFzYmlFZjQ3cFpTbmZPZkY1WTNneGJ6a0lEMFV6dzVPTmM5QTI5WGlVTVBuUUJzOHNpYkhNMl9NN2d2QlFwRW1wWVROamlXUThZenk4STF4Y053cnFwRldGU0JNTUdjd0k4UDVacjQ2S3lQbHlhOWhvLTFSenlveml5Vmd6QTNfWERlSGY2aw?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Keaton Wagler scores 21 on nine shot attempts NBC Sports",
-      "players": [
-        "keaton-wagler"
-      ],
-      "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3As42iw2fbfmgsgh7hdtvvoaao%2Fapp.bsky.feed.post%2F3n5u5wugas22k",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:50:53Z",
-      "title": "Clippers also waste the Keaton Wagler revenge game ",
-      "url": "https://bsky.app/profile/hoopinformatics.com/post/3n5u5wugas22k",
-      "author": "Hoop Informatics",
-      "thumbnail": null,
-      "body_excerpt": "Clippers also waste the Keaton Wagler revenge game \n\n21 points on 94% true shooting",
-      "players": [
-        "keaton-wagler"
-      ],
-      "teams": [
-        "los-angeles-clippers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreicemjv3gfnnmswrbgpaqufi7467da4axd2peens3wsftrqd65gbee",
-      "enriched": true
-    },
-    {
-      "id": "gn-2637acba584f557d",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:50:53Z",
-      "title": "Nikola Vučević records 11 points, seven boards",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQlFGRU1zWWZhMlU2QkZSQzRfcjdyZUNrX1FJdW0wLWUzeGNnSzZMRl9ZdV9xMXRmanZGYk5NNzBVVGVIUGxoWW1sVnRrMnJMRkV3SUNDeGJhZXVwenNtTjBjQWZYLUM0ZXFjTWNreC1HSGlMbDdWLXdRWHV0Vm1qZ0NIVkRsZ3g0TnBEcjVndEVic0RjRlJuOEVlc3p2OENHWVJmR1hfaVdGRU92YVFxVzFXQQ?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nikola Vučević records 11 points, seven boards NBC Sports",
-      "players": [
-        "nikola-vucevic"
-      ],
-      "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3Ab5s7pvomuo3xwd3wgdpnohtt%2Fapp.bsky.feed.post%2F3n5u5wtfyks2y",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:50:51Z",
-      "title": "The Bulls are now 1-11 with Caleb in the lineup and 12-8 without him. Don’t think it means too much other than he’s a high-usage rookie who’s trying to do too much and that’s messing up the flow of the offense and he’s just not good at NBA defense yet outside of some splash plays",
-      "url": "https://bsky.app/profile/bullsjay.bsky.social/post/3n5u5wtfyks2y",
-      "author": "Jason Patt",
-      "thumbnail": null,
-      "body_excerpt": "The Bulls are now 1-11 with Caleb in the lineup and 12-8 without him. Don’t think it means too much other than he’s a high-usage rookie who’s trying to do too much and that’s messing up the flow of the offense and he’s just not good at NBA defense yet outside of some splash plays.",
-      "players": [],
-      "teams": [
-        "chicago-bulls"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b5s7pvomuo3xwd3wgdpnohtt/bafkreig42lzcclk6qltt6b7cohurpm4sf5nti2xd3ws57wlwwx3zatwleu",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aaqtpqh5tjrk3p46bvbkzcu5t%2Fapp.bsky.feed.post%2F3n5u5vtezqcry",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:50:18Z",
-      "title": "The offensive process hasn't necessarily drastically improved, but better defense is giving them a chance and Klay is making the most of it.",
-      "url": "https://bsky.app/profile/coupnba.bsky.social/post/3n5u5vtezqcry",
-      "author": "Couper Moorhead",
-      "thumbnail": null,
-      "body_excerpt": "The offensive process hasn't necessarily drastically improved, but better defense is giving them a chance and Klay is making the most of it.",
-      "players": [
-        "klay-thompson"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreibajhwckfquhiuiw2zurnzg6xfjtvovepm3xl2dcf66j6bpkgaqai",
-      "enriched": true
-    },
-    {
-      "id": "gn-10f813aced2dd7ad",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:50:00Z",
-      "title": "Nickeil Alexander-Walker scores 28 as Hawks edge Bulls 112-111",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTBVSGNkUDlYMVYtdHdvRXdGVlpiTlJPWFRrRnN1Y05MR2hHZ0h0c1Z2ZVh2MmhhZTl2TFQ2dEgyRjJVS0p2Y1N1aHdobmhraERtUk5PY1h6TllDOWZNSFF2ZXlsUHNhSzdNQnFObGlGUGVqREwzNW9uSlU2Wk1MbzllR1pYMll5b3VMRFpqQ0RWZ3FpdU1lZ3VNS2pxcFE?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nickeil Alexander-Walker scores 28 as Hawks edge Bulls 112-111 CBS Sports",
-      "players": [
-        "nickeil-alexander-walker"
-      ],
-      "teams": [
-        "atlanta-hawks",
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5u5uldmu222",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:49:36Z",
-      "title": "Asked Ime Udoka about Marcus Smart, who helped Los Angeles end the Rockets season in the spring",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5u5uldmu222",
-      "author": "Law Murray 📘",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreihu4ey37n7vprilysgje5mn3tlwmjaqhue5ydo7hwswgyvhz324gq/thumbnail.jpg",
-      "body_excerpt": "Asked Ime Udoka about Marcus Smart, who helped Los Angeles end the Rockets season in the spring\n\n\"Big shot maker that does a lot. Can complement lineups as well.\"",
-      "players": [
-        "marcus-smart"
-      ],
-      "teams": [
-        "houston-rockets"
-      ],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreihu4ey37n7vprilysgje5mn3tlwmjaqhue5ydo7hwswgyvhz324gq/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreihu4ey37n7vprilysgje5mn3tlwmjaqhue5ydo7hwswgyvhz324gq/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A6ahv2jk7wea2fql74oiisng6%2Fapp.bsky.feed.post%2F3n5u5u3zahs2i",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:49:20Z",
-      "title": "It was the Pacers' highest-scoring 4Q of the season: 40pts. Previously was 37 (4x).",
-      "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n5u5u3zahs2i",
-      "author": "Scott Agness",
-      "thumbnail": null,
-      "body_excerpt": "It was the Pacers' highest-scoring 4Q of the season: 40pts. Previously was 37 (4x).\n\nWith multiple challenges, a review and free throws, the quarter lasted 41mins — which had to help Pacers catch their breath enough to make the comeback happen.",
-      "players": [],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6ahv2jk7wea2fql74oiisng6/bafkreieffqhybolyulhec5j5zhlhtqdcvqtqhgs774fyy7ha5j2k462szi",
-      "quote": {
-        "author": "Scott Agness",
-        "handle": "scottagness.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6ahv2jk7wea2fql74oiisng6/bafkreieffqhybolyulhec5j5zhlhtqdcvqtqhgs774fyy7ha5j2k462szi",
-        "text": "Pacers outscored the Clippers 40-21 in the 4th and shot 73% in the quarter (16 for 22) to come back from 20 points down.\n\nThey finished the game on a 21-4 run over the final 5:11. (And that's with LAC in the penalty most of the 4Q.)",
-        "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n5u5ervy7k2g"
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-bec4820e54edd565",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:49:17Z",
-      "title": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 NBA Blueprint",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15c19nN095S3Z3b2VYX1YwSjdMMFlwVUZZRVRQa2NERlAzNE1fdzdWZlc3NldiQlUwYVM1dE4tbC1udGxzLWM5N3U4MURmUlBvdWNxNHFnU29wZ1F0T1pvT0xGVXRaeTQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 NBA Blueprint NBA.com",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "orlando-magic"
-      ]
-    },
-    {
-      "id": "gn-846da9d44986cbf3",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:49:00Z",
-      "title": "Nickeil Alexander-Walker helps Hawks to 112-111 win over Bulls with 17-point fourth quarter",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbjU5TEotMTFTdGVZRGNieTEySlhpQTlqVEtWd1I5aUJtamZ3QzR1RC0xMVUwa0N5YTZTeHJDdkRtUmdMZFZpa01TRHVxd3JfNUZKOTc0UFREUF9ORHBtNHJ5V2ZHQjRsaGlCVW1fNGtGNXV3MmhHNV8yRHhZd0EwV0UwSERDZ0NFLTJjdngwTlBPaHc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nickeil Alexander-Walker helps Hawks to 112-111 win over Bulls with 17-point fourth quarter Yahoo Sports",
-      "players": [
-        "nickeil-alexander-walker"
-      ],
-      "teams": [
-        "atlanta-hawks",
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "gn-a94b5052afd1295c",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:48:45Z",
-      "title": "Blue Coats 139-111 Herd (Dec 29, 2026) Game Recap",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvMm42NDg1Z3dCWHRUd21oNWtwOUJ0WlN1WnkxRGVnRU5BVFhyTTZYV3Y2NTdPdEpvUkZjdFA0eGNmZnBkRW9YRllMVEFQN19aeTVRelVmdDlsNDhTSlh4MDNzTERkdnM?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Blue Coats 139-111 Herd (Dec 29, 2026) Game Recap ESPN",
-      "players": [],
-      "teams": []
-    },
-    {
-      "id": "gn-b90a88565e0c13bb",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:48:44Z",
-      "title": "LA Clippers vs. Indiana Pacers: Game Highlights",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNnhWRDlPSHAtV1RjRHZkZjFwcG0yVm9fZlpnOFJFWGxsQ1Z2eXZhZjRsbzJSYU9wTzRXOFlVaGZsMDdkeXB2eTlCa1ltTjZiOFVzNko0T2dTSWhCS2RXS3lVOWRHaUZRdkt0di13?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "LA Clippers vs. Indiana Pacers: Game Highlights ESPN",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aheh36ub4shbubnjcgo6z6z26%2Fapp.bsky.feed.post%2F3n5u5sv56vk24",
-      "source": "bluesky",
-      "published_at": "2026-12-30T02:48:39Z",
-      "title": "Best team in franchise history. I’d hold on to that too within reason  Especially given how the Kings mostly were dog water before and after 99-04. Same reason folks in Memphis hold on to Grit and Grind - most successful teams for franchises without rings have a special place. It",
-      "url": "https://bsky.app/profile/evanbarnes.bsky.social/post/3n5u5sv56vk24",
-      "author": "Evan Barnes",
-      "thumbnail": null,
-      "body_excerpt": "Best team in franchise history. I’d hold on to that too within reason  Especially given how the Kings mostly were dog water before and after 99-04. Same reason folks in Memphis hold on to Grit and Grind - most successful teams for franchises without rings have a special place. It’s really cool.",
-      "players": [],
-      "teams": [
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:heh36ub4shbubnjcgo6z6z26/bafkreiatfjth42ysee733kjwtwqzxg72hzkyw7yhujkrmsfpuzbxnr5fs4",
-      "quote": {
-        "author": "Kofie",
-        "handle": "kofie.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7dlhmih6zwcpsu3e54yykpvp/bafkreihy577xuwur6fhdydx6bddfsi2zqwjenmsu6nrhuawqfgx2mzcheq",
-        "text": "Do Sacramento Kings fans hold on to that 2002 team too much?",
-        "url": "https://bsky.app/profile/kofie.bsky.social/post/3n5u5kohquq2c",
-        "media": {
-          "type": "video",
-          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3A7dlhmih6zwcpsu3e54yykpvp/bafkreigqf2s3x26tqmjc6felyv3hmp7jp5ymh5thrlunaeiy4iv5kfbira/thumbnail.jpg",
-          "playlist": "https://video.bsky.app/watch/did%3Aplc%3A7dlhmih6zwcpsu3e54yykpvp/bafkreigqf2s3x26tqmjc6felyv3hmp7jp5ymh5thrlunaeiy4iv5kfbira/playlist.m3u8"
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "ss-marcstein-inside-the-blockbuster-trade-that",
-      "source": "substack",
-      "published_at": "2026-12-30T02:48:31Z",
-      "title": "Inside the blockbuster trade that will make Anthony Davis a Warrior",
-      "url": "https://marcstein.substack.com/p/inside-the-blockbuster-trade-that",
-      "author": "The Stein Line",
-      "thumbnail": null,
-      "body_excerpt": "The NBA's 81st regular season is not yet halfway complete. Yet that hasn't stopped us from seeing five trades before New Year's Day. Five! The last two trade deadlines were frantic and the pace leading up to Feb. 11, 2027, well, it's been next level. For all the leaguewide…",
-      "players": [
-        "anthony-davis"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-5c83c834c1438c98",
-      "source": "google-news",
-      "published_at": "2026-12-30T02:48:29Z",
-      "title": "Photos: Thunder vs. Bucks",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpaFV1NXNBNzVIekl3Yy00TlRBQVFhWjViZG1tdmNSNkhKQ2NmbW1JbUVrTDZ0Y29XQzFXNEFyenRQNzJ3LUZJTW5xMUVJb2VBYlF1bndzbDQ4WDJiSHhR?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Photos: Thunder vs. Bucks NBA.com",
-      "players": [],
-      "teams": [
-        "milwaukee-bucks",
-        "oklahoma-city-thunder"
-      ]
     }
   ]
 }
