@@ -398,6 +398,24 @@ def test_effective_records_empty_raises(overrides_path: Path):
             )
 
 
+def test_committed_reporter_list_needs_no_network():
+    """The poller's reporter list comes from this repo, never from another site."""
+    from scripts import poll_bluesky
+
+    with patch.object(
+        sources, "_fetch_with_retry", side_effect=AssertionError("network used")
+    ):
+        out = load_effective_records(
+            "bluesky",
+            poll_bluesky.REPORTERS_PATH,
+            parse_bluesky_csv,
+            poll_bluesky.OVERRIDES_PATH,
+        )
+
+    assert len(out) >= 300
+    assert all(r["handle"] for r in out)
+
+
 def test_effective_list_logs_counts(overrides_path: Path, caplog):
     _write_overrides(
         overrides_path,

@@ -1,8 +1,9 @@
 """Poll Bluesky reporter feeds and append to today's shard.
 
 Pipeline:
-  1. Load the effective reporter list = `cdechoch/nba-buzz` CSV ∪ local
-     overrides (`data/sources/bluesky_overrides.json`).
+  1. Load the effective reporter list = `data/sources/bluesky_reporters.csv`
+     (committed in this repo) ∪ local overrides
+     (`data/sources/bluesky_overrides.json`).
   2. For each reporter, call `app.bsky.feed.getAuthorFeed` on the
      unauthenticated public AppView (`public.api.bsky.app`) with
      `filter=posts_no_replies`. Use the DID as the actor when present
@@ -55,9 +56,10 @@ logger = logging.getLogger("poll_bluesky")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OVERRIDES_PATH = REPO_ROOT / "data" / "sources" / "bluesky_overrides.json"
 
-LIVE_LIST_URL = (
-    "https://huggingface.co/spaces/cdechoch/nba-buzz/raw/main/bluesky_handles.csv"
-)
+# The reporter list lives in this repo, so polling never depends on another
+# site for it. Not to be confused with bluesky_handles.csv next to it: that
+# shorter list is what the website itself loads (assets/config.js).
+REPORTERS_PATH = REPO_ROOT / "data" / "sources" / "bluesky_reporters.csv"
 
 # Unauthenticated public AppView. The atproto.Client default
 # (bsky.social) requires auth and returns 401 on these reads, which is
@@ -585,7 +587,7 @@ def run(
 
     try:
         reporters = load_effective_records(
-            "bluesky", LIVE_LIST_URL, parse_bluesky_csv, OVERRIDES_PATH
+            "bluesky", REPORTERS_PATH, parse_bluesky_csv, OVERRIDES_PATH
         )
     except SourcesError as exc:
         logger.error("cannot proceed: %s", exc)

@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "description": "Local add/remove for the Bluesky reporter list. Live list comes from cdechoch/nba-buzz HF Space. 'add' = reporters to include beyond the live list. 'remove' = reporters to exclude even if in the live list.",
+    "description": "Local add/remove for the Bluesky reporter list. The main list is bluesky_reporters.csv in this folder. 'add' = reporters to include beyond that list. 'remove' = reporters to exclude even if in that list.",
     "format": "{ \"add\": [\"handle.bsky.social\"], \"remove\": [\"handle.bsky.social\"] }",
     "last_updated": "2026-05-22"
   },
