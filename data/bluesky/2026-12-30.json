@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T13:21:48Z",
+  "generated_at": "2026-12-30T13:37:27Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -35034,6 +35034,114 @@
           "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tgv2jrcqubawzlvqn7ad75jk/bafkreibvz5qt26w6qxlx2a6o2ghmh2vte5usz33kjzfi7hjskz6g22qmcq"
         }
       }
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5vb7n3cis23",
+      "source": "bluesky",
+      "published_at": "2026-12-30T13:22:08Z",
+      "ingested_at": "2026-12-30T13:36:05Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5vb7n3cis23",
+      "title": "Each team's true strength.  💪",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Each team's true strength.  💪\n\nWhere does your team lie?\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreih2pa4c67jlaiuc3p7472q6zpxgnqkjngqjcjnrlcjxbuggeudmfq",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreih2pa4c67jlaiuc3p7472q6zpxgnqkjngqjcjnrlcjxbuggeudmfq",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 65,
+            "byteStart": 61
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n5vbx4lx5c2r",
+      "source": "bluesky",
+      "published_at": "2026-12-30T13:35:16Z",
+      "ingested_at": "2026-12-30T13:36:05Z",
+      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n5vbx4lx5c2r",
+      "title": "The Washington Wizards' Anthony Davis experiment lasted 11 months. After yesterday's agreement to trade him to Golden State, it's fair to ask whether those 11 months were even worth the effort. Story in @theathletic.com:",
+      "author": {
+        "handle": "joshrobbins.bsky.social",
+        "display_name": "Josh Robbins",
+        "url": "https://bsky.app/profile/joshrobbins.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe"
+      },
+      "body_excerpt": "The Washington Wizards' Anthony Davis experiment lasted 11 months. After yesterday's agreement to trade him to Golden State, it's fair to ask whether those 11 months were even worth the effort. Story in @theathletic.com:\nwww.nytimes.com/athletic/789...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nytimes.com/athletic/7896939/2026/12/30/anthony-davis-wizards-warriors-trade-experiment/?unlocked_article_code=1.b1E.hqQn._bmWwCJZZG9Z&source=emp_shared_article&smid=ta-ios-share",
+        "title": "Was the Washington Wizards’ Anthony Davis experiment worth it? (Gift Article)",
+        "description": "Davis played like an All-Star for the Wizards. But was acquiring him from the Mavericks worth it?",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreidvkoeosd5imkki2ackt3oojrb5e37a4uwekoe5w5h6ptavlc33mm"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreidvkoeosd5imkki2ackt3oojrb5e37a4uwekoe5w5h6ptavlc33mm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 219,
+            "byteStart": 203
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nytimes.com/athletic/7896939/2026/12/30/anthony-davis-wizards-warriors-trade-experiment/?unlocked_article_code=1.b1E.hqQn._bmWwCJZZG9Z&source=emp_shared_article&smid=ta-ios-share"
+            }
+          ],
+          "index": {
+            "byteEnd": 252,
+            "byteStart": 221
+          }
+        }
+      ]
     }
   ]
 }
