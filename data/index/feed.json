@@ -1,8 +1,45 @@
 {
-  "generated_at": "2026-12-30T07:39:07Z",
+  "generated_at": "2026-12-30T07:52:12Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uoma6jkk22",
+      "source": "bluesky",
+      "published_at": "2026-12-30T07:49:09Z",
+      "title": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uoma6jkk22",
+      "author": "Law Murray 📘",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+      "body_excerpt": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 255,
+            "byteStart": 239
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-2dfa06e63629dbd0",
       "source": "google-news",
@@ -212,6 +249,23 @@
       ]
     },
     {
+      "id": "gn-44889ae930bc2e8d",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:06:00Z",
+      "title": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWtzaWJaamxaVnV4WDBZRlBNeTNWbi1WT285bU9XaDRuRUNrSHllVWhMMmh6Nzl3TkpWMzhqQldUUHdxUjE0LS1aaDNYOWNoU1p5UmVGaGZEYU8zS0RCSGI1QXMzSVJzUWNJX016b2ZWY0tTc2pYRlJXelAtTFBkcTlsdzV6aUtJUGREMzE3djg5X19r?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls Yahoo Sports",
+      "players": [
+        "nickeil-alexander-walker"
+      ],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ]
+    },
+    {
       "id": "gn-661c58c2d0f609b0",
       "source": "google-news",
       "published_at": "2026-12-30T07:05:00Z",
@@ -227,6 +281,23 @@
       ],
       "teams": [
         "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-f41882d631f16ef9",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:04:00Z",
+      "title": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzdmOWMyU0dyRlk0SXQ3bmpJa0ZEb3Y5aUNOQ2kxWHlkZHNaRlEySUJLS0xXcWdxMFFjOExLQkh4dWxYSW0xMWdDVlUtLUJaZFU0VUYtdVJpWVQ0TVRlbVprWEJPaHVvOThaVTZKQUtiWmhYWVE3LUUxX2tIY1EwcFhZcmtveVJ4bmVFbzFUNA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks Yahoo Sports",
+      "players": [
+        "klay-thompson"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
       ]
     },
     {
@@ -424,6 +495,23 @@
       "enriched": true
     },
     {
+      "id": "gn-65bab0532cc972a8",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:53:00Z",
+      "title": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkV1bmhhNHBBZzVvSXlUa0ZYVDhBbXRNdFAwLVBFX2RSNjlYbWI4NEF6TXZkWWxDbDdWV2Z1M3pmOURlblIzMWxrajhaWGhQNGliTVJhVHpwVkx1VHBNLVFzR3NVWkg5dW5iNTE1UEhhMVpnNXI2WGxmcXBXMlZRZllQTnRsaXduQnRwck9nTVRaSzg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade Yahoo Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "gn-aefb2714d178b761",
       "source": "google-news",
       "published_at": "2026-12-30T06:51:23Z",
@@ -614,6 +702,21 @@
       "enriched": true
     },
     {
+      "id": "gn-3bea63ba04a2d16b",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:38:00Z",
+      "title": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkVUWGo4d2RFR1N3Y1hrWTQ2Q1ZaSk9DMVZKT0lHeTdSNy1abkMxMjR4eERHZk9iR2dzWlVWTks4c05tVTRpVVg0MTF1SEM0UGdMMDBKdy1KbERzdHF5SngwMmdFTldvOEFrMVZOT3VLSmU0TldqYUVJcm54Sk1Ib1Yxd1p5Smc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat Yahoo Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
+    },
+    {
       "id": "gn-14be45c7acf08c07",
       "source": "google-news",
       "published_at": "2026-12-30T06:37:00Z",
@@ -769,6 +872,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-e7dead139571e960",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:33:18Z",
+      "title": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QVGxKNlRQeDNXUXR6SC1KVGZLbVZ3VnlGb1JMRF9EaFk5c2l1VURnRXFXdkJocjA2alBZUGdHRWluUll5NV90NjFlR19zR2hBSDhRVFBKdko1TVdNa0FmbWZaSVJmZXNsanFiZ0Q0VjcyZlpyWDFr?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats Yahoo Sports",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ]
     },
     {
       "id": "gn-b7ad63610b2dc59d",
@@ -2275,6 +2393,24 @@
       ]
     },
     {
+      "id": "gn-883c6bb3d3b087b3",
+      "source": "google-news",
+      "published_at": "2026-12-30T05:37:40Z",
+      "title": "The Association: Warriors acquire Anthony Davis, trade Draymond Green to Wizards",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNFk4U0t6YWNIMWF1NHMzdHdFTzI1czk0ZTl5b1hkSGtGTE11c1ZGak1TSUt1Tmx6ZDJlZjBCY3VPbDdTSlV2WGp0TEh4Rk51RUdmVjlKekR1YWsxbHFDYlN3bmlKU2dldlFQQy1LT1NmOXJCdzBvc3dLOEpMWHFfQzhydHdubnlUVlAtOUlpY1hfZmI1Mjd0WjNOZjQ3dHUzN0VWbUhqQXZhejR0Z0I5UmVFUVdzVmlPMWxUOVlkeDVxYTQ5T0loaDhCZWJSN09ySDNpOVNQUEJ6VlVUbXhpYTBiWnBSU0t4aHl4WQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "The Association: Warriors acquire Anthony Davis, trade Draymond Green to Wizards NBA.com",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5uh6txwvs2v",
       "source": "bluesky",
       "published_at": "2026-12-30T05:36:24Z",
@@ -2331,6 +2467,21 @@
         "lebron-james"
       ],
       "teams": [
+        "sacramento-kings"
+      ]
+    },
+    {
+      "id": "gn-4d77d38dbbafa4bf",
+      "source": "google-news",
+      "published_at": "2026-12-30T05:35:34Z",
+      "title": "Observations after Sixers crush Kings by 43 points",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcldKZkJIWHdLNzBUc2llaFRac0JsRmZiYl84eDU3SURfbVZBWDAzRHhSeUZFWV94b2tsNkpfd0JsWDlsaGNna2pFM3VjOWhnRGxjNUh5emtPNnZyLWw2WkVLWmFrNnlaS3dqSFdWOVJmQ0g3RHFOVXM4WGh4REQxc20zdzdIdGJTdkFNR0xoTmIwUDloaEJQeXVodUt0M0poSDBlVVRBTzNmVkl6YVBRVnRLS3BfQdIBvgFBVV95cUxNUG5YcE5Ia3BJRG12T1g4S202OXhuWUM5TzdBTl9qaVp6YjZzbEd4cHJhV3NnYjJza1dXSllmaWQ5T2lIYlRPRmFueURwYzZkSU5zTXRVV0VyU1BiVEJ2N3dSQ2w5dmxPa3hJWmRYZG40RUQzYzZPYWlERU95LUNQdmlLR3ZubU5LWm5Pc0ZwZW9nRFlVRWU3QllRMDZLTEFrLS02ZjJZU3Ixd2xRYkZQUU4xX21MVWQzc1ZRNk5R?oc=5",
+      "author": "NBC Sports Philadelphia",
+      "thumbnail": null,
+      "body_excerpt": "Observations after Sixers crush Kings by 43 points NBC Sports Philadelphia",
+      "players": [],
+      "teams": [
+        "philadelphia-76ers",
         "sacramento-kings"
       ]
     },
@@ -2465,6 +2616,20 @@
         "philadelphia-76ers",
         "sacramento-kings"
       ]
+    },
+    {
+      "id": "gn-d6354cb00ff63804",
+      "source": "google-news",
+      "published_at": "2026-12-30T05:32:51Z",
+      "title": "Tyrese Maxey hits from way downtown, 12/29/2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUNyYUMtQ2dtbVd6bUpJTnVsaWlQd0FoT0xjLWlvRjJZQlpYb19QdkRvVk9HNGxZUjZSVkFvODBETWI4RnpQZEFfeF9WaW9iOVNwZ3N3bVJnbi1wSE0zdHF3Y0w2NmZrODZMazhhMENZdmZyNmVzdFJ2aW1qTlAxb0FHLXdfTHh1bm5HaU5n?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Tyrese Maxey hits from way downtown, 12/29/2026 Yahoo Sports",
+      "players": [
+        "tyrese-maxey"
+      ],
+      "teams": []
     },
     {
       "id": "gn-44b11c129f4432e2",
@@ -2899,6 +3064,21 @@
       ]
     },
     {
+      "id": "gn-a327da76bd0057ea",
+      "source": "google-news",
+      "published_at": "2026-12-30T05:22:40Z",
+      "title": "Hornets 102-79 Magic (30 Dec, 2026) Game Recap",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1INWxzRWtROUlMdXRwOVZfZTVlV1JKSlQxNGJDdEZ0SVNzYVFTaHlKa0thcHgwblEzcnNwRkdrWFV3TkpwNkFINUJjNnhrRHVsOVhLR0F1bDhzdWhzYllZSmxB?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Hornets 102-79 Magic (30 Dec, 2026) Game Recap ESPN",
+      "players": [],
+      "teams": [
+        "charlotte-hornets",
+        "orlando-magic"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5uge66vhsn5",
       "source": "bluesky",
       "published_at": "2026-12-30T05:21:29Z",
@@ -3206,6 +3386,22 @@
       ],
       "teams": [
         "boston-celtics"
+      ]
+    },
+    {
+      "id": "gn-e00a547539a87468",
+      "source": "google-news",
+      "published_at": "2026-12-30T05:12:00Z",
+      "title": "Mavericks fans hold collective breath over concerning play involving Cooper Flagg’s arm",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHhjNDhFTTM1Z1MtNHJsblVWTkJpOGp3WHRmMFZQOU1kWHNORnp3TGxjWDFiTUNwT21hWFlfNE1YQV9tZHJFajNidi04YVZ5bGVVc3pjYThrdnNGVGFkSncwbkQ0ZHljQWc1QkF4TTVwbEtySVZBRmMzRFJJQkxxeURLUTVyOGlxNGNKa0ZCakhaWXl3?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mavericks fans hold collective breath over concerning play involving Cooper Flagg’s arm Yahoo Sports",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "dallas-mavericks"
       ]
     },
     {
@@ -3860,6 +4056,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-a8a5364b439bf317",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:51:00Z",
+      "title": "Stats Rundown: 3 numbers to know from the Mavericks’ 115-99 rout of the Miami Heat",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUZqTVQ1ZTljdVRqMFQtUW9YdlY1VjdUOFpDRG1rVk1fZTZuQjY4ODFkWjhTNDRXVklYMG9sOENackNNd3Q2bHRMT1JhZElkZ21EUFo0V0tEMVRlLU1QZ3QzZWVUNnAweUlUM2dFdnljTkpZeVoxcFhRb1ppaXpjWElPTWhXLTRv?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Stats Rundown: 3 numbers to know from the Mavericks’ 115-99 rout of the Miami Heat Yahoo Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
     },
     {
       "id": "gn-493ffa3dffaca7be",
@@ -7073,6 +7284,21 @@
       "teams": []
     },
     {
+      "id": "gn-699e6ebbf6af680a",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:49:00Z",
+      "title": "“This s–-t is the Brooklyn Nets with KG and 'em” – Jeff Teague compares new-look Warriors to failed Nets superteam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jc2NzR21iOUplbE9uLWtHbDdMdU9jc1BaaW05cGZ3RXU1ZG5XOXJ5X2llei1Rbk42eXZ1V0pxMzJZQ1lxVG9oT08xMzQyYVpVcm5OVS1obGRqQkJBY1dGbk1vLXZ6UHNNa0RFdlNlcXN3TXpPZlNuYjVTYy1IN1k?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“This s–-t is the Brooklyn Nets with KG and 'em” – Jeff Teague compares new-look Warriors to failed Nets superteam Yahoo Sports",
+      "players": [],
+      "teams": [
+        "brooklyn-nets",
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5ub6mckcs2b",
       "source": "bluesky",
       "published_at": "2026-12-30T03:48:54Z",
@@ -7436,6 +7662,20 @@
       "teams": []
     },
     {
+      "id": "gn-fa0ee1ebb78244ed",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:42:24Z",
+      "title": "CJ McCollum (calf) logs 18 minutes in return",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0YtcU1nSm1FYmZ5R3JYSVpWWlVva2pjTjROdXEzYXB4ckVNRDkxcE5CWnR1LXZtWENwSGNuNlRzU3VHS0ZMQWt0bDJ0cFV2a0RFbFR2bjBISVd3dzZwTTlFRkV4bGtJMjZ1UmFzcDhMMWlqZVBQTklSczR6bGljakxkbXc3TEhaaWFJcDA5M2VfVnpyb0xETzMtN2RFYTNrcmJBcnpmU2VSOWlJa0dj?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "CJ McCollum (calf) logs 18 minutes in return NBC Sports",
+      "players": [
+        "cj-mccollum"
+      ],
+      "teams": []
+    },
+    {
       "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n5uasbvszsb7",
       "source": "bluesky",
       "published_at": "2026-12-30T03:42:00Z",
@@ -7488,6 +7728,22 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreifxh3opzjv4ik7hb5psepfi7ezxmh44hmk7ryldpbxberijgtbcla",
       "enriched": true
+    },
+    {
+      "id": "gn-863d52b6b58fb234",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:41:35Z",
+      "title": "Hornets Postgame | Brandon Miller ‑ 12/29/26",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzJVSkM1N3RTdTFMbFRTUERiXzlodWd3c25pQlNpNnhwMV9nOW1QekM4WTNGUEZxU2pkRmNqZzB0LWtHcEx4NzlCRDFGdDZrNVY4U1lTNC1FOVk2bVpTeU9zS2xWZ3BxU0lJc3lkdXM4UEFMSENIWktsTWdmNzlucQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Hornets Postgame | Brandon Miller ‑ 12/29/26 NBA.com",
+      "players": [
+        "brandon-miller"
+      ],
+      "teams": [
+        "charlotte-hornets"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3A3ptwjyxtszedewmllnzovqtd%2Fapp.bsky.feed.post%2F3n5uar7sn2s2q",
@@ -8055,6 +8311,23 @@
       ]
     },
     {
+      "id": "gn-71284a52f760c7f5",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:32:47Z",
+      "title": "Rich Paul reveals Draymond Green's reaction after Warriors traded him to Wizards",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXE4RUs1SWhzN3p1WmpmMWdxbTFwdy12ZUJwYlcxcEo2MDh3VDl4a0Q4TEJKUTNMUjZGN2JDb1g4N19mU2NLejRDTi1icGxyTGpSelhSQ2FNTzFkU3ZkMk1YVkxDVGZ5UjdPRnVueWZFRlZmUmdOejgwODFHcEhoTEhrelJodE0zVmdxMjRtM3gzUXl3QjlNQjdvcTVFUTU1dllubkhsNi0yVHhfVGpmY2Z1Wld0NEsyT2kwU0VPMV9sX2FmSTJNT1g1bWNRZVZQNWhzeGRUTWVRX0JsVXBEStIB6AFBVV95cUxNNkhhQWQ3N3BMNWdSSVJLTHdpeEFzel8zamNYQ3BrS1BtT0VrQ0J4Z0tLb1R6LUV0Z1I1OEFEZzVjbU9LaFNSRHFobHM0cEZ5WFBaVFdFTnhHQklBWUlmcWs1MWRSRlFDOFBLQ3FTRnBoRWpzMmRNMGp2T3Y5WTZKOHZiU0ZWZk5wZjZTRkFQTmgwSjEybTB2NlgtZmJDcWwyV2JvNzRaeWRwZURlRzVSXzk2VnhvUFR2cXliS2p5UVU4SzV0Wk9MS0Z3NmdjMzdqeDludENQdzlMU2xVYlh3XzdUMy1yd01f?oc=5",
+      "author": "NBC Sports Bay Area & California",
+      "thumbnail": null,
+      "body_excerpt": "Rich Paul reveals Draymond Green's reaction after Warriors traded him to Wizards NBC Sports Bay Area & California",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "washington-wizards"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Azfxkhiy2lyomncn3lykkwzi7%2Fapp.bsky.feed.post%2F3n5uaam6gaw2t",
       "source": "bluesky",
       "published_at": "2026-12-30T03:32:07Z",
@@ -8361,6 +8634,20 @@
       "body_excerpt": "Tyler Herro dials from long distance, 12/29/2026 Yahoo Sports",
       "players": [
         "tyler-herro"
+      ],
+      "teams": []
+    },
+    {
+      "id": "gn-606f03bdd229a476",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:29:12Z",
+      "title": "Jared McCain scores and draws the foul, 12/29/2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0liNW9hRlh0dm5qbFZyRThxd2UyZndRaEN5WFd5YjJDYjRxck40OEQyYjlIUHVoYU1RMVU5SjlXNjkyZGFEUmVnRFV5Sm9HcUswM1poWEV1MmFDQ0tJdnlfVU1Mak5BTmRsd01qVlJnakxjZ3BBN1VsQkFZSmFmS1hnUldiemJmVnNEV3ln?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Jared McCain scores and draws the foul, 12/29/2026 Yahoo Sports",
+      "players": [
+        "jared-mccain"
       ],
       "teams": []
     },
@@ -8700,6 +8987,22 @@
       "teams": [
         "milwaukee-bucks",
         "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-3db0ecd56e231720",
+      "source": "google-news",
+      "published_at": "2026-12-30T03:22:43Z",
+      "title": "Jared McCain nails the trey vs. Milwaukee Bucks",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWl0cTI5SEJoeXdpNnJqSDEwMzhleUZMVGFqVWJPVWZ4cUpja05qWUFQdXJzai1ac1pjdC0wZ1p1VVRmOHYxME9nQ1doZ21tOTBLaEZOcEVSTG4tTkprS1paOUdKekp1QmdYZ1RxSkpOUFBtM0ZoNElWem5PR0F0Y3A1cjJId1ZXaXBnaWk0b0s?oc=5",
+      "author": "ESPN Philippines",
+      "thumbnail": null,
+      "body_excerpt": "Jared McCain nails the trey vs. Milwaukee Bucks ESPN Philippines",
+      "players": [
+        "jared-mccain"
+      ],
+      "teams": [
+        "milwaukee-bucks"
       ]
     },
     {
@@ -9843,6 +10146,22 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6ahv2jk7wea2fql74oiisng6/bafkreieffqhybolyulhec5j5zhlhtqdcvqtqhgs774fyy7ha5j2k462szi",
       "enriched": true
+    },
+    {
+      "id": "gn-30b175b39def675c",
+      "source": "google-news",
+      "published_at": "2026-12-30T02:56:42Z",
+      "title": "Brandon Miller drops 18 points in win over Magic",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVOZnRlMmlMZkFuQmVIQ0ZZRWtDQmdaWnJVcktrbnM4cExmU2pSd2ZFdDduNG5NVjJOY3NqdU1BcVQxZVhGZVpXTW5tQzEya2VhWXVGU09NTEpRX3dHb3NDdFNhS3MxMGJQS0V0WGRkZF9Mc0FJYmYzdzE0cGdGNWM3MF9wX3dOV1haVDA0ZjZIT3ZiM3VPSE5VbHEwcmVrNVk3RnR5X1ZuelNKQmZLaXZGVDB5ek0?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Brandon Miller drops 18 points in win over Magic NBC Sports",
+      "players": [
+        "brandon-miller"
+      ],
+      "teams": [
+        "orlando-magic"
+      ]
     },
     {
       "id": "gn-a2be5229f8a55955",
@@ -11492,6 +11811,20 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
       "enriched": true
+    },
+    {
+      "id": "gn-138f595d0a3b5dca",
+      "source": "google-news",
+      "published_at": "2026-12-30T02:35:59Z",
+      "title": "Brandon Miller gets the And-1, 12/29/2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcUhXQWpRcHhOaUo3SmptYUh1UW5WTFJWbzJqRm9qS0NZSXk2MGk2ZjBVTWpqcjRacXR6WmJNaUQ5XzRqS0I4UDlLdTY3eFBsNnQwY0Rjdjk1ZUhDOEgwa3J3bm9BWFpwblNXak1PMTVyMTdtaFJzRVg0TXZWSUF6OERB?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Brandon Miller gets the And-1, 12/29/2026 Yahoo Sports",
+      "players": [
+        "brandon-miller"
+      ],
+      "teams": []
     },
     {
       "id": "gn-b7c887cfd5579cce",
@@ -16679,6 +17012,22 @@
       "enriched": true
     },
     {
+      "id": "gn-f5dcb57036de145f",
+      "source": "google-news",
+      "published_at": "2026-12-30T00:37:43Z",
+      "title": "Warriors' De'Anthony Melton: Remains sidelined for Wednesday",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGRjMWN5X2p3YzFuaWZXUlRBSDV0TlNRZ1hURHM5aDhlYTZVUGtEbGFDLWJfMjlBMGppcUh6dmlfUmc0MEpFWVBBeHNNSjZPaFZjNld3ODJwNzhqbVZRalcyWTZDeVR0SnVzWGdpenJ5NGZqeUZIWTNUMHpCdGd0eElYckR2QmpiRnRnWGxTSHNldmcySDIzOFJQeHJmYWVjV004NEZrS2QwWHY1?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Warriors' De'Anthony Melton: Remains sidelined for Wednesday CBS Sports",
+      "players": [
+        "deanthony-melton"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "gn-f3da1f9a42a6d6ea",
       "source": "google-news",
       "published_at": "2026-12-30T00:37:24Z",
@@ -16782,21 +17131,6 @@
       "body_excerpt": "The leaders in the NBA Rookie of the Year race are emerging Yahoo Sports",
       "players": [],
       "teams": []
-    },
-    {
-      "id": "gn-bedeaf0e1dc5a4db",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:35:00Z",
-      "title": "Observations after Sixers crush Kings by 43 points",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEJCZnF4QVlIWndaNFNjMUNlcHJBR1psdUlobWk1Nm9ZMC1rcEs4bUt6TlQ4Nk5lbmhMbEhOTGVqdjRvMWg5cWJQemN6RTlWSFJYaG1KUXNwalV5SDR4bnUzWjBQX25uLXpJRUVSaXlZWlI0ZXgxNVExQ2VjWnp0dlVKWjJGLXl0VXEzYWpKNWg?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Observations after Sixers crush Kings by 43 points Yahoo Sports",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ]
     },
     {
       "id": "gn-f5bce9028bec164e",
@@ -17324,387 +17658,6 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
       "enriched": true
-    },
-    {
-      "id": "gn-c6dbac8eaefa9a32",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:21:00Z",
-      "title": "Thomas Sorber injury update: OKC Thunder center has been 'impressive' in rehab process",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0tyblFHR21weFBJZXlmRUVFR2JyUnY5Z0dPZnJzcDNQUzF4R1FWdjlMZjJiZDZxdUlURWVwaWh5b3hIRWU0bzZ1QXdReGphc29NaHRNTEQxSE94al9YZWtjbkRXWjl4QmF3ZE04VUpmNkpqazlfV0QwT09xRTEyRkZxOVFLb2xuTmxmVnNR?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Thomas Sorber injury update: OKC Thunder center has been 'impressive' in rehab process Yahoo Sports",
-      "players": [
-        "thomas-sorber"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Adopbstmnsij5ipmn6sr3fd43%2Fapp.bsky.feed.post%2F3n5tvjuodrs2s",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:20:27Z",
-      "title": "I grew up about a quarter mile from one of those NJ flavor and fragrance plants and it was pretty tight honestly. On a given day the whole neighborhood would just smell like root beer or whatever",
-      "url": "https://bsky.app/profile/sethrosenthal.bsky.social/post/3n5tvjuodrs2s",
-      "author": "Seth Rosenthal",
-      "thumbnail": null,
-      "body_excerpt": "I grew up about a quarter mile from one of those NJ flavor and fragrance plants and it was pretty tight honestly. On a given day the whole neighborhood would just smell like root beer or whatever",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
-      "quote": {
-        "author": "Kevin",
-        "handle": "reginageorgebush.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:blqiz2oshcyeeqptyh22kyle/bafkreibcmh5iuimuyf6ajnb3xajhunx4v6mdc3shrs2pftfcgi26kydnie",
-        "text": "everyone: what is Your State's Weirdest Industry, defined as the industry with a large presence in your state who you would least expect to have one there. New Jersey's entry is flavor+fragrance, where we bizarrely have the global market absolutely cornered (seriously)",
-        "url": "https://bsky.app/profile/reginageorgebush.bsky.social/post/3n5ttcv2rvk2j"
-      },
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n5tvjeqak22n",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:20:10Z",
-      "title": "Ivica Zubac nearly keeping up with the Clippers on his own. He's got 7, LA has 8. Pacers getting him the ball on the move, and he's finishing in the lane.",
-      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n5tvjeqak22n",
-      "author": "Tony East",
-      "thumbnail": null,
-      "body_excerpt": "Ivica Zubac nearly keeping up with the Clippers on his own. He's got 7, LA has 8. Pacers getting him the ball on the move, and he's finishing in the lane.",
-      "players": [
-        "ivica-zubac"
-      ],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5tvjd4q4225",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:20:08Z",
-      "title": "Awaiting word on whether or not the Pacers are giving Keaton Wagler a tribute video during this first timeout.",
-      "url": "https://bsky.app/profile/flybyknite.bsky.social/post/3n5tvjd4q4225",
-      "author": "Justin Russo",
-      "thumbnail": null,
-      "body_excerpt": "Awaiting word on whether or not the Pacers are giving Keaton Wagler a tribute video during this first timeout.",
-      "players": [
-        "keaton-wagler"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
-      "enriched": true
-    },
-    {
-      "id": "gn-f724fdc78a711667",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:19:05Z",
-      "title": "Matas Buzelis rocks the rim with flush",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMWdBN0NxUTlZTzh1RkstT2pUWnV2eFJMa3M1dnB2VGhZWi1wdV9FNllWTEF4REY0dXNMV0FOSk9jOGlUcFRuU2hTR1FuSWE3X1pLOVZXRlRHandoRWdUdXlNZ1Qxb0Q0NmtmQ2dYQld5WVVFY0FUb1RyTjFTLTNBdGhJTQ?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Matas Buzelis rocks the rim with flush ESPN",
-      "players": [
-        "matas-buzelis"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-b606908e5ffcca86",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:19:00Z",
-      "title": "Spurs' Victor Wembanyama available for Tuesday's game against the Memphis Grizzlies",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVlNlTUVXX2t6MVBHV3pCRW5GVWRMMmdyYjZhTGNvS1FsUDcxSWxXMWtRT2ROMllHb3JyTXNvY3VDbVdrNTBEbk55clZ6eHpiUURQWnA0c1B1Qmh4azhDRnZETU5lR1dYSWVFYzlkSW1QdHhTWUdzcVNhOFo5QlFmMVNuaGJqa2xVdUNKVVpHN0pyaVNZZlpKQ0JKZ2k4cFF1WEZLM2xaZ0F0RDRkeGJOWEZld19hWTVQaDl4WXg0VE1KUHNCQ0xWZnl4aUJGQUY3c0JaVEFFWGxfRmFfWW9ITg?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Spurs' Victor Wembanyama available for Tuesday's game against the Memphis Grizzlies Yahoo Sports",
-      "players": [
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "memphis-grizzlies",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5tvgapdtc2d",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:18:25Z",
-      "title": "As often, the Hawks have missed their first 5 jumpers, including a couple that were wide open.",
-      "url": "https://bsky.app/profile/btrowland.bsky.social/post/3n5tvgapdtc2d",
-      "author": "Brad Rowland",
-      "thumbnail": null,
-      "body_excerpt": "As often, the Hawks have missed their first 5 jumpers, including a couple that were wide open.",
-      "players": [],
-      "teams": [
-        "atlanta-hawks"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yvy5ax23zpmoearxn6xsgqzf/bafkreiewn3wnzotxikw45yiyzwfvo5jnimmrouiltejje4xehzcup6dc5i",
-      "enriched": true
-    },
-    {
-      "id": "gn-d8e869afd835f9af",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:18:15Z",
-      "title": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 Play-by-Play",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMksyNTdwM2FvTUU4YWU2b2p3dHd1SW93aUN4OTBzbUROWXdkRnFrOC1Xd1g5MmhfeXNtWDFQbzgxakZGMkk0XzNJTzhZeFJkVVVGWWFSZkt5MUx1c29Fd20xaFd1a1JiaVE4?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 Play-by-Play NBA.com",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "orlando-magic"
-      ]
-    },
-    {
-      "id": "gn-db49740e2a7d0016",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:17:18Z",
-      "title": "Kris Murray (back) will not play against Spurs",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTRuRUR1M3V0aUlqVHdHSWtsek4yMk9MLWVVemlib044QW9ZZng2RFl4clhwcngtWXlnTUZRVVFHTFBCMVRKalFWR3B4UVF6WF9WU2RnTGZ5Z1JIX3hackdSd3N1V3VMa2NVOWgtOE9McTlhNDFXNlBHRW9yRWhfcjRGckt4NV9ISUNrMXJJcTdPeUNUeUtVSGQzRHh1M0tmRWtUeVVnNWlEcHpVVU95N3JR?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Kris Murray (back) will not play against Spurs NBC Sports",
-      "players": [
-        "kris-murray"
-      ],
-      "teams": [
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-97363c3b53773e73",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:17:00Z",
-      "title": "VJ Edgecombe speaks on where Sixers are at in terms of chemistry",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkdnS3djRi1qWnZ3M0Q3NFFLbURoaHFabGtUOUhjVXZrM3VydGx3UExEajNfdUlrUHBRX3p3bFZpMUNnb2M4dEMxeDlvWEZnaVo3VzMxSTVaSzAzTW1TYlhUVTJ2RllnOW1KOXJfa2ZidEhkWjRDNTd5RHdGaTc4dWVlRVJPR0hlU2tLV053?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "VJ Edgecombe speaks on where Sixers are at in terms of chemistry Yahoo Sports",
-      "players": [
-        "vj-edgecombe"
-      ],
-      "teams": [
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-43325b84b35e3f55",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:16:41Z",
-      "title": "Draymond Green's Top Buyout Landing Spots Reportedly Revealed After Warriors' Anthony Davis Trade",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSzdidENFdUlVcXp2WC1VSFNKZWFsdnY4Y3dfekZQY3ZTb3F0YWxuWXNXbTlVQVh2aDVEMVNBQXU0MllQQjNlRVZsWlNENVZqbS1OeFpxQlFuNElXd09hMEJCTm03UVlJYjladHZGMW1KNC1iRGdoTEhnRUNEOXlERjNhTDdkaDdKUnNSUktONXdnOHp6TW1RLVB6dHA5c2RyMkRHZDkxc2F0ZW13Smd4WkZmQTc3cThMdzJ6aTYzdThxSWp6Y0ZEcTI4Z1VZUzZxWW55WFVGNA?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Draymond Green's Top Buyout Landing Spots Reportedly Revealed After Warriors' Anthony Davis Trade Bleacher Report",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-0fed6a4ff8c2a8d2",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:15:30Z",
-      "title": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 Box Scores",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fbjY0YmhRelA5a2h6ZlRBaF9qY1lyQ1RoeVhJbTdlckNnWVloRlZVbHlQSTVXbDE1Y0tnWjMwTmtGNVNXOWQyQWM1VUFhWUk0RjltSm9HMHlwM3RycDEzcldTa25JWjg?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Orlando Magic vs Charlotte Hornets Dec 29, 2026 Box Scores NBA.com",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "orlando-magic"
-      ]
-    },
-    {
-      "id": "gn-88ffe08c18e9cd71",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:15:00Z",
-      "title": "Pelicans May Have Overplayed Hand With Herbert Jones",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQampPdll3dUo3S1pVOG02YktSOGQ5djJCemsxNV9fRWpSWkd3QzRnTEhJWnFuZE9kb2w4Y2hQTW1nbHRYZE1idW05aXp3SXlLVFlpWDdRZFgyQWNyd0pOc1RVU21TVkUxd01jOVdVbFpjdUppQ2ZFZWJyTWFlNVRzb0VPa0YzRmpSYnAxVjZVVVQ3c3M?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pelicans May Have Overplayed Hand With Herbert Jones Yahoo Sports",
-      "players": [
-        "herbert-jones"
-      ],
-      "teams": [
-        "new-orleans-pelicans"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5tv7uriok25",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:14:51Z",
-      "title": "Steve = ball knower.",
-      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5tv7uriok25",
-      "author": "Jim Owczarski",
-      "thumbnail": null,
-      "body_excerpt": "Steve = ball knower.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
-      "quote": {
-        "author": "Steve Gardner",
-        "handle": "steveagardner.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2kn4iwd5s6hcnfem2acrcegl/bafkreidn6fxse4tfkhar7no2pelh5cvsd2q2k6w3x44pbhnheavkjggwla",
-        "text": "Dropped my HOF ballot in the mail. Voting for eight candidates this year, including two newcomers. For more on why Jon Lester gets the nod, check out the discussion I had with Jim Miloch on Pod of Fame. \n\npodcasts.apple.com/us/podcast/p...",
-        "url": "https://bsky.app/profile/steveagardner.bsky.social/post/3n5tj2ygbzs2s",
-        "facets": [
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://podcasts.apple.com/us/podcast/pod-of-fame/id1521600567?i=1000808644856"
-              }
-            ],
-            "index": {
-              "byteEnd": 239,
-              "byteStart": 205
-            }
-          }
-        ],
-        "media": {
-          "type": "image",
-          "images": [
-            {
-              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:2kn4iwd5s6hcnfem2acrcegl/bafkreifzycs2jxswuwfhpkpb6fxwb3wte2yerqk42mws2flfh344luddma",
-              "alt": "Steve Gardner’s 2027 Hall of Fame ballot checks the boxes for: Mark Buehrle, Cole Hamels, Felix Hernandez, Jon Lester, Andy Pettitte, Buster Posey, Jimmy Rollins and Chase Utley. "
-            }
-          ]
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-63402b198d530bde",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:14:37Z",
-      "title": "Chicago Bulls vs Atlanta Hawks Dec 29, 2026 Box Scores",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qckJsUjllZUJKSlJ4bHZYZjJETWFqdnkwbTAzMk9DQy1rZUQyR2I5MnFxR3FKeTB3OGt5ZnBFZGp5UVE1NHUydWZqeW5EbUZ3ZnJUTkdaVzFVQndBSVNuUEQ2Nm9GLUE?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Chicago Bulls vs Atlanta Hawks Dec 29, 2026 Box Scores NBA.com",
-      "players": [],
-      "teams": [
-        "atlanta-hawks",
-        "chicago-bulls"
-      ]
-    },
-    {
-      "id": "gn-c8ed49423ba5b1a5",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:14:33Z",
-      "title": "Grizzlies' Kris Murray: Out again Tuesday",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObURDb0hnZEtxT1VnLXN2T2pvTzBNSEdFdDJDZG4wMXdaajZ0SjE4aUVXb2hfUWM4UHo4NjNNeGNtMS1XUjJxbGRaTU5zRHdIZTNDQm9OR3BjOGZuY0xIWXIxVjRKeDExVWFOWGVtMFR0dkpBSnFiNkVnMDJEMmxranRjMjlyekl5WGh3UnVoUzIwTkxD?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Grizzlies' Kris Murray: Out again Tuesday CBS Sports",
-      "players": [
-        "kris-murray"
-      ],
-      "teams": [
-        "memphis-grizzlies"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5tv6cqfdc25",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:13:59Z",
-      "title": "John Shipley, ball knower.",
-      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5tv6cqfdc25",
-      "author": "Jim Owczarski",
-      "thumbnail": null,
-      "body_excerpt": "John Shipley, ball knower.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
-      "quote": {
-        "author": "Adam Dore",
-        "handle": "shutthedore.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:civhaswq5ylb4s3czsd66ip2/bafkreib36horzljyu3q63yducjkkvaciigesj2oom7kqhqdjr7voec6n2u",
-        "text": "Ballot #91 is from John Shipley. Posey’s streak ends at 40 in a row. Five holdovers earn his vote along with eighth-year man Bobby Abreu. Abreu has his first add in 51 ballots and finally reaches net +8\n\nIn the Tracker: www.tracker.fyi",
-        "url": "https://bsky.app/profile/shutthedore.bsky.social/post/3n5ttld5kb22l",
-        "facets": [
-          {
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://www.tracker.fyi"
-              }
-            ],
-            "index": {
-              "byteEnd": 237,
-              "byteStart": 222
-            }
-          }
-        ],
-        "media": {
-          "type": "image",
-          "images": [
-            {
-              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:civhaswq5ylb4s3czsd66ip2/bafkreiei7jfvjzbmgj27nmpyln3ejiasz7riad6ffyanfwih55b4shyeaq",
-              "alt": "John Shipley HOF Ballot (6): Abreu(+1), Buehrle, Félix, Rollins, Utley, Wright"
-            }
-          ]
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5tv2ayym22m",
-      "source": "bluesky",
-      "published_at": "2026-12-30T00:11:43Z",
-      "title": "Took 28 seconds for our first fast-break points in Hawks-Bulls. There will be many, many more.",
-      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5tv2ayym22m",
-      "author": "John Hollinger",
-      "thumbnail": null,
-      "body_excerpt": "Took 28 seconds for our first fast-break points in Hawks-Bulls. There will be many, many more.",
-      "players": [],
-      "teams": [
-        "atlanta-hawks",
-        "chicago-bulls"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby",
-      "enriched": true
-    },
-    {
-      "id": "gn-317baff8450dc0e1",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:11:42Z",
-      "title": "Josh Green (ankle) out again vs. New York",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDRILWFrN096TW4wU1dKNWhmcXRnRk5aSmZsaFRyNkpXUFpwLXZtOU5sLVVDV0xPODdYX2dxWjZ0ZHdwLVNUMU12WTRvQ2J5TTJyYzRtZWs0ejVQY2FUaEFNZEJFdG53TEZaSEJpdWlkSU1iMDJsdjRIQkZYUFhyRmF4N3g0dUhLaVdPeTUzU2kyeTAyUzN0aG5Gc3NRdFBWYkZtMzdnendDUQ?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Josh Green (ankle) out again vs. New York NBC Sports",
-      "players": [
-        "josh-green"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-35364d1630813b35",
-      "source": "google-news",
-      "published_at": "2026-12-30T00:11:32Z",
-      "title": "Orlando Magic vs. Charlotte Hornets Live Score and Stats - December 29, 2026 Gametracker",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sZ3dZYm9CYXp2Y25BdlhiRUtKbXhZdU1OVEk3WGlHbXZOWFhvekJsTGFtRkV0OVNIa3dxRkFBdXBDUnhqZ3liUExfeUNtQVBYQWlMakxvQWd0VEJTVVBLVUg4RVhvUHpaZUJLdWlCMU90SDBYMWtyclVFb3Y?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Orlando Magic vs. Charlotte Hornets Live Score and Stats - December 29, 2026 Gametracker CBS Sports",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
-        "orlando-magic"
-      ]
     }
   ]
 }

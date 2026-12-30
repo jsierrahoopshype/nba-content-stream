@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T07:37:29Z",
+  "generated_at": "2026-12-30T07:50:16Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34320,6 +34320,52 @@
           "index": {
             "byteEnd": 232,
             "byteStart": 208
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uoma6jkk22",
+      "source": "bluesky",
+      "published_at": "2026-12-30T07:49:09Z",
+      "ingested_at": "2026-12-30T07:49:24Z",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uoma6jkk22",
+      "title": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "author": {
+        "handle": "lawmurraythenu.bsky.social",
+        "display_name": "Law Murray 📘",
+        "url": "https://bsky.app/profile/lawmurraythenu.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi"
+      },
+      "body_excerpt": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 255,
+            "byteStart": 239
           }
         }
       ]

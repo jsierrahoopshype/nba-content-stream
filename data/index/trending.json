@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:39:07Z",
+  "generated_at": "2026-12-30T07:52:12Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,44 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uoma6jkk22",
+      "source": "bluesky",
+      "published_at": "2026-12-30T07:49:09Z",
+      "title": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uoma6jkk22",
+      "author": "Law Murray 📘",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+      "body_excerpt": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 255,
+            "byteStart": 239
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3405
+    },
     {
       "id": "gn-2dfa06e63629dbd0",
       "source": "google-news",
@@ -26,7 +64,7 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.357
+      "trending_score": 0.3082
     },
     {
       "id": "gn-727373d750b401c7",
@@ -43,7 +81,7 @@
       "teams": [
         "portland-trail-blazers"
       ],
-      "trending_score": 0.3384
+      "trending_score": 0.2936
     },
     {
       "id": "gn-786f361bfeb1497b",
@@ -61,7 +99,26 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.3184
+      "trending_score": 0.2777
+    },
+    {
+      "id": "yt-5px6xGTan2Y",
+      "source": "youtube",
+      "published_at": "2026-12-30T07:03:48Z",
+      "title": "Three takeaways from the Lakers’ win over the Rockets",
+      "url": "https://www.youtube.com/watch?v=5px6xGTan2Y",
+      "author": "Jovan Buha",
+      "thumbnail": "https://i.ytimg.com/vi/5px6xGTan2Y/maxresdefault.jpg",
+      "body_excerpt": null,
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "video"
+      },
+      "trending_score": 0.2765
     },
     {
       "id": "bs-did%3Aplc%3Adf2gzsny4y5khzaa5rsfrblr%2Fapp.bsky.feed.post%2F3n5uniufqzu2r",
@@ -110,26 +167,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3145
-    },
-    {
-      "id": "yt-5px6xGTan2Y",
-      "source": "youtube",
-      "published_at": "2026-12-30T07:03:48Z",
-      "title": "Three takeaways from the Lakers’ win over the Rockets",
-      "url": "https://www.youtube.com/watch?v=5px6xGTan2Y",
-      "author": "Jovan Buha",
-      "thumbnail": "https://i.ytimg.com/vi/5px6xGTan2Y/maxresdefault.jpg",
-      "body_excerpt": null,
-      "players": [],
-      "teams": [
-        "houston-rockets",
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "video"
-      },
-      "trending_score": 0.3121
+      "trending_score": 0.2723
     },
     {
       "id": "gn-c3fb205f499721cd",
@@ -147,7 +185,7 @@
         "brooklyn-nets",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2989
+      "trending_score": 0.2622
     },
     {
       "id": "gn-23ddc50c86096e6c",
@@ -163,7 +201,7 @@
         "brooklyn-nets",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2974
+      "trending_score": 0.2609
     },
     {
       "id": "gn-be6d8924bab17810",
@@ -181,7 +219,7 @@
         "brooklyn-nets",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2962
+      "trending_score": 0.26
     },
     {
       "id": "gn-e376a6be8dec2bd3",
@@ -199,7 +237,7 @@
         "philadelphia-76ers",
         "sacramento-kings"
       ],
-      "trending_score": 0.2924
+      "trending_score": 0.2569
     },
     {
       "id": "gn-c303e3df23641020",
@@ -215,7 +253,7 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.2858
+      "trending_score": 0.2516
     },
     {
       "id": "gn-9966a594712cf16e",
@@ -231,7 +269,7 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.2842
+      "trending_score": 0.2503
     },
     {
       "id": "gn-b64bbc5a8976c652",
@@ -246,7 +284,25 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.2734
+      "trending_score": 0.2415
+    },
+    {
+      "id": "gn-44889ae930bc2e8d",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:06:00Z",
+      "title": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWtzaWJaamxaVnV4WDBZRlBNeTNWbi1WT285bU9XaDRuRUNrSHllVWhMMmh6Nzl3TkpWMzhqQldUUHdxUjE0LS1aaDNYOWNoU1p5UmVGaGZEYU8zS0RCSGI1QXMzSVJzUWNJX016b2ZWY0tTc2pYRlJXelAtTFBkcTlsdzV6aUtJUGREMzE3djg5X19r?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls Yahoo Sports",
+      "players": [
+        "nickeil-alexander-walker"
+      ],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ],
+      "trending_score": 0.2386
     },
     {
       "id": "gn-661c58c2d0f609b0",
@@ -265,7 +321,25 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2672
+      "trending_score": 0.2365
+    },
+    {
+      "id": "gn-f41882d631f16ef9",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:04:00Z",
+      "title": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzdmOWMyU0dyRlk0SXQ3bmpJa0ZEb3Y5aUNOQ2kxWHlkZHNaRlEySUJLS0xXcWdxMFFjOExLQkh4dWxYSW0xMWdDVlUtLUJaZFU0VUYtdVJpWVQ0TVRlbVprWEJPaHVvOThaVTZKQUtiWmhYWVE3LUUxX2tIY1EwcFhZcmtveVJ4bmVFbzFUNA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks Yahoo Sports",
+      "players": [
+        "klay-thompson"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ],
+      "trending_score": 0.2344
     },
     {
       "id": "gn-29897fe9269efacd",
@@ -278,7 +352,7 @@
       "body_excerpt": "Milwaukee faces Atlanta, looks to end road losing streak Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.262
+      "trending_score": 0.2323
     },
     {
       "id": "gn-f681a2d4feb83363",
@@ -291,7 +365,7 @@
       "body_excerpt": "Minnesota hosts Denver on 4-game home slide Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.262
+      "trending_score": 0.2323
     },
     {
       "id": "gn-56804cf922030483",
@@ -304,7 +378,7 @@
       "body_excerpt": "Philadelphia takes road win streak into matchup with Phoenix Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.262
+      "trending_score": 0.2323
     },
     {
       "id": "gn-84f6f50624536707",
@@ -319,7 +393,7 @@
       "teams": [
         "san-antonio-spurs"
       ],
-      "trending_score": 0.262
+      "trending_score": 0.2323
     },
     {
       "id": "gn-e4420957d9fbfbb0",
@@ -335,7 +409,7 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.26
+      "trending_score": 0.2306
     },
     {
       "id": "gn-24b49bd76ca0c022",
@@ -353,7 +427,7 @@
         "philadelphia-76ers",
         "sacramento-kings"
       ],
-      "trending_score": 0.2498
+      "trending_score": 0.2222
     },
     {
       "id": "gn-c4089a7b9c8008f6",
@@ -371,7 +445,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2476
+      "trending_score": 0.2204
     },
     {
       "id": "yt-cR_Khiwuc_U",
@@ -390,7 +464,25 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.2437
+      "trending_score": 0.2197
+    },
+    {
+      "id": "gn-65bab0532cc972a8",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:53:00Z",
+      "title": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkV1bmhhNHBBZzVvSXlUa0ZYVDhBbXRNdFAwLVBFX2RSNjlYbWI4NEF6TXZkWWxDbDdWV2Z1M3pmOURlblIzMWxrajhaWGhQNGliTVJhVHpwVkx1VHBNLVFzR3NVWkg5dW5iNTE1UEhhMVpnNXI2WGxmcXBXMlZRZllQTnRsaXduQnRwck9nTVRaSzg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade Yahoo Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.2131
     },
     {
       "id": "gn-aefb2714d178b761",
@@ -407,7 +499,7 @@
       "teams": [
         "houston-rockets"
       ],
-      "trending_score": 0.2353
+      "trending_score": 0.2103
     },
     {
       "id": "bs-did%3Aplc%3Azcifiaokjuznmkasf6zn347d%2Fapp.bsky.feed.post%2F3n5ulwjjzos2t",
@@ -435,7 +527,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreicq4bj6xv77fj7ru6gkvkakqjyjjup2qj2r6ra5phxtiahal33dge",
       "enriched": true,
-      "trending_score": 0.2342
+      "trending_score": 0.2079
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ulpwlxqc2i",
@@ -452,7 +544,22 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.2262
+      "trending_score": 0.2013
+    },
+    {
+      "id": "gn-1d5ac03e34afb13a",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:45:41Z",
+      "title": "“No one outside this family gets to decide who we are” – LeBron James fires back at family rumors in cryptic post",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTFsbmhvbDc0RlRwM0VVN1liR1VkZnZZSi01cUlXYjZuY29LYkF6SHZYQ0FnbnR0X0Z0YkdpdVRMZ1BWam1vVXJmM1R1b2tmR2NITXhSNUNJZVcyVmFJeHVlMkZ5dVdxaXJKQkVsRjZwNUV3WVJmUWhWVmdiYkxUNUN3b3k3dw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“No one outside this family gets to decide who we are” – LeBron James fires back at family rumors in cryptic post Yahoo Sports",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [],
+      "trending_score": 0.2007
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ulohvoe22i",
@@ -469,22 +576,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.2245
-    },
-    {
-      "id": "gn-1d5ac03e34afb13a",
-      "source": "google-news",
-      "published_at": "2026-12-30T06:45:41Z",
-      "title": "“No one outside this family gets to decide who we are” – LeBron James fires back at family rumors in cryptic post",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTFsbmhvbDc0RlRwM0VVN1liR1VkZnZZSi01cUlXYjZuY29LYkF6SHZYQ0FnbnR0X0Z0YkdpdVRMZ1BWam1vVXJmM1R1b2tmR2NITXhSNUNJZVcyVmFJeHVlMkZ5dVdxaXJKQkVsRjZwNUV3WVJmUWhWVmdiYkxUNUN3b3k3dw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "“No one outside this family gets to decide who we are” – LeBron James fires back at family rumors in cryptic post Yahoo Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [],
-      "trending_score": 0.2238
+      "trending_score": 0.1999
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ulngvu7s2j",
@@ -503,7 +595,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.2234
+      "trending_score": 0.199
     },
     {
       "id": "gn-4d88ff251f4e5b01",
@@ -521,7 +613,7 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.215
+      "trending_score": 0.1934
     },
     {
       "id": "bs-did%3Aplc%3Acrcybmshorvvegmbkp5rvgjv%2Fapp.bsky.feed.post%2F3n5uleerdq22y",
@@ -558,7 +650,23 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2133
+      "trending_score": 0.1907
+    },
+    {
+      "id": "gn-3bea63ba04a2d16b",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:38:00Z",
+      "title": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkVUWGo4d2RFR1N3Y1hrWTQ2Q1ZaSk9DMVZKT0lHeTdSNy1abkMxMjR4eERHZk9iR2dzWlVWTks4c05tVTRpVVg0MTF1SEM0UGdMMDBKdy1KbERzdHF5SngwMmdFTldvOEFrMVZOT3VLSmU0TldqYUVJcm54Sk1Ib1Yxd1p5Smc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat Yahoo Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ],
+      "trending_score": 0.1889
     },
     {
       "id": "gn-14be45c7acf08c07",
@@ -577,7 +685,7 @@
         "indiana-pacers",
         "los-angeles-clippers"
       ],
-      "trending_score": 0.208
+      "trending_score": 0.1875
     },
     {
       "id": "gn-b55b3765b0ce1ffb",
@@ -595,7 +703,7 @@
         "brooklyn-nets",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2068
+      "trending_score": 0.1864
     },
     {
       "id": "gn-2f316b209b0f2c25",
@@ -613,7 +721,7 @@
         "memphis-grizzlies",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2063
+      "trending_score": 0.186
     },
     {
       "id": "gn-bbc7858841c7a2c3",
@@ -629,7 +737,23 @@
         "philadelphia-76ers",
         "sacramento-kings"
       ],
-      "trending_score": 0.206
+      "trending_score": 0.1858
+    },
+    {
+      "id": "gn-e7dead139571e960",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:33:18Z",
+      "title": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QVGxKNlRQeDNXUXR6SC1KVGZLbVZ3VnlGb1JMRF9EaFk5c2l1VURnRXFXdkJocjA2alBZUGdHRWluUll5NV90NjFlR19zR2hBSDhRVFBKdko1TVdNa0FmbWZaSVJmZXNsanFiZ0Q0VjcyZlpyWDFr?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats Yahoo Sports",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ],
+      "trending_score": 0.1822
     },
     {
       "id": "gn-b7ad63610b2dc59d",
@@ -645,122 +769,7 @@
         "brooklyn-nets",
         "portland-trail-blazers"
       ],
-      "trending_score": 0.2015
-    },
-    {
-      "id": "bs-did%3Aplc%3Ahl273o7bfegotspjc5dqfzmq%2Fapp.bsky.feed.post%2F3n5ukylg4is25",
-      "source": "bluesky",
-      "published_at": "2026-12-30T06:44:29Z",
-      "title": "LeBron James on the possibility of the Sixers adding Draymond Green: \"I’m not in the front office. That is the front office’s job to see if it's good for our team. ... He adds value to any team that's striving to try to win a championship, try to get over the hump.\"",
-      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n5ukylg4is25",
-      "author": "Gina Mizell",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James on the possibility of the Sixers adding Draymond Green: \"I’m not in the front office. That is the front office’s job to see if it's good for our team. ... He adds value to any team that's striving to try to win a championship, try to get over the hump.\"",
-      "players": [
-        "draymond-green",
-        "lebron-james"
-      ],
-      "teams": [
-        "philadelphia-76ers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hl273o7bfegotspjc5dqfzmq/bafkreihmmmwxzidje55mmnr76fkkxovmtgdviib2ajhy75jukxr3uuc44q",
-      "enriched": true,
-      "trending_score": 0.2014
-    },
-    {
-      "id": "gn-2bf271f6d832e575",
-      "source": "google-news",
-      "published_at": "2026-12-30T06:33:00Z",
-      "title": "Mavericks HC Dusty May shines spotlight on unheralded player amid Cooper Flagg’s rise",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2RrTUFqNnZ5LWpGenNCcHQyQXFXX0VYUjFEMnA4ZElDWEFuUll1WC1LWjV6ekxWSm9Dc3hvbElXTXNoOTVRdnU5TGtvb1RxekRNcm94R01NSXZOTWN2Y2kwQUV5OWQ5a28wZGJqTHJMQWpTUHlDV3dEajZSR2lBZzVjTVh2MGZfSXc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Mavericks HC Dusty May shines spotlight on unheralded player amid Cooper Flagg’s rise Yahoo Sports",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "trending_score": 0.2013
-    },
-    {
-      "id": "gn-c52e1c5efe6d1f39",
-      "source": "google-news",
-      "published_at": "2026-12-30T06:33:00Z",
-      "title": "Toronto Raptors Injury Report vs. Washington Wizards Following Anthony Davis Trade",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3VNMGxlU3d5cm1NdDE2b29jNGNHUm5qQjU0emkwTWxJR05QcTN6Uld3YnhKU2pxaTE2NUllcVZiRWFLaGVmeW5Ub3pBejVIdzdGM2ttUkZhdS1hZEdGc2ZKUkVFOGUyWmF5c0RLR2E4Uk5Kemo4Tkd2UzNFQTRMZHhOSlNvd1JGaS1HNmVn?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Toronto Raptors Injury Report vs. Washington Wizards Following Anthony Davis Trade Yahoo Sports",
-      "players": [
-        "anthony-davis"
-      ],
-      "teams": [
-        "toronto-raptors",
-        "washington-wizards"
-      ],
-      "trending_score": 0.2013
-    },
-    {
-      "id": "gn-199601cf614442b7",
-      "source": "google-news",
-      "published_at": "2026-12-30T06:32:44Z",
-      "title": "Luka Doncic scores 40 in return as Lakers rout Rockets",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmdRSXVCLXNaN2V1SnBpWms0aWVmTWgwR0FXeHh5MG90ZXBUcFZLT3pWZVpGS3p2aTRQZDRYNUJXYmh5ZjY3eWx1MHZta1huN3NKeHFmSUdPTXdrUGVYeVJQaVpjVjFoS2hRbTRxeWFpTVlCSWFGYWcyeGtQZmltdjVxb0JjZ0VqZkdMZzBpb0puY1J2UFJTN19ZVXJHaDBoRmxXNEhycUlpcHM?oc=5",
-      "author": "Reuters",
-      "thumbnail": null,
-      "body_excerpt": "Luka Doncic scores 40 in return as Lakers rout Rockets Reuters",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "houston-rockets",
-        "los-angeles-lakers"
-      ],
-      "trending_score": 0.2009
-    },
-    {
-      "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5ukvscmhc2z",
-      "source": "bluesky",
-      "published_at": "2026-12-30T06:42:55Z",
-      "title": "it always goes back to Lebron...",
-      "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5ukvscmhc2z",
-      "author": "Oh No He Didn't 🤯",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreiabbvgitn4tgv2wjf5b2k5uvujfxrh465itrjuplgmum5v4bwd6bu",
-      "body_excerpt": "it always goes back to Lebron...",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreiabbvgitn4tgv2wjf5b2k5uvujfxrh465itrjuplgmum5v4bwd6bu",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
-      "enriched": true,
-      "trending_score": 0.1987
-    },
-    {
-      "id": "yt-tiRTdTflEVs",
-      "source": "youtube",
-      "published_at": "2026-12-30T06:06:56Z",
-      "title": "Feels great to be back!",
-      "url": "https://www.youtube.com/watch?v=tiRTdTflEVs",
-      "author": "Damian Lillard",
-      "thumbnail": "https://i.ytimg.com/vi/tiRTdTflEVs/maxresdefault.jpg",
-      "body_excerpt": null,
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video"
-      },
-      "trending_score": 0.1955
+      "trending_score": 0.182
     }
   ]
 }

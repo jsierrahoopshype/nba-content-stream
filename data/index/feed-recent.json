@@ -1,8 +1,45 @@
 {
-  "generated_at": "2026-12-30T07:39:07Z",
+  "generated_at": "2026-12-30T07:52:12Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uoma6jkk22",
+      "source": "bluesky",
+      "published_at": "2026-12-30T07:49:09Z",
+      "title": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uoma6jkk22",
+      "author": "Law Murray 📘",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+      "body_excerpt": "DTLA -- Both the Houston Rockets and Los Angeles Lakers entered Tuesday night needing responses of some sort. The Lakers were the team that made the statement, as they checked off another West team that they have beaten so far this season @theathletic.com",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreifbxoornn6vndeeyymbw3rr52blyw6rxyhj4nc7a3pxoy2gbej6ay/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 255,
+            "byteStart": 239
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-2dfa06e63629dbd0",
       "source": "google-news",
@@ -212,6 +249,23 @@
       ]
     },
     {
+      "id": "gn-44889ae930bc2e8d",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:06:00Z",
+      "title": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWtzaWJaamxaVnV4WDBZRlBNeTNWbi1WT285bU9XaDRuRUNrSHllVWhMMmh6Nzl3TkpWMzhqQldUUHdxUjE0LS1aaDNYOWNoU1p5UmVGaGZEYU8zS0RCSGI1QXMzSVJzUWNJX016b2ZWY0tTc2pYRlJXelAtTFBkcTlsdzV6aUtJUGREMzE3djg5X19r?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Hawks’ Nickeil Alexander-Walker points out what ‘sucked’ in close win vs. Bulls Yahoo Sports",
+      "players": [
+        "nickeil-alexander-walker"
+      ],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ]
+    },
+    {
       "id": "gn-661c58c2d0f609b0",
       "source": "google-news",
       "published_at": "2026-12-30T07:05:00Z",
@@ -227,6 +281,23 @@
       ],
       "teams": [
         "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-f41882d631f16ef9",
+      "source": "google-news",
+      "published_at": "2026-12-30T07:04:00Z",
+      "title": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzdmOWMyU0dyRlk0SXQ3bmpJa0ZEb3Y5aUNOQ2kxWHlkZHNaRlEySUJLS0xXcWdxMFFjOExLQkh4dWxYSW0xMWdDVlUtLUJaZFU0VUYtdVJpWVQ0TVRlbVprWEJPaHVvOThaVTZKQUtiWmhYWVE3LUUxX2tIY1EwcFhZcmtveVJ4bmVFbzFUNA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Heat’s Klay Thompson shares sincere reaction to ‘super cool’ gesture from Mavericks Yahoo Sports",
+      "players": [
+        "klay-thompson"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
       ]
     },
     {
@@ -424,6 +495,23 @@
       "enriched": true
     },
     {
+      "id": "gn-65bab0532cc972a8",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:53:00Z",
+      "title": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkV1bmhhNHBBZzVvSXlUa0ZYVDhBbXRNdFAwLVBFX2RSNjlYbWI4NEF6TXZkWWxDbDdWV2Z1M3pmOURlblIzMWxrajhaWGhQNGliTVJhVHpwVkx1VHBNLVFzR3NVWkg5dW5iNTE1UEhhMVpnNXI2WGxmcXBXMlZRZllQTnRsaXduQnRwck9nTVRaSzg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons Emerge as Draymond Green Suitor After Blockbuster Warriors Trade Yahoo Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "gn-aefb2714d178b761",
       "source": "google-news",
       "published_at": "2026-12-30T06:51:23Z",
@@ -614,6 +702,21 @@
       "enriched": true
     },
     {
+      "id": "gn-3bea63ba04a2d16b",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:38:00Z",
+      "title": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkVUWGo4d2RFR1N3Y1hrWTQ2Q1ZaSk9DMVZKT0lHeTdSNy1abkMxMjR4eERHZk9iR2dzWlVWTks4c05tVTRpVVg0MTF1SEM0UGdMMDBKdy1KbERzdHF5SngwMmdFTldvOEFrMVZOT3VLSmU0TldqYUVJcm54Sk1Ib1Yxd1p5Smc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mike Curtis: Mavs close 2026 on high note as Flagg logs costly triple-double vs. Heat Yahoo Sports",
+      "players": [],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
+    },
+    {
       "id": "gn-14be45c7acf08c07",
       "source": "google-news",
       "published_at": "2026-12-30T06:37:00Z",
@@ -769,6 +872,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-e7dead139571e960",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:33:18Z",
+      "title": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QVGxKNlRQeDNXUXR6SC1KVGZLbVZ3VnlGb1JMRF9EaFk5c2l1VURnRXFXdkJocjA2alBZUGdHRWluUll5NV90NjFlR19zR2hBSDhRVFBKdko1TVdNa0FmbWZaSVJmZXNsanFiZ0Q0VjcyZlpyWDFr?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Chicago Bulls 111 - Atlanta Hawks 112: Final score, results, recap, box score, stats Yahoo Sports",
+      "players": [],
+      "teams": [
+        "atlanta-hawks",
+        "chicago-bulls"
+      ]
     },
     {
       "id": "gn-b7ad63610b2dc59d",
@@ -1667,103 +1785,6 @@
         "damian-lillard"
       ],
       "teams": []
-    },
-    {
-      "id": "gn-0db17738c1fca288",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:59:43Z",
-      "title": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYVpmRnRpZzVpU1VHcmN5eVdDNWRWMzl0ZjJvSGxlZXZIMFdLTDhjNExRUzRnQ3VfQm90cHJPZHNybURqMTJwRmFEVFJpMUoweHRKMVhiX1ZQWDFoVnAyMzJKQlV4dllrekFYUHZVcmlNaEZ2OWlZYndfSm5GclhhR1NVRWdjSUE0VTRYU0lxSVc1bW40bWhZbmVUUTl2RFFiRFpiS3puZU1IQVdZYnNxSmJkWTdsZ0lLOF84eEJLczBUQ1E?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Damian Lillard Postgame Interview | Portland Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026 NBA.com",
-      "players": [
-        "damian-lillard"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "portland-trail-blazers"
-      ]
-    },
-    {
-      "id": "gn-f0270f40025b5ed0",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:58:00Z",
-      "title": "76ers' LeBron James: Records triple-double in return",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlQbXdBRXRGLThCZXN4NF84QW9FQVRJNkphVDFJY3hXWEx5T2gxa2FMSmx0UVdDX2ZVYThzckJNdjBMRUpCS1RBbFRHUXBoWldQZzlycVFueTI1NEJNWWk5SmhYMVR3RXRJdFNNQUx2M1NQNDFwaVJVQ19McHdOMWR0R0xETU1DSldNWXlxQ1Z2NVBON2tNTnFQUTFuZzZjMjVn?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "76ers' LeBron James: Records triple-double in return CBS Sports",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-80f94cd6d8128312",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:57:00Z",
-      "title": "Cooper Flagg's one-armed play secures 2nd triple-double as Mavs await word on biceps injury",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUVKVjZWUl9TSEp0TmR6a0JmQkM2cmI5bF9Cc3RMcTN1d1h3OUtiS0s0NXdHNFJ1VTFjVGZacF9oMHNUZnJOa2RQVkVTRUl2dHBoZ2V5RW1JbmkyZXZURy1XWHNLeDJBUVBJeHVCTm5pTGNHczNHRU56aURRam1YRnhQSFZhZjho?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cooper Flagg's one-armed play secures 2nd triple-double as Mavs await word on biceps injury Yahoo Sports",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ]
-    },
-    {
-      "id": "gn-dab72185bac07a15",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:57:00Z",
-      "title": "What lessons Tuomas Iisalo plans to take from Grizzlies’ loss to Spurs",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcW5RbGhJY2JuZzg1bjdnR2s0bjZDMzhxVm1lNEVqVHZwMkljNW9YZ2JWYTVsazVfN3pSaTRoQ1VhUzZIYXdHYnM0LXg4b1UyVmJoeXJtQUQ4MXk1M2dRdC1COHNUVGx4TV9tRm1xdndBelA5em5CWWFnZ3NXWWZNXy1nYnNfSjU0TWppVmFtRGRNbDdP?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "What lessons Tuomas Iisalo plans to take from Grizzlies’ loss to Spurs Yahoo Sports",
-      "players": [],
-      "teams": [
-        "memphis-grizzlies",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uidguznk22",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:56:52Z",
-      "title": "Carson Cooper got an and-one through Reed Sheppard",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uidguznk22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Carson Cooper got an and-one through Reed Sheppard\n\nThen Sheppard was left in the corner for a 3 after Kevin Durant was doubled\n\nTimeout Los Angeles, leading 114-98 with 5:06 left. There's no need to keep doubling Durant, especially to leave shooters open one pass away in the corner",
-      "players": [
-        "reed-sheppard"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-244776339b336dab",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:55:45Z",
-      "title": "LeBron James registers triple-double; 76ers blow out Kings",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU05aZEJuRUIyQ01jNkt0NW5jdlZYWTRCOEp4bGpjemlmQ0NJYWFvYTZrV2REY2hsMDFIQmtMMUxTeDZnaXFHYXdtdEdFX2lTejRBYVFMck0xTlh5ZW4zWWhEeVVwU0ZNa1lKNnNQWG1zRFMyTlZYclk1bW1PYy1iMTdmc1dQWVJpVFE2WkcxVGExd1MzYlQ5WHV6TTdMbHhZRVNUNUo0T2JyQjQ4UVdYYXFnR2lDWms?oc=5",
-      "author": "Reuters",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James registers triple-double; 76ers blow out Kings Reuters",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ]
     }
   ],
   "recent_slice": true
