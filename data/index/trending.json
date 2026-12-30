@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:26:52Z",
+  "generated_at": "2026-12-30T04:39:56Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -26,7 +26,153 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.4091
+      "trending_score": 0.3542
+    },
+    {
+      "id": "gn-57c553a01ada622f",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:30:52Z",
+      "title": "2 Winners, 2 Losers from Bucks' loss to Shai's Thunder",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2p3RHJtVl9FR0JqX292RmtzNTlLWTc5TmIzTm9UNi1VV0tudXp6eGNJMHFDeUhrLXQtdDRKbWRGM3pZZFEzaER1UVg0Rlc4WkQ2VnJBR0l4MGZpeU1qLVBSbGFvdWo4bmdHVmxjRVdYWENuQlNsUUlZdnZPeUYyUFRZcVNiakNqSWt4aUZmSEhoakRtcWxfMFVrUXRaWkZH?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "2 Winners, 2 Losers from Bucks' loss to Shai's Thunder Sports Illustrated",
+      "players": [
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "milwaukee-bucks",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.3486
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5udw4s6j222",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:37:50Z",
+      "title": "Rockets violated the shot clock",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5udw4s6j222",
+      "author": "Law Murray 📘",
+      "thumbnail": null,
+      "body_excerpt": "Rockets violated the shot clock\n\nThen Kevin Durant got pushed Ziaire Williams while both were on the floor\n\nTechnical foul on Kevin Durant",
+      "players": [],
+      "teams": [
+        "houston-rockets"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "enriched": true,
+      "trending_score": 0.3444
+    },
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5udsodads2l",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:35:54Z",
+      "title": "My @orlandosentinel.com recap as the #Magic score a season-low 79 points in a loss at Charlotte:",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5udsodads2l",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreih7wm3bb23j4pnhzg7p4c4mj5gvdnnxn5gmtyhrnszkrqrtfsbzby",
+      "body_excerpt": "My @orlandosentinel.com recap as the #Magic score a season-low 79 points in a loss at Charlotte:\n\n“I thought the intensity (and) awareness in the start of the third quarter could have been better,” Orlando’s Sean Sweeney said. www.orlandosentinel.com/2026/12/29/o...",
+      "players": [],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.orlandosentinel.com/2026/12/29/orlando-magic-charlotte-hornets-desmond-bane-jalen-suggs-anthony-black-brandon-miller-nba-game-recap-spectrum-center-sean-sweeney/",
+        "title": "Beede’s Breakdown: Magic score season-low 79 points in loss at Hornets",
+        "description": "After playing at Charlotte on Tuesday night, the Magic continue their three-game road trip Thursday at Indiana.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreih7wm3bb23j4pnhzg7p4c4mj5gvdnnxn5gmtyhrnszkrqrtfsbzby"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
+            }
+          ],
+          "index": {
+            "byteEnd": 23,
+            "byteStart": 3
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 43,
+            "byteStart": 37
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.orlandosentinel.com/2026/12/29/orlando-magic-charlotte-hornets-desmond-bane-jalen-suggs-anthony-black-brandon-miller-nba-game-recap-spectrum-center-sean-sweeney/"
+            }
+          ],
+          "index": {
+            "byteEnd": 272,
+            "byteStart": 233
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3364
+    },
+    {
+      "id": "gn-28664a747bdf025e",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:26:55Z",
+      "title": "12/30/2026 Suns vs 76ers Game Preview",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rV3llMjBNSDZSMlhhZXVCWVBWTHBRa3NsbG5hcnhiRG1nZnEyVTRTZV9kazUtdExuem1rYmU4Rzlma1V6RlZSelVNdVc4cnFjUmdSdm84OUdXUmxWbHpMRGtkRHhUb1ZDOVNMU0JDWllVeGJIN0E?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "12/30/2026 Suns vs 76ers Game Preview NBA.com",
+      "players": [],
+      "teams": [
+        "philadelphia-76ers",
+        "phoenix-suns"
+      ],
+      "trending_score": 0.3332
+    },
+    {
+      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5udn7ixqk2i",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:32:51Z",
+      "title": "Alperen Sengun is getting WHATEVER he wants in the paint. A basket, a rebound, a loose ball, everything is on the menu.",
+      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5udn7ixqk2i",
+      "author": "Edwin Garcia",
+      "thumbnail": null,
+      "body_excerpt": "Alperen Sengun is getting WHATEVER he wants in the paint. A basket, a rebound, a loose ball, everything is on the menu.",
+      "players": [
+        "alperen-sengun"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
+      "enriched": true,
+      "trending_score": 0.3244
+    },
+    {
+      "id": "gn-ff79db49ac74d395",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:23:38Z",
+      "title": "Mitch Johnson, Post‑Game vs Memphis Grizzlies | 12/29/26",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFA2VlF0Y2lkdmhqTlBVX3ZMM1hXQjliSkNSUHlLYmN6S20wX0dGc0JjUFRSSW9PQjh1VzJpM3piaEZlbWNUdXhiRU5tQ3p5YXJvZ3ZTa21XRndkOW5fT2VJSEthd19WYWJMVUE3aFRfRFYxV2N2V3d4cWtpWXI1Q2pmbWFLeU1MTUZqaHJTcw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Mitch Johnson, Post‑Game vs Memphis Grizzlies | 12/29/26 NBA.com",
+      "players": [],
+      "teams": [
+        "memphis-grizzlies"
+      ],
+      "trending_score": 0.3212
     },
     {
       "id": "gn-968fdf80f5d193c7",
@@ -42,7 +188,78 @@
         "dallas-mavericks",
         "miami-heat"
       ],
-      "trending_score": 0.3735
+      "trending_score": 0.3211
+    },
+    {
+      "id": "gn-4e45af77ce4bfc84",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:23:36Z",
+      "title": "Portland Trail Blazers vs. Brooklyn Nets - 1st Quarter Highlights",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGh0Q1EyUnVqMkg0U2paN1dSa1RBRTVWeEsxTkt1OEdiLXI5Q2Q3Y1g0WG40MmpBVHVITkZxaWZrVUIwQ3dzWVJvbUJGZVJVa080c2tpYnpmckZSS2RTWERCNWZrdkhfUktBLXJDZllZVFI5ckhIdG1ldlp6RG9qenhiV2ZkeDZhelVtS2tmTjFVMG54QlN0QktuOHRQYVNhMFMtVzVmd2xHT01kb1JHZzk5MlBqSV9hcEpFbzlkMFhZM005WVE?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Portland Trail Blazers vs. Brooklyn Nets - 1st Quarter Highlights NBA.com",
+      "players": [],
+      "teams": [
+        "brooklyn-nets",
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.3211
+    },
+    {
+      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5udli352c2i",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:31:53Z",
+      "title": "It's looking like no Adou Thiero minutes tonight.",
+      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5udli352c2i",
+      "author": "Edwin Garcia",
+      "thumbnail": null,
+      "body_excerpt": "It's looking like no Adou Thiero minutes tonight.",
+      "players": [
+        "adou-thiero"
+      ],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
+      "enriched": true,
+      "trending_score": 0.3207
+    },
+    {
+      "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5udk6cse2sm",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:31:09Z",
+      "title": "In-person watch confirms Trey Murphy's signifcant loss in aura since becoming a Brooklyn Net",
+      "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n5udk6cse2sm",
+      "author": "Erik García Gundersen",
+      "thumbnail": null,
+      "body_excerpt": "In-person watch confirms Trey Murphy's signifcant loss in aura since becoming a Brooklyn Net",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4",
+      "quote": {
+        "author": "Erik García Gundersen",
+        "handle": "erikg503.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4",
+        "text": "Trey Murphy lost significant aura points upon becoming a Brooklyn Net",
+        "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n4yje2kctk2d"
+      },
+      "enriched": true,
+      "trending_score": 0.318
+    },
+    {
+      "id": "gn-6ba6adfa5a39155a",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:19:51Z",
+      "title": "Live updates: Sixers take commanding lead into halftime against Kings",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUS1reWhNTEo4LVVZMlpmLXUzRkNza3VncU8ycXMtblc3S3J6Q2NIVmx6S1NRYms3RGUyOEVjN0xqUEFMWVNWYjFuUjlscTRvMW41cmdIRXdIS0VyMWFsazJncExQN1B6NzZfOUt0SjJnQkM5cE1XdmVodnl5bXN4ZlVncjFQMExvMDg4OG9nVjZNTW5sTUpUaUZjdHpwYlphYWROSl9lSWRURjB3WXgxV2ZqamlLWTdKV1NkTDFINEJFUnZ4eExXMW5kclUxVGlfX3g2N1JtbEE2VXB6T3fSAeYBQVVfeXFMTm5xZkRBdlpORGlEMEZYbE1lN0JLZWZHRERWWDFNS2dwcFo0SzM0RzU3WlF3QmdPQnBRRVAzSDlhOVdsU29ZN2x1dHFvMXFmbUtfX1hoeDFvZjZnOWlFcHhVYzRuR2JPTGRBVjQ5ZGFud2p6emZZelVoV3JtMUhrMTl4ampfei16VFQyX2JHM1NnSTNQZEVSZC13UG5TUXlrMXU5Qnk1Qm1NNjF2MFRGeVFZWUswQlBSNkN6d05tU2dQbHN2ZHNEazV3V2lOcmxsWEk0SjUyVWxDLVdpWlhyX2VpX1RVMHc?oc=5",
+      "author": "NBC Sports Philadelphia",
+      "thumbnail": null,
+      "body_excerpt": "Live updates: Sixers take commanding lead into halftime against Kings NBC Sports Philadelphia 76ers vs Kings Predictions, Odds, NBA Picks: Clear Runway For Tyrese Maxey Action Network Philadelphia 76ers vs Sacramento Kings Dec 29, 2026 Box Scores NBA.com",
+      "players": [],
+      "teams": [
+        "philadelphia-76ers",
+        "sacramento-kings"
+      ],
+      "trending_score": 0.3083
     },
     {
       "id": "gn-fe3c55451973e051",
@@ -57,7 +274,7 @@
         "brayden-burries"
       ],
       "teams": [],
-      "trending_score": 0.3555
+      "trending_score": 0.3071
     },
     {
       "id": "gn-2e28418db3b1defc",
@@ -73,7 +290,7 @@
         "dallas-mavericks",
         "miami-heat"
       ],
-      "trending_score": 0.3538
+      "trending_score": 0.3057
     },
     {
       "id": "gn-bd849b925abc760f",
@@ -89,7 +306,61 @@
         "memphis-grizzlies",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.3516
+      "trending_score": 0.304
+    },
+    {
+      "id": "gn-f50dcf443bc2db3e",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:18:32Z",
+      "title": "76ers vs. Kings (30 Dec, 2026) Video Highlights",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1all0NWY1eFRBZWVjRnFYaFNJakU0VXNqYTltcjVGT2xMZzFaTmo2MFNFTnQzMU14b1lfc0x4XzZOY1dyUldPSVVvZWg0YWtPZW55ajZlSks2Zi11d0Ftc2d3?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "76ers vs. Kings (30 Dec, 2026) Video Highlights ESPN",
+      "players": [],
+      "teams": [
+        "philadelphia-76ers",
+        "sacramento-kings"
+      ],
+      "trending_score": 0.304
+    },
+    {
+      "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n5udbwgzas2w",
+      "source": "bluesky",
+      "published_at": "2026-12-30T04:26:32Z",
+      "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
+      "url": "https://bsky.app/profile/realgmnba.bsky.social/post/3n5udbwgzas2w",
+      "author": "RealGM",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
+        "title": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
+        "description": "Invalid response status code (403)",
+        "thumb": null
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:635cuwuwdmeaqrubnkorrcjj/bafkreihphtdom6qobdx2q7ug5jcupvxd56u37byhsmdseguhezdkp6m7ui",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double"
+            }
+          ],
+          "index": {
+            "byteEnd": 181,
+            "byteStart": 69
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3016
     },
     {
       "id": "gn-9dfa9131a4f41237",
@@ -105,7 +376,23 @@
         "indiana-pacers",
         "los-angeles-clippers"
       ],
-      "trending_score": 0.3482
+      "trending_score": 0.3013
+    },
+    {
+      "id": "gn-5dd1053d8ba75e7a",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:17:00Z",
+      "title": "Bucks players speak on decisive third quarter and the Thunder's MVP",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM195NjFGYmU2OExRb083LU04ZTdKTWFQZmwyQkZaTFktYVNUNFFFSzBINUxrdFdLdUN2czQ1X1R6WlVOQzBjNFBVcFlwVEpFTjNQSmhndG1MeGJ3c2dvOXpKcnlYa2R5UThyQWt5dzVoYWs3NFdWTmo5OUtzbWpLeXE2NU5BRXNaU1poRzBoY3c?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Bucks players speak on decisive third quarter and the Thunder's MVP Yahoo Sports",
+      "players": [],
+      "teams": [
+        "milwaukee-bucks",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2991
     },
     {
       "id": "gn-721db5955b2b917c",
@@ -123,7 +410,24 @@
         "dallas-mavericks",
         "miami-heat"
       ],
-      "trending_score": 0.3415
+      "trending_score": 0.296
+    },
+    {
+      "id": "gn-526222cb529b2c28",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:15:32Z",
+      "title": "Joshua Jefferson hits the 3 Portland Trail Blazers",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWVwY2UtdTN6SDhEcHUySW10eXg4eHZWbkJkajNGSWREYXU4TnczcEYteVppZUh6MDNPcGFzS3lEVzRXaDBUSFFYc3hqdTh5eUFtWjFHdjBwWUlsdDJ5QlBWdUVwLVlpeVpZSzl0eGFNR3o2SmdONXBFcU5vQnZwR2FycWRJZ0hxeHVjNFJVUTV6QUhoaVhJ?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Joshua Jefferson hits the 3 Portland Trail Blazers ESPN",
+      "players": [
+        "joshua-jefferson"
+      ],
+      "teams": [
+        "portland-trail-blazers"
+      ],
+      "trending_score": 0.2946
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ud3ylo2c2i",
@@ -141,7 +445,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.338
+      "trending_score": 0.2907
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ud3mjhnk22",
@@ -158,7 +462,25 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3372
+      "trending_score": 0.2901
+    },
+    {
+      "id": "gn-c749a0a7e770c51e",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:14:00Z",
+      "title": "Chris Haynes reveals Phoenix Suns and Atlanta Hawks' Anthony Davis interest",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWlN2YXlHR1VZU1lINlBQUlM5eE93bkREWmVFYTk0V0JGNEU2U3hrXzhtVWRlMEh5Zm9ZTUtLa2MxQVZpbXJsdE9vakU3c1lzTE1CMXpzS0xJU0VuRzFpU0E5Y2pkZ3VhSUMyV3ZUYXFTaERJQXN6N1phand6ZTU0SVJTQTVIMDl3?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Chris Haynes reveals Phoenix Suns and Atlanta Hawks' Anthony Davis interest Yahoo",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "atlanta-hawks",
+        "phoenix-suns"
+      ],
+      "trending_score": 0.29
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ucyhxlxs22",
@@ -176,7 +498,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3301
+      "trending_score": 0.2845
     },
     {
       "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n5ucttojhh2q",
@@ -216,7 +538,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3202
+      "trending_score": 0.2768
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uct3dw5s22",
@@ -233,7 +555,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3185
+      "trending_score": 0.2755
     },
     {
       "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n5ucs5xmcs2j",
@@ -253,7 +575,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa",
       "enriched": true,
-      "trending_score": 0.3166
+      "trending_score": 0.274
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ucs23sfk2i",
@@ -271,7 +593,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.3164
+      "trending_score": 0.2738
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5ucruwdi22v",
@@ -305,7 +627,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3161
+      "trending_score": 0.2736
     },
     {
       "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5ucpxxdtk2z",
@@ -331,7 +653,52 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
       "enriched": true,
-      "trending_score": 0.3122
+      "trending_score": 0.2705
+    },
+    {
+      "id": "gn-d05ca4534befc45c",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:06:55Z",
+      "title": "The San Antonio Spurs extended their second-quarter surge into victory.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pMjd2QW1pamN1SFdnNHh5b1hDQ1licFd6VmE1a3NzRl9oWWNFN1FsUFhWS1NFcnRqY0lfZm9nTks0dV9ybU9WbDIwWENXNWFSNVR6eEpXQWhpYTdrVU9ZQ29udGJLSE9VcllCdlM1MmhRZDA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "The San Antonio Spurs extended their second-quarter surge into victory. NBA.com",
+      "players": [],
+      "teams": [
+        "san-antonio-spurs"
+      ],
+      "trending_score": 0.2701
+    },
+    {
+      "id": "gn-72e39d86e20c35f7",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:06:55Z",
+      "title": "The Oklahoma City Thunder pull away late with Gilgeous-Alexander's decisive shot.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZRkF3bnpvUUpWRHlBZ1JDMGE0MExmQVNMUHVTNnE5T3hCaWhjVU9yTll0cFZZcTZnVGR3NDZHbHZCNXM3ZmRrVDZsZDJoRlN1OXIyTm90SlJ1bkJ3NzJtNWRoZlkxcEIyRkdYUjkwQzFLaDg?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "The Oklahoma City Thunder pull away late with Gilgeous-Alexander's decisive shot. NBA.com",
+      "players": [],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2701
+    },
+    {
+      "id": "gn-adb13284aed0934c",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:06:25Z",
+      "title": "Cooper Flagg dazzles with 39-11-10 triple-double",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTBiYWhHM251cU9iakEwLXdLN2pveVFHUVJqLUpPVFZiaWo4bjU5eEo5eVlVSVl5bkZvQ052VDhJQkpScVllQVBFeFA4VzRFWnBReWpQSGVaRXZ5YWRqWVdMMG9Ea3U5Z1IxSDU5dGhWenduejlzOXB0U2k3a3NrT1hPbmctNm8?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Cooper Flagg dazzles with 39-11-10 triple-double NBA.com",
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [],
+      "trending_score": 0.2688
     },
     {
       "id": "bs-did%3Aplc%3A3ptwjyxtszedewmllnzovqtd%2Fapp.bsky.feed.post%2F3n5ucokqqt22q",
@@ -349,37 +716,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3ptwjyxtszedewmllnzovqtd/bafkreihc57t73sapl66se75qvzituvxkv4rpmhsjdjxon5id5h7mzwtvly",
       "enriched": true,
-      "trending_score": 0.3094
-    },
-    {
-      "id": "gn-d05ca4534befc45c",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:06:55Z",
-      "title": "The San Antonio Spurs extended their second-quarter surge into victory.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pMjd2QW1pamN1SFdnNHh5b1hDQ1licFd6VmE1a3NzRl9oWWNFN1FsUFhWS1NFcnRqY0lfZm9nTks0dV9ybU9WbDIwWENXNWFSNVR6eEpXQWhpYTdrVU9ZQ29udGJLSE9VcllCdlM1MmhRZDA?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "The San Antonio Spurs extended their second-quarter surge into victory. NBA.com",
-      "players": [],
-      "teams": [
-        "san-antonio-spurs"
-      ],
-      "trending_score": 0.3088
-    },
-    {
-      "id": "gn-72e39d86e20c35f7",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:06:55Z",
-      "title": "The Oklahoma City Thunder pull away late with Gilgeous-Alexander's decisive shot.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZRkF3bnpvUUpWRHlBZ1JDMGE0MExmQVNMUHVTNnE5T3hCaWhjVU9yTll0cFZZcTZnVGR3NDZHbHZCNXM3ZmRrVDZsZDJoRlN1OXIyTm90SlJ1bkJ3NzJtNWRoZlkxcEIyRkdYUjkwQzFLaDg?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "The Oklahoma City Thunder pull away late with Gilgeous-Alexander's decisive shot. NBA.com",
-      "players": [],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.3088
+      "trending_score": 0.2683
     },
     {
       "id": "bs-did%3Aplc%3Azfxkhiy2lyomncn3lykkwzi7%2Fapp.bsky.feed.post%2F3n5uco5w2fv2z",
@@ -397,7 +734,42 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreifxh3opzjv4ik7hb5psepfi7ezxmh44hmk7ryldpbxberijgtbcla",
       "enriched": true,
-      "trending_score": 0.3086
+      "trending_score": 0.2677
+    },
+    {
+      "id": "gn-96d4c1b00f5c29cf",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:06:00Z",
+      "title": "Pacers F Kelly Oubre Jr.'s on his game-winning shot",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcFNsNUFaaXlrWkJ6cE1rd2ozYWFaTkVBOXRGUkxtLWlRT2IxYzR2NGRPb2EtdWpWbjRBeWlSQU1jTFUtRERkUGhlMVhIcW1way0ycWQxRnc5SHlwVEh0UVRhMXlfZmcwOTZhbWs4cFExb0Vaalo4TTIxR0UwN1FfX3lB?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pacers F Kelly Oubre Jr.'s on his game-winning shot Yahoo Sports",
+      "players": [
+        "kelly-oubre-jr"
+      ],
+      "teams": [
+        "indiana-pacers"
+      ],
+      "trending_score": 0.2677
+    },
+    {
+      "id": "gn-556d87c26709ed66",
+      "source": "google-news",
+      "published_at": "2026-12-30T04:05:57Z",
+      "title": "Victor Wembanyama returns, leads Spurs to routine win over Grizzlies",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVpPZm5DbS1FZVBTLWZPQTdqY1o4cVk2cERfRTMxMXZXSGlJZ0JnQ2pjZmVEQnRoaU13UklCbHcyUF9DZ05hby13aUJSUlJVbC10NjNWSDUtTnQ5TXpNcDVLanpweGJUSHBuMnF6NW01SnhHU19QSHBHdXlXTjNoeWliQ2Fwd25NTmlNRTZDbzBsQUJBR3FjU3FrLUtvdGVtNVRYOE40cmo4VkRnR3pVMDJGRmo5RjJnbWw1LVp4MzY?oc=5",
+      "author": "Reuters",
+      "thumbnail": null,
+      "body_excerpt": "Victor Wembanyama returns, leads Spurs to routine win over Grizzlies Reuters",
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "memphis-grizzlies",
+        "san-antonio-spurs"
+      ],
+      "trending_score": 0.2675
     },
     {
       "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ucnl3jxs22",
@@ -414,22 +786,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
       "enriched": true,
-      "trending_score": 0.3074
-    },
-    {
-      "id": "gn-adb13284aed0934c",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:06:25Z",
-      "title": "Cooper Flagg dazzles with 39-11-10 triple-double",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTBiYWhHM251cU9iakEwLXdLN2pveVFHUVJqLUpPVFZiaWo4bjU5eEo5eVlVSVl5bkZvQ052VDhJQkpScVllQVBFeFA4VzRFWnBReWpQSGVaRXZ5YWRqWVdMMG9Ea3U5Z1IxSDU5dGhWenduejlzOXB0U2k3a3NrT1hPbmctNm8?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Cooper Flagg dazzles with 39-11-10 triple-double NBA.com",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [],
-      "trending_score": 0.3071
+      "trending_score": 0.2668
     },
     {
       "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ucmzzhec2i",
@@ -448,311 +805,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
       "enriched": true,
-      "trending_score": 0.3064
-    },
-    {
-      "id": "gn-96d4c1b00f5c29cf",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:06:00Z",
-      "title": "Pacers F Kelly Oubre Jr.'s on his game-winning shot",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcFNsNUFaaXlrWkJ6cE1rd2ozYWFaTkVBOXRGUkxtLWlRT2IxYzR2NGRPb2EtdWpWbjRBeWlSQU1jTFUtRERkUGhlMVhIcW1way0ycWQxRnc5SHlwVEh0UVRhMXlfZmcwOTZhbWs4cFExb0Vaalo4TTIxR0UwN1FfX3lB?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pacers F Kelly Oubre Jr.'s on his game-winning shot Yahoo Sports",
-      "players": [
-        "kelly-oubre-jr"
-      ],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "trending_score": 0.3058
-    },
-    {
-      "id": "bs-did%3Aplc%3Arohc2dntuoghb2yg2kav4yyh%2Fapp.bsky.feed.post%2F3n5ucmmnaac2g",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:14:38Z",
-      "title": "The Debut. Don’t miss it.",
-      "url": "https://bsky.app/profile/howardmegdal.bsky.social/post/3n5ucmmnaac2g",
-      "author": "Howard Megdal",
-      "thumbnail": null,
-      "body_excerpt": "The Debut. Don’t miss it.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rohc2dntuoghb2yg2kav4yyh/bafkreia7wk5wpdjvyxb76fmdxmc764mf363dofb2hv224ehju34pzdzham",
-      "enriched": true,
-      "trending_score": 0.3056
-    },
-    {
-      "id": "bs-did%3Aplc%3Adf2gzsny4y5khzaa5rsfrblr%2Fapp.bsky.feed.post%2F3n5ucmhooyk2r",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:14:32Z",
-      "title": "It's all Philly. Sixers lead 62-32 at the half. Embarrassing performance from the home team. LaVine leads with 7 points. Kings shot 24% from the field.",
-      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n5ucmhooyk2r",
-      "author": "James Ham",
-      "thumbnail": null,
-      "body_excerpt": "It's all Philly. Sixers lead 62-32 at the half. Embarrassing performance from the home team. LaVine leads with 7 points. Kings shot 24% from the field.",
-      "players": [
-        "zach-lavine"
-      ],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreihd6r3qqcbqfpmfa624obuqiybrfzlz7ckrfc5364am5heocwqjla",
-      "enriched": true,
-      "trending_score": 0.3053
-    },
-    {
-      "id": "bs-did%3Aplc%3Ab6754hi2xy3rxuq4pbu62jgw%2Fapp.bsky.feed.post%2F3n5ucmdwp5k2g",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:14:28Z",
-      "title": "The Sixers are only shooting 42.9% from the field and 31.8% from three, but they hold a 62-32 lead at the half. I've seen some bad teams in my time, but these Kings might take the cake. Woof.",
-      "url": "https://bsky.app/profile/paulhudrick.bsky.social/post/3n5ucmdwp5k2g",
-      "author": "Paul Hudrick",
-      "thumbnail": null,
-      "body_excerpt": "The Sixers are only shooting 42.9% from the field and 31.8% from three, but they hold a 62-32 lead at the half. I've seen some bad teams in my time, but these Kings might take the cake. Woof.",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b6754hi2xy3rxuq4pbu62jgw/bafkreifogllh2ipwqjck4ndq5csre3vjinl6gt5bj7pul52jvtlb5wfxea",
-      "enriched": true,
-      "trending_score": 0.305
-    },
-    {
-      "id": "bs-did%3Aplc%3At2fqrxpw2yko4xlifv7y6hsi%2Fapp.bsky.feed.post%2F3n5uclzsbcs2t",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:14:18Z",
-      "title": "This is looking a lot more like the first month of the season.",
-      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5uclzsbcs2t",
-      "author": "Sean Highkin",
-      "thumbnail": null,
-      "body_excerpt": "This is looking a lot more like the first month of the season.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:t2fqrxpw2yko4xlifv7y6hsi/bafkreicw4qlttkmbpfm2psjahoaqyivndvlxkyku37ubpdgr4wdxyiay34",
-      "enriched": true,
-      "trending_score": 0.3045
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uckw5amk22",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:13:40Z",
-      "title": "Ziaire Williams is in foul trouble",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uckw5amk22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Ziaire Williams is in foul trouble",
-      "players": [
-        "ziaire-williams"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true,
-      "trending_score": 0.3023
-    },
-    {
-      "id": "bs-did%3Aplc%3Ahl273o7bfegotspjc5dqfzmq%2Fapp.bsky.feed.post%2F3n5uckndptc25",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:13:31Z",
-      "title": "Halftime: Sixers 62, Kings 32.",
-      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n5uckndptc25",
-      "author": "Gina Mizell",
-      "thumbnail": null,
-      "body_excerpt": "Halftime: Sixers 62, Kings 32.",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hl273o7bfegotspjc5dqfzmq/bafkreihmmmwxzidje55mmnr76fkkxovmtgdviib2ajhy75jukxr3uuc44q",
-      "enriched": true,
-      "trending_score": 0.3018
-    },
-    {
-      "id": "bs-did%3Aplc%3Acmbfgddrx6ryytozlpbmp54t%2Fapp.bsky.feed.post%2F3n5uckcxmus2n",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:13:20Z",
-      "title": "that LBJ pass 😤",
-      "url": "https://bsky.app/profile/sixersnba.bsky.social/post/3n5uckcxmus2n",
-      "author": "Philadelphia 76ers",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acmbfgddrx6ryytozlpbmp54t/bafkreihahhrzoeqeb5w244ad3znz7ziemzynn3h62lerwxvkscxaqmwvdi/thumbnail.jpg",
-      "body_excerpt": "that LBJ pass 😤",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Acmbfgddrx6ryytozlpbmp54t/bafkreihahhrzoeqeb5w244ad3znz7ziemzynn3h62lerwxvkscxaqmwvdi/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Acmbfgddrx6ryytozlpbmp54t/bafkreihahhrzoeqeb5w244ad3znz7ziemzynn3h62lerwxvkscxaqmwvdi/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cmbfgddrx6ryytozlpbmp54t/bafkreiebwhbxscaauzi63oxlnic45ymq5yqjjibg7paruisrzz2ojzsvou",
-      "enriched": true,
-      "trending_score": 0.3012
-    },
-    {
-      "id": "gn-6450130001630543",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:04:00Z",
-      "title": "Miami Heat Linked To Draymond Green For Teammate Reunions",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWkydkRQUkNIbzNNcHhyRmFhM2hYajMwS0JlRk00MDIxVHd3UkJKWkpqcDZwbk84dHpFUDdwQVotUkhDODZjQWprWjFhUXltd0lCOHBWNk50RXdWNVpRV3d3MktvcmpXcVdMbEZWc3dTanRhaXJVdlNwN29TR21xbmhLTE9Xc09BVElOYWtR?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Miami Heat Linked To Draymond Green For Teammate Reunions Yahoo Sports",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "miami-heat"
-      ],
-      "trending_score": 0.2994
-    },
-    {
-      "id": "gn-af02bd5c80871278",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:03:59Z",
-      "title": "Bam Adebayo scores 17 points in loss to Mavericks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkEzd0Y5YVJ4a2NVbmdpVVBZNDBRbXJqRkFpUUQwa3VJVFMwRENNLWZSSElUSkxIVExFLVlWV1d3b05MWnVHM2dUVHpZdlVIeTVLSThNanZ0dE5IUGFQN1hVbWNVRVRVaWhfc2JVdlg2TjhJMmozWl9CRTNCS1E1RUliWXJfRHZqeVFLNXEyaTlxdjVyamxQQzNMaUJqMjdQUFpBWmpKMkFtQUVQZk8xel96SGdrdGt3?oc=5",
-      "author": "NBC Sports",
-      "thumbnail": null,
-      "body_excerpt": "Bam Adebayo scores 17 points in loss to Mavericks NBC Sports",
-      "players": [
-        "bam-adebayo"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "trending_score": 0.2993
-    },
-    {
-      "id": "gn-65b6891cfe16c1cc",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:02:51Z",
-      "title": "Cooper Flagg Injured, Latest Updates on Mavs Star's Arm After Exiting Late vs. Heat",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYUZfUmpQeHAybFpZRU5Dc3h2S0xxWnV3S2JsbmxvSVFDaTd6ZW5oOS04dFFfQVhLdHd5dnRfU3Bxb1BkakZadzBKQ1RybnZCWXB3Y3k1cDlaRllGR2FBbU8tMDVvbl80cDE1OElQU0lVUXFjbTVwaGJTaUlIR2N3THE1QW56UFQycl9KRVlmMXd3Ulh2UkJ0M21Dd2Q2RGdFWTZBMXQwZDB1alR5UTg5RTY4c212SUVRTnhnNUtiSQ?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Cooper Flagg Injured, Latest Updates on Mavs Star's Arm After Exiting Late vs. Heat Bleacher Report",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [
-        "dallas-mavericks",
-        "miami-heat"
-      ],
-      "trending_score": 0.2958
-    },
-    {
-      "id": "gn-d29f2db0c3c2f27d",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:02:35Z",
-      "title": "Photos: Spurs vs. Memphis Grizzlies | 12/29/26",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDFvYmFGb2p5bDFPMHh1ekM4M1VHVHZBVXBNMXdqZ2U2NDZ0dzNTaDVEWE00S1NyZzJzRm9sdHJ4R3VEbXJ2R282eUIzaWkwWHJZa1ZTUl9scE16dEh4cGRXc0ZJTnVhZktIeTg0Q09scGpxQTFnT0FLRmQzbE1YaA?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Photos: Spurs vs. Memphis Grizzlies | 12/29/26 NBA.com",
-      "players": [],
-      "teams": [
-        "memphis-grizzlies",
-        "san-antonio-spurs"
-      ],
-      "trending_score": 0.295
-    },
-    {
-      "id": "gn-9ede7da2e6cdc870",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:02:35Z",
-      "title": "Team Highlights vs Memphis Grizzlies | 12/29/26",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDBOR1pud0dWcmgtdDA2MG01TDE0Z1hjTWNqVG9XYmtpQ3czM2pDaWp5VjllZEZselo5SkFHVEkzSE55Z2lJU3RJVTlsck5BRmRqUWtVa1hlX1JhbkYxQWowSHdsNDhvUjJIWk5mRVlfaWRzZ0pGVm1id1kzdVl2ZTBnZk4?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Team Highlights vs Memphis Grizzlies | 12/29/26 NBA.com",
-      "players": [],
-      "teams": [
-        "memphis-grizzlies"
-      ],
-      "trending_score": 0.295
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ucfmwzqc22",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:10:43Z",
-      "title": "One of the most irrational challenges I've seen all season",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5ucfmwzqc22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "One of the most irrational challenges I've seen all season",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "quote": {
-        "author": "Law Murray 📘",
-        "handle": "lawmurraythenu.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-        "text": "Ime Udoka is challenging Marcus Smart's THIRD personal foul, which was right in front of the ref 🤷🏾‍♂️",
-        "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uccehfnc22"
-      },
-      "enriched": true,
-      "trending_score": 0.2925
-    },
-    {
-      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5ucei4smc2i",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:10:04Z",
-      "title": "The call is unsuccessful. Smart has three fouls with 1:45 left in the first. The Rockets are out of challenges.",
-      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5ucei4smc2i",
-      "author": "Edwin Garcia",
-      "thumbnail": null,
-      "body_excerpt": "The call is unsuccessful. Smart has three fouls with 1:45 left in the first. The Rockets are out of challenges.",
-      "players": [],
-      "teams": [
-        "houston-rockets"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "quote": {
-        "author": "Edwin Garcia",
-        "handle": "ecreates88.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-        "text": "It’s getting feisty between Marcus Smart and Luka Dončić. Smart now has THREE fouls. Houston is challenging the last foul.",
-        "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5uccjid2k2i"
-      },
-      "enriched": true,
-      "trending_score": 0.2904
-    },
-    {
-      "id": "gn-fd20b4eca13c8b23",
-      "source": "google-news",
-      "published_at": "2026-12-30T04:01:00Z",
-      "title": "Pacers coach Rick Carlisle on game against LA Clippers",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR19YekpOUUIyUXBQNjNfNS1vNlBUclJJNnN6a3FqZWJ2ZS1USHlmakJyQW1lV0dWTDd5QkxYTjRyWGlfdXhtN0tMRmNqTzBndG9ab0dILVJRNl9DMGVWdXNvWHVyNEk2Q1RiOUM4SzZoNHhVZE9KRGNqNW9TTHVEdU5DaXEtd1F4dGNwRw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Pacers coach Rick Carlisle on game against LA Clippers Yahoo Sports",
-      "players": [],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ],
-      "trending_score": 0.2902
-    },
-    {
-      "id": "bs-did%3Aplc%3Adf2gzsny4y5khzaa5rsfrblr%2Fapp.bsky.feed.post%2F3n5uce4mnec2z",
-      "source": "bluesky",
-      "published_at": "2026-12-30T04:09:52Z",
-      "title": "From Kings:",
-      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n5uce4mnec2z",
-      "author": "James Ham",
-      "thumbnail": null,
-      "body_excerpt": "From Kings:\n\nINJURY UPDATE vs. PHILADELPHIA 76ers 12/29\n\nGabe Vincent - WILL NOT RETURN (Right knee)",
-      "players": [],
-      "teams": [
-        "sacramento-kings"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreihd6r3qqcbqfpmfa624obuqiybrfzlz7ckrfc5364am5heocwqjla",
-      "enriched": true,
-      "trending_score": 0.2898
+      "trending_score": 0.266
     }
   ]
 }
