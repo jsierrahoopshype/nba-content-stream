@@ -39,6 +39,19 @@
     "youtube",
   ]);
 
+  const cardOptions = () => ({ pathPrefix: "../", manifestSlugs: MANIFEST_SLUGS });
+  // common.js and this file are cached apart for up to an hour, so this one can
+  // arrive first after an update: then the stories show in one long list.
+  const LIST = ncs.createFeedList
+    ? ncs.createFeedList(els.feed, cardOptions)
+    : {
+        sources: null,
+        reset() {},
+        render(list) {
+          els.feed.replaceChildren(...list.slice(0, 500).map((it) => ncs.renderCard(it, cardOptions())));
+        },
+      };
+
   function matchesEntity(item) {
     const arr = item[KIND + "s"] || []; // players / teams
     return arr.indexOf(SLUG) >= 0;
@@ -51,22 +64,8 @@
   function render() {
     const merged = ncs.mergeItems(ARCHIVE_ITEMS, LIVE_ITEMS.filter(matchesEntity));
     const filtered = applyFilter(merged);
-    els.feed.innerHTML = "";
-    if (filtered.length === 0) {
-      els.empty.style.display = "block";
-    } else {
-      els.empty.style.display = "none";
-      const frag = document.createDocumentFragment();
-      filtered.slice(0, 500).forEach((it) => {
-        frag.appendChild(
-          ncs.renderCard(it, {
-            pathPrefix: "../",
-            manifestSlugs: MANIFEST_SLUGS,
-          })
-        );
-      });
-      els.feed.appendChild(frag);
-    }
+    els.empty.style.display = filtered.length === 0 ? "block" : "none";
+    LIST.render(filtered);
     const liveCount = LIVE_ITEMS.filter(matchesEntity).length;
     const dot = liveCount ? '<span class="live-dot"></span>' : "";
     els.summary.innerHTML = `${dot}showing <strong>${filtered.length}</strong> of <strong>${merged.length}</strong> mentions${liveCount ? ` · <strong>${liveCount}</strong> live` : ""}`;
@@ -159,10 +158,13 @@
     MANIFEST_SLUGS = ncs.manifestSlugSets(manifest);
     ARCHIVE_ITEMS = entityIdx.items || [];
     ncs.attachSearch(els.search, els.suggest, manifest, "../");
+    let started = false;
     ncs.attachSourcePills(els.pills, (state) => {
       SOURCE_FILTER = state;
+      if (started) LIST.reset();
       render();
-    });
+    }, LIST.sources);
+    started = true;
     // Polish-9 (Fix 2): live-fetch status badge — same wiring as feed.js.
     LIVE_STATUS = ncs.attachLiveStatus(els.pills);
     renderChart(ARCHIVE_ITEMS);

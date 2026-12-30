@@ -34,6 +34,19 @@
     "youtube",
   ]);
 
+  const cardOptions = () => ({ pathPrefix: "", manifestSlugs: MANIFEST_SLUGS });
+  // common.js and this file are cached apart for up to an hour, so this one can
+  // arrive first after an update: then the stories show in one long list.
+  const LIST = ncs.createFeedList
+    ? ncs.createFeedList(els.feed, cardOptions)
+    : {
+        sources: null,
+        reset() {},
+        render(list) {
+          els.feed.replaceChildren(...list.slice(0, 500).map((it) => ncs.renderCard(it, cardOptions())));
+        },
+      };
+
   function applyFilter(items) {
     return items.filter((it) => SOURCE_FILTER.has(it.source));
   }
@@ -41,25 +54,8 @@
   function render() {
     const merged = ncs.mergeItems(ARCHIVE_ITEMS, LIVE_ITEMS);
     const filtered = applyFilter(merged);
-    els.feed.innerHTML = "";
-    if (filtered.length === 0) {
-      els.empty.style.display = "block";
-    } else {
-      els.empty.style.display = "none";
-      const frag = document.createDocumentFragment();
-      // Cap to keep the DOM light; user can scroll, but 500 cards is
-      // plenty for one pageview.
-      const maxRender = 500;
-      filtered.slice(0, maxRender).forEach((it) => {
-        frag.appendChild(
-          ncs.renderCard(it, {
-            pathPrefix: "",
-            manifestSlugs: MANIFEST_SLUGS,
-          })
-        );
-      });
-      els.feed.appendChild(frag);
-    }
+    els.empty.style.display = filtered.length === 0 ? "block" : "none";
+    LIST.render(filtered);
     const liveCount = LIVE_ITEMS.length;
     const dot = liveCount ? '<span class="live-dot"></span>' : "";
     els.summary.innerHTML = `${dot}showing <strong>${filtered.length}</strong> of <strong>${merged.length}</strong> items across <strong>${SOURCE_FILTER.size}</strong> source(s)${liveCount ? ` · <strong>${liveCount}</strong> live` : ""}`;
@@ -126,10 +122,13 @@
     MANIFEST_SLUGS = ncs.manifestSlugSets(manifest);
     const recentItems = recent && recent.items ? recent.items : null;
     ncs.attachSearch(els.search, els.suggest, manifest, "");
+    let started = false;
     ncs.attachSourcePills(els.pills, (state) => {
       SOURCE_FILTER = state;
+      if (started) LIST.reset();
       render();
-    });
+    }, LIST.sources);
+    started = true;
     LIVE_STATUS = ncs.attachLiveStatus(els.pills);
     renderTrending(trending);
 
