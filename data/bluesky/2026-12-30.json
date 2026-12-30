@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T12:30:56Z",
+  "generated_at": "2026-12-30T12:41:18Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34677,6 +34677,54 @@
           "index": {
             "byteEnd": 148,
             "byteStart": 144
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5v6du6mo22a",
+      "source": "bluesky",
+      "published_at": "2026-12-30T12:30:48Z",
+      "ingested_at": "2026-12-30T12:39:46Z",
+      "url": "https://bsky.app/profile/johnhollinger.bsky.social/post/3n5v6du6mo22a",
+      "title": "Good morning! My thouhts on Warriors\" big move for AD: www.nytimes.com/athletic/789...",
+      "author": {
+        "handle": "johnhollinger.bsky.social",
+        "display_name": "John Hollinger",
+        "url": "https://bsky.app/profile/johnhollinger.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreibg2mc7xjffmstasj2odaeoyoq3hdyjm47gpaiquip7ndgqgubrby"
+      },
+      "body_excerpt": "Good morning! My thouhts on Warriors\" big move for AD: www.nytimes.com/athletic/789...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nytimes.com/athletic/7897782/2026/12/30/steph-curry-draymond-green-trade-warriors-nba/",
+        "title": "As Steph Curry shined and Draymond Green struggled, Warriors had no other option",
+        "description": "There are a couple key reasons the Warriors likely struck this deal for this player and at this time. The first is that timing mattered.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreihmv3aijsm7lqxaa4oq5hyuupbvn4yjvjkspwkbrru25vganduu3e"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j24jtz7xkt5ttdsk32mmpkvn/bafkreihmv3aijsm7lqxaa4oq5hyuupbvn4yjvjkspwkbrru25vganduu3e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nytimes.com/athletic/7897782/2026/12/30/steph-curry-draymond-green-trade-warriors-nba/"
+            }
+          ],
+          "index": {
+            "byteEnd": 86,
+            "byteStart": 55
           }
         }
       ]
