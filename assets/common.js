@@ -979,9 +979,10 @@
   // Source-filter pills
   // ---------------------------------------------------------------------
 
-  function attachSourcePills(containerEl, onChange) {
+  function attachSourcePills(containerEl, onChange, startWith) {
     const sources = ["bluesky", "google-news", "reddit", "substack", "youtube"];
-    const state = new Set(sources); // start: all on
+    // start: all on, or the ones that were on when the reader left the page
+    const state = new Set(startWith && startWith.length ? sources.filter((s) => startWith.includes(s)) : sources);
     const allPill = document.createElement("span");
     allPill.className = "pill on";
     allPill.dataset.kind = "all";
@@ -1067,7 +1068,7 @@
         sync();
       });
     }
-    onChange(state);
+    sync();
   }
 
   // ---------------------------------------------------------------------
@@ -1870,6 +1871,89 @@
   }
 
   // ---------------------------------------------------------------------
+  // The list of stories: 20 at a time
+  // ---------------------------------------------------------------------
+
+  /* Draws the stories, the first 20 in view and the rest behind "Show 20 more
+     of 1,142". The first 500 are in the page from the start, hidden past the
+     20; asking for more adds the rest, so every story can be reached.
+
+     How many are showing, the sources that are on and the story at the top of
+     the screen are kept in the history entry: Back from a player's page returns
+     to the same story, also after the live posts land above it. */
+  function createFeedList(feedEl, cardOptions) {
+    const STEP = 20;
+    const IN_PAGE = 500;
+    let shown = STEP;
+    let items = [];
+    let back = (history.state && history.state.ncsFeed) || null;
+    if (back) shown = back.shown;
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "more-stories";
+    btn.hidden = true;
+    feedEl.after(btn);
+
+    function sync() {
+      Array.from(feedEl.children).forEach((card, i) => { card.hidden = i >= shown; });
+      const left = items.length - shown;
+      btn.hidden = left <= 0;
+      if (left > 0) btn.textContent = `Show ${Math.min(STEP, left)} more of ${items.length.toLocaleString("en-US")}`;
+    }
+
+    function fill() {
+      const frag = document.createDocumentFragment();
+      items.slice(feedEl.children.length, Math.max(IN_PAGE, shown)).forEach((it) => {
+        frag.appendChild(renderCard(it, cardOptions()));
+      });
+      feedEl.appendChild(frag);
+      sync();
+    }
+
+    btn.addEventListener("click", () => {
+      const next = shown;
+      shown += STEP;
+      fill();
+      const link = feedEl.children[next] && feedEl.children[next].querySelector("a");
+      if (link) link.focus({ preventScroll: true });
+    });
+
+    // The reader takes over: stop holding the page at the story they left from.
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach((type) => {
+      window.addEventListener(type, () => { back = null; }, { passive: true, once: true });
+    });
+
+    window.addEventListener("pagehide", () => {
+      const cards = Array.from(feedEl.children).filter((c) => !c.hidden);
+      const top = cards.find((c) => c.getBoundingClientRect().bottom > 0);
+      const list = {
+        shown,
+        sources: Array.from(document.querySelectorAll("#pills .pill.on")).map((p) => p.dataset.kind),
+        id: window.scrollY > 0 && top ? top.dataset.id : null,
+        offset: top ? Math.round(top.getBoundingClientRect().top) : 0,
+      };
+      history.replaceState(Object.assign({}, history.state, { ncsFeed: list }), "", location.href);
+    });
+
+    return {
+      // the sources that were on when the reader left, to start from
+      sources: back ? back.sources.filter((k) => k !== "all") : null,
+      // a new filter starts again from the first 20
+      reset() { shown = STEP; },
+      render(list) {
+        items = list;
+        feedEl.innerHTML = "";
+        fill();
+        if (!back || !back.id) return;
+        const card = Array.from(feedEl.children).find((c) => c.dataset.id === back.id);
+        if (!card || card.hidden) return;
+        window.scrollBy(0, card.getBoundingClientRect().top - back.offset);
+      },
+    };
+  }
+
+  // ---------------------------------------------------------------------
   // Public
   // ---------------------------------------------------------------------
 
@@ -1946,6 +2030,7 @@
     attachLiveStatus,
     liveMerge,
     mergeItems,
+    createFeedList,
     loadCanonical,
     headshotUrl,
     teamLogoUrl,
