@@ -574,6 +574,13 @@ def test_collect_items_uses_did_when_present(vocab):
 # ---------------------------------------------------------------------------
 
 
+def _reporters_file(tmp_path, csv_text: str):
+    """Write a small reporter list for run() to read instead of the real one."""
+    path = tmp_path / "bluesky_reporters.csv"
+    path.write_text(csv_text, encoding="utf-8")
+    return path
+
+
 def test_run_dry_run_does_not_write_shard(tmp_path, monkeypatch, capsys, vocab):
     monkeypatch.setattr(shards, "DATA_DIR", tmp_path)
 
@@ -588,7 +595,9 @@ def test_run_dry_run_does_not_write_shard(tmp_path, monkeypatch, capsys, vocab):
     feed = [_feed_view()]
     fake_fetcher = lambda actor, limit: feed  # noqa: E731
 
-    with patch("scripts.lib.sources._fetch_with_retry", return_value=csv_text):
+    with patch.object(
+        poll_bluesky, "REPORTERS_PATH", _reporters_file(tmp_path, csv_text)
+    ):
         rc = poll_bluesky.run(
             ["--dry-run", "--since", "2026-05-01T00:00:00Z"],
             feed_fetcher=fake_fetcher,
@@ -632,7 +641,9 @@ def test_run_writes_shard_and_dedupes(tmp_path, monkeypatch, vocab):
     ]
     fake_fetcher = lambda actor, limit: feed  # noqa: E731
 
-    with patch("scripts.lib.sources._fetch_with_retry", return_value=csv_text):
+    with patch.object(
+        poll_bluesky, "REPORTERS_PATH", _reporters_file(tmp_path, csv_text)
+    ):
         rc1 = poll_bluesky.run(
             ["--since", "2026-05-01T00:00:00Z"], feed_fetcher=fake_fetcher
         )
@@ -668,7 +679,9 @@ def test_run_reporter_filter_narrows_to_one(tmp_path, monkeypatch, vocab):
         actors_called.append(actor)
         return []
 
-    with patch("scripts.lib.sources._fetch_with_retry", return_value=csv_text):
+    with patch.object(
+        poll_bluesky, "REPORTERS_PATH", _reporters_file(tmp_path, csv_text)
+    ):
         rc = poll_bluesky.run(
             ["--dry-run", "--reporter", "b.bsky.social"],
             feed_fetcher=fake_fetcher,
@@ -702,9 +715,10 @@ def test_run_accepts_since_hours_flag(tmp_path, monkeypatch, vocab):
     """The flag the GH Actions workflow passes (--since-hours 24) must parse."""
     _setup_run_env(tmp_path, monkeypatch)
     fake_fetcher = lambda actor, limit: []  # noqa: E731
-    with patch(
-        "scripts.lib.sources._fetch_with_retry",
-        return_value=_single_reporter_csv(),
+    with patch.object(
+        poll_bluesky,
+        "REPORTERS_PATH",
+        _reporters_file(tmp_path, _single_reporter_csv()),
     ):
         rc = poll_bluesky.run(
             ["--dry-run", "--since-hours", "24"],
@@ -739,9 +753,10 @@ def test_since_hours_computes_cutoff_in_the_past(tmp_path, monkeypatch, vocab):
         ),
     ]
 
-    with patch(
-        "scripts.lib.sources._fetch_with_retry",
-        return_value=_single_reporter_csv(),
+    with patch.object(
+        poll_bluesky,
+        "REPORTERS_PATH",
+        _reporters_file(tmp_path, _single_reporter_csv()),
     ):
         rc = poll_bluesky.run(
             ["--since-hours", "24"], feed_fetcher=lambda a, l: feed
@@ -803,9 +818,10 @@ def test_default_when_neither_flag_given_is_24h(tmp_path, monkeypatch, vocab):
         ),
     ]
 
-    with patch(
-        "scripts.lib.sources._fetch_with_retry",
-        return_value=_single_reporter_csv(),
+    with patch.object(
+        poll_bluesky,
+        "REPORTERS_PATH",
+        _reporters_file(tmp_path, _single_reporter_csv()),
     ):
         rc = poll_bluesky.run([], feed_fetcher=lambda a, l: feed)
     assert rc == 0

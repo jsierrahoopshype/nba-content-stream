@@ -88,7 +88,7 @@ def parse_json_object_keys(text: str) -> List[str]:
 
 
 def parse_bluesky_csv(text: str) -> List[Dict[str, str | None]]:
-    """Parse the cdechoch/nba-buzz reporter CSV into a list of records.
+    """Parse the Bluesky reporter CSV into a list of records.
 
     Expected columns (case-insensitive, spaces normalized to underscores):
     `Handle`, `Display Name`, `DID`. Uses csv.DictReader because display
@@ -232,12 +232,14 @@ def load_effective_list(
 
 def load_effective_records(
     name: str,
-    live_url: str,
+    live_url: str | Path,
     parser: Callable[[str], List[Dict[str, Any]]],
     overrides_path: Path,
     key_field: str = "handle",
 ) -> List[Dict[str, Any]]:
     """Records variant of `load_effective_list` for sources like Bluesky.
+
+    `live_url` is a URL to fetch, or a `Path` to a list committed in this repo.
 
     The parser returns a list of dicts (e.g. each Bluesky reporter has
     handle/display_name/did). The overrides JSON still uses bare-string
@@ -252,7 +254,10 @@ def load_effective_records(
     remove_set = set(removes)
 
     try:
-        raw = _fetch_with_retry(live_url)
+        if isinstance(live_url, Path):
+            raw = live_url.read_text(encoding="utf-8")
+        else:
+            raw = _fetch_with_retry(live_url)
         live = parser(raw)
         live_ok = True
     except Exception as exc:

@@ -52,7 +52,7 @@ Aggregate the latest NBA content from five free, legally accessible sources into
 
 - **New repo:** `nba-content-stream` (placeholder name, final TBD). Holds the frontend, the ingestion GH Actions, and the hot-tier JSON shards.
 - **Extend:** `bar-chart-race` for the new video formats.
-- **Reuse data from:** `nba-podcast-stream` (YouTube channel list), `nba-buzz` HF Space (Bluesky reporter list), `hoopshype-rumors` (player/team canonical), `nba-headshots`.
+- **Reuse data from:** `nba-podcast-stream` (YouTube channel list), `hoopshype-rumors` (player/team canonical), `nba-headshots`.
 - **Open question:** existing `reddit-intel` repo. Either fold the Reddit ingestion into the new repo for cohesion, or leave `reddit-intel` as the ingestion source and have it deliver to the new repo. Flag for implementation phase. **DECISION: fold into new repo for cohesion.**
 
 ### Why this stack
@@ -84,7 +84,7 @@ Aggregate the latest NBA content from five free, legally accessible sources into
 
 ### 4.3 Bluesky
 
-- **Reporter list:** existing `nba-buzz` HF Space list. Live-fetched with `data/sources/bluesky_overrides.json` for local add/remove.
+- **Reporter list:** `data/sources/bluesky_reporters.csv` in this repo, with `data/sources/bluesky_overrides.json` for local add/remove.
 - **API:** AT Protocol public read endpoints, no auth required.
 - **Poll cadence:** every 15 min.
 - **Processing:** raw feed (title equivalent = post text, source link, author handle, repost/like counts).
@@ -370,7 +370,7 @@ Feature-scoped for v1. HoopsMatic-wide profiles can be a later refactor.
 ## Appendix A: Source list inventory
 
 - YouTube channel list: `nba-podcast-stream` repo
-- Bluesky reporter list: `nba-buzz` HF Space
+- Bluesky reporter list: `data/sources/bluesky_reporters.csv` (this repo)
 - Substack publication list: TBD, Jorge to provide
 - Reddit subs: r/nba only (RSS)
 - Google News publisher whitelist: Section 12.3
@@ -378,7 +378,6 @@ Feature-scoped for v1. HoopsMatic-wide profiles can be a later refactor.
 ## Appendix B: Existing tools this feature touches
 
 - `nba-podcast-stream`: source of YouTube channel list
-- `nba-buzz` (HF Space): source of Bluesky reporter list
 - `hoopshype-rumors`: source of player/team canonical vocabulary
 - `nba-headshots`: source of player headshots for cards and videos
 - `bar-chart-race`: extended for video generation
