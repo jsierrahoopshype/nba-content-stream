@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T09:12:49Z",
+  "generated_at": "2026-12-30T09:22:38Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34443,6 +34443,49 @@
           "index": {
             "byteEnd": 264,
             "byteStart": 225
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5utoi7xu2n5",
+      "source": "bluesky",
+      "published_at": "2026-12-30T09:19:54Z",
+      "ingested_at": "2026-12-30T09:21:16Z",
+      "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n5utoi7xu2n5",
+      "title": "Damian Lillard’s return and a trusted ‘True Believer’ helped deliver Portland’s first home win in nearly a monthhttps://theburnernba.substack.com/p/lillards-r...",
+      "author": {
+        "handle": "erikg503.bsky.social",
+        "display_name": "Erik García Gundersen",
+        "url": "https://bsky.app/profile/erikg503.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4"
+      },
+      "body_excerpt": "Damian Lillard’s return and a trusted ‘True Believer’ helped deliver Portland’s first home win in nearly a monthhttps://theburnernba.substack.com/p/lillards-r...",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "damian-lillard"
+      ],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://theburnernba.substack.com/p/lillards-return-and-a-trusted-true"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 169,
+            "byteStart": 128
           }
         }
       ]
