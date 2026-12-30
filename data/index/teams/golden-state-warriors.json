@@ -1,9 +1,61 @@
 {
   "slug": "golden-state-warriors",
   "name": "Golden State Warriors",
-  "generated_at": "2026-12-30T02:53:21Z",
+  "generated_at": "2026-12-30T03:15:40Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Aigwnnfvmgtrxmgumffgkjfpa%2Fapp.bsky.feed.post%2F3n5u64kbxb22t",
+      "source": "bluesky",
+      "published_at": "2026-12-30T02:54:03Z",
+      "title": "Let's go inside the Anthony Davis-to-Golden State blockbuster -- how it happened and what happens next -- with the deeply reported @jakelfischer.bsky.social Latest: tinyurl.com/5ctryaua",
+      "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n5u64kbxb22t",
+      "author": "Marc Stein",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:igwnnfvmgtrxmgumffgkjfpa/bafkreiau6bz4ocupwink26aikiywntasynplll3vt3br27a6prn4dyp6b4",
+      "body_excerpt": "Let's go inside the Anthony Davis-to-Golden State blockbuster -- how it happened and what happens next -- with the deeply reported @jakelfischer.bsky.social Latest: tinyurl.com/5ctryaua",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://tinyurl.com/5ctryaua",
+        "title": "Inside the blockbuster trade that will make Anthony Davis a Warrior",
+        "description": "The Jake Fischer Latest tells you how the deal came together and, crucially, what happens next",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:igwnnfvmgtrxmgumffgkjfpa/bafkreiau6bz4ocupwink26aikiywntasynplll3vt3br27a6prn4dyp6b4"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:igwnnfvmgtrxmgumffgkjfpa/bafkreibio2mde3ylsnr3qqeyterjlerptwuvvun4qknmdupfqtgvt53zhm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:2rhvzlkjnnfizfcqtw325h4u"
+            }
+          ],
+          "index": {
+            "byteEnd": 156,
+            "byteStart": 131
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://tinyurl.com/5ctryaua"
+            }
+          ],
+          "index": {
+            "byteEnd": 185,
+            "byteStart": 165
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-2e290a9c5ad60fb7",
       "source": "google-news",
@@ -17767,28 +17819,6 @@
         "dallas-mavericks",
         "golden-state-warriors"
       ]
-    },
-    {
-      "id": "yt-lLvcpAzSWiY",
-      "source": "youtube",
-      "published_at": "2026-12-22T17:00:29Z",
-      "title": "Jeff Teague says Kevin Durant’s Nets Big 3 is BEST EVER: Better than Warriors with Steph, KD & Klay",
-      "url": "https://www.youtube.com/watch?v=lLvcpAzSWiY",
-      "author": "Club 520 Podcast",
-      "thumbnail": "https://i.ytimg.com/vi/lLvcpAzSWiY/maxresdefault.jpg",
-      "body_excerpt": "With Kevin Durant’s name making headlines across the NBA with his partnership with Nike reportedly ending, the guys talk the best Big 3s of all time, with Jeff Teague saying that he believes Kevin Durant, James Harden, and Kyrie Irving with the Brooklyn Nets is just as good or…",
-      "players": [
-        "kevin-durant",
-        "klay-thompson",
-        "stephen-curry"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "golden-state-warriors"
-      ],
-      "media": {
-        "type": "video"
-      }
     }
   ]
 }

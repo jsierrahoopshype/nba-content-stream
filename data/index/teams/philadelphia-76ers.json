@@ -1,9 +1,76 @@
 {
   "slug": "philadelphia-76ers",
   "name": "Philadelphia 76ers",
-  "generated_at": "2026-12-30T02:53:21Z",
+  "generated_at": "2026-12-30T03:15:40Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Azfxkhiy2lyomncn3lykkwzi7%2Fapp.bsky.feed.post%2F3n5u6fce4d22n",
+      "source": "bluesky",
+      "published_at": "2026-12-30T02:58:57Z",
+      "title": "Via @thesteinline.bsky.social @jakelfischer.bsky.social on Draymond Green/Sixers:",
+      "url": "https://bsky.app/profile/austinkrell.bsky.social/post/3n5u6fce4d22n",
+      "author": "Austin Krell",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreifzpc2w3ak5vfmcfmzowmxpe43taamscdhnk2ooeyoisyxr6wunjm",
+      "body_excerpt": "Via @thesteinline.bsky.social @jakelfischer.bsky.social on Draymond Green/Sixers:\n\nmarcstein.substack.com/p/inside-the...",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreifzpc2w3ak5vfmcfmzowmxpe43taamscdhnk2ooeyoisyxr6wunjm",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfxkhiy2lyomncn3lykkwzi7/bafkreifxh3opzjv4ik7hb5psepfi7ezxmh44hmk7ryldpbxberijgtbcla",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:igwnnfvmgtrxmgumffgkjfpa"
+            }
+          ],
+          "index": {
+            "byteEnd": 29,
+            "byteStart": 4
+          }
+        },
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:2rhvzlkjnnfizfcqtw325h4u"
+            }
+          ],
+          "index": {
+            "byteEnd": 55,
+            "byteStart": 30
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://marcstein.substack.com/p/inside-the-blockbuster-trade-that?utm_source=substack&utm_campaign=posts-open-in-app&utm_medium=email&r=1dwd7i&triedRedirect=true"
+            }
+          ],
+          "index": {
+            "byteEnd": 121,
+            "byteStart": 83
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5u537oed22u",
       "source": "bluesky",
@@ -18154,21 +18221,6 @@
         "kentavious-caldwell-pope"
       ],
       "teams": [
-        "philadelphia-76ers"
-      ]
-    },
-    {
-      "id": "gn-68495afc429be5a5",
-      "source": "google-news",
-      "published_at": "2026-12-20T17:37:00Z",
-      "title": "Hornets host 76ers with both teams seeking momentum",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFBKWVZnTXFlam5HUUZjTExmVjRSYXp4RnFQT0tVU0NOU05ONHZUYklMdUtoM1EwTjZkT1pnaVJjYkh3R0EySURReW95V0xfd3NYWERqcWdZSDVGNHV0enEzVjZ2RF9odFZHRnhqdlhSekVDOGtDd3hVNVFFSnlWQTdPVFluNFA0Y1JVaFg5TzA?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Hornets host 76ers with both teams seeking momentum CBS Sports",
-      "players": [],
-      "teams": [
-        "charlotte-hornets",
         "philadelphia-76ers"
       ]
     }
