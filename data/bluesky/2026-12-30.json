@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T13:11:01Z",
+  "generated_at": "2026-12-30T13:21:48Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34980,6 +34980,60 @@
           }
         }
       ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Ahlawk4j2y3l576ky76ajqb5h%2Fapp.bsky.feed.post%2F3n5vaqqsfjc2a",
+      "source": "bluesky",
+      "published_at": "2026-12-30T13:13:48Z",
+      "ingested_at": "2026-12-30T13:20:41Z",
+      "url": "https://bsky.app/profile/jeffschultzatl.bsky.social/post/3n5vaqqsfjc2a",
+      "title": "A really good read, and on point.",
+      "author": {
+        "handle": "jeffschultzatl.bsky.social",
+        "display_name": "Jeff Schultz",
+        "url": "https://bsky.app/profile/jeffschultzatl.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hlawk4j2y3l576ky76ajqb5h/bafkreifzvp3j33evpnov6h4yrmf34piv6xuhopngfa44nbehaian7czlw4"
+      },
+      "body_excerpt": "A really good read, and on point.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "is_quote_post": true,
+      "quote": {
+        "author": "Pat Forde",
+        "handle": "bypatforde.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tgv2jrcqubawzlvqn7ad75jk/bafkreige6lhsbtkex2h2kwjjt446oze4w3gqzyuuwzneeuzdrmoff5otda",
+        "text": "Column: “It’s a dying age,” says Kirby Smart, but he’s thriving while doing it the old way. Georgia is built on in-state high school recruiting, player development, not overpaying for its roster and violent football. And it is the team to beat this playoff. bit.ly/3Y5xuns",
+        "url": "https://bsky.app/profile/bypatforde.bsky.social/post/3n5vahldths2l",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://bit.ly/3Y5xuns"
+              }
+            ],
+            "index": {
+              "byteEnd": 280,
+              "byteStart": 266
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://bit.ly/3Y5xuns",
+          "title": "Georgia Is Built Different in College Football’s New Era",
+          "description": "Kirby Smart is leading a throwback program around toughness, loyalty and player development that is still setting the standard as the team to beat in the CFP.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tgv2jrcqubawzlvqn7ad75jk/bafkreibvz5qt26w6qxlx2a6o2ghmh2vte5usz33kjzfi7hjskz6g22qmcq"
+        }
+      }
     }
   ]
 }

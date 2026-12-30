@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:12:45Z",
+  "generated_at": "2026-12-30T13:23:21Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,21 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "gn-779ce7e6fe808507",
+      "source": "google-news",
+      "published_at": "2026-12-30T13:14:48Z",
+      "title": "Every player from Washington, DC to play for the Boston Celtics - Sherman Douglas",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT25FOWdDVTV2aHZDVUhOS2JsRTA3eENTdnA5MmNHTGg5VFZvckZJY0hZZ2pHYkxXS1BrQWdZcXY0cDFKSlNTeklfV0JWMGlRekxlNWVCZDFJM3kwT1d0c09MNmdtcXIzVlhrT3pibFFIblZJeGpsSHFDLVl0Y2FXVmtOQVotUjJYdXpJMA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Every player from Washington, DC to play for the Boston Celtics - Sherman Douglas Yahoo Sports",
+      "players": [],
+      "teams": [
+        "boston-celtics"
+      ],
+      "trending_score": 0.3507
+    },
     {
       "id": "ss-teamziller-dccabfeae6e86933",
       "source": "substack",
@@ -23,7 +38,50 @@
       "teams": [
         "golden-state-warriors"
       ],
-      "trending_score": 0.3549
+      "trending_score": 0.3187
+    },
+    {
+      "id": "bs-did%3Aplc%3Ahlawk4j2y3l576ky76ajqb5h%2Fapp.bsky.feed.post%2F3n5vaqqsfjc2a",
+      "source": "bluesky",
+      "published_at": "2026-12-30T13:13:48Z",
+      "title": "A really good read, and on point.",
+      "url": "https://bsky.app/profile/jeffschultzatl.bsky.social/post/3n5vaqqsfjc2a",
+      "author": "Jeff Schultz",
+      "thumbnail": null,
+      "body_excerpt": "A really good read, and on point.",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hlawk4j2y3l576ky76ajqb5h/bafkreifzvp3j33evpnov6h4yrmf34piv6xuhopngfa44nbehaian7czlw4",
+      "quote": {
+        "author": "Pat Forde",
+        "handle": "bypatforde.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tgv2jrcqubawzlvqn7ad75jk/bafkreige6lhsbtkex2h2kwjjt446oze4w3gqzyuuwzneeuzdrmoff5otda",
+        "text": "Column: “It’s a dying age,” says Kirby Smart, but he’s thriving while doing it the old way. Georgia is built on in-state high school recruiting, player development, not overpaying for its roster and violent football. And it is the team to beat this playoff. bit.ly/3Y5xuns",
+        "url": "https://bsky.app/profile/bypatforde.bsky.social/post/3n5vahldths2l",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://bit.ly/3Y5xuns"
+              }
+            ],
+            "index": {
+              "byteEnd": 280,
+              "byteStart": 266
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://bit.ly/3Y5xuns",
+          "title": "Georgia Is Built Different in College Football’s New Era",
+          "description": "Kirby Smart is leading a throwback program around toughness, loyalty and player development that is still setting the standard as the team to beat in the CFP.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tgv2jrcqubawzlvqn7ad75jk/bafkreibvz5qt26w6qxlx2a6o2ghmh2vte5usz33kjzfi7hjskz6g22qmcq"
+        }
+      },
+      "enriched": true,
+      "trending_score": 0.3152
     },
     {
       "id": "gn-9ddbf536df0a0d2e",
@@ -39,7 +97,7 @@
         "lebron-james"
       ],
       "teams": [],
-      "trending_score": 0.3459
+      "trending_score": 0.3074
     },
     {
       "id": "gn-e813150f7b0fb957",
@@ -57,7 +115,24 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.3418
+      "trending_score": 0.3041
+    },
+    {
+      "id": "gn-74c8e3fb59b743d0",
+      "source": "google-news",
+      "published_at": "2026-12-30T13:00:00Z",
+      "title": "Lakers must acquire Draymond Green",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONk9kUmYzV3VfZXA1Q050NWVPQUpQMWN1cjhwcDc4dUVWTVBYM3ZzbEdwYjR0elZIQlFybHV6NnF5M25hbmxYMlNvMVM0S0pCRUg2VjlnRHJ0WWs5Rjdxc2hDTm1CRW5mUWZ1Zk5LVjh1SFhzRXdWWFNCU1lBZ3E4RkFiZ0xIN2hYZVlQd1poZS0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Lakers must acquire Draymond Green Yahoo Sports",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "trending_score": 0.2978
     },
     {
       "id": "bs-did%3Aplc%3As2ahnyyou2ocsnkyjai3u3na%2Fapp.bsky.feed.post%2F3n5va6e77wk2g",
@@ -95,7 +170,25 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3163
+      "trending_score": 0.281
+    },
+    {
+      "id": "ss-roycewebb-the-warriors-traded-draymond-green",
+      "source": "substack",
+      "published_at": "2026-12-30T12:34:45Z",
+      "title": "The Warriors Traded Draymond Green for a Problem Named Anthony Davis",
+      "url": "https://www.roycewebb.com/p/the-warriors-traded-draymond-green",
+      "author": "5x5",
+      "thumbnail": null,
+      "body_excerpt": "Anthony Davis and Draymond Green have faced off in three NBA playoff series. Now they're the two halves of a fascinating trade. (Sean M. Haffey/Getty Images) The Warriors are getting Anthony Davis. To do it, they gave up Draymond Green, Moses Moody and an unprotected first-round…",
+      "players": [
+        "anthony-davis",
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.276
     },
     {
       "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n5v7zy4t6t2v",
@@ -136,25 +229,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3075
-    },
-    {
-      "id": "ss-roycewebb-the-warriors-traded-draymond-green",
-      "source": "substack",
-      "published_at": "2026-12-30T12:34:45Z",
-      "title": "The Warriors Traded Draymond Green for a Problem Named Anthony Davis",
-      "url": "https://www.roycewebb.com/p/the-warriors-traded-draymond-green",
-      "author": "5x5",
-      "thumbnail": null,
-      "body_excerpt": "Anthony Davis and Draymond Green have faced off in three NBA playoff series. Now they're the two halves of a fascinating trade. (Sean M. Haffey/Getty Images) The Warriors are getting Anthony Davis. To do it, they gave up Draymond Green, Moses Moody and an unprotected first-round…",
-      "players": [
-        "anthony-davis",
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.3042
+      "trending_score": 0.2738
     },
     {
       "id": "gn-17d7b4182966799d",
@@ -169,7 +244,7 @@
       "teams": [
         "boston-celtics"
       ],
-      "trending_score": 0.3036
+      "trending_score": 0.2724
     },
     {
       "id": "gn-54383235d6949fe0",
@@ -186,7 +261,25 @@
         "golden-state-warriors",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2992
+      "trending_score": 0.2687
+    },
+    {
+      "id": "gn-6e20fae7eefa001a",
+      "source": "google-news",
+      "published_at": "2026-12-30T12:47:45Z",
+      "title": "Luka Makes History in Lakers' Win vs. Rockets, Box Score Stats & Highlights for Durant, Top Players",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDZaNlo0TzFvcDE2VlRwSV93VnBOV3VlM2VQTi13V3BZVlBmSmNVWFgxRkVMNC11SExGSlFXMHF5ZzhKVURPUUFBWjM2YVNGOHF4LU9RSng3RFVnTmVjaWQxd2dQYk92UTNqaVhIcWhlZFIxc1RPSG9oZXgwdC02emktZllYU3FUVkVjeVp3eFkyX0pRdFpVck1KX3ctQlRRSVZvT0phWE1DZHFma1BVb1R0OTUxU3pGTXNmWV9KRGpHRG55dGdBdndMVQ?oc=5",
+      "author": "Bleacher Report",
+      "thumbnail": null,
+      "body_excerpt": "Luka Makes History in Lakers' Win vs. Rockets, Box Score Stats & Highlights for Durant, Top Players Bleacher Report",
+      "players": [
+        "kevin-durant"
+      ],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "trending_score": 0.2634
     },
     {
       "id": "gn-ea1fd073a9ccdaa1",
@@ -205,7 +298,7 @@
         "atlanta-hawks",
         "chicago-bulls"
       ],
-      "trending_score": 0.2846
+      "trending_score": 0.2565
     },
     {
       "id": "bs-did%3Aplc%3Aq3fi25au634c4yojnysqzlrj%2Fapp.bsky.feed.post%2F3n5v7hp4sfc2c",
@@ -245,7 +338,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2749
+      "trending_score": 0.2468
     },
     {
       "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n5v7ay4m2a2a",
@@ -286,7 +379,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2643
+      "trending_score": 0.2379
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5v7au3tbs23",
@@ -332,7 +425,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2641
+      "trending_score": 0.2377
     },
     {
       "id": "gn-8eecb4eb3b65ee7a",
@@ -351,7 +444,7 @@
       "teams": [
         "philadelphia-76ers"
       ],
-      "trending_score": 0.2591
+      "trending_score": 0.235
     },
     {
       "id": "gn-e9df426a352df139",
@@ -368,7 +461,7 @@
       "teams": [
         "dallas-mavericks"
       ],
-      "trending_score": 0.227
+      "trending_score": 0.2075
     },
     {
       "id": "bs-did%3Aplc%3Aj24jtz7xkt5ttdsk32mmpkvn%2Fapp.bsky.feed.post%2F3n5v6du6mo22a",
@@ -408,7 +501,25 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2255
+      "trending_score": 0.205
+    },
+    {
+      "id": "gn-79e342d5a4533756",
+      "source": "google-news",
+      "published_at": "2026-12-30T12:17:28Z",
+      "title": "Warriors’ Anthony Davis Trade Gets Notable Reaction From Lakers Player",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlNBYUxWbUQxbEt4S3AzMFl3ZXZMc215UkxaR2ZiVkVOME5ya01SejhnRDhfOFBsVU1YVG1rWDZaZ25wTmN4U3JJMnMxT1lCeFMxSFQ4Z1h6ek10emUzT3dOQXBDRTJTY1BtVklfZ0VIeVlFOW9xQUppa3ktbmpKdjRUNTFJR2pOMENGZ1piQQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Warriors’ Anthony Davis Trade Gets Notable Reaction From Lakers Player Yahoo Sports",
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors",
+        "los-angeles-lakers"
+      ],
+      "trending_score": 0.2017
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5v64xsug223",
@@ -450,7 +561,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2177
+      "trending_score": 0.1984
     },
     {
       "id": "gn-16c9b5b8235755bb",
@@ -467,7 +578,7 @@
       "teams": [
         "houston-rockets"
       ],
-      "trending_score": 0.2157
+      "trending_score": 0.1978
     },
     {
       "id": "gn-0bb1116879769518",
@@ -482,7 +593,7 @@
       "teams": [
         "charlotte-hornets"
       ],
-      "trending_score": 0.1975
+      "trending_score": 0.182
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5v5f5juak23",
@@ -523,7 +634,40 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1939
+      "trending_score": 0.1778
+    },
+    {
+      "id": "gn-ffea612410b6338e",
+      "source": "google-news",
+      "published_at": "2026-12-30T12:00:39Z",
+      "title": "3 Things That Stood Out In Thunder's Win Against Bucks",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHppblFPQjA1X1dxZlJKM3g0bmQ3V25kNmlOaGJOWkw5QzlFMkV3WGNqUlZSRVVoRzBEYUlTQWJ3MFgwa3dBVDlfZkJNd05vX3hscnY1YUxvSldqYXF3ZGs0MHM4RmNYY3J1MUhYTlVVS2ZqRFVCbVVOMjZtR0hUNGY0QU1wYU0?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "3 Things That Stood Out In Thunder's Win Against Bucks Yahoo Sports",
+      "players": [],
+      "teams": [
+        "milwaukee-bucks",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.1771
+    },
+    {
+      "id": "gn-4bc64281b83d6121",
+      "source": "google-news",
+      "published_at": "2026-12-30T12:00:39Z",
+      "title": "Could Detroit Pistons End Up With Draymond Green?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVS1hcENGUjBHN3lqdlowV1g2MWpYZ21KZ2JmU3pHNXoxdFBkendpeWdRMnhRNHhVY19FSVNmVVlNbWJiUFBxRUhuSTc5SFlKaXlnSnVvblFRTnpzejdaNjB4N0pOSGtVczJ0SklORzZhMU8tNDJCNE9EUHZ3RFhpNkhibi1OblFZa1E?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Could Detroit Pistons End Up With Draymond Green? Yahoo",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "detroit-pistons"
+      ],
+      "trending_score": 0.1771
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5v5dgyufk23",
@@ -559,40 +703,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1923
-    },
-    {
-      "id": "gn-ffea612410b6338e",
-      "source": "google-news",
-      "published_at": "2026-12-30T12:00:39Z",
-      "title": "3 Things That Stood Out In Thunder's Win Against Bucks",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHppblFPQjA1X1dxZlJKM3g0bmQ3V25kNmlOaGJOWkw5QzlFMkV3WGNqUlZSRVVoRzBEYUlTQWJ3MFgwa3dBVDlfZkJNd05vX3hscnY1YUxvSldqYXF3ZGs0MHM4RmNYY3J1MUhYTlVVS2ZqRFVCbVVOMjZtR0hUNGY0QU1wYU0?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "3 Things That Stood Out In Thunder's Win Against Bucks Yahoo Sports",
-      "players": [],
-      "teams": [
-        "milwaukee-bucks",
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.192
-    },
-    {
-      "id": "gn-4bc64281b83d6121",
-      "source": "google-news",
-      "published_at": "2026-12-30T12:00:39Z",
-      "title": "Could Detroit Pistons End Up With Draymond Green?",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVS1hcENGUjBHN3lqdlowV1g2MWpYZ21KZ2JmU3pHNXoxdFBkendpeWdRMnhRNHhVY19FSVNmVVlNbWJiUFBxRUhuSTc5SFlKaXlnSnVvblFRTnpzejdaNjB4N0pOSGtVczJ0SklORzZhMU8tNDJCNE9EUHZ3RFhpNkhibi1OblFZa1E?oc=5",
-      "author": "Yahoo",
-      "thumbnail": null,
-      "body_excerpt": "Could Detroit Pistons End Up With Draymond Green? Yahoo",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "detroit-pistons"
-      ],
-      "trending_score": 0.192
+      "trending_score": 0.1765
     },
     {
       "id": "gn-b507e3f7de96e6cd",
@@ -610,7 +721,7 @@
         "golden-state-warriors",
         "orlando-magic"
       ],
-      "trending_score": 0.1911
+      "trending_score": 0.1764
     },
     {
       "id": "gn-015d595b393805b8",
@@ -625,7 +736,7 @@
       "teams": [
         "chicago-bulls"
       ],
-      "trending_score": 0.1911
+      "trending_score": 0.1764
     },
     {
       "id": "gn-35fc5e84e2e87c4c",
@@ -642,7 +753,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.1911
+      "trending_score": 0.1763
     },
     {
       "id": "gn-73380204e33f98e4",
@@ -658,7 +769,7 @@
         "paul-george"
       ],
       "teams": [],
-      "trending_score": 0.191
+      "trending_score": 0.1763
     },
     {
       "id": "gn-dccf43f9755deeda",
@@ -675,7 +786,7 @@
       "teams": [
         "indiana-pacers"
       ],
-      "trending_score": 0.191
+      "trending_score": 0.1763
     },
     {
       "id": "gn-e4ba0259016735a6",
@@ -688,7 +799,7 @@
       "body_excerpt": "Can Ryan Smith Make the NHL Winter Classic a Hit in Utah? Yahoo Sports",
       "players": [],
       "teams": [],
-      "trending_score": 0.191
+      "trending_score": 0.1763
     },
     {
       "id": "gn-0282e544ed6ca603",
@@ -701,7 +812,7 @@
       "body_excerpt": "NBA Power Rankings - Where all 30 teams stand entering 2027 ESPN",
       "players": [],
       "teams": [],
-      "trending_score": 0.191
+      "trending_score": 0.1763
     },
     {
       "id": "gn-48c0122834b1719d",
@@ -716,7 +827,7 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.191
+      "trending_score": 0.1763
     },
     {
       "id": "bs-did%3Aplc%3Ahl273o7bfegotspjc5dqfzmq%2Fapp.bsky.feed.post%2F3n5v52ghnj225",
@@ -755,7 +866,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.1845
+      "trending_score": 0.1697
     },
     {
       "id": "gn-dea3416a653f9ce4",
@@ -771,7 +882,7 @@
         "kevin-durant"
       ],
       "teams": [],
-      "trending_score": 0.1824
+      "trending_score": 0.1687
     },
     {
       "id": "gn-f7a75aec17765aa6",
@@ -786,7 +897,7 @@
         "cooper-flagg"
       ],
       "teams": [],
-      "trending_score": 0.1771
+      "trending_score": 0.164
     },
     {
       "id": "gn-2550d84885d1d9da",
@@ -804,7 +915,7 @@
         "houston-rockets",
         "los-angeles-lakers"
       ],
-      "trending_score": 0.1707
+      "trending_score": 0.1584
     },
     {
       "id": "gn-76bb2ee41935cd47",
@@ -824,92 +935,7 @@
         "philadelphia-76ers",
         "washington-wizards"
       ],
-      "trending_score": 0.1591
-    },
-    {
-      "id": "gn-9a6cea48cbeb15ce",
-      "source": "google-news",
-      "published_at": "2026-12-30T11:32:10Z",
-      "title": "Keaton Wagler gives Clippers Shai Gilgeous-Alexander flashbacks in Pacers game",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZExfUmMxc0owN0Y0Qkp2SnpVd3p5U2F6dktMZE9pbkdTUHVzZTYxQWhlLU9VQUVxcElMbVB1OTZLZ2dreG1DeVY2N2hWZ1k0WmFnUE1MXzQ5d2ZpUk0wNGRFZ2lqY3haVXRMRzlPYnY5dUhUUVMzNmNTWVJhNGdJTEswQnhFWUFLN2U3eEpLWURKLTNoMWRHbFhSWm04QXFRRTJEYWtveGYyVXFVNGVGaVl2cl9vb1VnNlI0NW50MFlOT21ZRkE?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Keaton Wagler gives Clippers Shai Gilgeous-Alexander flashbacks in Pacers game ClutchPoints",
-      "players": [
-        "keaton-wagler",
-        "shai-gilgeous-alexander"
-      ],
-      "teams": [
-        "indiana-pacers",
-        "los-angeles-clippers"
-      ],
-      "trending_score": 0.156
-    },
-    {
-      "id": "gn-3775af3af012bbbb",
-      "source": "google-news",
-      "published_at": "2026-12-30T11:30:48Z",
-      "title": "Raptors vs. Wizards: Anthony Davis Trade Changes Everything for This Matchup",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMm0tTVJKU3lIeVNram9MOUpBRGcwdWlIdmFsRnFPUU95SFdKbzZxdk53SGdJSFYzQ3ktOHVmRlZBYmpZbTBVWC1kYUtVb2tXdzNuYVM4Nm5jNjAwUkFwOVllSXl5NUhfQlRkdFpZSHBmalI2aE5pNjlKc2hWSjFYdTI4cFlyRFFXbjlrLUFEc2ZuMGw3Y1hhNm5mZnIxMmN3N2RhUk5Sb0xtODNMRDE4?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Raptors vs. Wizards: Anthony Davis Trade Changes Everything for This Matchup Sports Illustrated",
-      "players": [
-        "anthony-davis"
-      ],
-      "teams": [
-        "toronto-raptors",
-        "washington-wizards"
-      ],
-      "trending_score": 0.1546
-    },
-    {
-      "id": "gn-74739bc7b5d819a3",
-      "source": "google-news",
-      "published_at": "2026-12-30T11:30:00Z",
-      "title": "The Cavs need both of their bigs to show up, or it’ll be harder to justify keeping them together",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeU9vSXk3cklSY1RBZl93SHhMeWN6eDc2dExXQVVXOXBRNWdOWFNpb0l6R2EzMEpkRVk4YjFiWU1sV214Q1pxYjl0ZUFNUXc5OVNIX3dRMXJLXy1jTWJhaFJNRkhqOHF0NUdrYlMzektQZG9BQkNIbm5OY25JS1RiWWU0VzFUNVlGa2ZEY1BhZ0kxYWR0U0FWMlN3QjBsMG1Gc0UtVXpiNUtBTE5qZ3ZUaFgtYTlYWTZhaDlST0kxZEFaWnNzalNUNkhzY3F0X2NyUlZGeg?oc=5",
-      "author": "Cleveland.com",
-      "thumbnail": null,
-      "body_excerpt": "The Cavs need both of their bigs to show up, or it’ll be harder to justify keeping them together Cleveland.com",
-      "players": [],
-      "teams": [
-        "cleveland-cavaliers"
-      ],
-      "trending_score": 0.1538
-    },
-    {
-      "id": "gn-b4a105910d3bc8a4",
-      "source": "google-news",
-      "published_at": "2026-12-30T11:25:14Z",
-      "title": "Sacramento Kings vs. Philadelphia 76ers ‑ Game Highlights 12/29/2026",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3pyU1huMXJ1ZTRHdnJFTkN4SHZhTEZCRzJWenZxNUdZSDZSWmlPdW1ScWdnOWh3TjZQMklOUllWNFVHdUtqTUc0S2tydzlBUjFfVVpzUEw4b1l2aGducUwwREY0aUxMSU1YNDdfeDJWTmhaQnNrMjJ4eWhKVHdHcTJNbWNCTU44eFEzZjNiemtsSzhtZW1UN29JOFdIM0c2?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Sacramento Kings vs. Philadelphia 76ers ‑ Game Highlights 12/29/2026 NBA.com",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ],
-      "trending_score": 0.149
-    },
-    {
-      "id": "gn-844cf1324fa267c7",
-      "source": "google-news",
-      "published_at": "2026-12-30T11:24:30Z",
-      "title": "Dominick Barlow notches season-high 22 points in win over Kings",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUG5RcVJBT1hqLU00Y2FjODYxY2hyUWY1eFNCcklrQjdMZlcyMXUxcXdjbEt2ZExTS09iT2NKeUlYSzEzeUQ4UVVsRmtoazByNFFza2FSWXFBTTR6NjQ0cjRrUVgxSUt1Q2dqVDBXZkZDTmt6N2o0LVBrd1c2TlJqdnd4SWExdTVEWUV1SklXdzFhVU5l?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Dominick Barlow notches season-high 22 points in win over Kings Yahoo Sports",
-      "players": [
-        "dominick-barlow"
-      ],
-      "teams": [
-        "sacramento-kings"
-      ],
-      "trending_score": 0.1482
+      "trending_score": 0.1481
     }
   ]
 }
