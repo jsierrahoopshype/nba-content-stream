@@ -722,6 +722,17 @@
     `;
   }
 
+  // Google News sends the headline and the outlet again as the excerpt. The card
+  // already shows both, so only what the excerpt adds to them is left.
+  function ownExcerpt(item) {
+    const text = (item.body_excerpt || "").trim();
+    const title = (item.title || "").trim();
+    if (item.source !== "google-news" || !title || !text.startsWith(title)) return text;
+    const outlet = (item.author || "").trim();
+    const rest = text.slice(title.length).trim();
+    return outlet && rest.startsWith(outlet) ? rest.slice(outlet.length).trim() : rest;
+  }
+
   function renderCard(item, options) {
     const opts = options || {};
     const pathPrefix = opts.pathPrefix || "";
@@ -732,8 +743,9 @@
       : "";
     const author = item.author || "";
     const titleText = item.title || "(no title)";
-    const excerpt = item.body_excerpt
-      ? `<div class="excerpt">${escapeHtml(item.body_excerpt)}</div>`
+    const excerptText = ownExcerpt(item);
+    const excerpt = excerptText
+      ? `<div class="excerpt">${escapeHtml(excerptText)}</div>`
       : "";
     const bylineIcon = bylineIconHtml(item);
 
@@ -1953,6 +1965,80 @@
     };
   }
 
+  // Trending: four, then the rest on a tap. Back finds them as the reader left them.
+  function cutTrending(listEl) {
+    const FIRST = 4;
+    const total = listEl.children.length;
+    if (total <= FIRST || (history.state && history.state.ncsTrending)) return;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "more-trending";
+    btn.textContent = `Show ${total - FIRST} more of ${total}`;
+    btn.addEventListener("click", () => {
+      listEl.classList.remove("cut");
+      btn.remove();
+      history.replaceState(Object.assign({}, history.state, { ncsTrending: true }), "", location.href);
+      listEl.children[FIRST].focus({ preventScroll: true });
+    });
+    listEl.classList.add("cut");
+    listEl.after(btn);
+  }
+
+  // The Players page: 50 rows, then "Show 50 more". The page's own script draws
+  // every row (its filter reads the whole list); this only hides the ones past
+  // the limit. It lives here because the page's HTML counts in its sitemap date.
+  // Rows open, filter and scroll are kept in the browser's history entry, so
+  // Back returns to the same place.
+  function cutLeaderboard(listEl) {
+    const STEP = 50;
+    const input = document.getElementById("q");
+    const suggest = document.getElementById("suggest");
+    const back = (history.state && history.state.ncsList) || null;
+    let shown = back ? back.shown : STEP;
+    let restoring = !!back;
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "more-stories";
+    btn.hidden = true;
+    listEl.after(btn);
+
+    function sync() {
+      const rows = listEl.children;
+      for (let i = 0; i < rows.length; i++) rows[i].style.display = i < shown ? "" : "none";
+      const left = rows.length - shown;
+      btn.hidden = left <= 0;
+      if (left > 0) btn.textContent = `Show ${Math.min(STEP, left)} more of ${rows.length.toLocaleString("en-US")}`;
+    }
+
+    if (input) input.addEventListener("input", () => { if (!restoring) shown = STEP; });
+    btn.addEventListener("click", () => {
+      const next = listEl.children[shown];
+      shown += STEP;
+      sync();
+      if (next) next.focus({ preventScroll: true });
+    });
+    window.addEventListener("pagehide", () => {
+      const list = { shown, q: input ? input.value : "", y: Math.round(window.scrollY) };
+      history.replaceState(Object.assign({}, history.state, { ncsList: list }), "", location.href);
+    });
+
+    new MutationObserver(() => {
+      sync();
+      if (!restoring || !listEl.children.length) return;
+      if (input && back.q && input.value !== back.q) {
+        input.value = back.q;
+        input.dispatchEvent(new Event("input")); // draws the filtered rows, and comes back here
+        if (suggest) suggest.classList.remove("open");
+        return;
+      }
+      restoring = false;
+      window.scrollTo(0, back.y);
+    }).observe(listEl, { childList: true });
+  }
+  const leaderboard = document.getElementById("leaderboard");
+  if (leaderboard) cutLeaderboard(leaderboard);
+
   // ---------------------------------------------------------------------
   // Public
   // ---------------------------------------------------------------------
@@ -2031,6 +2117,7 @@
     liveMerge,
     mergeItems,
     createFeedList,
+    cutTrending,
     loadCanonical,
     headshotUrl,
     teamLogoUrl,

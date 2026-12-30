@@ -69,7 +69,8 @@
     els.trendingWrap.style.display = "block";
     els.trending.innerHTML = "";
     const frag = document.createDocumentFragment();
-    trending.items.slice(0, 15).forEach((it) => {
+    const items = trending.items.slice(0, 15);
+    items.forEach((it) => {
       const card = document.createElement("a");
       card.className = "trend-card";
       card.href = it.url || "#";
@@ -87,6 +88,7 @@
       frag.appendChild(card);
     });
     els.trending.appendChild(frag);
+    if (ncs.cutTrending) ncs.cutTrending(els.trending);
   }
 
   // Perf-1: re-render is throttled to one paint per animation frame so
