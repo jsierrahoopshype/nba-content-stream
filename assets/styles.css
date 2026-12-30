@@ -615,8 +615,8 @@ a.when:hover{ color:var(--text); text-decoration:underline }
 /* Player headshots — the one HoopsMatic look: nba-headshots face-fill
    (the face fills the circle) on a light grey disc; no photo = the
    player's initials in grey on the same disc. */
-.visual-headshot{ background:#e8e8ed; object-fit:cover }
-.initials-avatar--player{ background:#e8e8ed; color:#55555c }
+.visual-headshot{ background:#f0f0f2; object-fit:cover }
+.initials-avatar--player{ background:#f0f0f2; color:#55555c }
 
 /* Fix B1: quoted-post inline box. Bordered, slightly inset, lighter
    surface; readable but visually subordinate to the parent post. The
@@ -755,9 +755,9 @@ a.when:hover{ color:var(--text); text-decoration:underline }
 }
 /* Player portrait: face-fill headshot on a light grey disc; no photo =
    the player's initials in grey on the same disc. */
-.entity-portrait--player{ background:#e8e8ed }
+.entity-portrait--player{ background:#f0f0f2 }
 .entity-portrait--player .entity-portrait-img{ object-position:center }
-.entity-portrait--player .entity-portrait-initials{ background:#e8e8ed; color:#55555c }
+.entity-portrait--player .entity-portrait-initials{ background:#f0f0f2; color:#55555c }
 .entity-portrait-initials{
   position:absolute; inset:0; width:100%; height:100%;
   display:none;  /* revealed by inline onerror when the image 404s */
@@ -923,7 +923,7 @@ a.when:hover{ color:var(--text); text-decoration:underline }
   display:block; width:100%; height:100%;
   object-fit:cover; object-position:center top;
 }
-.lb-portrait-wrap--player{ background:#e8e8ed }
+.lb-portrait-wrap--player{ background:#f0f0f2 }
 .lb-portrait-wrap--player .lb-portrait{ object-position:center }
 .lb-portrait-wrap--player:empty{ background:none }  /* no photo: no circle at all */
 .lb-portrait--team{
