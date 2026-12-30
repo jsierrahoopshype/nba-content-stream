@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T12:15:17Z",
+  "generated_at": "2026-12-30T12:30:56Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34627,6 +34627,56 @@
           "index": {
             "byteEnd": 165,
             "byteStart": 161
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5v64xsug223",
+      "source": "bluesky",
+      "published_at": "2026-12-30T12:26:57Z",
+      "ingested_at": "2026-12-30T12:29:19Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n5v64xsug223",
+      "title": "Cooper Flagg is the first player in NBA history to have a month (min. 5 games) with:",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "Cooper Flagg is the first player in NBA history to have a month (min. 5 games) with:\n\n30.0+ PPG\n10.0+ APG\n50.0+ FG%\n90.0+ FT%\n\n(via OptaSports)\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifdi4yc6xittjjjemuxepqrxjy6si2xq5upyokcukdxsfyhipe7ai",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "cooper-flagg"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreifdi4yc6xittjjjemuxepqrxjy6si2xq5upyokcukdxsfyhipe7ai",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 148,
+            "byteStart": 144
           }
         }
       ]
