@@ -1,8 +1,116 @@
 {
-  "generated_at": "2026-12-30T21:39:12Z",
+  "generated_at": "2026-12-30T21:52:10Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5w5jpkq4c2k",
+      "source": "bluesky",
+      "published_at": "2026-12-30T21:48:51Z",
+      "title": "After clearing concussion protocol for Tuesday’s game at Charlotte, #Magic guard Jase Richardson is no longer listed on the injury report.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5w5jpkq4c2k",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreifvdxxjmjq7w4bz37hupwynvvl3unusg63erpchk65t56jcj7k7oi",
+      "body_excerpt": "After clearing concussion protocol for Tuesday’s game at Charlotte, #Magic guard Jase Richardson is no longer listed on the injury report.\n\nThere are no other changes to Orlando’s injury report for Thursday’s matinee game at Indiana, which tips off at 3 p.m. on New Year’s Eve.",
+      "players": [
+        "jase-richardson"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreifvdxxjmjq7w4bz37hupwynvvl3unusg63erpchk65t56jcj7k7oi",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 76,
+            "byteStart": 70
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5w4ziavm223",
+      "source": "bluesky",
+      "published_at": "2026-12-30T21:39:46Z",
+      "title": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "url": "https://bsky.app/profile/christopherhine.bsky.social/post/3n5w4ziavm223",
+      "author": "Chris Hine",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu",
+      "body_excerpt": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html",
+        "title": "How is LeBron James performing as he turns 42? Let’s look at some numbers.",
+        "description": "James is shooting the best he ever has from three-point range in his 24th season while ceding usage to his teammates.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreifwzfgb34ucql5h5ivezbp53ugm5dhunolaawqttjyevaovqsn7jm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:yx55po6zknijied5vxft2rwa"
+            }
+          ],
+          "index": {
+            "byteEnd": 127,
+            "byteStart": 104
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 188,
+            "byteStart": 156
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-0c582e01bbba5672",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:35:02Z",
+      "title": "Magic Johnson Reflects on Jerry Buss' Legacy Amid Lakers Ownership Change",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVZvS3YzSk5faklpVVFGZ2dBeXRuOVZ0ZVVfV3pEb3RzZXZHbEtnWXlkZm9mVkQ5NFFRVUliSE5qR1F3dmIyWk1JbnYwWngtc29laloyV2lMa29TZDdwSG9LY3VNMlNrVjR6dU9mdi1MRGhlRlVrRTZXVTNINnlueXhXNnNYbDd2d29CQndTbW9QYVZpTDBmLWZtaHZPZmVWcTdxeWxwUFhpbmc?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Magic Johnson Reflects on Jerry Buss' Legacy Amid Lakers Ownership Change Sports Illustrated",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers",
+        "orlando-magic"
+      ]
+    },
     {
       "id": "bs-did%3Aplc%3Axwa273u2xtoaab4lm5ybj2uy%2Fapp.bsky.feed.post%2F3n5w47kpcmk2g",
       "source": "bluesky",
@@ -183,6 +291,21 @@
       ]
     },
     {
+      "id": "gn-252a997d615025c3",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:14:55Z",
+      "title": "The Pistons Moved on from Their Past. The Pelicans Hired It.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3VYdjV1SkZpLWt1ZVkzMWJ6UHNaWjNMSlhsT2s2TDdocmljN0dYQjJSZEY0UExxZXhDWEhYNkNUZ25ORE1GQ2M0bl9yT295aEFLWl85MjF6aThQLTNVcHp1RkFNRC1kRGZvQWpKWUdFS0E3anBoR3JUV3JYbEVQdW1vaTlRNXRxZG5nLUVBekM3YXJJTW9qc3dZdw?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "The Pistons Moved on from Their Past. The Pelicans Hired It. Sports Illustrated",
+      "players": [],
+      "teams": [
+        "detroit-pistons",
+        "new-orleans-pelicans"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5w3k7dj3k23",
       "source": "bluesky",
       "published_at": "2026-12-30T21:13:20Z",
@@ -214,6 +337,22 @@
       "body_excerpt": "NBA Fantasy: Week 11 category league stock risers NBA.com",
       "players": [],
       "teams": []
+    },
+    {
+      "id": "gn-7940d3f18651397b",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:11:48Z",
+      "title": "Exclusive: Why Tuomas Iisalo’s Grizzlies appreciate ‘annoying’ Jaylen Wells",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFNiX3pUS0ZJajVBc2VLNUx5NjYtN194SUhfUEMyanJlMUo0WWVHcmNYMjdtS0JWYVhzYkpEdWJ3bFdBdEFBUXFMMzJLdWpfc0RHNGFKNGxDR3E2REdVQlFyQmNQSUNGQVlaWjlzbGFCamg1OGxuY093RkVTT1pPSEVVby1lRXJqYmdHamhzX2lRdjhL?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Exclusive: Why Tuomas Iisalo’s Grizzlies appreciate ‘annoying’ Jaylen Wells Yahoo Sports",
+      "players": [
+        "jaylen-wells"
+      ],
+      "teams": [
+        "memphis-grizzlies"
+      ]
     },
     {
       "id": "yt-PMteI5f8Kag",
@@ -294,6 +433,23 @@
       "enriched": true
     },
     {
+      "id": "gn-dd0ed10da909b00e",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:06:23Z",
+      "title": "Watch Giannis hit gym immediately after horrific performance in Heat vs. Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFNabUpYOEZrWXlMOUt3QjZQVVZQbzIzSC16UnRpN0ZBNVBfTzR2bmc1X3Q5Y0RkaXpfVmJ6TkZHOVJVbEdqYXZQRzdYdFNkSmZiWlI3TEVTbHRURWhsUG1NQU5JUThYZWZKTW9ScVJhalNCQzFacUdLREhxU3lGSl9JcEdWQlpNVXdmRmQ0SQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Watch Giannis hit gym immediately after horrific performance in Heat vs. Mavericks Yahoo Sports",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5w34rdnns2h",
       "source": "bluesky",
       "published_at": "2026-12-30T21:05:49Z",
@@ -372,6 +528,22 @@
       "players": [],
       "teams": [
         "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "gn-9023397af0c11d99",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:00:45Z",
+      "title": "Timberwolves’ Chris Finch raves about Donte DiVincenzo’s ‘head first’ approach with injury return",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcE5nSWp3bXRBM1VVaGRhM0c5UFhqVDdlekNDTjJ2TFNRT0FhTms0RXBuZGdTakV5VGZveGpUQ3ZUcW1ING5aMHF3Qm4weGpCemRSSE5LWTVZSU9wMGN2ZkV3ZEZSYzFOQlFsNW45WXRiV2RhQUMtUjdMNnJJYXdkbmNlelhYbk5JdWI2aW1rNGEwWk82NmF0SmRWNWxtQ2NIRE5HMXZ1U3ZNQjkzbG1nbF83WTFpMDZEMHgtSk9ONlNVcXc1UUdiOElUNjE3N2tjUWRjbA?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves’ Chris Finch raves about Donte DiVincenzo’s ‘head first’ approach with injury return ClutchPoints",
+      "players": [
+        "donte-divincenzo"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
       ]
     },
     {
@@ -608,6 +780,20 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-e48ed9bbf914d6b2",
+      "source": "google-news",
+      "published_at": "2026-12-30T20:40:00Z",
+      "title": "JJ Redick Credits One Key Trait for Lakers’ Team Success",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRENOeEJ2WmVWblIzczM2SjNwYlY0UFQtVlEwTTlDQ2NaM3dUTzRzUlBxTFFWemdwNldEV0pvRUh5dXZNWHIyeHdKdXpVczY3VFgzS2l2NURrMm5LUHNTUlhQanVhampwT2E2RlRJRGZJSEJWR01LN21uekZiRTd1bjh6RGg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "JJ Redick Credits One Key Trait for Lakers’ Team Success Yahoo Sports",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5vzobqa3k23",
@@ -1641,6 +1827,22 @@
       ]
     },
     {
+      "id": "gn-239c6a320cbbca77",
+      "source": "google-news",
+      "published_at": "2026-12-30T19:55:46Z",
+      "title": "Can the Heat overcome Giannis Antetokounmpo's defensive struggles?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeE4waEswdWd6cWp4WjJKa0tYNWNXVzc0dDNUWTMwcU5zU3ZVemdGRzlGZG1tdnRoOXBUdkRmVkx0R0xjQWdJLU82MVY5R094eU9pOXctTU1LZ1RiaW9ZOXEzczY3UTVzSzBYTzZoWmRDWVJzSEpNZjJVZnFoM1oyaHdtaVktUG9fYmY5dWdrNFdEbW5rNE1oZF9BVjZ6NkZRS1NCQTV1S3J6MzRhSXBV?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Can the Heat overcome Giannis Antetokounmpo's defensive struggles? Yahoo Sports",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "miami-heat"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aeltikd6go53huetqxq5hsikx%2Fapp.bsky.feed.post%2F3n5vx34kn4k25",
       "source": "bluesky",
       "published_at": "2026-12-30T19:53:19Z",
@@ -1927,6 +2129,22 @@
       "teams": [
         "dallas-mavericks",
         "miami-heat"
+      ]
+    },
+    {
+      "id": "gn-371bea5db23a5109",
+      "source": "google-news",
+      "published_at": "2026-12-30T19:31:33Z",
+      "title": "Back Karl-Anthony Towns Over 20.5 vs. Jazz",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTWEtOGJjVlQwQWhnVXFwdkp0dG0tX3lXbEVCaVNkVkJhZlp3SnlHdjRuTUphUmkwOTcxbGdYUUV1Smhla2pGSmlTNVQ3T1JKM0tXSl9GZXppME0zcXBZdTJ5VlBva1RhU05kNk5nMFJqUDZCOE5hTDhjbWlCRDJEc2lMWVpac19GWHRZ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Back Karl-Anthony Towns Over 20.5 vs. Jazz Yahoo Sports",
+      "players": [
+        "karl-anthony-towns"
+      ],
+      "teams": [
+        "utah-jazz"
       ]
     },
     {
@@ -2503,6 +2721,23 @@
       "players": [],
       "teams": [
         "cleveland-cavaliers"
+      ]
+    },
+    {
+      "id": "gn-bd06c7c2df9c02b6",
+      "source": "google-news",
+      "published_at": "2026-12-30T19:13:08Z",
+      "title": "Spurs’ Mitch Johnson puts refs on notice after aggressive Karl-Anthony Towns closeout injured Victor Wembanyama",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWVfV2VZeFUxcy1mSmZYb3NsOFZWQWxJTWtzWWJ2ZE11dGl4YV90U3pyMzRrb0Y5LXp4VDhuVW51bHc0dVFpYzd0dWFmXzVZa2FLcWVjN3E1dzludUJvcmVNeFdBRGZGbFotZENnb0piSEpnWk84VkRBZzFaVW1iazZpNVJ1ZXQzN1VibVh3VVdZMjFRZzgyR0RUbC15QVpicGZfSlRlREN6cU5ObndpdTZLT2pNWDNGQ2FYQ2dabmVxdjNuRUFZ?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Spurs’ Mitch Johnson puts refs on notice after aggressive Karl-Anthony Towns closeout injured Victor Wembanyama ClutchPoints",
+      "players": [
+        "karl-anthony-towns",
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "san-antonio-spurs"
       ]
     },
     {
@@ -4018,6 +4253,21 @@
       ]
     },
     {
+      "id": "gn-77a1f7937705148e",
+      "source": "google-news",
+      "published_at": "2026-12-30T18:13:57Z",
+      "title": "New York Knicks vs Utah Jazz Dec 30, 2026 Game Summary",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Eb0k0bFk3TlY0QVRaMFk1Y0ZWdTdObzlDendXVTMzeTI2bE1DYWhvajZtZmQ4ZDBEU3gyTXBOSnJuSVMxNTk2LTZQRGFVeVlia3FUZWpNWVhvZw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "New York Knicks vs Utah Jazz Dec 30, 2026 Game Summary NBA.com",
+      "players": [],
+      "teams": [
+        "new-york-knicks",
+        "utah-jazz"
+      ]
+    },
+    {
       "id": "yt-LWUEkHJTvMw",
       "source": "youtube",
       "published_at": "2026-12-30T18:13:52Z",
@@ -4214,23 +4464,6 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "gn-610f2d34c0f9968a",
-      "source": "google-news",
-      "published_at": "2026-12-30T18:05:53Z",
-      "title": "Spurs’ Mitch Johnson puts refs on notice after aggressive Karl-Anthony Towns closeout injured Victor Wembanyama",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbUZ0WmZIWVJsZnZpVUdQUU1TUnBVU2szRm1BTERQV3Q0bmwxaGp2T1VtdG5JWDVFdDJ5UjhxRTVkUkRHMm0wakpQSkhTeTAzbDhaVGVpakxiU2JiUHNqb0UyY2VOTzlvbzdaTU9TdUw2ZDdTdDRpNmlyMVJnWW56LTVWYTJiQ1ZoTXc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Spurs’ Mitch Johnson puts refs on notice after aggressive Karl-Anthony Towns closeout injured Victor Wembanyama Yahoo Sports",
-      "players": [
-        "karl-anthony-towns",
-        "victor-wembanyama"
-      ],
-      "teams": [
-        "san-antonio-spurs"
-      ]
     },
     {
       "id": "gn-ba9f10e45e4da70f",
@@ -4579,6 +4812,22 @@
         "neemias-queta"
       ],
       "teams": []
+    },
+    {
+      "id": "gn-e08930479fced127",
+      "source": "google-news",
+      "published_at": "2026-12-30T17:57:22Z",
+      "title": "Heat's Klay Thompson: Drains four triples, swats three shots",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDQ4cno4bEwxWlBzanZzQ2gzQ1N2Zk9NbDJFZ3NBZGlyTDNyUnJXdV91bWE1aFAyYWRmdXlLbGkwejNjQUczSm5HR1A3SVdXeE5YZmtWUUl4RnRyeE56eXhHRjk1NklPaVA5Y3pJUFBXOXpxWlBTTGtKd1dERUVvbmxrcWF0bjlJWFBocEtMQXFPT0R1NjBVM0dmN2lPd193cEVGWFFfNkxINXpC?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Heat's Klay Thompson: Drains four triples, swats three shots CBS Sports",
+      "players": [
+        "klay-thompson"
+      ],
+      "teams": [
+        "miami-heat"
+      ]
     },
     {
       "id": "gn-eb016fffefe612ff",
@@ -8194,6 +8443,22 @@
       ],
       "teams": [
         "charlotte-hornets"
+      ]
+    },
+    {
+      "id": "gn-9581572429edbf41",
+      "source": "google-news",
+      "published_at": "2026-12-30T15:58:21Z",
+      "title": "Rockets' Amen Thompson: Approaches triple-double",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlptS3pFeFBGS0o1T2xBWUplSmRrN18wOGNUc1JGZTNDaWJILUlYSHVQeGZVMFJjRC1xcFZETW5zTVNZMWl6SHN3akN6Q0dUX2pJaTd3QnN0SkljdHhmTjlrSjY2c0RmMmxKdlZ6QTZfaWRLZlBnOEdDaWsyXzA3OW8wS0otU0diLW1sektjZjJncU9mUFh2MGZfNjdPUQ?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Rockets' Amen Thompson: Approaches triple-double CBS Sports",
+      "players": [
+        "amen-thompson"
+      ],
+      "teams": [
+        "houston-rockets"
       ]
     },
     {
@@ -14621,6 +14886,20 @@
       ]
     },
     {
+      "id": "gn-7899ab1f4cf40294",
+      "source": "google-news",
+      "published_at": "2026-12-30T09:22:38Z",
+      "title": "Drew Timme's nice pass sets up Anton Watson's slam",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90TG1TYjFfMHVRaUI5SGJBdTJ1Q3llZmZyWXFReTJ5bDk3LWZPTUt3dVhnVG91LXBGUS0xRXBpYkN5ejh5QjUxTDdXMFoxUFdTZTZsSll0azJ3Zw?oc=5",
+      "author": "ESPN",
+      "thumbnail": null,
+      "body_excerpt": "Drew Timme's nice pass sets up Anton Watson's slam ESPN",
+      "players": [
+        "drew-timme"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-9495ce80398ac589",
       "source": "google-news",
       "published_at": "2026-12-30T09:22:10Z",
@@ -16737,6 +17016,21 @@
       "teams": []
     },
     {
+      "id": "gn-73fade51a25f8250",
+      "source": "google-news",
+      "published_at": "2026-12-30T06:38:01Z",
+      "title": "Houston Rockets vs Los Angeles Lakers Dec 29, 2026 NBA Blueprint",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Z19ma2VGRHdpNlRYQ3dWbmFTWFNYaThxX3lrbGpTVmhld0JRNExQTWZrLVdPRHRUdy1peFExczBIMklPQ2FuaWkxem1hQUluX1BDdmQzWC1VT1ExTVhwczNsT3ljek0?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Houston Rockets vs Los Angeles Lakers Dec 29, 2026 NBA Blueprint NBA.com",
+      "players": [],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ]
+    },
+    {
       "id": "gn-25d497a0058df63e",
       "source": "google-news",
       "published_at": "2026-12-30T06:37:22Z",
@@ -18583,279 +18877,6 @@
       "teams": [
         "memphis-grizzlies",
         "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uidguznk22",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:56:52Z",
-      "title": "Carson Cooper got an and-one through Reed Sheppard",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uidguznk22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Carson Cooper got an and-one through Reed Sheppard\n\nThen Sheppard was left in the corner for a 3 after Kevin Durant was doubled\n\nTimeout Los Angeles, leading 114-98 with 5:06 left. There's no need to keep doubling Durant, especially to leave shooters open one pass away in the corner",
-      "players": [
-        "reed-sheppard"
-      ],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-244776339b336dab",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:55:45Z",
-      "title": "LeBron James registers triple-double; 76ers blow out Kings",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU05aZEJuRUIyQ01jNkt0NW5jdlZYWTRCOEp4bGpjemlmQ0NJYWFvYTZrV2REY2hsMDFIQmtMMUxTeDZnaXFHYXdtdEdFX2lTejRBYVFMck0xTlh5ZW4zWWhEeVVwU0ZNa1lKNnNQWG1zRFMyTlZYclk1bW1PYy1iMTdmc1dQWVJpVFE2WkcxVGExd1MzYlQ5WHV6TTdMbHhZRVNUNUo0T2JyQjQ4UVdYYXFnR2lDWms?oc=5",
-      "author": "Reuters",
-      "thumbnail": null,
-      "body_excerpt": "LeBron James registers triple-double; 76ers blow out Kings Reuters",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A6jpqgc6d4tplxcioxuh7khmr%2Fapp.bsky.feed.post%2F3n5ui6eomus2k",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:54:02Z",
-      "title": "The Bucks’ losing streak reaches 11 games with a 116-104 loss to Thunder.",
-      "url": "https://bsky.app/profile/jimowczarski.bsky.social/post/3n5ui6eomus2k",
-      "author": "Jim Owczarski",
-      "thumbnail": null,
-      "body_excerpt": "The Bucks’ losing streak reaches 11 games with a 116-104 loss to Thunder.\n\n📉 This Bucks team is making the wrong kind of franchise history.\n\n🛑 The MVP put the brakes on comeback hopes.\n\n➕ Info on Tyler Herro, Ousmane Dieng, AJ Green & 5️⃣ numbers.\n\n🔖\n\nwww.jsonline.com/story/sports...",
-      "players": [],
-      "teams": [
-        "milwaukee-bucks",
-        "oklahoma-city-thunder"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/29/milwaukee-bucks-vs-oklahoma-city-thunder-live-updates-starters-odds-injury-report/93408434007/",
-        "title": "Bucks vs. Thunder, Milwaukee tries to snap 10-game losing streak",
-        "description": "The Milwaukee Bucks bring a 10-game losing streak into their game against the Oklahoma City Thunder on Dec. 29 at the Paycom Center.",
-        "thumb": null
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6jpqgc6d4tplxcioxuh7khmr/bafkreigdgpen526icgd3bkitiwfq7q6jjqpjsekj4uuu7czcpu2jhonjvi",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/29/milwaukee-bucks-vs-oklahoma-city-thunder-live-updates-starters-odds-injury-report/93408434007/"
-            }
-          ],
-          "index": {
-            "byteEnd": 301,
-            "byteStart": 269
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "gn-0928d3d5f2596cc1",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:53:26Z",
-      "title": "3 Most Eye-Catching 76ers Box Score Numbers From Blowout Win Over Kings",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOazhuZmVuNnpvRXNybDkxMzhWRUxxWXJUcGJIMWxSZzNsY04tcXBhVjhFenN4c3Zpb3dFdXZ0R1RmckdxSFBXNUp2WkNaUzNWVnJhdEJmZWl2c2Y5OHZpZnliN0M3WDcwRmU4X2EtcXB5cHg0Q2tTSS02Ull6OTlzeVd3d0FsbFIzSXB1R1NvdHpaaTM1Yzh0empuNTJGdC1NRWhoQlF2MS1UMWw2?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "3 Most Eye-Catching 76ers Box Score Numbers From Blowout Win Over Kings Sports Illustrated",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw%2Fapp.bsky.feed.post%2F3n5ui4lqfe22z",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:53:02Z",
-      "title": "Mike Woodson: \"I thought our bench competed\"",
-      "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5ui4lqfe22z",
-      "author": "Oh No He Didn't 🤯",
-      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw/bafkreicovr2cvlcgb6mwlx4vi6wf4wcugcu74rdjuhhxknjyednpytmnji/thumbnail.jpg",
-      "body_excerpt": "Mike Woodson: \"I thought our bench competed\"\n\n😭😭😭",
-      "players": [],
-      "teams": [],
-      "media": {
-        "type": "video",
-        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw/bafkreicovr2cvlcgb6mwlx4vi6wf4wcugcu74rdjuhhxknjyednpytmnji/thumbnail.jpg",
-        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw/bafkreicovr2cvlcgb6mwlx4vi6wf4wcugcu74rdjuhhxknjyednpytmnji/playlist.m3u8"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
-      "quote": {
-        "author": "Oh No He Didn't 🤯",
-        "handle": "ohnohedidnt24.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o7nvaeky6b42dplp2ssdudvw/bafkreie3xikpqt2e2rng6s3ujtfukf6aph2p4ohgs6dmksoift3eazeium",
-        "text": "Mike Woodson ripped his starters lol\n\n\"Our starters took the night off. Our starters were awful. They were just awful\"",
-        "url": "https://bsky.app/profile/ohnohedidnt24.bsky.social/post/3n5uhrzvj4c2z",
-        "media": {
-          "type": "video",
-          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw/bafkreie64wlwi7ehol55abyi3xvshnbak3qkwintlcgdbpznvrxrctw6re/thumbnail.jpg",
-          "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ao7nvaeky6b42dplp2ssdudvw/bafkreie64wlwi7ehol55abyi3xvshnbak3qkwintlcgdbpznvrxrctw6re/playlist.m3u8"
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-4e250cbf8a9d478e",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:53:00Z",
-      "title": "Mavericks' Daniel Gafford: Unproductive in win Tuesday",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW1UejdaU2lIYkpXcHBLNGpyT21Dd29WYWU1QmdrVUsxc2ZNWW1UU1I3THYyWlBTU0wxTUp5eFFIcEQ5aWNreFh2YmdRMnRTTEpvVTMydlktbzN0T3ZXOVF0eGs0YTlaQ3hsOVVFb1hVVVdzZFlaSTBJRUp3eDBGdHFzTjdnUHpoUWhlMDBwMnFwUThXcVlhejhLMDFveWVJcGwxak1R?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Mavericks' Daniel Gafford: Unproductive in win Tuesday CBS Sports",
-      "players": [
-        "daniel-gafford"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5ui2zrkbc22",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:52:10Z",
-      "title": "Marcus Smart checking in here with 6:42 to see how much of this deficit he can help the Rockets eat up before he fouls out",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5ui2zrkbc22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Marcus Smart checking in here with 6:42 to see how much of this deficit he can help the Rockets eat up before he fouls out",
-      "players": [
-        "marcus-smart"
-      ],
-      "teams": [
-        "houston-rockets"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-7d727e1754dde044",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:52:00Z",
-      "title": "Tyler Bilodeau becomes latest piece of Jordi Fernandez’s Nets bench puzzle",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHNFNzF2eXZsOFFFQ21uX3RreUs4d0JMSXVpMlhnbnVwNm5DVjJtemNQWHBkU3JINlp4TGxxc1Qtd0ltRF9GR1hRaFlveHJUVFVJYVQyVUE2UXVmSTNXOTR2Z1RGSmJKYVQ3RV9TMi0xeHNveFRLVG84U0FFdnhEUE1sM1F4V0RuLUZ4ZHJ6Uy1lQQ?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Tyler Bilodeau becomes latest piece of Jordi Fernandez’s Nets bench puzzle Yahoo Sports",
-      "players": [
-        "tyler-bilodeau"
-      ],
-      "teams": [
-        "brooklyn-nets"
-      ]
-    },
-    {
-      "id": "gn-c359fb9febfba08e",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:52:00Z",
-      "title": "Houston Rockets Developing Strong Interest In Draymond Green",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlktVXEtcmx5VUpuYVAtWHNSSFlnZmRVTHZqZDNobi1uU2JRbEV1THdfQUJud2g5dmRDTFdRYS1sNVlEaHVjVXExak5MSUY3OEpWTllQOGJpUFg4OHpfanNuUml3MlR5Qy1FNU01a2xQQW9pd0p1RnRfV2d5bmNfanpUWnYzNGk0emZSdl93X191bmYxR1hGZ2R5dw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Houston Rockets Developing Strong Interest In Draymond Green Yahoo Sports",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "houston-rockets"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5uhxrkoh222",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:50:20Z",
-      "title": "Los Angeles in bonus last 7:06 of fourth quarter",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5uhxrkoh222",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Los Angeles in bonus last 7:06 of fourth quarter",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
-    },
-    {
-      "id": "gn-0a9812f0c4bf2438",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:50:00Z",
-      "title": "Nets’ interior woes doom them in tough road loss to Trail Blazers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYngtdnRmRFpLY3VCa3NhcFZxQUFtTGlPbnZhUGtnQ3F6STJPVklqZkRXTGVhQ0t3M0RBbkhvRjk4aEVkaV9yWmVoNXVUV0xJLWpkOTdldHRwVU5PVVRFeUVoTnFMUDZRV0wtLVNaRzRHa0NjSHVvWjdwaUZwSnJNRnE4TTJ2Y1RKS2xZVDYxMGxYc1dBZnpoRnBvaUpjVC13SHBscA?oc=5",
-      "author": "New York Post",
-      "thumbnail": null,
-      "body_excerpt": "Nets’ interior woes doom them in tough road loss to Trail Blazers New York Post",
-      "players": [],
-      "teams": [
-        "brooklyn-nets",
-        "portland-trail-blazers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5uhwzzms22i",
-      "source": "bluesky",
-      "published_at": "2026-12-30T05:49:56Z",
-      "title": "Real solid Mamu in the fourth quarter here. He just reached over and fought for a tip-in and had an emphatic dunk earlier.",
-      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5uhwzzms22i",
-      "author": "Edwin Garcia",
-      "thumbnail": null,
-      "body_excerpt": "Real solid Mamu in the fourth quarter here. He just reached over and fought for a tip-in and had an emphatic dunk earlier.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke",
-      "enriched": true
-    },
-    {
-      "id": "gn-e7a82cc26ba18d1d",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:49:50Z",
-      "title": "Mavericks' Zaccharie Risacher: Back on track in victory",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTZaWS05UFFRZEx0WDhWM0dFaVNqT0lrWUhZWUM2Ym11RVE2M0VHOFRELXlKUkhKTVQ5S290N3l3eTN1Vkh2X1Eyb1ZWQmFmdzB3YzNHZ0hRQkUyZzJkVlVtRVVBV3NBb3BrQkk2Vm1YR3cwcWJMd1gwMGZIZ3BuNy1LU0NtS05URVNRa0kzeTFmZXFWUzdSeGhsU2Q4MFlpcXdpYUxFZw?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Mavericks' Zaccharie Risacher: Back on track in victory CBS Sports",
-      "players": [
-        "zaccharie-risacher"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ]
-    },
-    {
-      "id": "gn-97a6facf198c9807",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:48:47Z",
-      "title": "Kings Reach Sad, New Rock Bottom With Atrocious Loss to 76ers",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkZ0YWFYamtrUTVMWlRoQ2tEMEx2cURmaTVzOGh6Mk5ONENWUW9PYWJPLURqU0NYbFVERnZCSmxTYTVvUG5ic05LSEpnOGNjWVQ3MUVlOHFoYlY1RHNfcERleVFWOVFjSXFlRWFoeEwxOGlkVXNZMU5veWFGVTUwYlJxbE9YZG1ZR1BJaVVMV0ZhclVpRm5VeWdB?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "Kings Reach Sad, New Rock Bottom With Atrocious Loss to 76ers Sports Illustrated",
-      "players": [],
-      "teams": [
-        "philadelphia-76ers",
-        "sacramento-kings"
-      ]
-    },
-    {
-      "id": "gn-4776c6206ac8dd64",
-      "source": "google-news",
-      "published_at": "2026-12-30T05:48:15Z",
-      "title": "Malevy Leons | Forward | Golden State Warriors",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pc2ViVlMzTW5aZUFJRkNhSktQbHNPWmFJcHdnRUthYTRXQ3NLVlo2cXduYS1KU2xRczJwVzVJTnJvdGhsSEt4ZURBT2Z2NW94SlpOcFgzbE5xYVBnekE?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Malevy Leons | Forward | Golden State Warriors NBA.com",
-      "players": [
-        "malevy-leons"
-      ],
-      "teams": [
-        "golden-state-warriors"
       ]
     }
   ]

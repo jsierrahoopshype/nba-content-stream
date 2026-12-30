@@ -1,8 +1,116 @@
 {
-  "generated_at": "2026-12-30T21:39:12Z",
+  "generated_at": "2026-12-30T21:52:10Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n5w5jpkq4c2k",
+      "source": "bluesky",
+      "published_at": "2026-12-30T21:48:51Z",
+      "title": "After clearing concussion protocol for Tuesday’s game at Charlotte, #Magic guard Jase Richardson is no longer listed on the injury report.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n5w5jpkq4c2k",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreifvdxxjmjq7w4bz37hupwynvvl3unusg63erpchk65t56jcj7k7oi",
+      "body_excerpt": "After clearing concussion protocol for Tuesday’s game at Charlotte, #Magic guard Jase Richardson is no longer listed on the injury report.\n\nThere are no other changes to Orlando’s injury report for Thursday’s matinee game at Indiana, which tips off at 3 p.m. on New Year’s Eve.",
+      "players": [
+        "jase-richardson"
+      ],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreifvdxxjmjq7w4bz37hupwynvvl3unusg63erpchk65t56jcj7k7oi",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 76,
+            "byteStart": 70
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5w4ziavm223",
+      "source": "bluesky",
+      "published_at": "2026-12-30T21:39:46Z",
+      "title": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "url": "https://bsky.app/profile/christopherhine.bsky.social/post/3n5w4ziavm223",
+      "author": "Chris Hine",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu",
+      "body_excerpt": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html",
+        "title": "How is LeBron James performing as he turns 42? Let’s look at some numbers.",
+        "description": "James is shooting the best he ever has from three-point range in his 24th season while ceding usage to his teammates.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreifwzfgb34ucql5h5ivezbp53ugm5dhunolaawqttjyevaovqsn7jm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:yx55po6zknijied5vxft2rwa"
+            }
+          ],
+          "index": {
+            "byteEnd": 127,
+            "byteStart": 104
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 188,
+            "byteStart": 156
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "gn-0c582e01bbba5672",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:35:02Z",
+      "title": "Magic Johnson Reflects on Jerry Buss' Legacy Amid Lakers Ownership Change",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVZvS3YzSk5faklpVVFGZ2dBeXRuOVZ0ZVVfV3pEb3RzZXZHbEtnWXlkZm9mVkQ5NFFRVUliSE5qR1F3dmIyWk1JbnYwWngtc29laloyV2lMa29TZDdwSG9LY3VNMlNrVjR6dU9mdi1MRGhlRlVrRTZXVTNINnlueXhXNnNYbDd2d29CQndTbW9QYVZpTDBmLWZtaHZPZmVWcTdxeWxwUFhpbmc?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Magic Johnson Reflects on Jerry Buss' Legacy Amid Lakers Ownership Change Sports Illustrated",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers",
+        "orlando-magic"
+      ]
+    },
     {
       "id": "bs-did%3Aplc%3Axwa273u2xtoaab4lm5ybj2uy%2Fapp.bsky.feed.post%2F3n5w47kpcmk2g",
       "source": "bluesky",
@@ -183,6 +291,21 @@
       ]
     },
     {
+      "id": "gn-252a997d615025c3",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:14:55Z",
+      "title": "The Pistons Moved on from Their Past. The Pelicans Hired It.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3VYdjV1SkZpLWt1ZVkzMWJ6UHNaWjNMSlhsT2s2TDdocmljN0dYQjJSZEY0UExxZXhDWEhYNkNUZ25ORE1GQ2M0bl9yT295aEFLWl85MjF6aThQLTNVcHp1RkFNRC1kRGZvQWpKWUdFS0E3anBoR3JUV3JYbEVQdW1vaTlRNXRxZG5nLUVBekM3YXJJTW9qc3dZdw?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "The Pistons Moved on from Their Past. The Pelicans Hired It. Sports Illustrated",
+      "players": [],
+      "teams": [
+        "detroit-pistons",
+        "new-orleans-pelicans"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Av6xd7qcm4tsgb4ndo547vh4n%2Fapp.bsky.feed.post%2F3n5w3k7dj3k23",
       "source": "bluesky",
       "published_at": "2026-12-30T21:13:20Z",
@@ -214,6 +337,22 @@
       "body_excerpt": "NBA Fantasy: Week 11 category league stock risers NBA.com",
       "players": [],
       "teams": []
+    },
+    {
+      "id": "gn-7940d3f18651397b",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:11:48Z",
+      "title": "Exclusive: Why Tuomas Iisalo’s Grizzlies appreciate ‘annoying’ Jaylen Wells",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFNiX3pUS0ZJajVBc2VLNUx5NjYtN194SUhfUEMyanJlMUo0WWVHcmNYMjdtS0JWYVhzYkpEdWJ3bFdBdEFBUXFMMzJLdWpfc0RHNGFKNGxDR3E2REdVQlFyQmNQSUNGQVlaWjlzbGFCamg1OGxuY093RkVTT1pPSEVVby1lRXJqYmdHamhzX2lRdjhL?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Exclusive: Why Tuomas Iisalo’s Grizzlies appreciate ‘annoying’ Jaylen Wells Yahoo Sports",
+      "players": [
+        "jaylen-wells"
+      ],
+      "teams": [
+        "memphis-grizzlies"
+      ]
     },
     {
       "id": "yt-PMteI5f8Kag",
@@ -294,6 +433,23 @@
       "enriched": true
     },
     {
+      "id": "gn-dd0ed10da909b00e",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:06:23Z",
+      "title": "Watch Giannis hit gym immediately after horrific performance in Heat vs. Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFNabUpYOEZrWXlMOUt3QjZQVVZQbzIzSC16UnRpN0ZBNVBfTzR2bmc1X3Q5Y0RkaXpfVmJ6TkZHOVJVbEdqYXZQRzdYdFNkSmZiWlI3TEVTbHRURWhsUG1NQU5JUThYZWZKTW9ScVJhalNCQzFacUdLREhxU3lGSl9JcEdWQlpNVXdmRmQ0SQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Watch Giannis hit gym immediately after horrific performance in Heat vs. Mavericks Yahoo Sports",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "dallas-mavericks",
+        "miami-heat"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n5w34rdnns2h",
       "source": "bluesky",
       "published_at": "2026-12-30T21:05:49Z",
@@ -372,6 +528,22 @@
       "players": [],
       "teams": [
         "golden-state-warriors"
+      ]
+    },
+    {
+      "id": "gn-9023397af0c11d99",
+      "source": "google-news",
+      "published_at": "2026-12-30T21:00:45Z",
+      "title": "Timberwolves’ Chris Finch raves about Donte DiVincenzo’s ‘head first’ approach with injury return",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcE5nSWp3bXRBM1VVaGRhM0c5UFhqVDdlekNDTjJ2TFNRT0FhTms0RXBuZGdTakV5VGZveGpUQ3ZUcW1ING5aMHF3Qm4weGpCemRSSE5LWTVZSU9wMGN2ZkV3ZEZSYzFOQlFsNW45WXRiV2RhQUMtUjdMNnJJYXdkbmNlelhYbk5JdWI2aW1rNGEwWk82NmF0SmRWNWxtQ2NIRE5HMXZ1U3ZNQjkzbG1nbF83WTFpMDZEMHgtSk9ONlNVcXc1UUdiOElUNjE3N2tjUWRjbA?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves’ Chris Finch raves about Donte DiVincenzo’s ‘head first’ approach with injury return ClutchPoints",
+      "players": [
+        "donte-divincenzo"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
       ]
     },
     {
@@ -608,6 +780,20 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-e48ed9bbf914d6b2",
+      "source": "google-news",
+      "published_at": "2026-12-30T20:40:00Z",
+      "title": "JJ Redick Credits One Key Trait for Lakers’ Team Success",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRENOeEJ2WmVWblIzczM2SjNwYlY0UFQtVlEwTTlDQ2NaM3dUTzRzUlBxTFFWemdwNldEV0pvRUh5dXZNWHIyeHdKdXpVczY3VFgzS2l2NURrMm5LUHNTUlhQanVhampwT2E2RlRJRGZJSEJWR01LN21uekZiRTd1bjh6RGg?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "JJ Redick Credits One Key Trait for Lakers’ Team Success Yahoo Sports",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n5vzobqa3k23",
@@ -1641,6 +1827,22 @@
       ]
     },
     {
+      "id": "gn-239c6a320cbbca77",
+      "source": "google-news",
+      "published_at": "2026-12-30T19:55:46Z",
+      "title": "Can the Heat overcome Giannis Antetokounmpo's defensive struggles?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeE4waEswdWd6cWp4WjJKa0tYNWNXVzc0dDNUWTMwcU5zU3ZVemdGRzlGZG1tdnRoOXBUdkRmVkx0R0xjQWdJLU82MVY5R094eU9pOXctTU1LZ1RiaW9ZOXEzczY3UTVzSzBYTzZoWmRDWVJzSEpNZjJVZnFoM1oyaHdtaVktUG9fYmY5dWdrNFdEbW5rNE1oZF9BVjZ6NkZRS1NCQTV1S3J6MzRhSXBV?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Can the Heat overcome Giannis Antetokounmpo's defensive struggles? Yahoo Sports",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "miami-heat"
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aeltikd6go53huetqxq5hsikx%2Fapp.bsky.feed.post%2F3n5vx34kn4k25",
       "source": "bluesky",
       "published_at": "2026-12-30T19:53:19Z",
@@ -1858,191 +2060,6 @@
       "body_excerpt": "Erik Spoelstra Benches Three Stars After Ugly Loss Yahoo Sports",
       "players": [],
       "teams": []
-    },
-    {
-      "id": "bs-did%3Aplc%3Aszxkt3ekyjatlwd7jknsmtv4%2Fapp.bsky.feed.post%2F3n5vvynbbn22t",
-      "source": "bluesky",
-      "published_at": "2026-12-30T19:34:02Z",
-      "title": "I was kinda worried about Gary Trent Jr.‘s start. So were a lot of Blazers fans. ",
-      "url": "https://bsky.app/profile/erikg503.bsky.social/post/3n5vvynbbn22t",
-      "author": "Erik García Gundersen",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreih2uzwdiun2ny4sawajvp5phdl3j4ebxsngdzji64edgzqwf7c54a",
-      "body_excerpt": "I was kinda worried about Gary Trent Jr.‘s start. So were a lot of Blazers fans. \n\nOne guy who will never be worried about GTJ is Dame.\n\ntheburnernba.substack.com/p/lillards-r...",
-      "players": [
-        "gary-trent-jr"
-      ],
-      "teams": [
-        "portland-trail-blazers"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreih2uzwdiun2ny4sawajvp5phdl3j4ebxsngdzji64edgzqwf7c54a",
-            "alt": "“One thing about him is he’s a true believer,” Lillard said of Trent’s late-game heroics. “Even if he’s struggling, he’s one of those guys that’s supreme confidence. He believes every shot is going in. Don’t think nobody can stop him. He can guard anybody and mentally he’s always going to be in the game and make a play like he made tonight. He makes that play because in his mind he’s supposed to make that play.”\n“He feels like he’s supposed to take the ball from somebody. I’m supposed to hit a big shot. Obviously he probably haven’t slept yet, been on the move. He joined the team on the road before settling in back here. He deserves some grace because of that. It’s tough in the NBA. That’s just who he is, a true believer, not someone you gotta worry about. As far as mentally he’s always going to be a believer and he’s someone you can count on to have big moments. Whether that’s making a shot or making a play like tonight.”"
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:szxkt3ekyjatlwd7jknsmtv4/bafkreibpd7dzgvm63a7dcmeqzqqjfvfgmmjxkqjrdr3m3bd7qehbq2ggk4",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://theburnernba.substack.com/p/lillards-return-and-a-trusted-true?r=6fbq&utm_medium=ios"
-            }
-          ],
-          "index": {
-            "byteEnd": 180,
-            "byteStart": 139
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "gn-efdc5c7da0310d80",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:33:19Z",
-      "title": "What does Mark Cuban miss the most since selling his majority stake in the Mavericks?",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjZYQkFVamhKYW12QWEwNHBsLVBpRVdDSEhya2lzYUplXzl4b1VBT0xQZTRSaGY3VFNsb19kdG04djFRS2E3Tmg3bnFGNTRSN1RXb29xckxnWGw0a2hiWDBxTlcySXNWM0xlcUo0bG4xQTI2cVRqN3VLYmdRbThTSUNub2Y?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "What does Mark Cuban miss the most since selling his majority stake in the Mavericks? Yahoo Sports",
-      "players": [],
-      "teams": [
-        "dallas-mavericks"
-      ]
-    },
-    {
-      "id": "gn-0087ea139ebd1239",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:32:00Z",
-      "title": "Mike Curtis: Mavs Close 2026 on High Note as Flagg Logs Costly Triple-Double vs. Heat",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNURxZHhFU0FZQS1tX3A5NWVmTkFvVEFUU1lYd3RaOFhLb0pJVmZERWM0dXkxczdKMGJUMHNVbVJSZmI0QkV5MzJCZlZUeUpUM3NHSGQyRU5JYlFwbmZxX29veW9BeWt3QUl1S2k0Ym53YzkzdHBBM2VtcjNYZDNlR2RB?oc=5",
-      "author": "Yahoo",
-      "thumbnail": null,
-      "body_excerpt": "Mike Curtis: Mavs Close 2026 on High Note as Flagg Logs Costly Triple-Double vs. Heat Yahoo",
-      "players": [],
-      "teams": [
-        "dallas-mavericks",
-        "miami-heat"
-      ]
-    },
-    {
-      "id": "gn-5826d0fe091b39e0",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:30:45Z",
-      "title": "Kings Forced To Apologize After SpongeBob Giveaway Disaster, Make Promise To Fans",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEQ2ckNLYzVPNHVYUzY5UzdEdGx2T1ZrMmhCZ054blk3dUY2TEhOSnpGdGFUTEJnSzNNVmRKcms1ZHJueWdtNHQxNHljM1g4MWtLYkFvdjFLOU12cG5HVEVvS2UwaUhfRWVxSl9BeUVpSi12cmdGT2x1ajdFc2ZzejkyNkF2U1h3cXFuX2kwUldIY1ljc3ZyY2MtZmhQd3BVVDRpTEZ1LVlNeDQ0?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Kings Forced To Apologize After SpongeBob Giveaway Disaster, Make Promise To Fans ClutchPoints",
-      "players": [],
-      "teams": [
-        "sacramento-kings"
-      ]
-    },
-    {
-      "id": "yt-QbTCdunTmAA",
-      "source": "youtube",
-      "published_at": "2026-12-30T19:30:21Z",
-      "title": "Jeff Teague DEBATES whether Cooper Flagg is 3rd BEST player in NBA | Club 520 Mavericks",
-      "url": "https://www.youtube.com/watch?v=QbTCdunTmAA",
-      "author": "Club 520 Podcast",
-      "thumbnail": "https://i.ytimg.com/vi/QbTCdunTmAA/maxresdefault.jpg",
-      "body_excerpt": "Jeff Teague, DJ Wells, and B Hen react to Cooper Flagg GOING OFF for 39 points and a triple double in the Dallas Mavericks win over the Miami Heat. The guys call Flagg the 3rd best player in the NBA, and say that the only guys better are Victor Wembanyama and Luka Doncic. Plus,…",
-      "players": [
-        "cooper-flagg"
-      ],
-      "teams": [
-        "dallas-mavericks"
-      ],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-3fa287ca01470de7",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:30:00Z",
-      "title": "2 Cavaliers Players That Deserve a Second Look in Kenny Atkinson’s Rotation",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUVuTGJLVEpHMjVpZTZEbjhubFNSTUdrT2FLTFVSTkJnZTZEMlU3WVI0WFBiZmtlU3NOdThMcDd0bFZ6NjZXM3hfMU5RTWxsdlR0M1dVYzREWFMwYUFSZW8wRF9ETWVPQi1UaWd3YnRqUU9qNGVSRHpGM0JwalJkRmF6SW5nek15cmpwbHhadDduSHpjb3plbTBfNDZTNnhKd0RIQTJVSm96bUxSNGMwbE5wQTQxZ1RYSVREalA1WjJwX1Aw?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "2 Cavaliers Players That Deserve a Second Look in Kenny Atkinson’s Rotation Sports Illustrated",
-      "players": [],
-      "teams": [
-        "cleveland-cavaliers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Afdw3hkjrul22w75bdw5pcsn3%2Fapp.bsky.feed.post%2F3n5vvqyij722n",
-      "source": "bluesky",
-      "published_at": "2026-12-30T19:29:45Z",
-      "title": "Dylan Harper’s block of Javon Small’s floater didn’t just trigger an easy fast break Tuesday night.",
-      "url": "https://bsky.app/profile/tomorsborn.bsky.social/post/3n5vvqyij722n",
-      "author": "Tom Orsborn",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidk25vf3pkdlfper7ddutsdqjbi4f76dth7uuvgwrochpvrif7hrq",
-      "body_excerpt": "Dylan Harper’s block of Javon Small’s floater didn’t just trigger an easy fast break Tuesday night.\n\nIt also served as a reminder the team boasts skilled perimeter defenders as well as the NBA's top rim protector.\n\nOn the Spurs' smothering defense:\n\nwww.expressnews.com/sports/spurs...",
-      "players": [
-        "dylan-harper",
-        "javon-small"
-      ],
-      "teams": [],
-      "media": {
-        "type": "link",
-        "uri": "https://www.expressnews.com/sports/spurs/article/spurs-smothering-defense-wembanyama-22602477.php",
-        "title": "Spurs' smothering defense about more than just Wembanyama",
-        "description": "Reigning Defensive Player of the Year Victor Wembanyama is the cornerstone, but other players and factors go into the team excelling on that end of the floor.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidk25vf3pkdlfper7ddutsdqjbi4f76dth7uuvgwrochpvrif7hrq"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fdw3hkjrul22w75bdw5pcsn3/bafkreidlg7iccs454n4bkidz2i7pvddgvohopvkl3ep5xyrpg4cmx45qta",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.expressnews.com/sports/spurs/article/spurs-smothering-defense-wembanyama-22602477.php"
-            }
-          ],
-          "index": {
-            "byteEnd": 291,
-            "byteStart": 256
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "gn-718b4497dad3d1fa",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:28:53Z",
-      "title": "Lauri Markkanen Attributes Recent Offensive Success To Jazz's Improved Ball Security",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHM4NFZCM2duOHM5Z2dWVEdQNnF6V29zV1pWUHpudHh2NW5SWm4xMlFkSEFkM3VWUy1UVk1SdzNGVHFhT1Bwd0NjbEp6VFZacUJTV2ctUDNHeGRtZE1kSE4wektGS1htbjFXNjl4VFdaTHhmS1FEZko3OW1OVUw1cFVQYXlTNzY0d1FtR0ZSWV9TVVZ0WEl6QlFpTTk?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Lauri Markkanen Attributes Recent Offensive Success To Jazz's Improved Ball Security Yahoo Sports",
-      "players": [
-        "lauri-markkanen"
-      ],
-      "teams": [
-        "utah-jazz"
-      ]
-    },
-    {
-      "id": "gn-ecb912f8933cae8f",
-      "source": "google-news",
-      "published_at": "2026-12-30T19:28:32Z",
-      "title": "Trail Blazers Drop Dramatically In Recent Power Rankings",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc00wY0t0RF9ldzZ6ejcwcVpMODRmdHRuMWJxdTd0V25UTFJ2bXhQa2dNZldyR1R1U1EzRFBGNnk4bUNxS184SEJLdGZRZlgzclpLZzd2V1FSeU5acnprekc2TDRCc0F5bGRTR2xjdTJuNDVKSHFUWUx5TnFTWkJuSTBkcTBFXzdlX0h5aUJwTnZMLWhKNmc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Trail Blazers Drop Dramatically In Recent Power Rankings Yahoo Sports",
-      "players": [],
-      "teams": [
-        "portland-trail-blazers"
-      ]
     }
   ],
   "recent_slice": true

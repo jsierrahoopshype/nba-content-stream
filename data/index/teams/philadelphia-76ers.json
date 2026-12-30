@@ -1,9 +1,61 @@
 {
   "slug": "philadelphia-76ers",
   "name": "Philadelphia 76ers",
-  "generated_at": "2026-12-30T21:39:12Z",
+  "generated_at": "2026-12-30T21:52:10Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Apy7chfax4ftugpcpyj2binih%2Fapp.bsky.feed.post%2F3n5w4ziavm223",
+      "source": "bluesky",
+      "published_at": "2026-12-30T21:39:46Z",
+      "title": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "url": "https://bsky.app/profile/christopherhine.bsky.social/post/3n5w4ziavm223",
+      "author": "Chris Hine",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu",
+      "body_excerpt": "How is LeBron doing as he turns 42? A look at some numbers! Threw this together today, shoutout our guy @jackborman.bsky.social  and his site! Go subscribe www.inquirer.com/sixers/lebro...",
+      "players": [
+        "lebron-james"
+      ],
+      "teams": [
+        "philadelphia-76ers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html",
+        "title": "How is LeBron James performing as he turns 42? Let’s look at some numbers.",
+        "description": "James is shooting the best he ever has from three-point range in his 24th season while ceding usage to his teammates.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreidxoayuvvdkzgh32v6todprao5hv3zy5tjgzpji5sgacj63yfrmeu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:py7chfax4ftugpcpyj2binih/bafkreifwzfgb34ucql5h5ivezbp53ugm5dhunolaawqttjyevaovqsn7jm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:yx55po6zknijied5vxft2rwa"
+            }
+          ],
+          "index": {
+            "byteEnd": 127,
+            "byteStart": 104
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.inquirer.com/sixers/lebron-james-76ers-birthday-tyrese-maxey-joel-embiid-20261230.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 188,
+            "byteStart": 156
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "yt-PMteI5f8Kag",
       "source": "youtube",
@@ -18163,35 +18215,6 @@
       "teams": [
         "philadelphia-76ers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A7blpgonoxxs3ofjq7vcmup6x%2Fapp.bsky.feed.post%2F3n5boncle4c2q",
-      "source": "bluesky",
-      "published_at": "2026-12-22T18:29:10Z",
-      "title": "Not in the elite of Philly/Celtics basketball rivalry seasons, but 1989-90 is kinda overlooked. Bird/Parish/McHale still holding on and some newer blood helping out. Barkley perhaps at his absolute peak (though he was arguably even better for the first half to 2/3 of 90-91 until ",
-      "url": "https://bsky.app/profile/sportinfo247.bsky.social/post/3n5boncle4c2q",
-      "author": "Mike Lynch",
-      "thumbnail": null,
-      "body_excerpt": "Not in the elite of Philly/Celtics basketball rivalry seasons, but 1989-90 is kinda overlooked. Bird/Parish/McHale still holding on and some newer blood helping out. Barkley perhaps at his absolute peak (though he was arguably even better for the first half to 2/3 of 90-91 until he tweaked his knee)",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "philadelphia-76ers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7blpgonoxxs3ofjq7vcmup6x/bafkreidg6cg2khhw5gpftryvbjwsyyupoykslfxv6bmfygxnbminbvrcvq",
-      "quote": {
-        "author": "NBA Cobwebs",
-        "handle": "nbacobwebs.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nk756gkpj52ryc6gaorkvctp/bafkreieq3iqdy6qdoesofi4f472fwr4vyjo2u43ttwf2uwp7kz6ghu73ra",
-        "text": "December 22, 1989: Boston’s Kevin Gamble drills a 70-foot shot at the end of the first quarter against Philadelphia.\n\n76ers 89, Celtics 88.",
-        "url": "https://bsky.app/profile/nbacobwebs.bsky.social/post/3n5bo3trp7s24",
-        "media": {
-          "type": "video",
-          "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/thumbnail.jpg",
-          "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ank756gkpj52ryc6gaorkvctp/bafkreigwukj2gmgji74unj5n3hakqsm32ewrzcumekqxpaaz7xcwkkgbiu/playlist.m3u8"
-        }
-      },
-      "enriched": true
     }
   ]
 }
