@@ -119,7 +119,7 @@
   // ---------------------------------------------------------------------
 
   // Fix 6 (polish-5): single TRENDING strip mixing players + teams.
-  // Previously two rows ate vertical space; now one horizontal scroll
+  // Previously two rows ate vertical space; now one group of pills
   // with both kinds interleaved by count desc. Each pill is a link
   // to that entity's page, excluding the current one.
   function renderNavRail(manifest) {
@@ -144,6 +144,8 @@
         <div class="rail-pills">${merged.map(renderPill).join("")}</div>
       </div>
     `;
+    // on phones: four of them, then the rest on a tap (styles.css)
+    if (ncs.cutTrending) ncs.cutTrending(railEl.querySelector(".rail-pills"));
   }
 
   async function loadArchive() {

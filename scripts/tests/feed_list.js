@@ -71,6 +71,47 @@ function ok(name, pass, detail) {
   const after = await list();
   ok("Back: same source, same rows, same story", after.top === before.top && after.shown === before.shown && after.total === before.total, [before, after]);
   ok("no sideways scrolling", (await page.evaluate(() => document.documentElement.scrollWidth)) === 390);
+
+  // Google News: the headline is not said twice
+  const twice = await page.evaluate(() => [...document.querySelectorAll(".card-google-news")].filter((c) => {
+    const e = c.querySelector(".excerpt");
+    return e && e.textContent.startsWith(c.querySelector(".title").textContent.trim());
+  }).length);
+  ok("no Google News story repeats its headline", twice === 0, twice);
+
+  // nothing scrolls sideways inside a page, and the hidden trending ones are one tap away
+  const strips = () => page.evaluate(() => [...document.querySelectorAll("body *")]
+    .filter((e) => e.scrollWidth > e.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(e).overflowX)).map((e) => e.className));
+  const see = (sel) => page.evaluate((q) => [...document.querySelectorAll(q)].filter((e) => e.offsetParent).length, sel);
+  for (const [at, sel] of [["", ".trend-card"], ["players/lebron-james.html", ".rail-pill"]]) {
+    await page.goto("about:blank"); await page.goto(base + at); await ready();
+    const all = await page.evaluate((q) => document.querySelectorAll(q).length, sel);
+    const first = await see(sel);
+    await page.click(".more-trending");
+    ok(`${at || "home"}: 4 trending, one tap shows all ${all}`, first === 4 && all > 4 && (await see(sel)) === all, [first, all]);
+    ok(`${at || "home"}: no strip scrolls sideways`, (await strips()).length === 0, await strips());
+  }
+
+  // the Players list: 50 rows, the filter reads all of them, Back returns to the place
+  const people = JSON.parse(fs.readFileSync(path.join(ROOT, "data/index/manifest.json"), "utf8")).players;
+  const rows = () => page.waitForSelector(".lb-row");
+  await page.goto(base + "players.html"); await rows();
+  const label = await page.textContent(".more-stories");
+  ok("players: all in the page, 50 show, the button says how many", (await page.locator(".lb-row").count()) === people.length
+    && (await see(".lb-row")) === 50 && label === `Show 50 more of ${people.length.toLocaleString("en-US")}`, label);
+  await page.click(".more-stories");
+  ok("players: one tap shows 50 more", (await see(".lb-row")) === 100, await see(".lb-row"));
+  await page.locator(".lb-row").nth(80).scrollIntoViewIfNeeded();
+  const y = await page.evaluate(() => scrollY);
+  await page.locator(".lb-row").nth(80).click(); await page.waitForURL(/players\/.+\.html/); await page.goBack(); await rows();
+  await page.waitForTimeout(500);
+  ok("players: Back, same rows and place", (await see(".lb-row")) === 100 && Math.abs((await page.evaluate(() => scrollY)) - y) < 3, y);
+  const lastOne = people[people.length - 1].name;
+  await page.fill("#q", lastOne);
+  ok("players: the filter finds one that starts hidden", (await page.locator(".lb-row:visible").allTextContents()).join().includes(lastOne), lastOne);
+  await page.locator(".lb-row:visible").first().click(); await page.waitForURL(/players\/.+\.html/); await page.goBack(); await rows();
+  await page.waitForTimeout(500);
+  ok("players: Back keeps the filter", (await page.inputValue("#q")) === lastOne && (await see(".lb-row")) < 50, await page.inputValue("#q"));
   ok("no script errors", errors.length === 0, errors);
   await browser.close();
   server.close();
