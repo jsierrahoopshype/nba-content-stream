@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T08:37:22Z",
+  "generated_at": "2026-12-30T08:50:53Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34394,6 +34394,58 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Ad7jo2dgltk635ycukifq3qjx%2Fapp.bsky.feed.post%2F3n5urhvcrus2i",
+      "source": "bluesky",
+      "published_at": "2026-12-30T08:40:25Z",
+      "ingested_at": "2026-12-30T08:49:23Z",
+      "url": "https://bsky.app/profile/ecreates88.bsky.social/post/3n5urhvcrus2i",
+      "title": "From Quentin Grimes’ shot-making to Jake LaRavia’s aggression, everyone on the Lakers did their job and overwhelmed the Rockets. It’s how they’ve won 25 games and why they are a force to be reckoned with in the West. ecreates88.substack.com/p/lakers-rec...",
+      "author": {
+        "handle": "ecreates88.bsky.social",
+        "display_name": "Edwin Garcia",
+        "url": "https://bsky.app/profile/ecreates88.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreifa3o4kggb4kkkapmo6xwsfne7fp2yn3tpmkbrvxclmejjrfawqke"
+      },
+      "body_excerpt": "From Quentin Grimes’ shot-making to Jake LaRavia’s aggression, everyone on the Lakers did their job and overwhelmed the Rockets. It’s how they’ve won 25 games and why they are a force to be reckoned with in the West. ecreates88.substack.com/p/lakers-rec...",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreiaf7kcep2wixufebwtnyqqjknrk7aybddgic75p5tosionvj2umji",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "jake-laravia",
+        "quentin-grimes"
+      ],
+      "teams": [
+        "houston-rockets",
+        "los-angeles-lakers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:d7jo2dgltk635ycukifq3qjx/bafkreiaf7kcep2wixufebwtnyqqjknrk7aybddgic75p5tosionvj2umji",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://ecreates88.substack.com/p/lakers-recap-box-score-stats-jj-redick-luka-doncic-jake-laravia-rockets?r=9tvtr&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true"
+            }
+          ],
+          "index": {
+            "byteEnd": 264,
+            "byteStart": 225
+          }
+        }
+      ]
     }
   ]
 }
