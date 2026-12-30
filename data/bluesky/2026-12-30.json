@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "source": "bluesky",
-  "generated_at": "2026-12-30T07:22:02Z",
+  "generated_at": "2026-12-30T07:37:29Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n5rfqwrzp22r",
@@ -34263,6 +34263,66 @@
       ],
       "enriched": true,
       "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zcifiaokjuznmkasf6zn347d/bafkreidlbrksemubl26peyzpexqpxfatqcvskcap23ckmtbdxccjjh66jq"
+    },
+    {
+      "id": "bs-did%3Aplc%3Adf2gzsny4y5khzaa5rsfrblr%2Fapp.bsky.feed.post%2F3n5uniufqzu2r",
+      "source": "bluesky",
+      "published_at": "2026-12-30T07:29:23Z",
+      "ingested_at": "2026-12-30T07:36:16Z",
+      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n5uniufqzu2r",
+      "title": "The latest on @lockedonkings.bsky.social -- ",
+      "author": {
+        "handle": "jameshamnba.bsky.social",
+        "display_name": "James Ham",
+        "url": "https://bsky.app/profile/jameshamnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreihd6r3qqcbqfpmfa624obuqiybrfzlz7ckrfc5364am5heocwqjla"
+      },
+      "body_excerpt": "The latest on @lockedonkings.bsky.social -- \n🏀 Kings EMBARRASSED AT HOME by surging Philadelphia 76ers squad, starters struggle again\n🏀 Did we witness what's next for the Kings?\n🏀 Six Quick Thoughts\nyoutu.be/8Ov9-TILwYw?...",
+      "media": {
+        "type": "link",
+        "uri": "https://youtu.be/8Ov9-TILwYw?si=nxQCtBIS8RAWmQ-h",
+        "title": "Kings EMBARRASSED AT HOME by surging Philadelphia 76ers squad, starters struggle again",
+        "description": "YouTube video by Locked On Kings (Sacramento)",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreigtvxlyqmyvdbrhoqfnqxuqd3kwklfgzkk2muhp4j56fjr3pkeq2y"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "philadelphia-76ers",
+        "sacramento-kings"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:df2gzsny4y5khzaa5rsfrblr/bafkreigtvxlyqmyvdbrhoqfnqxuqd3kwklfgzkk2muhp4j56fjr3pkeq2y",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:hxxnziw4wkw3qdmoczhr4srx"
+            }
+          ],
+          "index": {
+            "byteEnd": 40,
+            "byteStart": 14
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://youtu.be/8Ov9-TILwYw?si=nxQCtBIS8RAWmQ-h"
+            }
+          ],
+          "index": {
+            "byteEnd": 232,
+            "byteStart": 208
+          }
+        }
+      ]
     }
   ]
 }
