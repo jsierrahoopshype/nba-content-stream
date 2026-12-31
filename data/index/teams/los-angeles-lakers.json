@@ -1,9 +1,92 @@
 {
   "slug": "los-angeles-lakers",
   "name": "Los Angeles Lakers",
-  "generated_at": "2026-12-31T18:52:18Z",
+  "generated_at": "2026-12-31T19:10:45Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5yexighzm2l",
+      "source": "bluesky",
+      "published_at": "2026-12-31T19:07:08Z",
+      "title": "Josh Kushner and Bob Iger have signed an official agreement to buy the #Lakers from Mark Walter.",
+      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5yexighzm2l",
+      "author": "LakersNation.com",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreieqqisgxfhmhdfbmx7liwoulxgg2zbe5o46zki6x3ztkoqhjkxtqu",
+      "body_excerpt": "Josh Kushner and Bob Iger have signed an official agreement to buy the #Lakers from Mark Walter.\nlakersnation.com/josh-kushner...",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://lakersnation.com/josh-kushner-bob-iger-sign-definitive-purchase-agreement-to-buy-lakers-from-mark-walter/",
+        "title": "Josh Kushner and Bob Iger sign official agreement to buy Lakers",
+        "description": "Josh Kushner and Bob Iger have reportedly signed a definitive purchase agreement to buy the Los Angeles Lakers from Mark Walter.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreieqqisgxfhmhdfbmx7liwoulxgg2zbe5o46zki6x3ztkoqhjkxtqu"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Lakers"
+            }
+          ],
+          "index": {
+            "byteEnd": 78,
+            "byteStart": 71
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://lakersnation.com/josh-kushner-bob-iger-sign-definitive-purchase-agreement-to-buy-lakers-from-mark-walter/"
+            }
+          ],
+          "index": {
+            "byteEnd": 129,
+            "byteStart": 97
+          }
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5yex6lui222",
+      "source": "bluesky",
+      "published_at": "2026-12-31T19:06:58Z",
+      "title": "The Los Angeles Lakers have downgraded center Walker Kessler to questionable due to illness",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5yex6lui222",
+      "author": "Law Murray 📘",
+      "thumbnail": null,
+      "body_excerpt": "The Los Angeles Lakers have downgraded center Walker Kessler to questionable due to illness\n\nThe New Orleans Pelicans played in Detroit last night. \n\nZion Williamson (back) is out\nMichael Porter Jr. (illness), Herb Jones (ankle), and Saddiq Bey (illness) are all questionable.",
+      "players": [
+        "walker-kessler"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
+      "enriched": true
+    },
+    {
+      "id": "gn-e6a230c7df9cd1f5",
+      "source": "google-news",
+      "published_at": "2026-12-31T18:54:00Z",
+      "title": "Luka Doncic drops New Year’s hype video that’ll send chills down Lakers fans’ spines",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVJNcHhrWjlVR2JBMm9TVktYRWFVQll5Vm9PNmtZcG1TRDhYYkNPc1dvV1pSUTRTeDI1SzlVbWl0UzF0blZCYVFxQnFuU1pWVlIwU1R6SjE1Vkxyby1WbTZtTUJ1S1NLVWNIWlhXaXM3Zjg3eUNGelQzbTFrdEVDVG1XUFVLRlVaY1Q1bmMtLXF1ajB1NGs3cHRnNE1BY3JkamtB?oc=5",
+      "author": "New York Post",
+      "thumbnail": null,
+      "body_excerpt": "Luka Doncic drops New Year’s hype video that’ll send chills down Lakers fans’ spines New York Post",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ]
+    },
     {
       "id": "gn-114708af446fe0ca",
       "source": "google-news",
@@ -84,6 +167,24 @@
       "teams": [
         "los-angeles-lakers",
         "new-orleans-pelicans"
+      ]
+    },
+    {
+      "id": "gn-2c5d31d8e1edfa03",
+      "source": "google-news",
+      "published_at": "2026-12-31T15:45:25Z",
+      "title": "Luka Doncic heated moment leads to Kris Dunn ejection in Lakers-Clippers",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQXRCR0RmeXlwWmlFMEZiMVpQd2NaYWt4YnJkeFp6cExvRUloTTB2VlhTTDBhOFVXc2VKX3hNOFV0aWV0QnE4MkhtV0JKQ0xldXlMUnBWdXlQN2Y3b1RNdlN0a3FrQk0xaVJ2R054aHZxRkx6Mm5zX2dhTFhhWElwUXRBOU85WnY5ZWRicVdqWW9mdjQ3RGtkcE82T3htZmVhbUVaNWRIRnFLVGd1ZlpXbVFRamJXNlVTZUhVSXdoejEzZmxpOEs1Nmx0VlVSY1VRbnVzcWs0RWIwalFDN3ZDaVlMMWtmUnpvZ3lVVk9hZmFfcXVTdXhpOXFPWHUzQQ?oc=5",
+      "author": "ClutchPoints",
+      "thumbnail": null,
+      "body_excerpt": "Luka Doncic heated moment leads to Kris Dunn ejection in Lakers-Clippers ClutchPoints",
+      "players": [
+        "kris-dunn",
+        "luka-doncic"
+      ],
+      "teams": [
+        "los-angeles-clippers",
+        "los-angeles-lakers"
       ]
     },
     {
@@ -362,6 +463,22 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
       "enriched": true
+    },
+    {
+      "id": "gn-cd6697ed9a3073a9",
+      "source": "google-news",
+      "published_at": "2026-12-31T00:43:14Z",
+      "title": "Tari Eason (thigh) will not play Tuesday vs. LAL",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEJxWHE3Y3Y5X3V2WDlBeDNMWVRZaXNSbkNVZFJqOHI0N25SemZZZFQ1TmZwbWJKckt4d1hYT01sQWxtYkRQcjJoZ3pZSDI5U3Q1dEh4Q0pJOFhSTnl6V3lUSTltRHN3c3Y4aGdrbTJvTnFER0Y5SE5ZVWpoSmVMZjlodE5zN1dhcVVWTHhZVm1pd1lfUDVFWVhQakI3R1l6blFVSThzT1JYUk5lYlFXZVluZVd1bG8?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Tari Eason (thigh) will not play Tuesday vs. LAL NBC Sports",
+      "players": [
+        "tari-eason"
+      ],
+      "teams": [
+        "los-angeles-lakers"
+      ]
     },
     {
       "id": "gn-11870b7ad87e77f9",
@@ -18821,124 +18938,6 @@
       "teams": [
         "los-angeles-lakers",
         "oklahoma-city-thunder"
-      ]
-    },
-    {
-      "id": "gn-3bcd0a64a891e741",
-      "source": "google-news",
-      "published_at": "2026-12-22T19:10:02Z",
-      "title": "Lakers’ JJ Redick delivers coaching masterclass with Walker Kessler breakdown everybody needs to see",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmU3UVFKM1RSWWRRY1NRVTZyVDlacVV6VlBNRlRiWHVEa3VQV2hIMmgzcHZtbEZNRHFBb3dBRnJiWThrOW1oRzd5ZVRYbmVONXgtRGlnRi1QdWYwWGdZeDU4SWlwcHh6Mi1acDFEckVlNWRoaVZJSnpMbnZsSzdxeGpTU1JjVkRYZVYycTZSM0k4cVVaTjVyREVR?oc=5",
-      "author": "ClutchPoints",
-      "thumbnail": null,
-      "body_excerpt": "Lakers’ JJ Redick delivers coaching masterclass with Walker Kessler breakdown everybody needs to see ClutchPoints",
-      "players": [
-        "walker-kessler"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3A75z3gabuwl6uvv7pootuuvgn%2Fapp.bsky.feed.post%2F3n5bqqddolg2g",
-      "source": "bluesky",
-      "published_at": "2026-12-22T19:06:39Z",
-      "title": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.",
-      "url": "https://bsky.app/profile/lakersnation.bsky.social/post/3n5bqqddolg2g",
-      "author": "LakersNation.com",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4",
-      "body_excerpt": "JJ Redick believes Austin Reaves represents the type of player the #Lakers are looking for.\nlakersnation.com/jj-redick-au...",
-      "players": [
-        "austin-reaves"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/",
-        "title": "JJ Redick believes Austin Reaves represents what Lakers are looking for",
-        "description": "JJ Redick believes Austin Reaves exemplifies the type of players the Los Angeles Lakers want on their roster.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreigjv64pa2m6klw2osd5t5gn63b7dvoyhjwunjfhiiklebtlxmwef4"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:75z3gabuwl6uvv7pootuuvgn/bafkreiha6wdd65xjneeckcurw4zgpgcfrick6hylxlxoe5owj2kjxzu42e",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Lakers"
-            }
-          ],
-          "index": {
-            "byteEnd": 74,
-            "byteStart": 67
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://lakersnation.com/jj-redick-austin-reaves-exemplifies-type-of-players-lakers-want/"
-            }
-          ],
-          "index": {
-            "byteEnd": 124,
-            "byteStart": 92
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "yt-cfgcl0bBP1c",
-      "source": "youtube",
-      "published_at": "2026-12-22T19:00:16Z",
-      "title": "Dwight Howard BLAMES Rob Pelinka for 2020 Lakers Not Running It Back + LeBron DESERVES Statue in LA?",
-      "url": "https://www.youtube.com/watch?v=cfgcl0bBP1c",
-      "author": "Run It Back on FanDuel TV",
-      "thumbnail": "https://i.ytimg.com/vi/cfgcl0bBP1c/maxresdefault.jpg",
-      "body_excerpt": "On December 22, 2026 episode of 'Run It Back' on FanDuel TV, co-hosts Michelle Beadle, Boogie Cousins, Chandler Parsons, and Lou Williams react to the latest in NBA news & headlines! 2020 NBA Champion Dwight Howard joins the show. FULL EPISODE HERE:…",
-      "players": [
-        "lebron-james"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-a5f2d9a8f7fb7615",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:46:18Z",
-      "title": "Luka Doncic’s joke after the Lakers’ win was very revealing",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS254TXEzc3dSeVRnN1lscFRNSTI3MHBPeFZ1anlVX0hOX3BVUVVqSWg5VmZSMGI3dkJydi1KdGxwbDNuTWZfNkRFbU9BbFRzYjRJdUdKVFZNbnpPU3Bzd0QtVUNxTWlMdWt3MkI2dWUyYUdfNVVnX2kyZUJrYlpUVnNWd0QzMW8?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Luka Doncic’s joke after the Lakers’ win was very revealing Yahoo Sports",
-      "players": [
-        "luka-doncic"
-      ],
-      "teams": [
-        "los-angeles-lakers"
-      ]
-    },
-    {
-      "id": "gn-ba3084512474bf3a",
-      "source": "google-news",
-      "published_at": "2026-12-22T18:43:16Z",
-      "title": "Lakers Announce Walker Kessler News Amd 5-Game Win Streak",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDNMTTJRNEFFMmpyUHZMWjJtY09jZXBuajVqVTdySlcwdGRaVXd4Nlhua29PTzdJYWxiQ09Ya3ZuYmppSFFiSFJyc2ppUGZST09yaEhqWWhISFljT25GZjlHYTh1R1ZBQ2tueHdHN1F2eGdyd1p2RTVEcHJzb0IzRHRwY1FKbTRSVHJQeXdKbGMyZw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Lakers Announce Walker Kessler News Amd 5-Game Win Streak Yahoo Sports",
-      "players": [
-        "walker-kessler"
-      ],
-      "teams": [
-        "los-angeles-lakers"
       ]
     }
   ]
