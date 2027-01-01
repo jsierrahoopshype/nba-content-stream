@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T06:46:16Z",
+  "generated_at": "2027-01-01T06:55:59Z",
   "window_days": 30,
-  "total_items": 214515,
+  "total_items": 214530,
   "max_items_per_entity": 1000,
   "sources": {
     "bluesky": 84386,
-    "google-news": 112682,
+    "google-news": 112697,
     "reddit": 6272,
     "substack": 1660,
     "youtube": 9515
@@ -69,7 +69,7 @@
     {
       "slug": "devin-booker",
       "name": "Devin Booker",
-      "count": 350
+      "count": 352
     },
     {
       "slug": "giannis-antetokounmpo",
@@ -84,7 +84,7 @@
     {
       "slug": "jaylen-brown",
       "name": "Jaylen Brown",
-      "count": 304
+      "count": 305
     },
     {
       "slug": "aaron-gordon",
@@ -179,7 +179,7 @@
     {
       "slug": "rudy-gobert",
       "name": "Rudy Gobert",
-      "count": 143
+      "count": 142
     },
     {
       "slug": "aj-dybantsa",
@@ -272,6 +272,11 @@
       "count": 112
     },
     {
+      "slug": "bam-adebayo",
+      "name": "Bam Adebayo",
+      "count": 111
+    },
+    {
       "slug": "alperen-sengun",
       "name": "Alperen Sengun",
       "count": 109
@@ -280,11 +285,6 @@
       "slug": "zach-lavine",
       "name": "Zach LaVine",
       "count": 109
-    },
-    {
-      "slug": "bam-adebayo",
-      "name": "Bam Adebayo",
-      "count": 108
     },
     {
       "slug": "brandin-podziemski",
@@ -324,7 +324,7 @@
     {
       "slug": "jonathan-kuminga",
       "name": "Jonathan Kuminga",
-      "count": 93
+      "count": 92
     },
     {
       "slug": "jalen-suggs",
@@ -392,6 +392,11 @@
       "count": 78
     },
     {
+      "slug": "jarrett-allen",
+      "name": "Jarrett Allen",
+      "count": 78
+    },
+    {
       "slug": "quentin-grimes",
       "name": "Quentin Grimes",
       "count": 78
@@ -409,11 +414,6 @@
     {
       "slug": "anthony-edwards",
       "name": "Anthony Edwards",
-      "count": 77
-    },
-    {
-      "slug": "jarrett-allen",
-      "name": "Jarrett Allen",
       "count": 77
     },
     {
@@ -474,7 +474,7 @@
     {
       "slug": "paolo-banchero",
       "name": "Paolo Banchero",
-      "count": 70
+      "count": 71
     },
     {
       "slug": "derrick-jones-jr",
@@ -517,11 +517,6 @@
       "count": 63
     },
     {
-      "slug": "kingston-flemings",
-      "name": "Kingston Flemings",
-      "count": 63
-    },
-    {
       "slug": "aday-mara",
       "name": "Aday Mara",
       "count": 62
@@ -529,6 +524,16 @@
     {
       "slug": "jaden-mcdaniels",
       "name": "Jaden McDaniels",
+      "count": 62
+    },
+    {
+      "slug": "jared-mccain",
+      "name": "Jared McCain",
+      "count": 62
+    },
+    {
+      "slug": "kingston-flemings",
+      "name": "Kingston Flemings",
       "count": 62
     },
     {
@@ -544,11 +549,6 @@
     {
       "slug": "darryn-peterson",
       "name": "Darryn Peterson",
-      "count": 61
-    },
-    {
-      "slug": "jared-mccain",
-      "name": "Jared McCain",
       "count": 61
     },
     {
@@ -707,13 +707,18 @@
       "count": 47
     },
     {
+      "slug": "grayson-allen",
+      "name": "Grayson Allen",
+      "count": 47
+    },
+    {
       "slug": "ziaire-williams",
       "name": "Ziaire Williams",
       "count": 47
     },
     {
-      "slug": "grayson-allen",
-      "name": "Grayson Allen",
+      "slug": "nickeil-alexander-walker",
+      "name": "Nickeil Alexander-Walker",
       "count": 46
     },
     {
@@ -764,11 +769,6 @@
     {
       "slug": "moussa-diabate",
       "name": "Moussa Diabaté",
-      "count": 44
-    },
-    {
-      "slug": "nickeil-alexander-walker",
-      "name": "Nickeil Alexander-Walker",
       "count": 44
     },
     {
@@ -1637,6 +1637,11 @@
       "count": 14
     },
     {
+      "slug": "jose-alvarado",
+      "name": "Jose Alvarado",
+      "count": 14
+    },
+    {
       "slug": "koa-peat",
       "name": "Koa Peat",
       "count": 14
@@ -1669,11 +1674,6 @@
     {
       "slug": "deandre-ayton",
       "name": "Deandre Ayton",
-      "count": 13
-    },
-    {
-      "slug": "jose-alvarado",
-      "name": "Jose Alvarado",
       "count": 13
     },
     {
@@ -2442,6 +2442,11 @@
       "count": 3
     },
     {
+      "slug": "richie-saunders",
+      "name": "Richie Saunders",
+      "count": 3
+    },
+    {
       "slug": "riley-minix",
       "name": "Riley Minix",
       "count": 3
@@ -2579,11 +2584,6 @@
     {
       "slug": "nick-smith-jr",
       "name": "Nick Smith Jr.",
-      "count": 2
-    },
-    {
-      "slug": "richie-saunders",
-      "name": "Richie Saunders",
       "count": 2
     },
     {
@@ -2871,7 +2871,7 @@
     {
       "slug": "phoenix-suns",
       "name": "Phoenix Suns",
-      "count": 960
+      "count": 961
     },
     {
       "slug": "milwaukee-bucks",
@@ -2901,7 +2901,7 @@
     {
       "slug": "charlotte-hornets",
       "name": "Charlotte Hornets",
-      "count": 888
+      "count": 889
     },
     {
       "slug": "portland-trail-blazers",
@@ -2909,14 +2909,14 @@
       "count": 864
     },
     {
-      "slug": "brooklyn-nets",
-      "name": "Brooklyn Nets",
-      "count": 857
-    },
-    {
       "slug": "houston-rockets",
       "name": "Houston Rockets",
       "count": 857
+    },
+    {
+      "slug": "brooklyn-nets",
+      "name": "Brooklyn Nets",
+      "count": 856
     },
     {
       "slug": "sacramento-kings",
