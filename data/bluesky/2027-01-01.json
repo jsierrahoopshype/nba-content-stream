@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T23:09:53Z",
+  "generated_at": "2027-01-01T23:20:31Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -35561,6 +35561,101 @@
           "index": {
             "byteEnd": 179,
             "byteStart": 152
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A5dwbpojkp6wykwcafasvwroi%2Fapp.bsky.feed.post%2F3n63cwgjer22r",
+      "source": "bluesky",
+      "published_at": "2027-01-01T23:08:45Z",
+      "ingested_at": "2027-01-01T23:19:49Z",
+      "url": "https://bsky.app/profile/daltonjohnson.bsky.social/post/3n63cwgjer22r",
+      "title": "Warriors GM Mike Dunleavy calls Anthony Davis \"somebody that we think will raise our ceiling this year and beyond.\"",
+      "author": {
+        "handle": "daltonjohnson.bsky.social",
+        "display_name": "Dalton Johnson",
+        "url": "https://bsky.app/profile/daltonjohnson.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dwbpojkp6wykwcafasvwroi/bafkreidhwdyekurk3jktwzgtwhupkld4cqnttl7no4vahioehgjhignf3m"
+      },
+      "body_excerpt": "Warriors GM Mike Dunleavy calls Anthony Davis \"somebody that we think will raise our ceiling this year and beyond.\"\n\nThe tea leaves are as easy to read as ever that both sides want AD in a Warriors jersey long term",
+      "media": {
+        "type": "link",
+        "uri": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/anthony-davis-contract-extension-mike-dunleavy/1992412/",
+        "title": "Anthony Davis, Mike Dunleavy both hoping for ‘long-term’ Warriors partnership after seismic trade",
+        "description": "Warriors GM Mike Dunleavy doesn't view Golden State's trade for Anthony Davis as a rental, and the star big man is seeking NBA stability.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dwbpojkp6wykwcafasvwroi/bafkreieupbnntz2lm6vqqhypqvo4fpnwgodawt7hjo4563wjgvm6lal2le"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "anthony-davis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dwbpojkp6wykwcafasvwroi/bafkreieupbnntz2lm6vqqhypqvo4fpnwgodawt7hjo4563wjgvm6lal2le"
+    },
+    {
+      "id": "bs-did%3Aplc%3A7uahugigvixjvxd5s2hidpad%2Fapp.bsky.feed.post%2F3n63dfjkri22n",
+      "source": "bluesky",
+      "published_at": "2027-01-01T23:17:11Z",
+      "ingested_at": "2027-01-01T23:19:49Z",
+      "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n63dfjkri22n",
+      "title": "Also, a New Year's podcast on Pacers-Magic. I know you're dying for more analysis of that stinker. Pacers starts are a problem, and the shooting against Orlando was something else.",
+      "author": {
+        "handle": "tonyreast.bsky.social",
+        "display_name": "Tony East",
+        "url": "https://bsky.app/profile/tonyreast.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreibcezoefeniffictxya32ce54pxckgbi6tyrpl5atugj63b6c25ei"
+      },
+      "body_excerpt": "Also, a New Year's podcast on Pacers-Magic. I know you're dying for more analysis of that stinker. Pacers starts are a problem, and the shooting against Orlando was something else.\n\nListen: locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com\nWatch: www.youtube.com/watch?v=Pu2u...",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreiftz3boahmfkk463rw4vid2vyg6e5oqb2p6qbx5szr467hrshdame",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "indiana-pacers",
+        "orlando-magic"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7uahugigvixjvxd5s2hidpad/bafkreiftz3boahmfkk463rw4vid2vyg6e5oqb2p6qbx5szr467hrshdame",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://locked-on-pacers-daily-podcast-on-the-indiana-pacers.simplecast.com/"
+            }
+          ],
+          "index": {
+            "byteEnd": 257,
+            "byteStart": 190
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.youtube.com/watch?v=Pu2uOjCNBcQ"
+            }
+          ],
+          "index": {
+            "byteEnd": 296,
+            "byteStart": 265
           }
         }
       ]
