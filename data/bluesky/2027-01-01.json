@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T05:37:10Z",
+  "generated_at": "2027-01-01T05:50:55Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -28219,6 +28219,52 @@
       ],
       "enriched": true,
       "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/thumbnail.jpg"
+    },
+    {
+      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5zinsm2hs22",
+      "source": "bluesky",
+      "published_at": "2027-01-01T05:45:58Z",
+      "ingested_at": "2027-01-01T05:49:35Z",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5zinsm2hs22",
+      "title": "NEW ORLEANS -- The Lakers beat the Pelicans, as usual. More pressing issue: Carson Cooper was more than enough tonight, so that's good for him. But is he good enough? And how much do the Lakers need an external alternative?",
+      "author": {
+        "handle": "lawmurraythenu.bsky.social",
+        "display_name": "Law Murray 📘",
+        "url": "https://bsky.app/profile/lawmurraythenu.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi"
+      },
+      "body_excerpt": "NEW ORLEANS -- The Lakers beat the Pelicans, as usual. More pressing issue: Carson Cooper was more than enough tonight, so that's good for him. But is he good enough? And how much do the Lakers need an external alternative?\n\n*questions that will not be answered until 2027 @theathletic.com",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreif3hqiuakk2wt2pub6c6g2rkuwcufhb4gcytgw5pmvoyi2cfefloi/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreif3hqiuakk2wt2pub6c6g2rkuwcufhb4gcytgw5pmvoyi2cfefloi/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "los-angeles-lakers",
+        "new-orleans-pelicans"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc/bafkreif3hqiuakk2wt2pub6c6g2rkuwcufhb4gcytgw5pmvoyi2cfefloi/thumbnail.jpg",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:b2kutgxqlltwc6lhs724cfwr"
+            }
+          ],
+          "index": {
+            "byteEnd": 289,
+            "byteStart": 273
+          }
+        }
+      ]
     }
   ]
 }
