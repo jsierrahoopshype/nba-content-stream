@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T21:09:02Z",
+  "generated_at": "2027-01-01T21:20:59Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -34145,6 +34145,93 @@
         "san-antonio-spurs"
       ],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Azwgszo4ivnszs2sitaakccbb%2Fapp.bsky.feed.post%2F3n634eadkfs2c",
+      "source": "bluesky",
+      "published_at": "2027-01-01T21:11:12Z",
+      "ingested_at": "2027-01-01T21:19:43Z",
+      "url": "https://bsky.app/profile/samvecenie.bsky.social/post/3n634eadkfs2c",
+      "title": "Released the first new podcast of 2027. It's a Mock Draft! ",
+      "author": {
+        "handle": "samvecenie.bsky.social",
+        "display_name": "Sam Vecenie",
+        "url": "https://bsky.app/profile/samvecenie.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zwgszo4ivnszs2sitaakccbb/bafkreibsqnk3frnylhzxeg252fm7kart2hx5udhvnyeylwxehfsuy6n3we"
+      },
+      "body_excerpt": "Released the first new podcast of 2027. It's a Mock Draft! \n\nDug into 30 players plus we did a lottery spin to show just how wild the order could make things. Ton of thoughts on Holt, Illinois, Stokes, Landrew, more with @adamfinkelstein.bsky.social. \n\nyoutu.be/NyISUn59ER8?...",
+      "media": {
+        "type": "link",
+        "uri": "https://youtu.be/NyISUn59ER8?si=SzlbMkW_rJsMF5lP",
+        "title": "2027 NBA Mock Draft 3.0: Full First Round W/ @CBSSports' Adam Finkelstein",
+        "description": "YouTube video by Game Theory Podcast w/ Sam Vecenie",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwgszo4ivnszs2sitaakccbb/bafkreiecovcunwkp3iwu65qrvp6fzxusmhyie3r4erozs3nq4uscktmlcu"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zwgszo4ivnszs2sitaakccbb/bafkreiecovcunwkp3iwu65qrvp6fzxusmhyie3r4erozs3nq4uscktmlcu",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:oj6op7jl3fjohl3eztoqqjfe"
+            }
+          ],
+          "index": {
+            "byteEnd": 249,
+            "byteStart": 221
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://youtu.be/NyISUn59ER8?si=SzlbMkW_rJsMF5lP"
+            }
+          ],
+          "index": {
+            "byteEnd": 277,
+            "byteStart": 253
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n634ii6mu22c",
+      "source": "bluesky",
+      "published_at": "2027-01-01T21:13:34Z",
+      "ingested_at": "2027-01-01T21:19:43Z",
+      "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n634ii6mu22c",
+      "title": "A loud cheer erupted inside Capital One Arena when Victor Wembanyama walked onto the court for his pregame shooting routine. That cheer is not captured in this video, but you'll see in the lower bowl the fans who arrived early to see him.",
+      "author": {
+        "handle": "joshrobbins.bsky.social",
+        "display_name": "Josh Robbins",
+        "url": "https://bsky.app/profile/joshrobbins.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:oiurjhhcgtgkujuksrr4jxqk/bafkreihmshiev77pjh5c72pjcxzoeypwvis3t2a2bjgvnowontclihjtbe"
+      },
+      "body_excerpt": "A loud cheer erupted inside Capital One Arena when Victor Wembanyama walked onto the court for his pregame shooting routine. That cheer is not captured in this video, but you'll see in the lower bowl the fans who arrived early to see him.",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk/bafkreicuiu7bab424dbpu5rxousuo72dptycacpdjhrumztpk272d572rq/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk/bafkreicuiu7bab424dbpu5rxousuo72dptycacpdjhrumztpk272d572rq/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "victor-wembanyama"
+      ],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk/bafkreicuiu7bab424dbpu5rxousuo72dptycacpdjhrumztpk272d572rq/thumbnail.jpg"
     }
   ]
 }
