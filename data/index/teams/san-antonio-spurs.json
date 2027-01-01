@@ -1,9 +1,40 @@
 {
   "slug": "san-antonio-spurs",
   "name": "San Antonio Spurs",
-  "generated_at": "2027-01-01T22:11:18Z",
+  "generated_at": "2027-01-01T22:22:58Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n637x6ktc222",
+      "source": "bluesky",
+      "published_at": "2027-01-01T22:15:29Z",
+      "title": "The Spurs and Wizards are underway in Washington!",
+      "url": "https://bsky.app/profile/nba.com/post/3n637x6ktc222",
+      "author": "NBA",
+      "thumbnail": null,
+      "body_excerpt": "The Spurs and Wizards are underway in Washington!\n\n📺 Spurs/Wizards is LIVE on NBA TV: www.nba.com/how-to-watch...",
+      "players": [],
+      "teams": [
+        "san-antonio-spurs",
+        "washington-wizards"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreidyv25jgq26luxupooeqrfyqlrdgsnylo6r2sadzhiuo6lz6cu5oa",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600486?partnerRef=NBA&platform=Bluesky&surface=Post"
+            }
+          ],
+          "index": {
+            "byteEnd": 116,
+            "byteStart": 89
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-3c013853f98547be",
       "source": "google-news",
@@ -17601,21 +17632,6 @@
       "players": [
         "victor-wembanyama"
       ],
-      "teams": [
-        "los-angeles-clippers",
-        "san-antonio-spurs"
-      ]
-    },
-    {
-      "id": "gn-901c84ab1278a01a",
-      "source": "google-news",
-      "published_at": "2026-12-14T02:55:35Z",
-      "title": "LA Clippers vs San Antonio Spurs Dec 13, 2026 NBA Blueprint",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LVHlwa193SWJ2bE5uVlpZYjJPZ0lQX1ZYQzlDLWtaMkNwRG11bnBRSGs3d2VmXzFBUENSNzhVT3lEOUM5U3hnZ3pUX2tOaGx5U1dmOFphUU44RFYzRC1mUGVqTVdxSXc?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "LA Clippers vs San Antonio Spurs Dec 13, 2026 NBA Blueprint NBA.com",
-      "players": [],
       "teams": [
         "los-angeles-clippers",
         "san-antonio-spurs"
