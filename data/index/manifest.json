@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T18:24:31Z",
+  "generated_at": "2027-01-01T18:39:31Z",
   "window_days": 30,
-  "total_items": 215016,
+  "total_items": 215038,
   "max_items_per_entity": 1000,
   "sources": {
-    "bluesky": 84476,
-    "google-news": 113078,
+    "bluesky": 84483,
+    "google-news": 113093,
     "reddit": 6272,
     "substack": 1664,
     "youtube": 9526
@@ -19,7 +19,7 @@
     {
       "slug": "anthony-davis",
       "name": "Anthony Davis",
-      "count": 857
+      "count": 859
     },
     {
       "slug": "victor-wembanyama",
@@ -29,6 +29,11 @@
     {
       "slug": "luka-doncic",
       "name": "Luka Dončić",
+      "count": 703
+    },
+    {
+      "slug": "draymond-green",
+      "name": "Draymond Green",
       "count": 702
     },
     {
@@ -37,14 +42,9 @@
       "count": 702
     },
     {
-      "slug": "draymond-green",
-      "name": "Draymond Green",
-      "count": 700
-    },
-    {
       "slug": "cooper-flagg",
       "name": "Cooper Flagg",
-      "count": 514
+      "count": 516
     },
     {
       "slug": "jayson-tatum",
@@ -52,14 +52,14 @@
       "count": 491
     },
     {
-      "slug": "kevin-durant",
-      "name": "Kevin Durant",
-      "count": 404
-    },
-    {
       "slug": "joel-embiid",
       "name": "Joel Embiid",
       "count": 403
+    },
+    {
+      "slug": "kevin-durant",
+      "name": "Kevin Durant",
+      "count": 402
     },
     {
       "slug": "tyrese-maxey",
@@ -79,7 +79,7 @@
     {
       "slug": "giannis-antetokounmpo",
       "name": "Giannis Antetokounmpo",
-      "count": 324
+      "count": 323
     },
     {
       "slug": "jaylen-brown",
@@ -94,7 +94,7 @@
     {
       "slug": "nikola-jokic",
       "name": "Nikola Jokić",
-      "count": 263
+      "count": 262
     },
     {
       "slug": "karl-anthony-towns",
@@ -217,19 +217,19 @@
       "count": 128
     },
     {
+      "slug": "ivica-zubac",
+      "name": "Ivica Zubac",
+      "count": 128
+    },
+    {
       "slug": "dylan-harper",
       "name": "Dylan Harper",
       "count": 127
     },
     {
-      "slug": "ivica-zubac",
-      "name": "Ivica Zubac",
-      "count": 127
-    },
-    {
       "slug": "darius-acuff",
       "name": "Darius Acuff",
-      "count": 125
+      "count": 126
     },
     {
       "slug": "keaton-wagler",
@@ -279,12 +279,12 @@
     {
       "slug": "zach-lavine",
       "name": "Zach LaVine",
-      "count": 110
+      "count": 111
     },
     {
       "slug": "brandin-podziemski",
       "name": "Brandin Podziemski",
-      "count": 109
+      "count": 110
     },
     {
       "slug": "alperen-sengun",
@@ -387,6 +387,11 @@
       "count": 79
     },
     {
+      "slug": "mikel-brown",
+      "name": "Mikel Brown",
+      "count": 79
+    },
+    {
       "slug": "anthony-edwards",
       "name": "Anthony Edwards",
       "count": 78
@@ -407,18 +412,13 @@
       "count": 78
     },
     {
-      "slug": "mikel-brown",
-      "name": "Mikel Brown",
+      "slug": "trey-murphy-iii",
+      "name": "Trey Murphy III",
       "count": 78
     },
     {
       "slug": "ajay-mitchell",
       "name": "Ajay Mitchell",
-      "count": 77
-    },
-    {
-      "slug": "trey-murphy-iii",
-      "name": "Trey Murphy III",
       "count": 77
     },
     {
@@ -527,6 +527,11 @@
       "count": 63
     },
     {
+      "slug": "kingston-flemings",
+      "name": "Kingston Flemings",
+      "count": 63
+    },
+    {
       "slug": "lauri-markkanen",
       "name": "Lauri Markkanen",
       "count": 63
@@ -539,11 +544,6 @@
     {
       "slug": "aday-mara",
       "name": "Aday Mara",
-      "count": 62
-    },
-    {
-      "slug": "kingston-flemings",
-      "name": "Kingston Flemings",
       "count": 62
     },
     {
@@ -1102,6 +1102,11 @@
       "count": 27
     },
     {
+      "slug": "christian-anderson",
+      "name": "Christian Anderson",
+      "count": 27
+    },
+    {
       "slug": "collin-sexton",
       "name": "Collin Sexton",
       "count": 27
@@ -1129,11 +1134,6 @@
     {
       "slug": "allen-graves",
       "name": "Allen Graves",
-      "count": 26
-    },
-    {
-      "slug": "christian-anderson",
-      "name": "Christian Anderson",
       "count": 26
     },
     {
@@ -1767,6 +1767,11 @@
       "count": 12
     },
     {
+      "slug": "meleek-thomas",
+      "name": "Meleek Thomas",
+      "count": 12
+    },
+    {
       "slug": "nique-clifford",
       "name": "Nique Clifford",
       "count": 12
@@ -1819,11 +1824,6 @@
     {
       "slug": "jordan-mclaughlin",
       "name": "Jordan McLaughlin",
-      "count": 11
-    },
-    {
-      "slug": "meleek-thomas",
-      "name": "Meleek Thomas",
       "count": 11
     },
     {
@@ -2891,7 +2891,7 @@
     {
       "slug": "dallas-mavericks",
       "name": "Dallas Mavericks",
-      "count": 949
+      "count": 950
     },
     {
       "slug": "new-orleans-pelicans",
@@ -2901,17 +2901,17 @@
     {
       "slug": "charlotte-hornets",
       "name": "Charlotte Hornets",
-      "count": 899
+      "count": 900
     },
     {
       "slug": "chicago-bulls",
       "name": "Chicago Bulls",
-      "count": 895
+      "count": 896
     },
     {
       "slug": "brooklyn-nets",
       "name": "Brooklyn Nets",
-      "count": 870
+      "count": 873
     },
     {
       "slug": "portland-trail-blazers",
@@ -2921,12 +2921,12 @@
     {
       "slug": "houston-rockets",
       "name": "Houston Rockets",
-      "count": 860
+      "count": 859
     },
     {
       "slug": "sacramento-kings",
       "name": "Sacramento Kings",
-      "count": 847
+      "count": 848
     },
     {
       "slug": "utah-jazz",
