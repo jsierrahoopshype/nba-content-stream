@@ -1,7 +1,7 @@
 {
   "slug": "orlando-magic",
   "name": "Orlando Magic",
-  "generated_at": "2027-01-01T18:14:41Z",
+  "generated_at": "2027-01-01T18:24:31Z",
   "count": 1000,
   "items": [
     {
@@ -42,6 +42,20 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-0929a7d4b1a64415",
+      "source": "google-news",
+      "published_at": "2027-01-01T17:15:16Z",
+      "title": "Orlando Magic Snubbed in New Year's Power Rankings",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWWpLc1ZYM25vbUtJTkxSaDRGUGtGcGpHeGdyRFFJOWN4OFQ0bjJZbFBFX1gtNjFJNXdtUVUzSW94YTh1RzhyWW9KUnROX3RsN0FNalJNbmtnMlNSZnQtMlJsVmxCbmk3cXNobXA2YUk3bUJ6azdqTUMyQm10ckllYzdIQV8tTnBseGhDN1FSaw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Orlando Magic Snubbed in New Year's Power Rankings Yahoo Sports",
+      "players": [],
+      "teams": [
+        "orlando-magic"
+      ]
     },
     {
       "id": "gn-fb88eee08abfd71d",
@@ -20465,45 +20479,6 @@
         "orlando-magic"
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n3wywgn45s2b",
-      "source": "bluesky",
-      "published_at": "2026-12-05T19:08:45Z",
-      "title": "No surprises on the #Magic injury report for Sunday’s game at Cleveland.",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3wywgn45s2b",
-      "author": "Jason Beede",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic76jjvqgevpe6mzr5duo4yvei3haddpsumdzfimqvkjzral5cvbe",
-      "body_excerpt": "No surprises on the #Magic injury report for Sunday’s game at Cleveland.",
-      "players": [],
-      "teams": [
-        "orlando-magic"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreic76jjvqgevpe6mzr5duo4yvei3haddpsumdzfimqvkjzral5cvbe",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Magic"
-            }
-          ],
-          "index": {
-            "byteEnd": 26,
-            "byteStart": 20
-          }
-        }
-      ],
       "enriched": true
     }
   ]
