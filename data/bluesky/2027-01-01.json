@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T22:36:31Z",
+  "generated_at": "2027-01-01T22:50:58Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -35146,6 +35146,55 @@
       }
     },
     {
+      "id": "bs-did%3Aplc%3Afn2d4f2fdyghzild2opwssaa%2Fapp.bsky.feed.post%2F3n63b3gxzyc2i",
+      "source": "bluesky",
+      "published_at": "2027-01-01T22:35:46Z",
+      "ingested_at": "2027-01-01T22:49:31Z",
+      "url": "https://bsky.app/profile/drew-h-stevens.bsky.social/post/3n63b3gxzyc2i",
+      "title": "Feb. 11 isn’t the only date worth circling in the Jalen Smith trade market.",
+      "author": {
+        "handle": "drew-h-stevens.bsky.social",
+        "display_name": "Drew",
+        "url": "https://bsky.app/profile/drew-h-stevens.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fn2d4f2fdyghzild2opwssaa/bafkreidjkdq3z4xj2lbcijgpm5cipz2uezqzzi2iitbkgttur2ms5ap7qy"
+      },
+      "body_excerpt": "Feb. 11 isn’t the only date worth circling in the Jalen Smith trade market.\n\nBoston’s $27.68M trade exception expires Feb. 5. Detroit and Utah can absorb his $9.4M salary outright, too. Philly sits just $1.8M below its hard cap.\n\nFor Bulls On SI:\n\nwww.si.com/nba/bulls/on...",
+      "media": {
+        "type": "link",
+        "uri": "https://www.si.com/nba/bulls/onsi/breaking-down-what-it-could-take-for-the-chicago-bulls-to-trade-jalen-smith-1",
+        "title": "Breaking Down What It Could Take for the Chicago Bulls to Trade Jalen Smith",
+        "description": "Need a big man? The line starts back there. Ahead of the Feb. 11 trade deadline, a dozen teams were identified by The Athletic’s staff as having a primary need",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fn2d4f2fdyghzild2opwssaa/bafkreicnqwogetcqeennfk7tt6jq2wrn3gt5elg3bc3hc4kkzv33l6qwpi"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [
+        "jalen-smith"
+      ],
+      "teams": [
+        "chicago-bulls",
+        "philadelphia-76ers"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fn2d4f2fdyghzild2opwssaa/bafkreicnqwogetcqeennfk7tt6jq2wrn3gt5elg3bc3hc4kkzv33l6qwpi",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.si.com/nba/bulls/onsi/breaking-down-what-it-could-take-for-the-chicago-bulls-to-trade-jalen-smith-1"
+            }
+          ],
+          "index": {
+            "byteEnd": 278,
+            "byteStart": 252
+          }
+        }
+      ]
+    },
+    {
       "id": "bs-did%3Aplc%3Aoiurjhhcgtgkujuksrr4jxqk%2Fapp.bsky.feed.post%2F3n63b3mwipk2r",
       "source": "bluesky",
       "published_at": "2027-01-01T22:35:52Z",
@@ -35170,6 +35219,79 @@
       "teams": [
         "san-antonio-spurs",
         "washington-wizards"
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n63b5zkqfc22",
+      "source": "bluesky",
+      "published_at": "2027-01-01T22:37:12Z",
+      "ingested_at": "2027-01-01T22:49:31Z",
+      "url": "https://bsky.app/profile/nba.com/post/3n63b5zkqfc22",
+      "title": "Victor Wembanyama drops 10 in 1Q, and the Spurs lead Washington 38-31!",
+      "author": {
+        "handle": "nba.com",
+        "display_name": "NBA",
+        "url": "https://bsky.app/profile/nba.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreidyv25jgq26luxupooeqrfyqlrdgsnylo6r2sadzhiuo6lz6cu5oa"
+      },
+      "body_excerpt": "Victor Wembanyama drops 10 in 1Q, and the Spurs lead Washington 38-31!\n\nVictor Wembanyama: 10 PTS, 2 REB\nDylan Harper: 7 PTS, 4 AST\n\n📺 2nd quarter LIVE on NBA TV: www.nba.com/how-to-watch...",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 11,
+        "reposts": 1
+      },
+      "players": [
+        "dylan-harper",
+        "victor-wembanyama"
+      ],
+      "teams": [
+        "san-antonio-spurs"
+      ],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/how-to-watch-game-redirect/0022600486?partnerRef=NBA&platform=Bluesky&surface=Post"
+            }
+          ],
+          "index": {
+            "byteEnd": 193,
+            "byteStart": 166
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Amx62ni2prhriaagd7jfa65zk%2Fapp.bsky.feed.post%2F3n63bj5nvvk2v",
+      "source": "bluesky",
+      "published_at": "2027-01-01T22:43:26Z",
+      "ingested_at": "2027-01-01T22:49:31Z",
+      "url": "https://bsky.app/profile/stevejones20.bsky.social/post/3n63bj5nvvk2v",
+      "title": "Enjoying the Tobias Harris Experience in San Antonio. Helps can elevate them but fits with what they are trying to do.",
+      "author": {
+        "handle": "stevejones20.bsky.social",
+        "display_name": "Steve Jones",
+        "url": "https://bsky.app/profile/stevejones20.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mx62ni2prhriaagd7jfa65zk/bafkreibsasqbomwgwfh2pcbppafnejcmsib2rcnagdsyaeenusuzh5zfqa"
+      },
+      "body_excerpt": "Enjoying the Tobias Harris Experience in San Antonio. Helps can elevate them but fits with what they are trying to do.",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 6,
+        "reposts": 0
+      },
+      "players": [
+        "tobias-harris"
+      ],
+      "teams": [
+        "san-antonio-spurs"
       ],
       "enriched": true
     }
