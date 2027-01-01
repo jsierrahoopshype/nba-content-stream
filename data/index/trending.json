@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:26:56Z",
+  "generated_at": "2027-01-01T04:39:14Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,21 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "gn-3b794a41b77eb5b2",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:33:03Z",
+      "title": "Luka Dončić with the 3-pointer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXhubURPNzNScEJUOGk2dW0tYzhBM3B6SkNnMzY4aXpZZnlPUHU3V2pXNU0wUDlaM0NhNDBZdXg1eXQ2YjFYcnZQWTcyczJZU0stWVpDZmRkRWYyQjRabkR6MjV5VUFPQXF3Y2hQdi1EV1NPS1ZoSWJ4c091UjVEaHhLUExVVXpUcktiRmF2NGlQZ1FicXpPMVM5S3ItTXM?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Luka Dončić with the 3-pointer NBA.com",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": [],
+      "trending_score": 0.3607
+    },
     {
       "id": "gn-35c6bc9d9fdb3907",
       "source": "google-news",
@@ -23,7 +38,51 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.3707
+      "trending_score": 0.3216
+    },
+    {
+      "id": "bs-did%3Aplc%3Aaqtpqh5tjrk3p46bvbkzcu5t%2Fapp.bsky.feed.post%2F3n5zebirhkkoi",
+      "source": "bluesky",
+      "published_at": "2027-01-01T04:27:31Z",
+      "title": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.",
+      "url": "https://bsky.app/profile/coupnba.bsky.social/post/3n5zebirhkkoi",
+      "author": "Couper Moorhead",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
+      "body_excerpt": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.\n\nThe defense, meanwhile, gave up another big game to another elite scorer as SGA closed.\n\nTakeaways: www.nba.com/heat/news/co...",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreibajhwckfquhiuiw2zurnzg6xfjtvovepm3xl2dcf66j6bpkgaqai",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/heat/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 284,
+            "byteStart": 257
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.3074
     },
     {
       "id": "gn-6621d885aaf8cb11",
@@ -41,7 +100,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3373
+      "trending_score": 0.2951
     },
     {
       "id": "gn-94aab4756c380c51",
@@ -57,7 +116,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3272
+      "trending_score": 0.287
     },
     {
       "id": "gn-6939fd4f5ac2e401",
@@ -74,7 +133,7 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.317
+      "trending_score": 0.2788
     },
     {
       "id": "gn-06fd2e33a04c2d78",
@@ -90,7 +149,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.3161
+      "trending_score": 0.278
     },
     {
       "id": "gn-b14a802f5b4002f9",
@@ -107,7 +166,25 @@
       "teams": [
         "los-angeles-lakers"
       ],
-      "trending_score": 0.313
+      "trending_score": 0.2756
+    },
+    {
+      "id": "gn-ccd3841a898c0077",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:08:00Z",
+      "title": "Shai Gilgeous-Alexander scores 40 to lift Thunder past Heat",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXdjdzNZYnJWWXJIUmtXOXVOWTZfTlduU1FTTUEtZTMyYkJVS0MwdG5HOVMyUDh1ZnJraFgwU1k2em53M2hEc0M4TlBkLUNBdkZtOTdOYzBhNEhBNWNVWTYwM0xNamhvYXhLU1BWUlI2dF9oWWRBc0J1SkpKVFZsVVM3Qnh2aTRZX0xUenllcG1qc0QwVGFrRlZiUQ?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Shai Gilgeous-Alexander scores 40 to lift Thunder past Heat CBS Sports",
+      "players": [
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "miami-heat",
+        "oklahoma-city-thunder"
+      ],
+      "trending_score": 0.2749
     },
     {
       "id": "bs-did%3Aplc%3Axyzeyymd5k2hu7tvbn6xa7yy%2Fapp.bsky.feed.post%2F3n5zdo6vbls2q",
@@ -145,25 +222,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.3127
-    },
-    {
-      "id": "gn-ccd3841a898c0077",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:08:00Z",
-      "title": "Shai Gilgeous-Alexander scores 40 to lift Thunder past Heat",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXdjdzNZYnJWWXJIUmtXOXVOWTZfTlduU1FTTUEtZTMyYkJVS0MwdG5HOVMyUDh1ZnJraFgwU1k2em53M2hEc0M4TlBkLUNBdkZtOTdOYzBhNEhBNWNVWTYwM0xNamhvYXhLU1BWUlI2dF9oWWRBc0J1SkpKVFZsVVM3Qnh2aTRZX0xUenllcG1qc0QwVGFrRlZiUQ?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Shai Gilgeous-Alexander scores 40 to lift Thunder past Heat CBS Sports",
-      "players": [
-        "shai-gilgeous-alexander"
-      ],
-      "teams": [
-        "miami-heat",
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.3122
+      "trending_score": 0.2732
     },
     {
       "id": "gn-7d2f6419f845edfb",
@@ -179,7 +238,25 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3088
+      "trending_score": 0.2722
+    },
+    {
+      "id": "gn-202e2f992d68ce05",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:07:00Z",
+      "title": "Timberwolves center Rudy Gobert issues blunt reaction to wild altercation with Kris Dunn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXljcDdFM1AzVjJFX1R4XzBaM2JZUklldU9SLVNUM2x5bEhQWEl1LVlEbVlzTnlGNm5SVmRoUURlTXA5dFZtNVA2bHJYWTAwdFREdWN6ajNKcXA3ZnBEVWtTS2VVbzRKNzg3SHlQWjMxWC1Sb0xIYXp0MVZxUVdCVXhERFpiNVZzYWJVZUFCY1FPQ2VoUHc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves center Rudy Gobert issues blunt reaction to wild altercation with Kris Dunn Yahoo Sports",
+      "players": [
+        "kris-dunn",
+        "rudy-gobert"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
+      ],
+      "trending_score": 0.2722
     },
     {
       "id": "gn-a048a2c2e09796ec",
@@ -196,7 +273,7 @@
       "teams": [
         "atlanta-hawks"
       ],
-      "trending_score": 0.3055
+      "trending_score": 0.2695
     },
     {
       "id": "gn-337e0b300bba9c59",
@@ -211,7 +288,7 @@
       "teams": [
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.3034
+      "trending_score": 0.2678
     },
     {
       "id": "yt-QjvcQSC4RJk",
@@ -229,7 +306,7 @@
       "media": {
         "type": "video"
       },
-      "trending_score": 0.2904
+      "trending_score": 0.2604
     },
     {
       "id": "gn-3dab22a3beef4b66",
@@ -247,7 +324,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.29
+      "trending_score": 0.2568
     },
     {
       "id": "gn-19567468245862ab",
@@ -263,7 +340,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2898
+      "trending_score": 0.2567
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zdb7axak2m",
@@ -299,7 +376,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2883
+      "trending_score": 0.2535
     },
     {
       "id": "gn-a5950d7718e99c03",
@@ -314,7 +391,24 @@
         "derik-queen"
       ],
       "teams": [],
-      "trending_score": 0.2833
+      "trending_score": 0.2514
+    },
+    {
+      "id": "gn-165014fe65211f3c",
+      "source": "google-news",
+      "published_at": "2027-01-01T03:58:09Z",
+      "title": "With trade official, Warriors plan to retire Draymond Green's number",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjVVRW9hS0tTUU5jVzRDWjFGRVNfTXdPWnJyVUZRanJPam5UZ3c4eW1BQ3F4VFR5cTRsRlZtSzhjT2JHM2FpSU4tV0VkSkZVUG5RMy1ZQUszOW1PNkVjemNlbGdvTTdra256NUFDcHN5dm9YS3d0cTd0WmozX1FmdVFaRV93SmZBZWNNR0NFY3FMRkJzZl9Ub0NJNlp4TUtVVElGV0VjQ0NXa29GdEZ5OA?oc=5",
+      "author": "Reuters",
+      "thumbnail": null,
+      "body_excerpt": "With trade official, Warriors plan to retire Draymond Green's number Reuters",
+      "players": [
+        "draymond-green"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ],
+      "trending_score": 0.2501
     },
     {
       "id": "bs-did%3Aplc%3Aksifnk2qju34nxtmcpzcvuwh%2Fapp.bsky.feed.post%2F3n5zd5rpv522k",
@@ -336,24 +430,7 @@
         "url": "https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"
       },
       "enriched": true,
-      "trending_score": 0.2824
-    },
-    {
-      "id": "gn-165014fe65211f3c",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:58:09Z",
-      "title": "With trade official, Warriors plan to retire Draymond Green's number",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjVVRW9hS0tTUU5jVzRDWjFGRVNfTXdPWnJyVUZRanJPam5UZ3c4eW1BQ3F4VFR5cTRsRlZtSzhjT2JHM2FpSU4tV0VkSkZVUG5RMy1ZQUszOW1PNkVjemNlbGdvTTdra256NUFDcHN5dm9YS3d0cTd0WmozX1FmdVFaRV93SmZBZWNNR0NFY3FMRkJzZl9Ub0NJNlp4TUtVVElGV0VjQ0NXa29GdEZ5OA?oc=5",
-      "author": "Reuters",
-      "thumbnail": null,
-      "body_excerpt": "With trade official, Warriors plan to retire Draymond Green's number Reuters",
-      "players": [
-        "draymond-green"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ],
-      "trending_score": 0.2817
+      "trending_score": 0.2487
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zd3ws6ec2m",
@@ -391,7 +468,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2792
+      "trending_score": 0.2462
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5zd23vnoc2c",
@@ -425,7 +502,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2762
+      "trending_score": 0.2437
     },
     {
       "id": "gn-89b22cae8313ab3e",
@@ -443,7 +520,24 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.273
+      "trending_score": 0.2429
+    },
+    {
+      "id": "gn-6d965d1ec8999ade",
+      "source": "google-news",
+      "published_at": "2027-01-01T03:52:56Z",
+      "title": "Shai Gilgeous-Alexander with 28 Points vs. Miami Heat",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSHZxazRtV0wtM2R0eUJrVGFGaC1CUk4xMUk5LTBPZjV3aWQyWlZESHNaS21YaTdWN0kycElaYlJiNkIwM1QwTkc3SXNIa1haS2Y0bWRXOXpUNGgyTlpVVWlGTEN4QmUwb1AtbDM0cjNLaU1MRDNkVDlmRUt5X0sxUXlSemV5WFZQQmhaUGdPS3gzT050SnZyRkRMNlIwRmd6dWdQY1VEWXNiSFI3eFFkekdObHY4a0l4NDBGenFuSGh0TGd0bGxtRUx6TQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Shai Gilgeous-Alexander with 28 Points vs. Miami Heat NBA.com",
+      "players": [
+        "shai-gilgeous-alexander"
+      ],
+      "teams": [
+        "miami-heat"
+      ],
+      "trending_score": 0.2384
     },
     {
       "id": "bs-did%3Aplc%3As2ahnyyou2ocsnkyjai3u3na%2Fapp.bsky.feed.post%2F3n5zcvu6vvk26",
@@ -458,7 +552,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s2ahnyyou2ocsnkyjai3u3na/bafkreifjxzdseagu5z2afcys3p55aqchnuifez4jmeiuhpbkxsajhmuo5u",
       "enriched": true,
-      "trending_score": 0.2694
+      "trending_score": 0.2382
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zcv6ug2k2m",
@@ -498,24 +592,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2684
-    },
-    {
-      "id": "gn-6d965d1ec8999ade",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:52:56Z",
-      "title": "Shai Gilgeous-Alexander with 28 Points vs. Miami Heat",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSHZxazRtV0wtM2R0eUJrVGFGaC1CUk4xMUk5LTBPZjV3aWQyWlZESHNaS21YaTdWN0kycElaYlJiNkIwM1QwTkc3SXNIa1haS2Y0bWRXOXpUNGgyTlpVVWlGTEN4QmUwb1AtbDM0cjNLaU1MRDNkVDlmRUt5X0sxUXlSemV5WFZQQmhaUGdPS3gzT050SnZyRkRMNlIwRmd6dWdQY1VEWXNiSFI3eFFkekdObHY4a0l4NDBGenFuSGh0TGd0bGxtRUx6TQ?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Shai Gilgeous-Alexander with 28 Points vs. Miami Heat NBA.com",
-      "players": [
-        "shai-gilgeous-alexander"
-      ],
-      "teams": [
-        "miami-heat"
-      ],
-      "trending_score": 0.2675
+      "trending_score": 0.2374
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zct5rpl22m",
@@ -553,7 +630,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2652
+      "trending_score": 0.2348
     },
     {
       "id": "gn-8fe8eb53ebd7b72f",
@@ -569,7 +646,7 @@
         "new-york-knicks",
         "phoenix-suns"
       ],
-      "trending_score": 0.2631
+      "trending_score": 0.2348
     },
     {
       "id": "gn-7e03613637cb46be",
@@ -585,7 +662,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2548
+      "trending_score": 0.2279
     },
     {
       "id": "gn-1cc95e89a9b524f3",
@@ -601,7 +678,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2529
+      "trending_score": 0.2263
     },
     {
       "id": "gn-ad209275ea663aee",
@@ -617,7 +694,7 @@
         "brooklyn-nets",
         "golden-state-warriors"
       ],
-      "trending_score": 0.2525
+      "trending_score": 0.226
     },
     {
       "id": "gn-481208beb9942ac7",
@@ -632,7 +709,7 @@
         "austin-reaves"
       ],
       "teams": [],
-      "trending_score": 0.2522
+      "trending_score": 0.2257
     },
     {
       "id": "gn-8edbc7b261a6d41b",
@@ -650,7 +727,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.2511
+      "trending_score": 0.2248
     },
     {
       "id": "gn-ae5dc95d8c585973",
@@ -667,7 +744,7 @@
       "teams": [
         "miami-heat"
       ],
-      "trending_score": 0.2503
+      "trending_score": 0.2242
     },
     {
       "id": "gn-d6bb82e359130735",
@@ -682,7 +759,7 @@
         "ryan-conwell"
       ],
       "teams": [],
-      "trending_score": 0.2481
+      "trending_score": 0.2223
     },
     {
       "id": "gn-dcf8e649140d0c82",
@@ -698,7 +775,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.2481
+      "trending_score": 0.2223
     },
     {
       "id": "gn-e7db4c74a8c3fccf",
@@ -715,7 +792,7 @@
         "stephen-curry"
       ],
       "teams": [],
-      "trending_score": 0.2413
+      "trending_score": 0.2167
     },
     {
       "id": "gn-c9f6fc2f35a65b4e",
@@ -732,7 +809,7 @@
       "teams": [
         "los-angeles-clippers"
       ],
-      "trending_score": 0.2413
+      "trending_score": 0.2167
     },
     {
       "id": "gn-27f78b27a617342d",
@@ -750,56 +827,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2413
-    },
-    {
-      "id": "gn-514d51a23febc5ea",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:40:18Z",
-      "title": "OKC Thunder's Aday Mara Ranked No. 4 in Latest NBA Rookie Ladder",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVl2U2dVY3BNVTRNTVpPOW9Lcm5zdlQ2ajFGWkpWVURqcWJZNFpYbnZsVzFjUWgycTNSMV9ZWUZONHZGRWVfbTlWRWpuTTRkeFZVRW81elJVSkk0VGpoUUVldTNLVHBjUDhLVUZzSUlocGpSN2RtVDZoUElPeU5zTVluczBwU0dJUUktOGl5c1ZrbTNfVllMaVdPcjJ6cFRZcC1URWdZbTI4TzJtQTBzWlpR?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "OKC Thunder's Aday Mara Ranked No. 4 in Latest NBA Rookie Ladder Sports Illustrated",
-      "players": [
-        "aday-mara"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.2377
-    },
-    {
-      "id": "gn-7921c722e8d9af63",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:40:07Z",
-      "title": "Austin Reaves with 33 points vs. New Orleans Pelicans, 12/31/2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGI0S183Ym5vdXVZV3EwNk05ei1ScWI1RFBJZTc1V2RaZW5DSGpWNktDNTBiamxqbFRGbzJRa0xmNTd4OVlocmpvZUpZSk1NaVBkY1ZLcW5EN0FkZ1hNSF9fNkFfR0lmS2pBRUN6cGk1ZEhsU3QzNjN4aFhjZy1ONlE4VFZxdHNI?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Austin Reaves with 33 points vs. New Orleans Pelicans, 12/31/2026 Yahoo Sports",
-      "players": [
-        "austin-reaves"
-      ],
-      "teams": [
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.2373
-    },
-    {
-      "id": "gn-6ffc4617b1b256b1",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:40:03Z",
-      "title": "Derik Queen slams it home, 12/31/2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlJJSXp3ZzA5eVFwX1VieXJIdnR6UU9qNFEyLVVsSHViS2lUSzl5RmxJa21YNkU0Wjg0NkVwTy1yM21sdEdxQVRyRk1uZTFycEJGY0h5ZkpnMWhMRUF0Q2twMVR2NVZNcjd1TU5JQk9DaGx1YnBVcjJ1LWI0NHdEeWVTbw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Derik Queen slams it home, 12/31/2026 Yahoo Sports",
-      "players": [
-        "derik-queen"
-      ],
-      "teams": [],
-      "trending_score": 0.2371
+      "trending_score": 0.2167
     }
   ]
 }

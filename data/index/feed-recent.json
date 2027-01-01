@@ -1,8 +1,65 @@
 {
-  "generated_at": "2027-01-01T04:26:56Z",
+  "generated_at": "2027-01-01T04:39:14Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "gn-3b794a41b77eb5b2",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:33:03Z",
+      "title": "Luka Dončić with the 3-pointer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXhubURPNzNScEJUOGk2dW0tYzhBM3B6SkNnMzY4aXpZZnlPUHU3V2pXNU0wUDlaM0NhNDBZdXg1eXQ2YjFYcnZQWTcyczJZU0stWVpDZmRkRWYyQjRabkR6MjV5VUFPQXF3Y2hQdi1EV1NPS1ZoSWJ4c091UjVEaHhLUExVVXpUcktiRmF2NGlQZ1FicXpPMVM5S3ItTXM?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Luka Dončić with the 3-pointer NBA.com",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": []
+    },
+    {
+      "id": "bs-did%3Aplc%3Aaqtpqh5tjrk3p46bvbkzcu5t%2Fapp.bsky.feed.post%2F3n5zebirhkkoi",
+      "source": "bluesky",
+      "published_at": "2027-01-01T04:27:31Z",
+      "title": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.",
+      "url": "https://bsky.app/profile/coupnba.bsky.social/post/3n5zebirhkkoi",
+      "author": "Couper Moorhead",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
+      "body_excerpt": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.\n\nThe defense, meanwhile, gave up another big game to another elite scorer as SGA closed.\n\nTakeaways: www.nba.com/heat/news/co...",
+      "players": [
+        "giannis-antetokounmpo"
+      ],
+      "teams": [
+        "oklahoma-city-thunder"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreibajhwckfquhiuiw2zurnzg6xfjtvovepm3xl2dcf66j6bpkgaqai",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.nba.com/heat/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 284,
+            "byteStart": 257
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-35c6bc9d9fdb3907",
       "source": "google-news",
@@ -219,6 +276,23 @@
       "teams": [
         "miami-heat",
         "oklahoma-city-thunder"
+      ]
+    },
+    {
+      "id": "gn-202e2f992d68ce05",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:07:00Z",
+      "title": "Timberwolves center Rudy Gobert issues blunt reaction to wild altercation with Kris Dunn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXljcDdFM1AzVjJFX1R4XzBaM2JZUklldU9SLVNUM2x5bEhQWEl1LVlEbVlzTnlGNm5SVmRoUURlTXA5dFZtNVA2bHJYWTAwdFREdWN6ajNKcXA3ZnBEVWtTS2VVbzRKNzg3SHlQWjMxWC1Sb0xIYXp0MVZxUVdCVXhERFpiNVZzYWJVZUFCY1FPQ2VoUHc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Timberwolves center Rudy Gobert issues blunt reaction to wild altercation with Kris Dunn Yahoo Sports",
+      "players": [
+        "kris-dunn",
+        "rudy-gobert"
+      ],
+      "teams": [
+        "minnesota-timberwolves"
       ]
     },
     {
@@ -1932,50 +2006,6 @@
       "teams": [
         "houston-rockets"
       ]
-    },
-    {
-      "id": "gn-bbcb27a2db80210a",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:00:00Z",
-      "title": "The Three Worst Rockets Moments From 2026",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUjJXLXBLdjVXS243T3BpRUEzOEtya1E0eHA2bmtqMi1wUEc4ZTZxdFZfV2V4Sm9NOE1tR2IzWEhlbEtPME0zVGx2NXhCLUpJeEdJSVMyUm5hTFFjWDhjT3dTY0xfLW8yeFNSZG16b0d1cDItelZaWGZrWlhLUmdZd2NaQTRNQVFrbndlS1pidmExdkdW?oc=5",
-      "author": "Sports Illustrated",
-      "thumbnail": null,
-      "body_excerpt": "The Three Worst Rockets Moments From 2026 Sports Illustrated",
-      "players": [],
-      "teams": [
-        "houston-rockets"
-      ]
-    },
-    {
-      "id": "gn-d18b5b10306649d1",
-      "source": "google-news",
-      "published_at": "2027-01-01T03:00:00Z",
-      "title": "Detroit Pistons: Ausar Thompson Creating Threes At A Breakneck Pace",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlR1RlIyOGNhcEoxcHcxWmQxVHptalNzeU45U3pKLTFKN1haYmJyN2xGRGo0R0txMDhwNUk0UXZZTkk4REE4a0lBT0FXMmVZVHc5NVhXelRLM1owdDJqXzYzVGFOblluWU5fSWdlcVh5aTdnekNYRk92SmFheENYaWgydHhCQ1FDNGprSFNISFYwTE5CMHdF?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Detroit Pistons: Ausar Thompson Creating Threes At A Breakneck Pace Yahoo Sports",
-      "players": [
-        "ausar-thompson"
-      ],
-      "teams": [
-        "detroit-pistons"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Apaf4vetn26bu7uggsie3vyrc%2Fapp.bsky.feed.post%2F3n5z7e34e3c22",
-      "source": "bluesky",
-      "published_at": "2027-01-01T02:59:28Z",
-      "title": "Jamahl Mosley is challenging the out of bounds with 9:58 left to play",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5z7e34e3c22",
-      "author": "Law Murray 📘",
-      "thumbnail": null,
-      "body_excerpt": "Jamahl Mosley is challenging the out of bounds with 9:58 left to play",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:paf4vetn26bu7uggsie3vyrc/bafkreihylt4ajsybck7u6howz6ols7nfjinjfis65c2mhouyyyga7bjfbi",
-      "enriched": true
     }
   ],
   "recent_slice": true
