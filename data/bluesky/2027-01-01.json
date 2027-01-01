@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T23:36:38Z",
+  "generated_at": "2027-01-01T23:50:27Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -35840,6 +35840,114 @@
       ],
       "teams": [
         "philadelphia-76ers"
+      ],
+      "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk%2Fapp.bsky.feed.post%2F3n63elho5m52d",
+      "source": "bluesky",
+      "published_at": "2027-01-01T23:38:24Z",
+      "ingested_at": "2027-01-01T23:49:13Z",
+      "url": "https://bsky.app/profile/johnkaralis.com/post/3n63elho5m52d",
+      "title": "Payton Pritchard looks like himself again. On the new Locked On Celtics, Tom Westerholm and I talk about his resurgence ... and then I make a bold prediction about just how good Pritchard will be. ",
+      "author": {
+        "handle": "johnkaralis.com",
+        "display_name": "John Karalis",
+        "url": "https://bsky.app/profile/johnkaralis.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zvgi4eon2fvlemnmaqnmayuk/bafkreie25sf2n2mx2ht6afy4ee5tleltyliuytufixcf4meo23dploz5iu"
+      },
+      "body_excerpt": "Payton Pritchard looks like himself again. On the new Locked On Celtics, Tom Westerholm and I talk about his resurgence ... and then I make a bold prediction about just how good Pritchard will be. \n\nThat and more on today's podcast! Watch & Listen: https://linktr.ee/lockedonceltics",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk/bafkreig4c6gyl7mbfgy7d7wij2g2akr2gxv3ysuwzp76d6uozqngzskrqa/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk/bafkreig4c6gyl7mbfgy7d7wij2g2akr2gxv3ysuwzp76d6uozqngzskrqa/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 2,
+        "reposts": 0
+      },
+      "players": [
+        "payton-pritchard"
+      ],
+      "teams": [
+        "boston-celtics"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Azvgi4eon2fvlemnmaqnmayuk/bafkreig4c6gyl7mbfgy7d7wij2g2akr2gxv3ysuwzp76d6uozqngzskrqa/thumbnail.jpg",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "did": null,
+              "tag": null,
+              "uri": "https://linktr.ee/lockedonceltics"
+            }
+          ],
+          "index": {
+            "byteEnd": 282,
+            "byteStart": 249
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Adopbstmnsij5ipmn6sr3fd43%2Fapp.bsky.feed.post%2F3n63exjnzf22j",
+      "source": "bluesky",
+      "published_at": "2027-01-01T23:45:09Z",
+      "ingested_at": "2027-01-01T23:49:13Z",
+      "url": "https://bsky.app/profile/sethrosenthal.bsky.social/post/3n63exjnzf22j",
+      "title": "here are all the types of guys for 2027",
+      "author": {
+        "handle": "sethrosenthal.bsky.social",
+        "display_name": "Seth Rosenthal",
+        "url": "https://bsky.app/profile/sethrosenthal.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q"
+      },
+      "body_excerpt": "here are all the types of guys for 2027",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreifq3dn2xqbxmvz7bgvrktvzo6wjvfxbxdma6cl3n22oz7zawbx5ea",
+            "alt": "Bunch of weird faces drawn with markers "
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 12,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreifq3dn2xqbxmvz7bgvrktvzo6wjvfxbxdma6cl3n22oz7zawbx5ea"
+    },
+    {
+      "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n63ezdkqik2y",
+      "source": "bluesky",
+      "published_at": "2027-01-01T23:46:10Z",
+      "ingested_at": "2027-01-01T23:49:13Z",
+      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n63ezdkqik2y",
+      "title": "Quickley in, Poeltl out for the Raptors tonight. Had a nice long pre-game chat with the one and only Amir Johnson, now a Clippers coach and, as you know, a big fan favourite here.",
+      "author": {
+        "handle": "smithraptorsbeat.bsky.social",
+        "display_name": "Doug Smith",
+        "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i"
+      },
+      "body_excerpt": "Quickley in, Poeltl out for the Raptors tonight. Had a nice long pre-game chat with the one and only Amir Johnson, now a Clippers coach and, as you know, a big fan favourite here.\nTold me he's turning 40 in a few months; that's rather jarring. 40!!!",
+      "media": {
+        "type": "text"
+      },
+      "engagement": {
+        "likes": 1,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "los-angeles-clippers",
+        "toronto-raptors"
       ],
       "enriched": true
     }
