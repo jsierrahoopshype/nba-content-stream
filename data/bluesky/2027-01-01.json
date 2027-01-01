@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T15:11:04Z",
+  "generated_at": "2027-01-01T15:22:17Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -29580,6 +29580,115 @@
           "index": {
             "byteEnd": 296,
             "byteStart": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n62ii3umwc23",
+      "source": "bluesky",
+      "published_at": "2027-01-01T15:15:27Z",
+      "ingested_at": "2027-01-01T15:20:14Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n62ii3umwc23",
+      "title": "The San Antonio Spurs improved to 30-6 on the season, tying the franchise record for fewest games needed to reach 30 wins.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "The San Antonio Spurs improved to 30-6 on the season, tying the franchise record for fewest games needed to reach 30 wins.\n\nThey previosuly achieved the feat in the 2010-11 and 2015-16 seasons. However, they did not reach the Finals in either of these 2 seasons.\n\n(via @statitudes.com)\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigbvlsmhazhnqc7czbnvp5hwiyuylgfkr36c3e2nnvxx35gqkxw24",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "san-antonio-spurs"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreigbvlsmhazhnqc7czbnvp5hwiyuylgfkr36c3e2nnvxx35gqkxw24",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:rldxxd4625riymt4b5bwbmpf"
+            }
+          ],
+          "index": {
+            "byteEnd": 284,
+            "byteStart": 269
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 290,
+            "byteStart": 286
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Afqsmj7o5mbb7n7oav2kkjuid%2Fapp.bsky.feed.post%2F3n62imsv3ls23",
+      "source": "bluesky",
+      "published_at": "2027-01-01T15:18:05Z",
+      "ingested_at": "2027-01-01T15:20:14Z",
+      "url": "https://bsky.app/profile/nbastat.bsky.social/post/3n62imsv3ls23",
+      "title": "The Milwaukee Bucks fell to 5-30 on the season, setting a franchise record for fewest games needed to reach 30 losses.",
+      "author": {
+        "handle": "nbastat.bsky.social",
+        "display_name": "NBA Stat",
+        "url": "https://bsky.app/profile/nbastat.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreic3g44bm3orae6dkm4npna6phnodi74whhp6rkohxpe32x2hht27u"
+      },
+      "body_excerpt": "The Milwaukee Bucks fell to 5-30 on the season, setting a franchise record for fewest games needed to reach 30 losses.\n\nThe previous mark was 37 games, in 2013-14.\n\n#NBA",
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreid4u526zxcolctzqvrww5y6ft6r6aakga4vag6m2cmk2j7n3kce7u",
+            "alt": ""
+          }
+        ]
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [
+        "milwaukee-bucks"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fqsmj7o5mbb7n7oav2kkjuid/bafkreid4u526zxcolctzqvrww5y6ft6r6aakga4vag6m2cmk2j7n3kce7u",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "NBA"
+            }
+          ],
+          "index": {
+            "byteEnd": 169,
+            "byteStart": 165
           }
         }
       ]
