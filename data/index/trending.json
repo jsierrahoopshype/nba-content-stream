@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:24:53Z",
+  "generated_at": "2027-01-01T05:38:43Z",
   "window_hours": 72,
   "weights": {
     "youtube": 1.3,
@@ -10,6 +10,24 @@
   },
   "count": 40,
   "items": [
+    {
+      "id": "gn-61bdf78fda17db68",
+      "source": "google-news",
+      "published_at": "2027-01-01T05:33:07Z",
+      "title": "LAL 116, NOP 111: Luka Dončić Postgame Media Availability",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWloxX29oUC1zVWVEczFpel8wWHlsZEVvZ3R4Vlh1UWdwSGQyYWIzNUFIZEtrOHdIMjQza0FpbnBjdDdhTUtmbTkzTjJaQ1I4N0o0c3d2OWdpR1E3bXF1RGduUHlYSWd1NUxtMl9tSDdXXzl3TXJ3MlJyb2t4UHlMNWFqUmtCZHJKUDlEa2ZZaHJtVURmTXRmb0kwRHJSZ09Ka1E5MXgwMzF3SmFSZy1WaVFEQ3VkcDFSa0RsNA?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "LAL 116, NOP 111: Luka Dončić Postgame Media Availability NBA.com",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": [
+        "los-angeles-lakers",
+        "new-orleans-pelicans"
+      ],
+      "trending_score": 0.3632
+    },
     {
       "id": "gn-d1c347198361a3a9",
       "source": "google-news",
@@ -23,7 +41,82 @@
       "teams": [
         "phoenix-suns"
       ],
-      "trending_score": 0.3711
+      "trending_score": 0.3166
+    },
+    {
+      "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zhnalj3c2m",
+      "source": "bluesky",
+      "published_at": "2027-01-01T05:27:46Z",
+      "title": "\"HAPPY NEW YEAR SUNS FANS!\"",
+      "url": "https://bsky.app/profile/sunsphx.bsky.social/post/3n5zhnalj3c2m",
+      "author": "Phoenix Suns",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/thumbnail.jpg",
+      "body_excerpt": "\"HAPPY NEW YEAR SUNS FANS!\"",
+      "players": [],
+      "teams": [
+        "phoenix-suns"
+      ],
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/playlist.m3u8"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
+      "enriched": true,
+      "trending_score": 0.3101
+    },
+    {
+      "id": "bs-did%3Aplc%3Awxqbaafjopk7ygyfleujnsoa%2Fapp.bsky.feed.post%2F3n5zhgffrms2j",
+      "source": "bluesky",
+      "published_at": "2027-01-01T05:23:56Z",
+      "title": "One last look at 2026: gordiejones.com/a-last-secon...",
+      "url": "https://bsky.app/profile/gxjones.bsky.social/post/3n5zhgffrms2j",
+      "author": "Gordie Jones",
+      "thumbnail": null,
+      "body_excerpt": "One last look at 2026: gordiejones.com/a-last-secon...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://gordiejones.com/a-last-second-look-at-2026-the-year-of-rocky-and-other-underdog-tales/",
+        "title": "A Last-Second Look at 2026, the year of “Rocky” and other Underdog Tales | Gordie Jones, Sportswriter",
+        "description": "",
+        "thumb": null
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wxqbaafjopk7ygyfleujnsoa/bafkreib2sw2lmg3ua6llqpififhaipj7bew5ryym7wbh67rxklpesvrmju",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://gordiejones.com/a-last-second-look-at-2026-the-year-of-rocky-and-other-underdog-tales/"
+            }
+          ],
+          "index": {
+            "byteEnd": 54,
+            "byteStart": 23
+          }
+        }
+      ],
+      "enriched": true,
+      "trending_score": 0.297
+    },
+    {
+      "id": "gn-6a8554ee307cbef6",
+      "source": "google-news",
+      "published_at": "2027-01-01T05:15:00Z",
+      "title": "Kenrich Williams drains four triples vs. Heat",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEtqbHdMTTlQQWI3aWJfcXBOS2RrMlRDbkVYZ3RQWUVtNGcyaTAzTHR0ZnVpc0diV0VDT0pJb3FPVFowRHBnanViMEQ0c2hDdHVzT095QnlFR2dUSzBOemxtSnVuS0h2RndmSF9YbUlfc284a0FNWHAzUHkwWDQzUUhNQnhsTHRfNml2T1NlWmVoZElmWmo4eG9sLUM3RU9lYkVxRWgwTmZlWDRjRzE0V21R?oc=5",
+      "author": "NBC Sports",
+      "thumbnail": null,
+      "body_excerpt": "Kenrich Williams drains four triples vs. Heat NBC Sports",
+      "players": [
+        "kenrich-williams"
+      ],
+      "teams": [
+        "miami-heat"
+      ],
+      "trending_score": 0.2967
     },
     {
       "id": "bs-did%3Aplc%3Av54k3gt2dcjehyd33xmsbwqe%2Fapp.bsky.feed.post%2F3n5zhaos2m22e",
@@ -38,7 +131,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v54k3gt2dcjehyd33xmsbwqe/bafkreic5kbs2bxifrtvpis5nii3ozmiv4hs3au5zppqxjivh25kiuspjhq",
       "enriched": true,
-      "trending_score": 0.336
+      "trending_score": 0.2868
     },
     {
       "id": "gn-93e43c299fd425e6",
@@ -54,7 +147,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.3191
+      "trending_score": 0.2762
     },
     {
       "id": "gn-8d60ea09fe696c68",
@@ -70,7 +163,7 @@
         "san-antonio-spurs",
         "washington-wizards"
       ],
-      "trending_score": 0.3098
+      "trending_score": 0.2688
     },
     {
       "id": "gn-8e73ce7d2632e82c",
@@ -86,7 +179,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2903
+      "trending_score": 0.2534
     },
     {
       "id": "gn-020cf0f15a706c0b",
@@ -104,7 +197,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2901
+      "trending_score": 0.2533
     },
     {
       "id": "gn-80a295b4b2c0b928",
@@ -119,7 +212,7 @@
         "devin-booker"
       ],
       "teams": [],
-      "trending_score": 0.2876
+      "trending_score": 0.2512
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zgbqnak22m",
@@ -145,7 +238,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.2763
+      "trending_score": 0.2402
     },
     {
       "id": "bs-did%3Aplc%3Aluofuy2uw7g4vsd2vbwidtel%2Fapp.bsky.feed.post%2F3n5zg4uqpq22q",
@@ -160,7 +253,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:luofuy2uw7g4vsd2vbwidtel/bafkreicvdayh6d2lkowdik5bvsakvqnw4c2y7ohsvrfhy5yhzgpm7ekjbm",
       "enriched": true,
-      "trending_score": 0.2685
+      "trending_score": 0.234
     },
     {
       "id": "gn-1059186496426ecc",
@@ -176,7 +269,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2602
+      "trending_score": 0.2292
     },
     {
       "id": "gn-267f2f5d72185334",
@@ -194,7 +287,7 @@
         "new-york-knicks",
         "phoenix-suns"
       ],
-      "trending_score": 0.2602
+      "trending_score": 0.2292
     },
     {
       "id": "gn-017eccd67eeecd29",
@@ -212,7 +305,22 @@
         "new-york-knicks",
         "phoenix-suns"
       ],
-      "trending_score": 0.2577
+      "trending_score": 0.2272
+    },
+    {
+      "id": "gn-4d380219da948d6e",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:46:59Z",
+      "title": "Karl-Anthony Towns hits from way downtown, 12/31/2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdER3X2E2UHFqNHZoMENselVFVndmX2tfbDFKY1hWYURuQjdBMVAxdDRod3htazBVUkdsa1dKVzRzTEVvaFdpRmlVMVZGQUpBM0Q3RTA1SFdIbzRraDlJeGdfRzJjMXR1ejlPUHFQRzZBYUc4ZmswX3NadjVuMmJySmZMTXNmbUNrQmc?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Karl-Anthony Towns hits from way downtown, 12/31/2026 Yahoo Sports",
+      "players": [
+        "karl-anthony-towns"
+      ],
+      "teams": [],
+      "trending_score": 0.2272
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zfvqcyls2m",
@@ -250,22 +358,7 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2577
-    },
-    {
-      "id": "gn-4d380219da948d6e",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:46:59Z",
-      "title": "Karl-Anthony Towns hits from way downtown, 12/31/2026",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdER3X2E2UHFqNHZoMENselVFVndmX2tfbDFKY1hWYURuQjdBMVAxdDRod3htazBVUkdsa1dKVzRzTEVvaFdpRmlVMVZGQUpBM0Q3RTA1SFdIbzRraDlJeGdfRzJjMXR1ejlPUHFQRzZBYUc4ZmswX3NadjVuMmJySmZMTXNmbUNrQmc?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Karl-Anthony Towns hits from way downtown, 12/31/2026 Yahoo Sports",
-      "players": [
-        "karl-anthony-towns"
-      ],
-      "teams": [],
-      "trending_score": 0.2577
+      "trending_score": 0.2254
     },
     {
       "id": "gn-f7897b79ee842b2d",
@@ -283,7 +376,7 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2445
+      "trending_score": 0.2164
     },
     {
       "id": "gn-07dddc93a7b5242f",
@@ -299,7 +392,23 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2428
+      "trending_score": 0.2151
+    },
+    {
+      "id": "gn-eaa5f122e67b0c4a",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:39:45Z",
+      "title": "Immediate Takeaways From Suns' Dominant Win vs Knicks",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGotNU1YR3NvQjRrYzBhM0xqVWwweFVXQWtGdDdZX0R5ZDBnY0ZTdHRmblExOHhvdUJhME9FTEMycEFIbWh4ZHZFQXA4STBxb1dxcEpqNXZQUUMyQTNtZjU4dlJKaHBpV1JZMjVfdzBBLWpyZTJVSmlZS1VLbTNfdGpLTndndGF1RlBDeXEtOGlrZ2t3TDhPc0l1Nmk1aE9v?oc=5",
+      "author": "Sports Illustrated",
+      "thumbnail": null,
+      "body_excerpt": "Immediate Takeaways From Suns' Dominant Win vs Knicks Sports Illustrated",
+      "players": [],
+      "teams": [
+        "new-york-knicks",
+        "phoenix-suns"
+      ],
+      "trending_score": 0.2135
     },
     {
       "id": "bs-did%3Aplc%3Ajq4psju6vsfswvot74qdwzff%2Fapp.bsky.feed.post%2F3n5zfjvlq6s2k",
@@ -314,7 +423,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jq4psju6vsfswvot74qdwzff/bafkreiedqungvh2di5ttddffidd4ovpyd5oz27gva6vbbm4zmegqf7wxqi",
       "enriched": true,
-      "trending_score": 0.2413
+      "trending_score": 0.2123
     },
     {
       "id": "gn-12aad9f0fb7ab242",
@@ -330,7 +439,7 @@
         "new-york-knicks",
         "phoenix-suns"
       ],
-      "trending_score": 0.2393
+      "trending_score": 0.2122
     },
     {
       "id": "bs-did%3Aplc%3A7sfnardo5xxznxc6esxc5ooe%2Fapp.bsky.feed.post%2F3n5zfgwshqc2c",
@@ -348,7 +457,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7sfnardo5xxznxc6esxc5ooe/bafkreidyv25jgq26luxupooeqrfyqlrdgsnylo6r2sadzhiuo6lz6cu5oa",
       "enriched": true,
-      "trending_score": 0.2375
+      "trending_score": 0.2092
     },
     {
       "id": "bs-did%3Aplc%3Aq2of7ydt73pgrcmhtavphhjv%2Fapp.bsky.feed.post%2F3n5zfgbisb227",
@@ -363,7 +472,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:q2of7ydt73pgrcmhtavphhjv/bafkreiducxhowrrbezamdqmqw3erjlejwn6fa2zljarassz2aojftbmcdi",
       "enriched": true,
-      "trending_score": 0.2367
+      "trending_score": 0.2085
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zfch6me22m",
@@ -389,7 +498,38 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.2319
+      "trending_score": 0.2046
+    },
+    {
+      "id": "gn-9166c8e50d7b945d",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:33:04Z",
+      "title": "New Orleans Pelicans vs. Los Angeles Lakers - 2nd Half Highlights",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFJPWmhHRlBrYlBsTTliWDBkQ0hQelp4b25aZVYtbXlLOUtOUDAxa1dUMGJkYTdFOFhYY2g1SUZBM1FTT2k1ZThhOGhEY3dDeDRydXZWd0JOYnVqWlFhcC1lVWdBWHZzTF81LXZuVlJ2TlU5LXhqTDNwNm54RWJveEVoY1JkM0hGaU9jR0RLV3RxeDdyRnZpTHJsTmZZYU1ZMW1GX1hzaElDTEZsdFZwOVVzR09OeFBkeUNuYlFyVFNPdlBVdDNTSg?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "New Orleans Pelicans vs. Los Angeles Lakers - 2nd Half Highlights NBA.com",
+      "players": [],
+      "teams": [
+        "los-angeles-lakers",
+        "new-orleans-pelicans"
+      ],
+      "trending_score": 0.2021
+    },
+    {
+      "id": "gn-3b794a41b77eb5b2",
+      "source": "google-news",
+      "published_at": "2027-01-01T04:33:03Z",
+      "title": "Luka Dončić with the 3-pointer",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXhubURPNzNScEJUOGk2dW0tYzhBM3B6SkNnMzY4aXpZZnlPUHU3V2pXNU0wUDlaM0NhNDBZdXg1eXQ2YjFYcnZQWTcyczJZU0stWVpDZmRkRWYyQjRabkR6MjV5VUFPQXF3Y2hQdi1EV1NPS1ZoSWJ4c091UjVEaHhLUExVVXpUcktiRmF2NGlQZ1FicXpPMVM5S3ItTXM?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Luka Dončić with the 3-pointer NBA.com",
+      "players": [
+        "luka-doncic"
+      ],
+      "teams": [],
+      "trending_score": 0.2021
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zf7ilaes2m",
@@ -427,38 +567,24 @@
         }
       ],
       "enriched": true,
-      "trending_score": 0.2284
+      "trending_score": 0.2017
     },
     {
-      "id": "gn-9166c8e50d7b945d",
+      "id": "gn-c424c5ced7f42112",
       "source": "google-news",
-      "published_at": "2027-01-01T04:33:04Z",
-      "title": "New Orleans Pelicans vs. Los Angeles Lakers - 2nd Half Highlights",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFJPWmhHRlBrYlBsTTliWDBkQ0hQelp4b25aZVYtbXlLOUtOUDAxa1dUMGJkYTdFOFhYY2g1SUZBM1FTT2k1ZThhOGhEY3dDeDRydXZWd0JOYnVqWlFhcC1lVWdBWHZzTF81LXZuVlJ2TlU5LXhqTDNwNm54RWJveEVoY1JkM0hGaU9jR0RLV3RxeDdyRnZpTHJsTmZZYU1ZMW1GX1hzaElDTEZsdFZwOVVzR09OeFBkeUNuYlFyVFNPdlBVdDNTSg?oc=5",
-      "author": "NBA.com",
+      "published_at": "2027-01-01T04:32:15Z",
+      "title": "Devin Booker buries 3-pointer against New York Knicks",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS280OGNXNzVxNFpkNmhITUotRGJNaDZRdGdtcVhHZWdzanIxYS1UOE9XdGlRbWtaWXhWSlJsYzFveTVUVFJIWjEyWDdIQTJOdDVOUmhjVGNXLTRWdXBvdVBHb096VlBrdlB6aGV0SzRkdnNtWnU1UzVSYXJFbW1OeGFESnFOaTZ2ZGhYTXFwOW5XSFVKZ1hiRVBR?oc=5",
+      "author": "ESPN",
       "thumbnail": null,
-      "body_excerpt": "New Orleans Pelicans vs. Los Angeles Lakers - 2nd Half Highlights NBA.com",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.227
-    },
-    {
-      "id": "gn-3b794a41b77eb5b2",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:33:03Z",
-      "title": "Luka Dončić with the 3-pointer",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXhubURPNzNScEJUOGk2dW0tYzhBM3B6SkNnMzY4aXpZZnlPUHU3V2pXNU0wUDlaM0NhNDBZdXg1eXQ2YjFYcnZQWTcyczJZU0stWVpDZmRkRWYyQjRabkR6MjV5VUFPQXF3Y2hQdi1EV1NPS1ZoSWJ4c091UjVEaHhLUExVVXpUcktiRmF2NGlQZ1FicXpPMVM5S3ItTXM?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Luka Dončić with the 3-pointer NBA.com",
+      "body_excerpt": "Devin Booker buries 3-pointer against New York Knicks ESPN",
       "players": [
-        "luka-doncic"
+        "devin-booker"
       ],
-      "teams": [],
-      "trending_score": 0.227
+      "teams": [
+        "new-york-knicks"
+      ],
+      "trending_score": 0.2008
     },
     {
       "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zf3gn4sk2m",
@@ -480,7 +606,7 @@
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264",
       "enriched": true,
-      "trending_score": 0.2236
+      "trending_score": 0.1979
     },
     {
       "id": "bs-did%3Aplc%3Apgok625ocobq7t3decm3o5vu%2Fapp.bsky.feed.post%2F3n5zf2nyy42qx",
@@ -495,7 +621,7 @@
       "teams": [],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq",
       "enriched": true,
-      "trending_score": 0.2227
+      "trending_score": 0.1971
     },
     {
       "id": "bs-did%3Aplc%3Akhkkkhl5yezvfymz4g4tnukt%2Fapp.bsky.feed.post%2F3n5zeznp7zk24",
@@ -513,25 +639,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:khkkkhl5yezvfymz4g4tnukt/bafkreigez4sk24rikgcjnq3qou3hpmtnvi3c5xi43ginkbmnd3s3s7qhgy",
       "enriched": true,
-      "trending_score": 0.2216
-    },
-    {
-      "id": "bs-did%3Aplc%3Axwa273u2xtoaab4lm5ybj2uy%2Fapp.bsky.feed.post%2F3n5zexwva3sav",
-      "source": "bluesky",
-      "published_at": "2027-01-01T04:40:04Z",
-      "title": "FINAL: Suns 121, Knicks 102.",
-      "url": "https://bsky.app/profile/fredkatz.bsky.social/post/3n5zexwva3sav",
-      "author": "Fred Katz",
-      "thumbnail": null,
-      "body_excerpt": "FINAL: Suns 121, Knicks 102.\n\nKnicks fall to 17-17 on the season. \n\n• Towns 24-20-3\n• Brunson 24 pts, 6 asts, 8-23 FGs\n• Bridges 15 pts\n• Booker 37-6-9\n• Bouyea 16 pts, 6-6 FGs\n\nKnicks are now only one game up on the eighth-place Cavaliers.",
-      "players": [],
-      "teams": [
-        "new-york-knicks",
-        "phoenix-suns"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "enriched": true,
-      "trending_score": 0.2196
+      "trending_score": 0.1962
     },
     {
       "id": "gn-bae9d29dd91126af",
@@ -550,7 +658,7 @@
         "charlotte-hornets",
         "san-antonio-spurs"
       ],
-      "trending_score": 0.2192
+      "trending_score": 0.1956
     },
     {
       "id": "gn-326264a636c0f055",
@@ -566,7 +674,25 @@
         "miami-heat",
         "oklahoma-city-thunder"
       ],
-      "trending_score": 0.2182
+      "trending_score": 0.1949
+    },
+    {
+      "id": "bs-did%3Aplc%3Axwa273u2xtoaab4lm5ybj2uy%2Fapp.bsky.feed.post%2F3n5zexwva3sav",
+      "source": "bluesky",
+      "published_at": "2027-01-01T04:40:04Z",
+      "title": "FINAL: Suns 121, Knicks 102.",
+      "url": "https://bsky.app/profile/fredkatz.bsky.social/post/3n5zexwva3sav",
+      "author": "Fred Katz",
+      "thumbnail": null,
+      "body_excerpt": "FINAL: Suns 121, Knicks 102.\n\nKnicks fall to 17-17 on the season. \n\n• Towns 24-20-3\n• Brunson 24 pts, 6 asts, 8-23 FGs\n• Bridges 15 pts\n• Booker 37-6-9\n• Bouyea 16 pts, 6-6 FGs\n\nKnicks are now only one game up on the eighth-place Cavaliers.",
+      "players": [],
+      "teams": [
+        "new-york-knicks",
+        "phoenix-suns"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
+      "enriched": true,
+      "trending_score": 0.1946
     },
     {
       "id": "bs-did%3Aplc%3A6y3zulpfknfey5qemwhc4frl%2Fapp.bsky.feed.post%2F3n5zetcqwnc2j",
@@ -583,7 +709,7 @@
       ],
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
       "enriched": true,
-      "trending_score": 0.2145
+      "trending_score": 0.1905
     },
     {
       "id": "gn-fd4a142a1df035a0",
@@ -599,7 +725,7 @@
         "los-angeles-lakers",
         "new-orleans-pelicans"
       ],
-      "trending_score": 0.2119
+      "trending_score": 0.1896
     },
     {
       "id": "gn-98c2bfd558a0f19e",
@@ -616,7 +742,7 @@
       "teams": [
         "miami-heat"
       ],
-      "trending_score": 0.2118
+      "trending_score": 0.1896
     },
     {
       "id": "gn-b03cd415e06f94bd",
@@ -633,135 +759,7 @@
       "teams": [
         "new-york-knicks"
       ],
-      "trending_score": 0.209
-    },
-    {
-      "id": "gn-35c6bc9d9fdb3907",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:23:02Z",
-      "title": "The Los Angeles Lakers held off New Orleans down the stretch.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQOVQwLUJZTEJkdFhyRHgwSE5RRjBRbmZ5OVNybnI5N2lCOUoteEQ3WW5UVlN1ZjBPQ2J1R3lNVjlsc29GaWNFaWIyR0RnOUN0aUhQRHJ5c3BWeVhXTFVzU0lMa2d1UzNYdjZJTlVraVpvTk0?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "The Los Angeles Lakers held off New Orleans down the stretch. NBA.com",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ],
-      "trending_score": 0.2085
-    },
-    {
-      "id": "gn-c876f24f402e0b75",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:21:29Z",
-      "title": "Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/31/26",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdW9wcTFvSXBMMzVfN3NEakxkMTlSMDI2ZlNNR0FtT3RSMFZhQThhYVNSa0tkT1AyUUh3dTAtZ1JxZzBPZEFMWFVMeF9POHpjdGI4Vi0ydDRGY0NCN3NPeTBKeVJ3d0gxRUFGTGtZY2JaTU5uYjB0WUIxTExRYjJRemNzV1puNnFyVmFVcEVnUlZBdVBfMnpySlNQR2g?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Jamahl Mosley | Pelicans vs. Lakers Postgame Interview 12/31/26 NBA.com",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers",
-        "new-orleans-pelicans"
-      ],
-      "trending_score": 0.2058
-    },
-    {
-      "id": "gn-c59f2cb4e54d5144",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:17:25Z",
-      "title": "Thunder 114-109 Heat (1 Jan, 2027) Final Score",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uaVZIcS1LdDNmZDVkWkxfdllRMTBtc0hLREdkZTJqYlgyX1hDNW95QnJmTGNyVFV3aU5TbERRZmZUMDhxb3RYelh3UVZLVGZaTkpxUDBiNWdTR2s?oc=5",
-      "author": "ESPN Philippines",
-      "thumbnail": null,
-      "body_excerpt": "Thunder 114-109 Heat (1 Jan, 2027) Final Score ESPN Philippines",
-      "players": [],
-      "teams": [
-        "miami-heat",
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.1992
-    },
-    {
-      "id": "bs-did%3Aplc%3Aaqtpqh5tjrk3p46bvbkzcu5t%2Fapp.bsky.feed.post%2F3n5zebirhkkoi",
-      "source": "bluesky",
-      "published_at": "2027-01-01T04:27:31Z",
-      "title": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.",
-      "url": "https://bsky.app/profile/coupnba.bsky.social/post/3n5zebirhkkoi",
-      "author": "Couper Moorhead",
-      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
-      "body_excerpt": "Miami brought the energy with a rotation swap, but the Thunder are the latest team to shut off the paint as Giannis took a career-high 12 midrange jumpers.\n\nThe defense, meanwhile, gave up another big game to another elite scorer as SGA closed.\n\nTakeaways: www.nba.com/heat/news/co...",
-      "players": [
-        "giannis-antetokounmpo"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
-      ],
-      "media": {
-        "type": "image",
-        "images": [
-          {
-            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreicjf5ja6nardsf5ibcklc6potam354eqitj2exlvj34jwqvchoqrq",
-            "alt": ""
-          }
-        ]
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aqtpqh5tjrk3p46bvbkzcu5t/bafkreibajhwckfquhiuiw2zurnzg6xfjtvovepm3xl2dcf66j6bpkgaqai",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nba.com/heat/news/coups-takeaways-heat-drop-fifth-straight-clutch-thunder-gilgeous-alexander-antetokounmpo"
-            }
-          ],
-          "index": {
-            "$type": "app.bsky.richtext.facet#byteSlice",
-            "byteEnd": 284,
-            "byteStart": 257
-          }
-        }
-      ],
-      "enriched": true,
-      "trending_score": 0.1968
-    },
-    {
-      "id": "gn-6621d885aaf8cb11",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:15:00Z",
-      "title": "Shai Gilgeous-Alexander scores 40 to power Thunder past Heat",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXV4OEdMZ0dJUlFsazFoNVVMbE1DRVFOaEppbFY5YmpYbWxDNUh5ckc4V2ZJZld1NzdzLXBHcm42cUtDZExLVF92WUd6Z2Zya2hKa19RV1I0Q05RZ1E2MU04cWJBNGhjWEpJNWpzdktJN001eGFtU0JRS20yRTBzVUsxOHdVZTVqRnNNdG05Si1JSFVLWHJxTVd0dzc?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Shai Gilgeous-Alexander scores 40 to power Thunder past Heat CBS Sports",
-      "players": [
-        "shai-gilgeous-alexander"
-      ],
-      "teams": [
-        "miami-heat",
-        "oklahoma-city-thunder"
-      ],
-      "trending_score": 0.1954
-    },
-    {
-      "id": "gn-c4ff8fcf8037b79f",
-      "source": "google-news",
-      "published_at": "2027-01-01T04:13:00Z",
-      "title": "Nets’ Trey Murphy III stuns Kings with Brooklyn feat last done by Kyrie Irving",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUNVNkpVc0JLSGd4NVpCZW9kSkxCeW5wMGlfV3k2M3k3NnAzQUpFaFQtZ3VQSE5HOEVkQmVuVEd1YWNpWVNxZVBSNUl4U3ZXa3laQXFOQnFXVlktekU5WnBJeno5UVgyQmFFTW1kc2drdE1senA5RExHS3ZsbWRIQy14V1dwZw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Nets’ Trey Murphy III stuns Kings with Brooklyn feat last done by Kyrie Irving Yahoo Sports",
-      "players": [
-        "kyrie-irving",
-        "trey-murphy-iii"
-      ],
-      "teams": [
-        "brooklyn-nets",
-        "sacramento-kings"
-      ],
-      "trending_score": 0.1923
+      "trending_score": 0.1872
     }
   ]
 }

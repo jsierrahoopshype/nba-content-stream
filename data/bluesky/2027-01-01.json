@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "source": "bluesky",
-  "generated_at": "2027-01-01T05:22:46Z",
+  "generated_at": "2027-01-01T05:37:10Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Aozrhqae34vzv6mso2hsym65i%2Fapp.bsky.feed.post%2F3n5wgmytgjs22",
@@ -28146,6 +28146,79 @@
       "players": [],
       "teams": [],
       "enriched": true
+    },
+    {
+      "id": "bs-did%3Aplc%3Awxqbaafjopk7ygyfleujnsoa%2Fapp.bsky.feed.post%2F3n5zhgffrms2j",
+      "source": "bluesky",
+      "published_at": "2027-01-01T05:23:56Z",
+      "ingested_at": "2027-01-01T05:35:43Z",
+      "url": "https://bsky.app/profile/gxjones.bsky.social/post/3n5zhgffrms2j",
+      "title": "One last look at 2026: gordiejones.com/a-last-secon...",
+      "author": {
+        "handle": "gxjones.bsky.social",
+        "display_name": "Gordie Jones",
+        "url": "https://bsky.app/profile/gxjones.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wxqbaafjopk7ygyfleujnsoa/bafkreib2sw2lmg3ua6llqpififhaipj7bew5ryym7wbh67rxklpesvrmju"
+      },
+      "body_excerpt": "One last look at 2026: gordiejones.com/a-last-secon...",
+      "media": {
+        "type": "link",
+        "uri": "https://gordiejones.com/a-last-second-look-at-2026-the-year-of-rocky-and-other-underdog-tales/",
+        "title": "A Last-Second Look at 2026, the year of “Rocky” and other Underdog Tales | Gordie Jones, Sportswriter",
+        "description": "",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://gordiejones.com/a-last-second-look-at-2026-the-year-of-rocky-and-other-underdog-tales/"
+            }
+          ],
+          "index": {
+            "byteEnd": 54,
+            "byteStart": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw%2Fapp.bsky.feed.post%2F3n5zhnalj3c2m",
+      "source": "bluesky",
+      "published_at": "2027-01-01T05:27:46Z",
+      "ingested_at": "2027-01-01T05:35:43Z",
+      "url": "https://bsky.app/profile/sunsphx.bsky.social/post/3n5zhnalj3c2m",
+      "title": "\"HAPPY NEW YEAR SUNS FANS!\"",
+      "author": {
+        "handle": "sunsphx.bsky.social",
+        "display_name": "Phoenix Suns",
+        "url": "https://bsky.app/profile/sunsphx.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:apwmhm7jvrsshe3yx7ywbekw/bafkreihd4rphffyeloxmtsue7lt34etvwc5prr2pojidrhwnuecnhi4264"
+      },
+      "body_excerpt": "\"HAPPY NEW YEAR SUNS FANS!\"",
+      "media": {
+        "type": "video",
+        "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/thumbnail.jpg",
+        "playlist": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/playlist.m3u8"
+      },
+      "engagement": {
+        "likes": 4,
+        "reposts": 1
+      },
+      "players": [],
+      "teams": [
+        "phoenix-suns"
+      ],
+      "enriched": true,
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Aapwmhm7jvrsshe3yx7ywbekw/bafkreiaxpwrtz75xtkryolmzriu36z6d7eddyyfuxsykoqotbgom3qt7fa/thumbnail.jpg"
     }
   ]
 }
