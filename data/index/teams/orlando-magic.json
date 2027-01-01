@@ -1,9 +1,48 @@
 {
   "slug": "orlando-magic",
   "name": "Orlando Magic",
-  "generated_at": "2027-01-01T17:38:20Z",
+  "generated_at": "2027-01-01T17:52:57Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n62qydultk2y",
+      "source": "bluesky",
+      "published_at": "2027-01-01T17:47:42Z",
+      "title": "No changes to the #Magic injury report for tonight’s game at Detroit, the second of a back-to-back.",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n62qydultk2y",
+      "author": "Jason Beede",
+      "thumbnail": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreidug4n4dti56pvmmhd22saq3yj2uxpxt4rmbceion72pyfgow53a4",
+      "body_excerpt": "No changes to the #Magic injury report for tonight’s game at Detroit, the second of a back-to-back.",
+      "players": [],
+      "teams": [
+        "orlando-magic"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreidug4n4dti56pvmmhd22saq3yj2uxpxt4rmbceion72pyfgow53a4",
+            "alt": ""
+          }
+        ]
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Magic"
+            }
+          ],
+          "index": {
+            "byteEnd": 24,
+            "byteStart": 18
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-fb88eee08abfd71d",
       "source": "google-news",
@@ -20466,22 +20505,6 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "gn-5ec2d91f8daea081",
-      "source": "google-news",
-      "published_at": "2026-12-05T17:14:54Z",
-      "title": "Magic's Jonathan Isaac: Won't play Sunday",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3BlVWRBOEUtYkxEZGRXRWoxZ3ZFa2ozRTFIM2VzTmpGeEdOenZzaGdoX2JVdW9sakRZMUdabGlPVVE5NHQzOUhJVFNUZU85NnJwcnk3WG05YmxyYUd4OEhsRlpXUlBkcWx6SFVtME9pNjNpeFhrcTNIdDB5cnFxNF9la3hiZnlDc2UzRHRhQXhJV2ZiX2xvaFJQRG8?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Magic's Jonathan Isaac: Won't play Sunday CBS Sports",
-      "players": [
-        "jonathan-isaac"
-      ],
-      "teams": [
-        "orlando-magic"
-      ]
     }
   ]
 }
