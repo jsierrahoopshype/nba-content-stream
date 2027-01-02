@@ -1,9 +1,49 @@
 {
   "slug": "toronto-raptors",
   "name": "Toronto Raptors",
-  "generated_at": "2027-01-02T04:13:51Z",
-  "count": 971,
+  "generated_at": "2027-01-02T04:24:36Z",
+  "count": 973,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Afhyu4zjougtr3emjwdulollt%2Fapp.bsky.feed.post%2F3n63u3lgun22r",
+      "source": "bluesky",
+      "published_at": "2027-01-02T04:15:51Z",
+      "title": "A real quick one on the Raptors-Clippers, updates as they get filed/edited and an item off a chat we just had with Brandon Ingram sometime tomorrow",
+      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n63u3lgun22r",
+      "author": "Doug Smith",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreidtkmeqn5ej4gtpwdtfrmpmhdk3ntdzjwmy7lnir6nfitz5n4wosy",
+      "body_excerpt": "A real quick one on the Raptors-Clippers, updates as they get filed/edited and an item off a chat we just had with Brandon Ingram sometime tomorrow\n\nwww.thestar.com/sports/rapto...",
+      "players": [
+        "brandon-ingram"
+      ],
+      "teams": [
+        "los-angeles-clippers",
+        "toronto-raptors"
+      ],
+      "media": {
+        "type": "link",
+        "uri": "https://www.thestar.com/sports/raptors/raptors-vs-clippers-collin-murray-boyles-dominates-l-a-with-career-night/article_277599f4-1a8f-479b-a72a-a005c958df0e.html",
+        "title": "Raptors vs. Clippers: Collin Murray-Boyles dominates L.A. with career night",
+        "description": "The 21-year-old sets career highs in points and steals and Toronto cruises against the Clippers.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreidtkmeqn5ej4gtpwdtfrmpmhdk3ntdzjwmy7lnir6nfitz5n4wosy"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhyu4zjougtr3emjwdulollt/bafkreiajribnpdrs22kkygn2qxwwowyitv7otscl6mebx6kty7uijwrk3i",
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://www.thestar.com/sports/raptors/raptors-vs-clippers-collin-murray-boyles-dominates-l-a-with-career-night/article_277599f4-1a8f-479b-a72a-a005c958df0e.html"
+            }
+          ],
+          "index": {
+            "byteEnd": 180,
+            "byteStart": 149
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "gn-50b8e8b768423637",
       "source": "google-news",
@@ -15,6 +55,23 @@
       "body_excerpt": "The Toronto Raptors surge past LA with dominant fourth-quarter run NBA.com",
       "players": [],
       "teams": [
+        "toronto-raptors"
+      ]
+    },
+    {
+      "id": "gn-7c6521189602e098",
+      "source": "google-news",
+      "published_at": "2027-01-02T03:47:00Z",
+      "title": "Collin Murray-Boyles leads Raptors past Clippers in 130-95 rout",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFFHZ0hEaDI5U1dxbWhvR2daREpvMmFzcW85azZ2LVNSTUcxbTBLR3ZLb0NpUkEtNWFkdlZqY2Z2TnFFVDlzMGZpbk10YV82Wi0tRmxkNUNtVlRQMV9va3p3N2xLaVRYOGlab2tyVVZBYVdyNEpIQ3VLT0Z0SVkycWtaYTZUWVRtenJCQnlGTG80cnJZS0JUS3FqYkFpWW1I?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Collin Murray-Boyles leads Raptors past Clippers in 130-95 rout CBS Sports",
+      "players": [
+        "collin-murray-boyles"
+      ],
+      "teams": [
+        "los-angeles-clippers",
         "toronto-raptors"
       ]
     },
