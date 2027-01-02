@@ -1,9 +1,28 @@
 {
   "slug": "boston-celtics",
   "name": "Boston Celtics",
-  "generated_at": "2027-01-02T02:16:21Z",
+  "generated_at": "2027-01-02T02:27:52Z",
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Adnxkqc6rsqossh7uhyobkeua%2Fapp.bsky.feed.post%2F3n63nab3wfs2x",
+      "source": "bluesky",
+      "published_at": "2027-01-02T02:13:12Z",
+      "title": "Baylor Scheierman joins the starting lineup for the shorthanded Celtics tonight against the Jazz.",
+      "url": "https://bsky.app/profile/bobbykrivitsky.bsky.social/post/3n63nab3wfs2x",
+      "author": "Bobby Krivitsky",
+      "thumbnail": null,
+      "body_excerpt": "Baylor Scheierman joins the starting lineup for the shorthanded Celtics tonight against the Jazz.\n\nDerrick White\nJordan Walsh\nBaylor Scheierman\nPaul George\nNeemias Queta\n\nOut: Jayson Tatum, Mitchell Robinson, Devin Carter",
+      "players": [
+        "baylor-scheierman"
+      ],
+      "teams": [
+        "boston-celtics",
+        "utah-jazz"
+      ],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dnxkqc6rsqossh7uhyobkeua/bafkreico5zyufbnodb5nzc2crnx7rm453722niv7tsvca3u2mrjotqiasq",
+      "enriched": true
+    },
     {
       "id": "gn-e3629a6a131ab5fa",
       "source": "google-news",
@@ -17551,46 +17570,6 @@
       "teams": [
         "boston-celtics"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Ahb5s4bd5ctk6inznrn6gf6hx%2Fapp.bsky.feed.post%2F3n56otsog2kte",
-      "source": "bluesky",
-      "published_at": "2026-12-21T13:54:49Z",
-      "title": "2026-27 NBA Power Rankings Week 10: Celtics, Lakers top rankings with what is on each team's Christmas list",
-      "url": "https://bsky.app/profile/basketballtalk.bsky.social/post/3n56otsog2kte",
-      "author": "Kurt Helin",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicxy7it6qv74myye7osacv5mqx26wknujjesqyyb4ehn4dzxm4ima",
-      "body_excerpt": "2026-27 NBA Power Rankings Week 10: Celtics, Lakers top rankings with what is on each team's Christmas list\n\nwww.nbcsports.com/nba/news/202...",
-      "players": [],
-      "teams": [
-        "boston-celtics",
-        "los-angeles-lakers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.nbcsports.com/nba/news/2026-27-nba-power-rankings-week-10-celtics-lakers-top-rankings-with-what-is-on-each-teams-christmas-list",
-        "title": "2026-27 NBA Power Rankings Week 10: Celtics, Lakers top rankings with what is on each team's Christmas list",
-        "description": "Two of the NBA's traditional powers — and rivals — top the power rankings heading into Christmas.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicxy7it6qv74myye7osacv5mqx26wknujjesqyyb4ehn4dzxm4ima"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hb5s4bd5ctk6inznrn6gf6hx/bafkreicew6cnah57fkltfde2ieoa2m62tiwjhewn7ptpayloebpzvm3k5a",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.nbcsports.com/nba/news/2026-27-nba-power-rankings-week-10-celtics-lakers-top-rankings-with-what-is-on-each-teams-christmas-list"
-            }
-          ],
-          "index": {
-            "$type": "app.bsky.richtext.facet#byteSlice",
-            "byteEnd": 142,
-            "byteStart": 109
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
