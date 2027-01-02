@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "source": "bluesky",
-  "generated_at": "2027-01-02T12:35:36Z",
+  "generated_at": "2027-01-02T12:50:55Z",
   "items": [
     {
       "id": "bs-did%3Aplc%3Ayvy5ax23zpmoearxn6xsgqzf%2Fapp.bsky.feed.post%2F3n5ywngogfc2k",
@@ -20721,6 +20721,156 @@
           "index": {
             "byteEnd": 310,
             "byteStart": 265
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3A635cuwuwdmeaqrubnkorrcjj%2Fapp.bsky.feed.post%2F3n64qhepymr2p",
+      "source": "bluesky",
+      "published_at": "2027-01-02T12:43:32Z",
+      "ingested_at": "2027-01-02T12:49:35Z",
+      "url": "https://bsky.app/profile/realgmnba.bsky.social/post/3n64qhepymr2p",
+      "title": "Stephen Curry Says He Was Not Involved In Draymond Green Trade https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade",
+      "author": {
+        "handle": "realgmnba.bsky.social",
+        "display_name": "RealGM",
+        "url": "https://bsky.app/profile/realgmnba.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:635cuwuwdmeaqrubnkorrcjj/bafkreihphtdom6qobdx2q7ug5jcupvxd56u37byhsmdseguhezdkp6m7ui"
+      },
+      "body_excerpt": "Stephen Curry Says He Was Not Involved In Draymond Green Trade https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade",
+      "media": {
+        "type": "link",
+        "uri": "https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade",
+        "title": "https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade",
+        "description": "Invalid response status code (403)",
+        "thumb": null
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "draymond-green",
+        "stephen-curry"
+      ],
+      "teams": [],
+      "enriched": true,
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade"
+            }
+          ],
+          "index": {
+            "byteEnd": 170,
+            "byteStart": 63
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Arldxxd4625riymt4b5bwbmpf%2Fapp.bsky.feed.post%2F3n64qinnxe24r",
+      "source": "bluesky",
+      "published_at": "2027-01-02T12:44:15Z",
+      "ingested_at": "2027-01-02T12:49:35Z",
+      "url": "https://bsky.app/profile/statitudes.com/post/3n64qinnxe24r",
+      "title": "Yesterday's three stars in the NBA:",
+      "author": {
+        "handle": "statitudes.com",
+        "display_name": "Justin Kubatko",
+        "url": "https://bsky.app/profile/statitudes.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreidkvpq6kddiqe44styal667xlhgi4t34gel7f25amid4xplxzoia4"
+      },
+      "body_excerpt": "Yesterday's three stars in the NBA:\n\n⭐️ Collin Murray-Boyles, Toronto Raptors\n⭐️⭐️ Paul George, Boston Celtics\n⭐️⭐️⭐️ Tyrese Maxey, Philadelphia 76ers\n\nRead all about their performances and more in this morning's free game notes ⬇️\nopen.substack.com/pub/statitud...",
+      "media": {
+        "type": "link",
+        "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-jan-1-2027?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web",
+        "title": "NBA Game Notes (Jan. 1, 2027)",
+        "description": "Here are the NBA game notes for games that were played on Jan. 1, 2027.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreig5aq3unni5ti72iksthlrt6zv5stspbanxqtbz34foxpqluow4se"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "collin-murray-boyles",
+        "paul-george",
+        "tyrese-maxey"
+      ],
+      "teams": [
+        "boston-celtics",
+        "philadelphia-76ers",
+        "toronto-raptors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreig5aq3unni5ti72iksthlrt6zv5stspbanxqtbz34foxpqluow4se",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-jan-1-2027?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 293,
+            "byteStart": 260
+          }
+        }
+      ]
+    },
+    {
+      "id": "bs-did%3Aplc%3Arldxxd4625riymt4b5bwbmpf%2Fapp.bsky.feed.post%2F3n64qp7mtb24r",
+      "source": "bluesky",
+      "published_at": "2027-01-02T12:47:55Z",
+      "ingested_at": "2027-01-02T12:49:35Z",
+      "url": "https://bsky.app/profile/statitudes.com/post/3n64qp7mtb24r",
+      "title": "Collin Murray-Boyles last night:",
+      "author": {
+        "handle": "statitudes.com",
+        "display_name": "Justin Kubatko",
+        "url": "https://bsky.app/profile/statitudes.com",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreidkvpq6kddiqe44styal667xlhgi4t34gel7f25amid4xplxzoia4"
+      },
+      "body_excerpt": "Collin Murray-Boyles last night:\n\n✅ 28 PTS\n✅ 9 STL\n✅ 0 TOV\n\nHe tied a Toronto Raptors record for most steals in a game.\n\nHe's the first player to record at least nine steals without committing a turnover since Kendall Gill on April 3, 1999.\n\nRead, share, subscribe ⬇️\nopen.substack.com/pub/statitud...",
+      "media": {
+        "type": "link",
+        "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-jan-1-2027?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web",
+        "title": "NBA Game Notes (Jan. 1, 2027)",
+        "description": "Here are the NBA game notes for games that were played on Jan. 1, 2027.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreig5aq3unni5ti72iksthlrt6zv5stspbanxqtbz34foxpqluow4se"
+      },
+      "engagement": {
+        "likes": 0,
+        "reposts": 0
+      },
+      "players": [
+        "collin-murray-boyles"
+      ],
+      "teams": [
+        "toronto-raptors"
+      ],
+      "enriched": true,
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rldxxd4625riymt4b5bwbmpf/bafkreig5aq3unni5ti72iksthlrt6zv5stspbanxqtbz34foxpqluow4se",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://open.substack.com/pub/statitudes/p/nba-game-notes-jan-1-2027?r=18rx7&utm_campaign=post-expanded-share&utm_medium=web"
+            }
+          ],
+          "index": {
+            "$type": "app.bsky.richtext.facet#byteSlice",
+            "byteEnd": 311,
+            "byteStart": 278
           }
         }
       ]
