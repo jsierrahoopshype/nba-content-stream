@@ -1,8 +1,50 @@
 {
-  "generated_at": "2027-01-02T14:12:08Z",
+  "generated_at": "2027-01-02T14:23:13Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3Ahlawk4j2y3l576ky76ajqb5h%2Fapp.bsky.feed.post%2F3n64vru2yuk2e",
+      "source": "bluesky",
+      "published_at": "2027-01-02T14:18:52Z",
+      "title": "Great read.",
+      "url": "https://bsky.app/profile/jeffschultzatl.bsky.social/post/3n64vru2yuk2e",
+      "author": "Jeff Schultz",
+      "thumbnail": null,
+      "body_excerpt": "Great read.",
+      "players": [],
+      "teams": [],
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hlawk4j2y3l576ky76ajqb5h/bafkreifzvp3j33evpnov6h4yrmf34piv6xuhopngfa44nbehaian7czlw4",
+      "quote": {
+        "author": "Seth Emerson",
+        "handle": "sethemerson.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ngm374c5jlf22azzrfj2c4s5/bafkreidgsdr5jiaqrvtqo7qbrttaamipvjjfdozieety2tymocv6gdpmd4",
+        "text": "“This team has been different all year,” Smart said. “They practice different. They lead different. They’ve been awesome.”\n\nWhy this Georgia team ended the semifinal drought, and why it remains the national title favorite:\n\n www.nytimes.com/athletic/790...",
+        "url": "https://bsky.app/profile/sethemerson.bsky.social/post/3n64ubj7lgc2m",
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.nytimes.com/athletic/7903100/2027/01/01/georgia-byu-peach-bowl-playoff-title-favorite/?unlocked_article_code=1.clE.8WxT.k4LCKxdm5bdB&source=emp_shared_article&smid=ta-ios-share"
+              }
+            ],
+            "index": {
+              "byteEnd": 266,
+              "byteStart": 235
+            }
+          }
+        ],
+        "media": {
+          "type": "link",
+          "uri": "https://www.nytimes.com/athletic/7903100/2027/01/01/georgia-byu-peach-bowl-playoff-title-favorite/?unlocked_article_code=1.clE.8WxT.k4LCKxdm5bdB&source=emp_shared_article&smid=ta-ios-share",
+          "title": "Georgia wasn’t at its best against BYU. That’s why it’s still the national title favorite (Gift Article)",
+          "description": "Kirby Smart's offense sputtered in the Peach Bowl, but the defense and special teams showed why the Bulldogs are the favorite to win it all.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ngm374c5jlf22azzrfj2c4s5/bafkreibc4yzphfqg5brzajp3mufpain3ly4tyzosk66nr63uh7khmec5mu"
+        }
+      },
+      "enriched": true
+    },
     {
       "id": "ss-noceilingsnba-international-snapshot-updates-part-cae",
       "source": "substack",
@@ -56,6 +98,21 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-377c94af4813943c",
+      "source": "google-news",
+      "published_at": "2027-01-02T14:01:47Z",
+      "title": "Full injury report for Saturday's Jazz vs. Thunder matchup",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmdLM2xkQTU1U3NucEpqb1NCZzl0UC10UkFzQUZUN1NRV2JuWTl2MUtocUI3RlFNZ3BmcU41TkgtQzFWSU0wMHJydDJxT3JwOExNcU1yVjR1SDFBVll6YTlwYVpEa2hReUIwSmZFbWVPdTlEWExSenRCRzJ0a29JanRiN3loN3EwV0JKSzVRQQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Full injury report for Saturday's Jazz vs. Thunder matchup Yahoo Sports",
+      "players": [],
+      "teams": [
+        "oklahoma-city-thunder",
+        "utah-jazz"
+      ]
     },
     {
       "id": "gn-fab711badb367271",
@@ -1427,6 +1484,20 @@
       ]
     },
     {
+      "id": "gn-be2acf031d940112",
+      "source": "google-news",
+      "published_at": "2027-01-02T09:32:19Z",
+      "title": "Santi Aldama with the dunk",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTlBhRGQyV2ZEN1YtS25vamVFdm8yLTgwWUIyRE9DbWl5bzJZQ3U3THhSTU90OTJHbHY2TXN5TnFmYU45SjlKZ1d5bE5wS2IxNmhJSzZOc1RnNUtTVDZxUXdJeDA2bzVFZHhWSQ?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Santi Aldama with the dunk NBA.com",
+      "players": [
+        "santi-aldama"
+      ],
+      "teams": []
+    },
+    {
       "id": "gn-3e3704af4874ee97",
       "source": "google-news",
       "published_at": "2027-01-02T09:31:52Z",
@@ -1781,52 +1852,6 @@
         "draymond-green"
       ],
       "teams": []
-    },
-    {
-      "id": "gn-a06378f07c7920b7",
-      "source": "google-news",
-      "published_at": "2027-01-02T08:00:48Z",
-      "title": "Ja'Kobi Gillespie, Post‑Game vs Washington Wizards | 1/1/27",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYklNYUw4N3JEME1UdUo5UjBBcXUwMUdsaF9LZHVvTlRsVWJxaEx2Sks5MHJ0TW1FY0R0QkJrTEFsVmhGUkstRGk2X2FGd1QyVTd4SjQ3TWM1bnVLYkNEeW1MTms5SEQ2SjduYXk1Z1FydHdjY3lIZ1d5ajRjYXJCNWVBZUtoU2NxS3dqV1Q1SzZUdw?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Ja'Kobi Gillespie, Post‑Game vs Washington Wizards | 1/1/27 NBA.com",
-      "players": [
-        "jakobi-gillespie"
-      ],
-      "teams": [
-        "washington-wizards"
-      ]
-    },
-    {
-      "id": "gn-2fb8895ba851f474",
-      "source": "google-news",
-      "published_at": "2027-01-02T07:57:00Z",
-      "title": "Kristaps Porzingis Responds After Warriors GM Calls Him Out",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkdEcTVqWUtSR2hkOEV2dFctcUhXWGk3Wnhfd1dMbEhPd0lmZUNjeE56akxoVm1KYzBGSTUtMjB2S2xCWjkyZG10TUtQYlVJejNGTmVXcUNJYThDQnhsSU52U0hQTDFKZUFwVnNYRW1zYlF6QkdURjJONVpMN0oyN2hHc3Nvc292cDdlY0hXY1JZVzN5MzFF?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Kristaps Porzingis Responds After Warriors GM Calls Him Out Yahoo Sports",
-      "players": [
-        "kristaps-porzingis"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-b186d351888137c6",
-      "source": "google-news",
-      "published_at": "2027-01-02T07:45:00Z",
-      "title": "Lakers Get ‘Scary’ Jokic-Doncic Rumor From Shaquille O’Neal",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGppUTJvSFlnMWIwd3lOWlVxQ3MycTZnOFhkbE9LLVpXTEdELU15YTF6TkVqaG93MEM0cGZDMi1qZDMzQVNzV0s0ckxUekhDZXpYZHY4RlNvaXBoXzBfMl9GTldhVVRHX2s3c1RqeHUtUlhUVFdiaTU0aWl6NHpzcXN1NUczWWVCamZjRw?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Lakers Get ‘Scary’ Jokic-Doncic Rumor From Shaquille O’Neal Yahoo Sports",
-      "players": [],
-      "teams": [
-        "los-angeles-lakers"
-      ]
     }
   ],
   "recent_slice": true
