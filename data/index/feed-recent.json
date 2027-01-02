@@ -1,8 +1,56 @@
 {
-  "generated_at": "2027-01-02T11:42:28Z",
+  "generated_at": "2027-01-02T11:51:51Z",
   "window_days": 7,
   "count": 100,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n64mtjysuc23",
+      "source": "bluesky",
+      "published_at": "2027-01-02T11:38:45Z",
+      "title": "Where are the lobs?",
+      "url": "https://bsky.app/profile/iztokfranko.bsky.social/post/3n64mtjysuc23",
+      "author": "Iztok Franko",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreiflruvt7n3bxx4dd3gwbykpazbb5zhtcuerojpehpkyzdxf3dxm7u",
+      "body_excerpt": "Where are the lobs?\n\nA simple question I felt deserved a nuanced answer.\n\nSo Pete from @lfrpod.bsky.social and I spent 80 minutes digging into film, tracking data, Walker Kessler’s and his room for growth alongside Luka Dončić.\n\n🎞️ Full FREE breakdown👇\ndigginbasketball.substack.com/p/where-are-...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://digginbasketball.substack.com/p/where-are-the-lobs",
+        "title": "Where Are The Lobs?",
+        "description": "Pete Zayas of Lakers Film Room joins me to break down Walker Kessler’s pick-and-roll game with Luka Dončić.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreiflruvt7n3bxx4dd3gwbykpazbb5zhtcuerojpehpkyzdxf3dxm7u"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreidq4pmvbp3kavx67wfm2mz6wwwpmcseelrjiyubujdwqjqbo4uzpm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:gsp5iwhjf3hlycn4isqifmyp"
+            }
+          ],
+          "index": {
+            "byteEnd": 106,
+            "byteStart": 87
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://digginbasketball.substack.com/p/where-are-the-lobs"
+            }
+          ],
+          "index": {
+            "byteEnd": 310,
+            "byteStart": 265
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "ss-digginbasketball-where-are-the-lobs",
       "source": "substack",
@@ -14,6 +62,23 @@
       "body_excerpt": "I promised we’d start 2027 with something new! This breakdown is something I’ve been working on for a long time, and I’m so glad we finally made it happen. Where are the lobs? Where’s the pick-and-roll chemistry between Luka and Walker? These are two questions I’ve gotten a lot…",
       "players": [],
       "teams": []
+    },
+    {
+      "id": "gn-7f68cfd653ae1400",
+      "source": "google-news",
+      "published_at": "2027-01-02T11:00:00Z",
+      "title": "Deep dive: Looking back at the Cavs’ James Harden-Darius Garland deal – Terry Pluto",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX29idDhOakQ0aUQ5T19yWGM1ZC04VmxWLS04N05FaDFsV09UNlpMUEw5ZWlpM2dZN2ZvS0VPNGhRZ0Jqbk0wNU9CMllRTW5yd3VOSEt1Sm0zckdTZlZXWXNueEJ5UWZLaXBWUGhHYU0xajlFY3Ytanp2NDM1LXNTU0xfU3lGOXRfVG8wNzlKNnM5ak9uMlJxTWZVYWd5N29ZaTRGa0lHMWg?oc=5",
+      "author": "Cleveland.com",
+      "thumbnail": null,
+      "body_excerpt": "Deep dive: Looking back at the Cavs’ James Harden-Darius Garland deal – Terry Pluto Cleveland.com",
+      "players": [
+        "darius-garland",
+        "james-harden"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ]
     },
     {
       "id": "gn-916df4b053baff66",
@@ -29,6 +94,22 @@
       ],
       "teams": [
         "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-26ab82741f8a4c8d",
+      "source": "google-news",
+      "published_at": "2027-01-02T10:42:18Z",
+      "title": "Tari Eason (15 points) Highlights vs. Dallas Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDZXNk9KM2lPM3hkQWVjNWR6Y3hpZ3FEcXpiOE5BczZCUFQwMHZvbExGbHY1RHdNZmpONVFLLUtfdTdlTUVheG1nem0zMm5JSGwzS1cyT3lSWFZZZ2Y4TUxOaE9zbHpqWjJMOXZqRGdqLWJ6SXVtdlU4VVVjYnhGb21fOXk4Q2RCU1dhTGdQNld0Zw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Tari Eason (15 points) Highlights vs. Dallas Mavericks NBA.com",
+      "players": [
+        "tari-eason"
+      ],
+      "teams": [
+        "dallas-mavericks"
       ]
     },
     {
@@ -162,6 +243,22 @@
       ],
       "teams": [
         "dallas-mavericks"
+      ]
+    },
+    {
+      "id": "gn-83726b7279bcba48",
+      "source": "google-news",
+      "published_at": "2027-01-02T10:01:41Z",
+      "title": "Paul George’s excellent play altering Celtics’ plans going forward",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXZNS1Q3dFNtVXRrVkhGWnVGUVBiM0N0dnE3bG9mN0xONS0ybTAwdHhVUmtnYkY0UFV0aEpLX2pyZ1lUTUdqWnFQdDREQ1lOa21XZFA4dU1UOHdjRW9WOEI4b3dPV2lYRmh1bmYzMEtkMklqNl80YTBKMWFnbzBVd3RjTjZhVUdwWVhqd0Qxc1JNdw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Paul George’s excellent play altering Celtics’ plans going forward Yahoo Sports",
+      "players": [
+        "paul-george"
+      ],
+      "teams": [
+        "boston-celtics"
       ]
     },
     {
@@ -381,6 +478,22 @@
       ],
       "teams": [
         "boston-celtics"
+      ]
+    },
+    {
+      "id": "gn-4cabc2ab6f1926ef",
+      "source": "google-news",
+      "published_at": "2027-01-02T08:25:35Z",
+      "title": "“Extremely Weird Comments From a GM” – NBA World Slams Warriors’ Mike Dunleavy Jr. After Kristaps Porzingis Objects to GM’s Harsh Criticism",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWGlTT0JzOFMzVkhhOWFsbVdVUzB1NjhIZU1hOXVYNHNtcUdEQ1NsV25vV3hldGJGZXBVZTV4eGliRURDaDdpWGhZNkZYOUp3M3lwMjYtUWZkTWlwQTFVbWRZSEtpRUFPQ0dINUtyZVh4WXFXNFJDUUJmbkVZLTQ3NHR1Vmd4cHFXclYySA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“Extremely Weird Comments From a GM” – NBA World Slams Warriors’ Mike Dunleavy Jr. After Kristaps Porzingis Objects to GM’s Harsh Criticism Yahoo Sports",
+      "players": [
+        "kristaps-porzingis"
+      ],
+      "teams": [
+        "golden-state-warriors"
       ]
     },
     {
@@ -1507,88 +1620,6 @@
       "body_excerpt": "Will Hardy talks about the physicality battle vs Boston NBA.com",
       "players": [],
       "teams": []
-    },
-    {
-      "id": "yt-E9xQH7cXrJg",
-      "source": "youtube",
-      "published_at": "2027-01-02T06:00:06Z",
-      "title": "Danny Green STILL Doesn't Trust the Boston Celtics in the Playoffs — Here's Why",
-      "url": "https://www.youtube.com/watch?v=E9xQH7cXrJg",
-      "author": "Danny Green x Inside the Green Room",
-      "thumbnail": "https://i.ytimg.com/vi/E9xQH7cXrJg/maxresdefault.jpg",
-      "body_excerpt": "The Boston Celtics have ripped off 14 straight wins — their longest streak since the 2017–18 season — with Jayson Tatum, Paul George, and Mitchell Robinson firing on all cylinders. So why isn’t three-time NBA champion Danny Green ready to crown Boston as the team to beat in the…",
-      "players": [],
-      "teams": [
-        "boston-celtics"
-      ],
-      "media": {
-        "type": "video"
-      }
-    },
-    {
-      "id": "gn-4b8bf4160c53a1d6",
-      "source": "google-news",
-      "published_at": "2027-01-02T06:00:00Z",
-      "title": "Warriors’ Stephen Curry Breaks Silence on His Role in Draymond Green Trade",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmMxYlFncUpnbHRSMXdwMzZyakhJT0tYYW90Y1YxQVhDcC1BbTZnWUE3QnN1aHdFdzZVZTNEd2p6eG5qeHpab21mSUhueTZvbXBDVGxIeS0wcmhOSmhua01OaG1yenFVY3ZCZVZjeDg5c0w2XzI4UjFMZXdVMV83enNVcXhuVjU3dXR4NVZwMUs5eUkt?oc=5",
-      "author": "Yahoo Sports",
-      "thumbnail": null,
-      "body_excerpt": "Warriors’ Stephen Curry Breaks Silence on His Role in Draymond Green Trade Yahoo Sports",
-      "players": [
-        "draymond-green",
-        "stephen-curry"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-e63c5ca7ad68c84b",
-      "source": "google-news",
-      "published_at": "2027-01-02T05:58:05Z",
-      "title": "Keaton Wagler 27 Pts, 4 Reb, 6 3PM vs. Toronto Raptors (1.1.27)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2JTS2Rxc3daTkptYk1aS1RFbHRaUkRTMjMySmt5M004djkzUGk2VUY3ajRkcUo0dEVrWExpS1ViMThkb182VnJEZUNDejF5d2JESjBVWXBoUVM0cjBOX1FVUEYtZnVSYUtZZGowMnZYT01BZmNkNnNKdndHTjBJVUQwMEpRbk9rSHczZWtTRXRZb0lDVUtmejVB?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "Keaton Wagler 27 Pts, 4 Reb, 6 3PM vs. Toronto Raptors (1.1.27) NBA.com",
-      "players": [
-        "keaton-wagler"
-      ],
-      "teams": [
-        "toronto-raptors"
-      ]
-    },
-    {
-      "id": "gn-05f6282d7b29258c",
-      "source": "google-news",
-      "published_at": "2027-01-02T05:58:04Z",
-      "title": "GAME RECAP: Clippers 95, Raptors 130",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CODhVTnhOYU5ab1AwUFMxNjRMY1I3SzBnSm1PM0VlVG1iREhRdmNDRXVXY1lNblBxbUZjRTh3dUttbFpQMmktRERkMUREUkdFVEZzWlgyUTcwR1lBZ0ptWnFVNVc0emtOa29uelBRLWl1LUpnbDk4LTlR?oc=5",
-      "author": "NBA.com",
-      "thumbnail": null,
-      "body_excerpt": "GAME RECAP: Clippers 95, Raptors 130 NBA.com",
-      "players": [],
-      "teams": [
-        "los-angeles-clippers",
-        "toronto-raptors"
-      ]
-    },
-    {
-      "id": "gn-b3092253160ccaff",
-      "source": "google-news",
-      "published_at": "2027-01-02T05:57:00Z",
-      "title": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1pfQnBqYXhOSXlUUnRHRjBJeW9Femc5aDNHZDhKX3hUWjVRSlZqVjVtd1RTRGhuY2V5QTdhaWhOYkJ2NmxmMC1NOW1ETm5ienVOYllsRDRuVElzRHE1OGtMTlFaVS1sZnBvdXppSGNKc2lTUmdUeExkN1BIcEJlM0tmYThwWnVCOC1PYUJxZHg0V29VZ1JYeTdBdXJaZE9JYW9J?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory ESPN Celtics could be without 2 key players against Utah Jazz CelticsBlog Paul George drops 33 points then leaves after reportedly hitting funny bone as Celtics win 14th straight Yahoo Sports",
-      "players": [
-        "jayson-tatum",
-        "paul-george"
-      ],
-      "teams": [
-        "boston-celtics"
-      ]
     }
   ],
   "recent_slice": true

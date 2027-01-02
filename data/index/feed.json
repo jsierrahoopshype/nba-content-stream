@@ -1,8 +1,56 @@
 {
-  "generated_at": "2027-01-02T11:42:28Z",
+  "generated_at": "2027-01-02T11:51:51Z",
   "window_days": 7,
   "count": 1000,
   "items": [
+    {
+      "id": "bs-did%3Aplc%3A2i2l6t4uh4y7vahpn7hiqx3f%2Fapp.bsky.feed.post%2F3n64mtjysuc23",
+      "source": "bluesky",
+      "published_at": "2027-01-02T11:38:45Z",
+      "title": "Where are the lobs?",
+      "url": "https://bsky.app/profile/iztokfranko.bsky.social/post/3n64mtjysuc23",
+      "author": "Iztok Franko",
+      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreiflruvt7n3bxx4dd3gwbykpazbb5zhtcuerojpehpkyzdxf3dxm7u",
+      "body_excerpt": "Where are the lobs?\n\nA simple question I felt deserved a nuanced answer.\n\nSo Pete from @lfrpod.bsky.social and I spent 80 minutes digging into film, tracking data, Walker Kessler’s and his room for growth alongside Luka Dončić.\n\n🎞️ Full FREE breakdown👇\ndigginbasketball.substack.com/p/where-are-...",
+      "players": [],
+      "teams": [],
+      "media": {
+        "type": "link",
+        "uri": "https://digginbasketball.substack.com/p/where-are-the-lobs",
+        "title": "Where Are The Lobs?",
+        "description": "Pete Zayas of Lakers Film Room joins me to break down Walker Kessler’s pick-and-roll game with Luka Dončić.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreiflruvt7n3bxx4dd3gwbykpazbb5zhtcuerojpehpkyzdxf3dxm7u"
+      },
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2i2l6t4uh4y7vahpn7hiqx3f/bafkreidq4pmvbp3kavx67wfm2mz6wwwpmcseelrjiyubujdwqjqbo4uzpm",
+      "facets": [
+        {
+          "$type": "app.bsky.richtext.facet",
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#mention",
+              "did": "did:plc:gsp5iwhjf3hlycn4isqifmyp"
+            }
+          ],
+          "index": {
+            "byteEnd": 106,
+            "byteStart": 87
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#link",
+              "uri": "https://digginbasketball.substack.com/p/where-are-the-lobs"
+            }
+          ],
+          "index": {
+            "byteEnd": 310,
+            "byteStart": 265
+          }
+        }
+      ],
+      "enriched": true
+    },
     {
       "id": "ss-digginbasketball-where-are-the-lobs",
       "source": "substack",
@@ -14,6 +62,23 @@
       "body_excerpt": "I promised we’d start 2027 with something new! This breakdown is something I’ve been working on for a long time, and I’m so glad we finally made it happen. Where are the lobs? Where’s the pick-and-roll chemistry between Luka and Walker? These are two questions I’ve gotten a lot…",
       "players": [],
       "teams": []
+    },
+    {
+      "id": "gn-7f68cfd653ae1400",
+      "source": "google-news",
+      "published_at": "2027-01-02T11:00:00Z",
+      "title": "Deep dive: Looking back at the Cavs’ James Harden-Darius Garland deal – Terry Pluto",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX29idDhOakQ0aUQ5T19yWGM1ZC04VmxWLS04N05FaDFsV09UNlpMUEw5ZWlpM2dZN2ZvS0VPNGhRZ0Jqbk0wNU9CMllRTW5yd3VOSEt1Sm0zckdTZlZXWXNueEJ5UWZLaXBWUGhHYU0xajlFY3Ytanp2NDM1LXNTU0xfU3lGOXRfVG8wNzlKNnM5ak9uMlJxTWZVYWd5N29ZaTRGa0lHMWg?oc=5",
+      "author": "Cleveland.com",
+      "thumbnail": null,
+      "body_excerpt": "Deep dive: Looking back at the Cavs’ James Harden-Darius Garland deal – Terry Pluto Cleveland.com",
+      "players": [
+        "darius-garland",
+        "james-harden"
+      ],
+      "teams": [
+        "cleveland-cavaliers"
+      ]
     },
     {
       "id": "gn-916df4b053baff66",
@@ -29,6 +94,22 @@
       ],
       "teams": [
         "philadelphia-76ers"
+      ]
+    },
+    {
+      "id": "gn-26ab82741f8a4c8d",
+      "source": "google-news",
+      "published_at": "2027-01-02T10:42:18Z",
+      "title": "Tari Eason (15 points) Highlights vs. Dallas Mavericks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDZXNk9KM2lPM3hkQWVjNWR6Y3hpZ3FEcXpiOE5BczZCUFQwMHZvbExGbHY1RHdNZmpONVFLLUtfdTdlTUVheG1nem0zMm5JSGwzS1cyT3lSWFZZZ2Y4TUxOaE9zbHpqWjJMOXZqRGdqLWJ6SXVtdlU4VVVjYnhGb21fOXk4Q2RCU1dhTGdQNld0Zw?oc=5",
+      "author": "NBA.com",
+      "thumbnail": null,
+      "body_excerpt": "Tari Eason (15 points) Highlights vs. Dallas Mavericks NBA.com",
+      "players": [
+        "tari-eason"
+      ],
+      "teams": [
+        "dallas-mavericks"
       ]
     },
     {
@@ -162,6 +243,22 @@
       ],
       "teams": [
         "dallas-mavericks"
+      ]
+    },
+    {
+      "id": "gn-83726b7279bcba48",
+      "source": "google-news",
+      "published_at": "2027-01-02T10:01:41Z",
+      "title": "Paul George’s excellent play altering Celtics’ plans going forward",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXZNS1Q3dFNtVXRrVkhGWnVGUVBiM0N0dnE3bG9mN0xONS0ybTAwdHhVUmtnYkY0UFV0aEpLX2pyZ1lUTUdqWnFQdDREQ1lOa21XZFA4dU1UOHdjRW9WOEI4b3dPV2lYRmh1bmYzMEtkMklqNl80YTBKMWFnbzBVd3RjTjZhVUdwWVhqd0Qxc1JNdw?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Paul George’s excellent play altering Celtics’ plans going forward Yahoo Sports",
+      "players": [
+        "paul-george"
+      ],
+      "teams": [
+        "boston-celtics"
       ]
     },
     {
@@ -381,6 +478,22 @@
       ],
       "teams": [
         "boston-celtics"
+      ]
+    },
+    {
+      "id": "gn-4cabc2ab6f1926ef",
+      "source": "google-news",
+      "published_at": "2027-01-02T08:25:35Z",
+      "title": "“Extremely Weird Comments From a GM” – NBA World Slams Warriors’ Mike Dunleavy Jr. After Kristaps Porzingis Objects to GM’s Harsh Criticism",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWGlTT0JzOFMzVkhhOWFsbVdVUzB1NjhIZU1hOXVYNHNtcUdEQ1NsV25vV3hldGJGZXBVZTV4eGliRURDaDdpWGhZNkZYOUp3M3lwMjYtUWZkTWlwQTFVbWRZSEtpRUFPQ0dINUtyZVh4WXFXNFJDUUJmbkVZLTQ3NHR1Vmd4cHFXclYySA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "“Extremely Weird Comments From a GM” – NBA World Slams Warriors’ Mike Dunleavy Jr. After Kristaps Porzingis Objects to GM’s Harsh Criticism Yahoo Sports",
+      "players": [
+        "kristaps-porzingis"
+      ],
+      "teams": [
+        "golden-state-warriors"
       ]
     },
     {
@@ -1841,6 +1954,22 @@
       "teams": [
         "boston-celtics",
         "utah-jazz"
+      ]
+    },
+    {
+      "id": "gn-fa69a726b69c1acb",
+      "source": "google-news",
+      "published_at": "2027-01-02T05:44:13Z",
+      "title": "Celtics' Payton Pritchard: Dishes six dimes against Utah",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnlyS0UyYXA5ejV6RGFKdHAtZmJxOU1Yb0wzNUpyNWVsdUJYd1g4T0E4QndOSkxQNzNhRVFXWGh6Q2xvcDZYeWZyUG4zYVpUOE5VdFRFTDdzWDI3eFhYcEZaOWRzWXlHZjBKQWFwR2dJQ0FZYTFmeWZNWU1ZNDVPMGwzT19ES0dvaFMyLVNoZTY0dVlaQ2UwTjFmN0dkeUlSbnpFRXpfRVk?oc=5",
+      "author": "CBS Sports",
+      "thumbnail": null,
+      "body_excerpt": "Celtics' Payton Pritchard: Dishes six dimes against Utah CBS Sports",
+      "players": [
+        "payton-pritchard"
+      ],
+      "teams": [
+        "boston-celtics"
       ]
     },
     {
@@ -17302,6 +17431,22 @@
       ]
     },
     {
+      "id": "gn-1b18ff45e2492521",
+      "source": "google-news",
+      "published_at": "2027-01-01T21:57:21Z",
+      "title": "Mike Dunleavy Jr. accuses Kristaps Porzingis of quitting on the Warriors: \"He left us high and dry\"",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmpmRFZNMlRjV3VMZ1NjUWxKWGV3aDZqNEx1Y1RfRWJmUWFzSXl1bXZkQmp0TnNMSVI2X2s3dTdwVHN4VG1kUURLd1RrX0VsMVVET0pycTFTOHRWSXZjREtoQTdDSmhOR3NWdDQwNC0zM19ZOXJnUnUwNkE2NUNNcVVxdU0zS0lyNmxjVEdfUQ?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Mike Dunleavy Jr. accuses Kristaps Porzingis of quitting on the Warriors: \"He left us high and dry\" Yahoo Sports",
+      "players": [
+        "kristaps-porzingis"
+      ],
+      "teams": [
+        "golden-state-warriors"
+      ]
+    },
+    {
       "id": "gn-01e12b1cb9ed655d",
       "source": "google-news",
       "published_at": "2027-01-01T21:57:00Z",
@@ -17330,166 +17475,6 @@
       "teams": [
         "new-york-knicks",
         "phoenix-suns"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Awk63wrtagvfs5blscwtsgknp%2Fapp.bsky.feed.post%2F3n636vgq4cs25",
-      "source": "bluesky",
-      "published_at": "2027-01-01T21:56:37Z",
-      "title": "Terrence Shannon Jr is questionable for the Timberwolves tomorrow against the Pacers",
-      "url": "https://bsky.app/profile/reichten.bsky.social/post/3n636vgq4cs25",
-      "author": "Ryan Eichten",
-      "thumbnail": null,
-      "body_excerpt": "Terrence Shannon Jr is questionable for the Timberwolves tomorrow against the Pacers\n\nJoan Beringer, Bones Hyland, Jaylen Clark, Anthony Edwards and Jonathan Kuminga all remain out",
-      "players": [
-        "terrence-shannon-jr"
-      ],
-      "teams": [
-        "indiana-pacers",
-        "minnesota-timberwolves"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wk63wrtagvfs5blscwtsgknp/bafkreih4lmqa5gpuaz4aueovw4cxeihvyv3beoxvishvtwumcko6ys3xyy",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ag6ifxgrzi22eaemi4lc5pyr2%2Fapp.bsky.feed.post%2F3n636tgucx22f",
-      "source": "bluesky",
-      "published_at": "2027-01-01T21:55:30Z",
-      "title": "#Cavs center Jarrett Allen (right knee injury management) and wing Jaylon Tyson (right ankle injury management) are both questionable against Charlotte tomorrow.",
-      "url": "https://bsky.app/profile/dannycunningham.bsky.social/post/3n636tgucx22f",
-      "author": "Danny Cunningham",
-      "thumbnail": null,
-      "body_excerpt": "#Cavs center Jarrett Allen (right knee injury management) and wing Jaylon Tyson (right ankle injury management) are both questionable against Charlotte tomorrow.",
-      "players": [
-        "jarrett-allen",
-        "jaylon-tyson"
-      ],
-      "teams": [
-        "cleveland-cavaliers"
-      ],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6ifxgrzi22eaemi4lc5pyr2/bafkreih753h3ke2fdnxwidb23jrd5g2x6xp2o2aiwfwawqa6rtpspldpqq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Cavs"
-            }
-          ],
-          "index": {
-            "byteEnd": 5,
-            "byteStart": 0
-          }
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "gn-a2c87a0efe67345b",
-      "source": "google-news",
-      "published_at": "2027-01-01T21:53:17Z",
-      "title": "Cavaliers' Jaylon Tyson: Listed as questionable for Saturday",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2xwdGhGcWJ3eHJ3Z0c4VE4tSWZxeG5OOXFmUmlPVWplNlFMWXV3TEdmRzlMNVg4LUNZSjB4djgxWDZDY2ZJdFc1YVVvQzFfTVc5S3AwaVVyaG9qeTU5em9EbEFlXzFFTHNxei1jMTdNWU1DSUZoYlhUb1RQeFRPZFBlMzZBckdGMGNRaVRVVk9IdzVGUnd2eGZwTU53SDdZaWQwVnVwTVRDal85a1E?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Cavaliers' Jaylon Tyson: Listed as questionable for Saturday CBS Sports",
-      "players": [
-        "jaylon-tyson"
-      ],
-      "teams": [
-        "cleveland-cavaliers"
-      ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Aluofuy2uw7g4vsd2vbwidtel%2Fapp.bsky.feed.post%2F3n636oofqos2l",
-      "source": "bluesky",
-      "published_at": "2027-01-01T21:52:50Z",
-      "title": "\"Close hard, close high\". That's mostly been the philosophy for almost two decades in Boston. I wrote about it once upon a time for @celticsblog.bsky.social.",
-      "url": "https://bsky.app/profile/keithsmithnba.bsky.social/post/3n636oofqos2l",
-      "author": "KeithSmithNBA",
-      "thumbnail": null,
-      "body_excerpt": "\"Close hard, close high\". That's mostly been the philosophy for almost two decades in Boston. I wrote about it once upon a time for @celticsblog.bsky.social.\n\nI'm not sure if it still holds up as true as it did almost a decade ago when I wrote the article, but the eye test tells me it probably does.",
-      "players": [],
-      "teams": [],
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:luofuy2uw7g4vsd2vbwidtel/bafkreicvdayh6d2lkowdik5bvsakvqnw4c2y7ohsvrfhy5yhzgpm7ekjbm",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#mention",
-              "did": "did:plc:bzng3i5otyqiq46t2r27b6xa"
-            }
-          ],
-          "index": {
-            "byteEnd": 156,
-            "byteStart": 132
-          }
-        }
-      ],
-      "quote": {
-        "author": "Hoop Informatics",
-        "handle": "hoopinformatics.com",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreicemjv3gfnnmswrbgpaqufi7467da4axd2peens3wsftrqd65gbee",
-        "text": "Let's combine these. This is the share of opponents' shots that are 3s without a defender within 4' of the shooter, and how well opponents are shooting on them.\n\nThe Celtics' no-rim defense allows 40% of opponents' shots to be open or wide-open 3s, yet opponents are only hitting just over 34%.",
-        "url": "https://bsky.app/profile/hoopinformatics.com/post/3n62udr5p522v",
-        "media": {
-          "type": "image",
-          "images": [
-            {
-              "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:s42iw2fbfmgsgh7hdtvvoaao/bafkreiamsk5qsbx3moaxujmvs7xnwcizcpmtetvhtjwcr3ry4ygy7tkhqq",
-              "alt": ""
-            }
-          ]
-        }
-      },
-      "enriched": true
-    },
-    {
-      "id": "gn-a4024830ac0df4d1",
-      "source": "google-news",
-      "published_at": "2027-01-01T21:52:42Z",
-      "title": "Warriors GM Teases 'Aggressive' Approach to Build Around Steph Curry, Anthony Davis After Trade",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFZCWFdpSmZRYUFxRUZUS3lVZ2pfZGRiaE9fdjVfakJ1c0lkMWNHWkZxUmdNTjBVY0ZMbFhKSUJuVHBjM1dtQWZudktjdHMxS1FaUnN4OHQ0elZQSnNndFhWXzFvQzNLeHNBbElXZlF2dXRYVGtIYWlPcnZrZWx6OUFTb2pQNDVFTG1UUlZfUUd3Z0xLWk9qWjItVzkzUFBKNEx3ZkJNQmlaVW5NaFdWTzFzclFoWVhBbXF5NWs2RDZtb0Y4S3ZCc3FPWU5QcEU?oc=5",
-      "author": "Bleacher Report",
-      "thumbnail": null,
-      "body_excerpt": "Warriors GM Teases 'Aggressive' Approach to Build Around Steph Curry, Anthony Davis After Trade Bleacher Report",
-      "players": [
-        "anthony-davis",
-        "stephen-curry"
-      ],
-      "teams": [
-        "golden-state-warriors"
-      ]
-    },
-    {
-      "id": "gn-2beef38b813bf0e0",
-      "source": "google-news",
-      "published_at": "2027-01-01T21:51:21Z",
-      "title": "Tristen Newton drains a tough shot",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WdXRTR0FxMW9lRFJTZ0pEVXh1RjdCTGF4SXRNOGozQ1dJR0M0dTBJX0c0QVUwaFdlN0I5bTZ5VVl4NFFydlBpUC1icHZXLXphTXhKRnNoWVRoUQ?oc=5",
-      "author": "ESPN",
-      "thumbnail": null,
-      "body_excerpt": "Tristen Newton drains a tough shot ESPN",
-      "players": [
-        "tristen-newton"
-      ],
-      "teams": []
-    },
-    {
-      "id": "gn-ac3e25ee331d1ccf",
-      "source": "google-news",
-      "published_at": "2027-01-01T21:51:11Z",
-      "title": "Thunder's Bennett Stirtz: Third straight double-digit scoring effort",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUlGeU1BZDltMW5KekpnUFJHbTQ5cS1ad1NpSlFseTRDWmx1dHZNN1M0M0o5VnhNMjl2UnQ0OFo5MDNFNEpCMThRSVBCVGs1NWRFTnhpUDM2UVRzTzRzbWVUVkRMRmRQVmIzaW1vZDk2YUd2RjRvNWFvZVZuM3lFRl9QT1RuWjZCM0dGV3pOc3BPMEF4LTAzMTFSWGh6TTY1RmNsZ3Y5SVU3aUhrb0lmU1NoVWJGTndo?oc=5",
-      "author": "CBS Sports",
-      "thumbnail": null,
-      "body_excerpt": "Thunder's Bennett Stirtz: Third straight double-digit scoring effort CBS Sports",
-      "players": [
-        "bennett-stirtz"
-      ],
-      "teams": [
-        "oklahoma-city-thunder"
       ]
     }
   ]
