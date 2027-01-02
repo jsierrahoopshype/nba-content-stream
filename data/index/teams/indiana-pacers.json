@@ -1,7 +1,7 @@
 {
   "slug": "indiana-pacers",
   "name": "Indiana Pacers",
-  "generated_at": "2027-01-02T09:22:52Z",
+  "generated_at": "2027-01-02T09:38:02Z",
   "count": 1000,
   "items": [
     {
@@ -101,6 +101,24 @@
         }
       ],
       "enriched": true
+    },
+    {
+      "id": "gn-5c87e0c59cf7fcf6",
+      "source": "google-news",
+      "published_at": "2027-01-01T22:54:17Z",
+      "title": "Wendell Carter Jr.’s (ORL) Flagrant Foul 1 against Jay Huff (IND) at 1:46 of the 3rd quarter on 12/31/26 has been upgraded to a Flagrant Fou",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDZkODRGbTE4ZmF5ZGtWb2tNc1NiUHpwWmxnanhmMUZ4c00zYmNuUjBqQ1VsYXR4cVBiV0JQUnFBaklTamRZTUhScXBOMG85YkpDUnViX0lxLVEwclR1OEFwZVI3X1BwcmZzQXBFTEt5MkVqZEk0cjZxbzlQVlhXUlVmTTA?oc=5",
+      "author": "Yahoo",
+      "thumbnail": null,
+      "body_excerpt": "Wendell Carter Jr.’s (ORL) Flagrant Foul 1 against Jay Huff (IND) at 1:46 of the 3rd quarter on 12/31/26 has been upgraded to a Flagrant Fou Yahoo",
+      "players": [
+        "jay-huff",
+        "wendell-carter-jr"
+      ],
+      "teams": [
+        "indiana-pacers",
+        "orlando-magic"
+      ]
     },
     {
       "id": "bs-did%3Aplc%3Awk63wrtagvfs5blscwtsgknp%2Fapp.bsky.feed.post%2F3n636vgq4cs25",
@@ -18517,43 +18535,6 @@
         "golden-state-warriors",
         "indiana-pacers"
       ]
-    },
-    {
-      "id": "bs-did%3Aplc%3Arwx7lnjebqrm6cozzjqobqvd%2Fapp.bsky.feed.post%2F3n4qtgt5j4c2s",
-      "source": "bluesky",
-      "published_at": "2026-12-16T01:39:46Z",
-      "title": "ICYMI: As the Indiana Fever look to hire a new head coach, one name has already been ruled out. Indiana Pacers assistant Jenny Boucek will not be a candidate for the Fever job, Pacers head coach Rick Carlisle told reporters Tuesday. ",
-      "url": "https://bsky.app/profile/alexaphilippou.bsky.social/post/3n4qtgt5j4c2s",
-      "author": "Alexa Philippou",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rwx7lnjebqrm6cozzjqobqvd/bafkreib7pwemyhvb3bmtnxu476bnfdg2uigfmxv5h4ln6f25jfznr2m2m4",
-      "body_excerpt": "ICYMI: As the Indiana Fever look to hire a new head coach, one name has already been ruled out. Indiana Pacers assistant Jenny Boucek will not be a candidate for the Fever job, Pacers head coach Rick Carlisle told reporters Tuesday. \n\nwww.espn.com/wnba/story/_...",
-      "players": [],
-      "teams": [
-        "indiana-pacers"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job",
-        "title": "Pacers assistant Jenny Boucek not a candidate for WNBA's Fever job",
-        "description": "Pacers assistant Jenny Boucek will not be a candidate for the WNBA's Fever head coaching job, with Rick Carlisle saying \"she's in the NBA.\"",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rwx7lnjebqrm6cozzjqobqvd/bafkreib7pwemyhvb3bmtnxu476bnfdg2uigfmxv5h4ln6f25jfznr2m2m4"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rwx7lnjebqrm6cozzjqobqvd/bafkreiaaw63r6ai7wz7nkqxf7tgtk3pqtmnapwxketvr3sw663hbklfdqq",
-      "facets": [
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.espn.com/wnba/story/_/id/50792294/pacers-assistant-jenny-boucek-not-candidate-fever-job"
-            }
-          ],
-          "index": {
-            "byteEnd": 263,
-            "byteStart": 235
-          }
-        }
-      ],
-      "enriched": true
     }
   ]
 }
