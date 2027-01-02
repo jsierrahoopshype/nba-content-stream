@@ -1,7 +1,7 @@
 {
   "slug": "orlando-magic",
   "name": "Orlando Magic",
-  "generated_at": "2027-01-02T05:11:56Z",
+  "generated_at": "2027-01-02T05:22:55Z",
   "count": 1000,
   "items": [
     {
@@ -136,6 +136,23 @@
       "body_excerpt": "Daniss Jenkins Propels Detroit Pistons To 15-Point Win Over Orlando Magic Yahoo Sports",
       "players": [
         "daniss-jenkins"
+      ],
+      "teams": [
+        "detroit-pistons",
+        "orlando-magic"
+      ]
+    },
+    {
+      "id": "gn-df7a58b1c1b1d48f",
+      "source": "google-news",
+      "published_at": "2027-01-02T03:36:00Z",
+      "title": "Pistons C Paul Reed Suffers Injury vs. Magic",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMmJ4bWFRRG5hakdHclcwOG84TEdiTUthUEx5MEpyUUs2VUFpOHRCVzA1MEFrWTZlVE9QcUdLVHZXWmQtRjRrUzRwMXdOQVZzZGp2VWpiN0VvOTJJazJxWFgxRTN5Ul9pVTVZWHExSHpiTnEyX0YwVU1WQWNsVURHRlo3NTExbjA?oc=5",
+      "author": "Yahoo Sports",
+      "thumbnail": null,
+      "body_excerpt": "Pistons C Paul Reed Suffers Injury vs. Magic Yahoo Sports",
+      "players": [
+        "paul-reed"
       ],
       "teams": [
         "detroit-pistons",
@@ -20323,70 +20340,6 @@
         ]
       },
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gqgnr2obuwossobfnxw5xnxg/bafkreig4bh4i4zvhl35mv4rk7rz65fusy6wyc6acr3z7kye4n4sv4n5ypq",
-      "enriched": true
-    },
-    {
-      "id": "bs-did%3Aplc%3Ae7fdktkwv37ws6rljgnoljfz%2Fapp.bsky.feed.post%2F3n44m5ji3r22l",
-      "source": "bluesky",
-      "published_at": "2026-12-08T00:36:03Z",
-      "title": "My latest for @orlandosentinel.com: Road success is powering the #Magic at the NBA quarter mark as Franz Wagner wins a top weekly award:",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n44m5ji3r22l",
-      "author": "Jason Beede",
-      "thumbnail": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreidjp4c4nt54wwl737qjhygkwt2paytbup7y6ukshgxh5k6bya6yqu",
-      "body_excerpt": "My latest for @orlandosentinel.com: Road success is powering the #Magic at the NBA quarter mark as Franz Wagner wins a top weekly award:\n\n“He’s leading us,” Orlando’s Goga Bitadze said about Wagner. “We know when it’s crunch time … we can trust Franz…”\n\nMore: www.orlandosentinel.com/2026/12/07/o...",
-      "players": [
-        "franz-wagner"
-      ],
-      "teams": [
-        "orlando-magic"
-      ],
-      "media": {
-        "type": "link",
-        "uri": "https://www.orlandosentinel.com/2026/12/07/orlando-magic-cleveland-cavaliers-cavs-franz-wagner-goga-bitadze-desmond-bane-nba-analysis-rocket-arena-sean-sweeney/",
-        "title": "Road success powering Magic at NBA quarter mark; Wagner wins weekly award",
-        "description": "A quarter of the way through the regular season, the Magic have found a formula for success on the road. Winning at home is the next step for Orlando.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreidjp4c4nt54wwl737qjhygkwt2paytbup7y6ukshgxh5k6bya6yqu"
-      },
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7fdktkwv37ws6rljgnoljfz/bafkreiey3powizzh2yl5k4eyoftbxztccx6pgnmdozyhyyjqybjhhnc2ne",
-      "facets": [
-        {
-          "$type": "app.bsky.richtext.facet",
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#mention",
-              "did": "did:plc:g5n6tmh54utzmwjregfbb7ul"
-            }
-          ],
-          "index": {
-            "byteEnd": 34,
-            "byteStart": 14
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#tag",
-              "tag": "Magic"
-            }
-          ],
-          "index": {
-            "byteEnd": 71,
-            "byteStart": 65
-          }
-        },
-        {
-          "features": [
-            {
-              "$type": "app.bsky.richtext.facet#link",
-              "uri": "https://www.orlandosentinel.com/2026/12/07/orlando-magic-cleveland-cavaliers-cavs-franz-wagner-goga-bitadze-desmond-bane-nba-analysis-rocket-arena-sean-sweeney/"
-            }
-          ],
-          "index": {
-            "byteEnd": 317,
-            "byteStart": 278
-          }
-        }
-      ],
       "enriched": true
     }
   ]
